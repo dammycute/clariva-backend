@@ -186,7 +186,7 @@ class FeeService:
         are touched. Returns {'students', 'invoices_removed'}. With apply=False nothing is changed.
         """
         by_student = {}
-        for inv in (FeeInvoice.objects.filter(school=school, amount_paid=0)
+        for inv in (FeeInvoice.objects.filter(school=school, amount_paid=0, payments__isnull=True)
                     .exclude(status='paid').order_by('created_at').prefetch_related('items__fee_item')):
             if any(line.amount_paid > 0 for line in inv.items.all()):
                 continue
@@ -233,10 +233,12 @@ class FeeService:
     def delete_impact(item):
         """What deleting this fee would touch: how many invoices, and how many have payments."""
         invoices = list(FeeInvoice.objects.filter(
-            models.Q(fee_item=item) | models.Q(items__fee_item=item)).distinct().prefetch_related('items'))
+            models.Q(fee_item=item) | models.Q(items__fee_item=item)).distinct()
+            .prefetch_related('items', 'payments'))
         paid = [
             i for i in invoices
-            if i.amount_paid > 0 or any(line.amount_paid > 0 for line in i.items.all())
+            # a reversed payment is still history, so that bill stays too
+            if i.amount_paid > 0 or any(line.amount_paid > 0 for line in i.items.all()) or i.payments.all()
         ]
         return {'invoices': len(invoices), 'with_payments': len(paid)}
 

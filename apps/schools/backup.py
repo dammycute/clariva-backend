@@ -24,7 +24,7 @@ from apps.exams.models import (
     Exam, ExamAnswer, ExamSession, Question, ReportCard, StudentSubject, Subject, TimeSlot,
     TimeTable,
 )
-from apps.fees.models import FeeInvoice, FeeInvoiceItem, FeeItem
+from apps.fees.models import FeeInvoice, FeeInvoiceItem, FeeItem, FeePayment
 from apps.grades.models import Grade
 from apps.guardian.models import GuardianStudent
 from apps.schools.models import GradingConfig, School
@@ -124,6 +124,10 @@ BACKUP_MODELS = {
     'fee_invoice_items': (FeeInvoiceItem, [
         'id', 'invoice', 'fee_item', 'amount_due', 'amount_paid',
     ], 'invoice__school_id'),
+    # `reference` is left out, like payment references on invoices.
+    'fee_payments': (FeePayment, [
+        'id', 'invoice', 'kind', 'amount', 'method', 'reason', 'reverses', 'recorded_by', 'created_at',
+    ], 'school_id'),
     'announcements': (Announcement, [
         'id', 'title', 'body', 'audience', 'published_at', 'created_at',
     ], 'school_id'),

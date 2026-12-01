@@ -4,7 +4,8 @@ from rest_framework.response import Response
 from django.db import transaction
 from apps.mixins import SchoolFilterMixin
 from .models import FeeItem, FeeInvoice
-from .serializers import FeeItemSerializer, FeeInvoiceSerializer
+from . import payments
+from .serializers import FeeItemSerializer, FeeInvoiceSerializer, FeePaymentSerializer
 from .services import FeeService
 from .roles import FEE_VIEW_ROLES, FEE_WRITE_ROLES
 
@@ -68,6 +69,7 @@ class FeeInvoiceViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
     ).prefetch_related('items__fee_item').order_by('-created_at', 'id')   # fixed order, so pages never overlap
     serializer_class = FeeInvoiceSerializer
     permission_classes = (FeeRolePermission,)
+    http_method_names = ['get', 'post', 'patch', 'delete', 'head', 'options']   # no whole-record replace
 
     def get_queryset(self):
         qs = super().get_queryset()
@@ -81,6 +83,40 @@ class FeeInvoiceViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         if status:
             qs = qs.filter(status=status)
         return qs
+
+    def destroy(self, request, *args, **kwargs):
+        with transaction.atomic():
+            invoice = FeeInvoice.objects.select_for_update().get(pk=self.get_object().pk)
+            if payments.has_money(invoice):
+                return Response(
+                    {'error': 'Money has been recorded on this bill, so it is kept. Reverse a payment if it was a mistake.'},
+                    status=status.HTTP_409_CONFLICT)
+            self.perform_destroy(invoice)
+        return Response(status=status.HTTP_204_NO_CONTENT)
+
+    @action(detail=True, methods=['post'])
+    def record_payment(self, request, pk=None):
+        invoice = self.get_object()
+        data = request.data
+        payment, created = payments.record_payment(
+            invoice.pk, data.get('amount'), data.get('method'), data.get('reference'),
+            request.user, data.get('request_key'))
+        return Response(FeePaymentSerializer(payment).data,
+                        status=status.HTTP_201_CREATED if created else status.HTTP_200_OK)
+
+    @action(detail=True, methods=['post'])
+    def reverse_payment(self, request, pk=None):
+        invoice = self.get_object()
+        data = request.data
+        reversal, created = payments.reverse_payment(
+            invoice.pk, data.get('payment'), data.get('reason'), request.user, data.get('request_key'))
+        return Response(FeePaymentSerializer(reversal).data,
+                        status=status.HTTP_201_CREATED if created else status.HTTP_200_OK)
+
+    @action(detail=True, methods=['get'], url_path='payments')
+    def history(self, request, pk=None):
+        rows = self.get_object().payments.select_related('recorded_by', 'reversal').order_by('created_at')
+        return Response(FeePaymentSerializer(rows, many=True).data)
 
     def partial_update(self, request, *args, **kwargs):
         with transaction.atomic():
