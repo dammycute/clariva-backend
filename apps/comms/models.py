@@ -2,6 +2,15 @@ from django.db import models
 from django.conf import settings
 from apps.base.models import BaseUUIDModel
 
+AUDIENCES = ('All', 'Teachers Only', 'Students Only', 'Parents Only')
+# Which announcements each role may read. A blank audience on an older row means everyone.
+AUDIENCE_FOR_ROLE = {
+    'teacher': ('All', 'Teachers Only'),
+    'student': ('All', 'Students Only'),
+    'parent': ('All', 'Parents Only'),
+}
+MANAGE_ROLES = ('super_admin', 'school_admin', 'admin_officer', 'principal')
+
 class Announcement(BaseUUIDModel):
     school = models.ForeignKey('schools.School', on_delete=models.CASCADE)
     title = models.CharField(max_length=255)

@@ -5,7 +5,7 @@ from django.utils import timezone
 from rest_framework.exceptions import PermissionDenied, ValidationError
 
 from apps.accounts.models import User
-from apps.grades.models import Grade
+from apps.grades.models import HAS_MARKS, Grade
 from .models import ReportCard
 
 RELEASE_ROLES = {'principal', 'school_admin', 'super_admin'}
@@ -30,7 +30,7 @@ class ReportCardService:
                 academic_year=academic_year,
                 school=school,
                 results_status='approved',
-            ).select_related('subject')
+            ).filter(HAS_MARKS).select_related('subject')
 
             if not grades.exists():
                 continue
@@ -40,12 +40,12 @@ class ReportCardService:
                     'subject': g.subject.name,
                     'subject_id': str(g.subject_id),
                     'scores': {
-                        'ca1': float(g.ca1) if g.ca1 else 0,
-                        'ca2': float(g.ca2) if g.ca2 else 0,
-                        'assignment': float(g.assignment) if g.assignment else 0,
-                        'exam': float(g.exam) if g.exam else 0,
+                        'ca1': float(g.ca1) if g.ca1 is not None else None,
+                        'ca2': float(g.ca2) if g.ca2 is not None else None,
+                        'assignment': float(g.assignment) if g.assignment is not None else None,
+                        'exam': float(g.exam) if g.exam is not None else None,
                     },
-                    'total': float(g.total) if g.total else None,
+                    'total': float(g.total) if g.total is not None else None,
                     'grade': g.grade,
                 }
                 for g in grades

@@ -63,7 +63,7 @@ class ReportCardViewSet(SchoolFilterMixin, viewsets.ReadOnlyModelViewSet):
 
     @action(detail=False, methods=['post'])
     def generate(self, request):
-        from apps.grades.models import Grade
+        from apps.grades.models import HAS_MARKS, Grade
 
         class_id = request.data.get('class_id')
         term = request.data.get('term')
@@ -118,7 +118,7 @@ class ReportCardViewSet(SchoolFilterMixin, viewsets.ReadOnlyModelViewSet):
                 student=student, term=term, academic_year=academic_year,
                 school=request.user.school,
                 subject_id__in=valid_subject_ids,
-            ).select_related('subject')
+            ).filter(HAS_MARKS).select_related('subject')
 
             if not grades:
                 skipped.append(student.get_full_name())
@@ -134,12 +134,12 @@ class ReportCardViewSet(SchoolFilterMixin, viewsets.ReadOnlyModelViewSet):
                 grade_list.append({
                     'subject': g.subject.name if g.subject else 'Unknown',
                     'scores': {
-                        'ca1': float(g.ca1) if g.ca1 else 0,
-                        'ca2': float(g.ca2) if g.ca2 else 0,
-                        'assignment': float(g.assignment) if g.assignment else 0,
-                        'exam': float(g.exam) if g.exam else 0,
+                        'ca1': float(g.ca1) if g.ca1 is not None else None,
+                        'ca2': float(g.ca2) if g.ca2 is not None else None,
+                        'assignment': float(g.assignment) if g.assignment is not None else None,
+                        'exam': float(g.exam) if g.exam is not None else None,
                     },
-                    'total': float(g.total) if g.total else None,
+                    'total': float(g.total) if g.total is not None else None,
                     'grade': g.grade,
                 })
 

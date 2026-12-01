@@ -23,6 +23,7 @@ from .models import (
     Exam, Question, ExamSession, ExamAnswer,
 )
 from .parsers import parse_question_docx
+from apps.grades.access import may_enter_marks
 
 W_NS = 'http://schemas.openxmlformats.org/wordprocessingml/2006/main'
 
@@ -65,7 +66,9 @@ class SubjectSerializer(serializers.ModelSerializer):
 class SubjectViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
     queryset = Subject.objects.all()
     serializer_class = SubjectSerializer
-    write_roles = STAFF_WRITE_ROLES
+    # Only admin roles write subjects. A teacher who could change a subject's `teacher`
+    # field could make themselves its teacher and then enter its marks.
+    write_roles = ADMIN_ROLES
 
     def get_queryset(self):
         qs = super().get_queryset()
@@ -101,11 +104,45 @@ class StudentSubjectSerializer(serializers.ModelSerializer):
     def get_subject_name(self, obj):
         return obj.subject.name if obj.subject else None
 
+    def validate(self, attrs):
+        user = getattr(self.context.get('request'), 'user', None)
+        instance = self.instance
+        student = attrs.get('student', getattr(instance, 'student', None))
+        subject = attrs.get('subject', getattr(instance, 'subject', None))
+
+        if student is None or subject is None:
+            raise serializers.ValidationError('A student and a subject are required.')
+        school_id = getattr(user, 'school_id', None)
+        if school_id and (student.school_id != school_id or subject.school_id != school_id):
+            raise serializers.ValidationError(
+                'Choose a student and a subject from your own school.'
+            )
+        if getattr(student, 'role', None) != 'student':
+            raise serializers.ValidationError({'student': 'Choose a student account.'})
+        if subject.school_id != student.school_id:
+            raise serializers.ValidationError({'subject': 'That subject is not part of this school.'})
+
+        if getattr(user, 'role', None) not in ADMIN_ROLES:
+            if getattr(user, 'role', None) != 'teacher' or not may_enter_marks(
+                user, subject, student=student,
+            ):
+                raise PermissionDenied('You do not teach this subject or class.')
+        return attrs
+
 
 class StudentSubjectViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
     queryset = StudentSubject.objects.select_related('student', 'subject').all()
     serializer_class = StudentSubjectSerializer
     write_roles = STAFF_WRITE_ROLES
+
+    def perform_destroy(self, instance):
+        user = self.request.user
+        role = getattr(user, 'role', None)
+        if role not in ADMIN_ROLES and not (
+            role == 'teacher' and may_enter_marks(user, instance.subject, student=instance.student)
+        ):
+            raise PermissionDenied('You do not teach this subject or class.')
+        return super().perform_destroy(instance)
 
     def get_queryset(self):
         qs = super().get_queryset()

@@ -1,6 +1,9 @@
+from django.core.exceptions import ValidationError as DjangoValidationError
 from django.utils import timezone
 from rest_framework.exceptions import PermissionDenied, ValidationError
-from .models import Grade
+
+from .access import may_enter_marks
+from .models import HAS_MARKS, Grade
 
 APPROVAL_ROLES = {'principal', 'school_admin', 'super_admin'}
 SUBMISSION_ROLES = {'teacher', 'principal', 'school_admin', 'super_admin'}
@@ -21,11 +24,28 @@ class GradeService:
         )
 
     @staticmethod
+    def _class_and_subject(class_id, subject_id, user):
+        """The class and subject must belong to the signed-in user's school."""
+        from apps.classes.models import Class
+        from apps.exams.models import Subject
+
+        try:
+            cls = Class.objects.get(pk=class_id, school=user.school)
+            subject = Subject.objects.get(pk=subject_id, school=user.school)
+        except (Class.DoesNotExist, Subject.DoesNotExist, DjangoValidationError, ValueError):
+            raise PermissionDenied('That class or subject is not part of your school.')
+        return cls, subject
+
+    @staticmethod
     def submit_class(user, class_id, subject_id, term, academic_year):
         if user.role not in SUBMISSION_ROLES:
             raise PermissionDenied('Only teaching staff can submit grades.')
+        cls, subject = GradeService._class_and_subject(class_id, subject_id, user)
+        if not may_enter_marks(user, subject, class_obj=cls):
+            raise PermissionDenied('You do not teach this subject or class.')
         qs = GradeService._base_filter(class_id, subject_id, term, academic_year, user.school)
-        updated = qs.exclude(results_status='approved').update(
+        # A row with no marks yet has nothing to send for review.
+        updated = qs.filter(HAS_MARKS).exclude(results_status='approved').update(
             results_status='submitted',
             submitted_by=user,
             submitted_at=timezone.now(),
@@ -36,6 +56,7 @@ class GradeService:
     def approve_class(user, class_id, subject_id, term, academic_year):
         if user.role not in APPROVAL_ROLES:
             raise PermissionDenied('Only principals or admins can approve grades.')
+        GradeService._class_and_subject(class_id, subject_id, user)
         qs = GradeService._base_filter(class_id, subject_id, term, academic_year, user.school)
         updated = qs.filter(results_status='submitted').update(
             results_status='approved',
@@ -48,6 +69,7 @@ class GradeService:
     def reject_class(user, class_id, subject_id, term, academic_year, note=''):
         if user.role not in APPROVAL_ROLES:
             raise PermissionDenied('Only principals or admins can reject grades.')
+        GradeService._class_and_subject(class_id, subject_id, user)
         qs = GradeService._base_filter(class_id, subject_id, term, academic_year, user.school)
         updated = qs.filter(results_status='submitted').update(
             results_status='rejected',

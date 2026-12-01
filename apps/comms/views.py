@@ -1,8 +1,8 @@
-from rest_framework import serializers, viewsets, permissions
+from django.db.models import Q
+from rest_framework import serializers, viewsets
 from rest_framework.response import Response
 from apps.mixins import SchoolFilterMixin
-from apps.permissions import STAFF_WRITE_ROLES
-from .models import Announcement, Notification
+from .models import AUDIENCES, AUDIENCE_FOR_ROLE, MANAGE_ROLES, Announcement, Notification
 
 
 class AnnouncementSerializer(serializers.ModelSerializer):
@@ -18,11 +18,36 @@ class AnnouncementSerializer(serializers.ModelSerializer):
             return obj.created_by.get_full_name() or obj.created_by.email
         return None
 
+    def validate_audience(self, value):
+        if value in (None, ''):
+            return 'All'
+        if value not in AUDIENCES:
+            raise serializers.ValidationError(
+                'Choose All, Teachers Only, Students Only or Parents Only.'
+            )
+        return value
+
+    def validate(self, attrs):
+        # Only a new announcement defaults to everyone; editing the title must not widen it.
+        if self.instance is None and attrs.get('audience') in (None, ''):
+            attrs['audience'] = 'All'
+        return attrs
+
 
 class AnnouncementViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
     queryset = Announcement.objects.all()
     serializer_class = AnnouncementSerializer
-    write_roles = STAFF_WRITE_ROLES
+    # Teachers used to be able to edit announcements; only the admin roles may now.
+    write_roles = MANAGE_ROLES
+
+    def get_queryset(self):
+        qs = super().get_queryset()
+        if getattr(self.request.user, 'role', None) in MANAGE_ROLES:
+            return qs
+        allowed = AUDIENCE_FOR_ROLE.get(getattr(self.request.user, 'role', None), ('All',))
+        return qs.filter(published_at__isnull=False).filter(
+            Q(audience__in=allowed) | Q(audience__isnull=True) | Q(audience='')
+        )
 
     def perform_create(self, serializer):
         # `school` is read-only on the serializer, so it must be set here or the insert fails.
