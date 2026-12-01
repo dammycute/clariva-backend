@@ -111,6 +111,21 @@ class HistoryProtectionTests(APITestCase):
         empty = School.objects.create(name='Empty', subdomain='history-empty')
         self.assertEqual(self._delete(f'/api/schools/{empty.id}/', self.platform).status_code, 204)
 
+    def test_a_trial_school_with_people_but_no_records_can_be_deleted(self):
+        """Its admin has used the system and it has a class list, but nothing worth keeping."""
+        trial = School.objects.create(name='Trial', subdomain='history-trial')
+        owner = User.objects.create_user(username='owner', email='owner@history.test', password='Long-enough-1',
+                                         role='school_admin', school=trial)
+        ActivityLog.objects.create(school=trial, user=owner, action='create', model_name='Class')
+        cls = Class.objects.create(school=trial, name='SS1A', year_group='SS1')
+        pupil = User.objects.create_user(username='tp', email='tp@history.test', password='Long-enough-1',
+                                         role='student', school=trial)
+        StudentProfile.objects.create(user=pupil, school=trial, admission_no='TP1', class_group=cls)
+        reply = self._delete(f'/api/schools/{trial.id}/', self.platform)
+        self.assertEqual(reply.status_code, 204, getattr(reply, 'data', None))
+        self.assertFalse(User.objects.filter(pk__in=[owner.pk, pupil.pk]).exists())
+        self._intact()
+
     def test_the_rule_holds_outside_the_website_too(self):
         """Django admin and the command line delete the models directly."""
         exam = Exam.objects.create(school=self.school, title='Mid', subject=self.maths, duration_mins=10)

@@ -108,7 +108,11 @@ RULES = {
 
 
 @receiver(pre_delete, dispatch_uid='protect_history')
-def protect_history(sender, instance, **kwargs):
+def protect_history(sender, instance, origin=None, **kwargs):
+    # Deleting a whole school is judged once, by the school's own rule: a trial school's admin
+    # and class list are not records worth keeping on their own. ``origin`` is what was deleted.
+    if sender is not School and (isinstance(origin, School) or getattr(origin, 'model', None) is School):
+        return
     rule = RULES.get(sender)
     if rule and rule[0](instance):
         raise HistoryProtected(rule[1])
