@@ -48,6 +48,22 @@ EXEMPT_PREFIXES = (
     '/admin/',
 )
 
+# What a school that has not paid (and chose "Skip for now") may still read: its own dashboard
+# figures. Nothing else. A short named list on purpose: any address added later stays locked
+# until someone adds it here deliberately. (Plan 4.0, D19 safe version.)
+OPEN_BEFORE_PAYMENT = (
+    re.compile(r'^/api/schools/(?P<school>[0-9a-fA-F-]+)/analytics/$'),
+)
+
+
+def _open_before_payment(user, request, path) -> bool:
+    if request.method not in SAFE_METHODS:
+        return False
+    for pattern in OPEN_BEFORE_PAYMENT:
+        match = pattern.match(path)
+        if match and match.groupdict().get('school') == str(user.school_id):
+            return True
+    return False
 
 # ---------------------------------------------------------------- the price
 
@@ -239,6 +255,8 @@ def enforce(user, request):
         return                                  # the existing suspension message owns this
     state = billing_state(info.get('access_until'))
     if state == 'pending':
+        if _open_before_payment(user, request, path):
+            return
         raise BillingBlocked(
             'billing_pending',
             'Your school has not paid for this term yet. Pay to open the portal.',
