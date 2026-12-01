@@ -1,3 +1,6 @@
+import secrets
+import string
+
 from django.conf import settings
 from django.core.exceptions import ValidationError
 from django.db import transaction
@@ -7,6 +10,8 @@ from rest_framework import viewsets, permissions, status
 from rest_framework.decorators import api_view, permission_classes, throttle_classes, action
 from rest_framework.exceptions import PermissionDenied
 from rest_framework.response import Response
+from apps.accounts.access_status import end_all_sign_ins
+from apps.accounts.models import User
 from apps.accounts.throttling import PublicAddressThrottle
 from apps.audit.models import ActivityLog
 from apps.staff.permissions import IsSchoolAdminOnly, IsSchoolAdminRole
@@ -198,6 +203,29 @@ class SchoolViewSet(viewsets.ModelViewSet):
         serializer.is_valid(raise_exception=True)
         serializer.save()
         return Response(serializer.data)
+
+    @action(detail=True, methods=['post'])
+    def reset_owner_password(self, request, pk=None):
+        """The platform admin gives a locked-out school admin a new one-time password.
+
+        The admin's email must be typed to confirm who is being reset. The new password is
+        shown once, must be replaced at the next sign-in, and old sign-ins are ended.
+        """
+        if request.user.role != 'super_admin':
+            raise PermissionDenied('Only the platform admin can reset a school admin password.')
+        school = self.get_object()
+        email = str(request.data.get('email') or '').strip().lower()
+        owner = User.objects.filter(school=school, role='school_admin',
+                                    email__iexact=email).first() if email else None
+        if owner is None:
+            return Response({'error': 'No school admin of this school has that email address.'},
+                            status=status.HTTP_404_NOT_FOUND)
+        password = ''.join(secrets.choice(string.ascii_letters + string.digits) for _ in range(12))
+        owner.set_password(password)
+        owner.must_change_password = True
+        owner.save(update_fields=['password', 'must_change_password'])
+        end_all_sign_ins(owner)
+        return Response({'email': owner.email, 'password': password})
 
     @action(detail=False, methods=['post'])
     def backup(self, request):

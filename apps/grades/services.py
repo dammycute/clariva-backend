@@ -7,6 +7,7 @@ from .access import may_enter_marks
 from .models import HAS_MARKS, Grade
 
 APPROVAL_ROLES = {'principal', 'school_admin', 'super_admin'}
+REOPEN_ROLES = {'principal', 'school_admin'}
 SUBMISSION_ROLES = {'teacher', 'principal', 'school_admin', 'super_admin'}
 
 
@@ -89,3 +90,20 @@ class GradeService:
             results_status='rejected', rejection_note=note,
         )
         return {'rejected': updated}
+
+    @staticmethod
+    def reopen_class(user, class_id, subject_id, term, academic_year, reason=''):
+        """Send approved marks back to the teacher, with a reason that is kept (decision D11)."""
+        if user.role not in REOPEN_ROLES:
+            raise PermissionDenied('Only a principal or school admin can reopen approved marks.')
+        reason = (reason or '').strip()
+        if not reason:
+            raise ValidationError('Say why the marks are being reopened.')
+        GradeService._class_and_subject(class_id, subject_id, user)
+        qs = GradeService._base_filter(class_id, subject_id, term, academic_year, user.school)
+        updated = GradeService._change(
+            qs.filter(results_status='approved'),
+            results_status='rejected', approved_by=None, approved_at=None,
+            rejection_note=f'Reopened by {user.get_full_name() or user.email}: {reason}',
+        )
+        return {'reopened': updated}

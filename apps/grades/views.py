@@ -124,3 +124,14 @@ class GradeViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
             return Response(result)
         except (PermissionDenied, ValidationError) as e:
             return Response({'error': str(e)}, status=getattr(e, 'status_code', 400))
+
+    @action(detail=False, methods=['post'])
+    def reopen_class(self, request):
+        data = request.data
+        try:
+            result = GradeService.reopen_class(
+                request.user, data.get('class_id'), data.get('subject_id'), data.get('term'),
+                data.get('academic_year'), data.get('reason', ''))
+            return Response(result)
+        except (PermissionDenied, ValidationError) as e:
+            return Response({'error': str(e)}, status=getattr(e, 'status_code', 400))
