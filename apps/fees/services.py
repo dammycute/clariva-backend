@@ -92,6 +92,13 @@ class FeeService:
         return Decimal(str(item.amount))
 
     @staticmethod
+    def class_fees(school, cls):
+        """The fees a student joining this class is billed for, unless already billed."""
+        return [{'name': item.name, 'amount': str(FeeService._amount(item, cls))}
+                for item in FeeItem.objects.filter(school=school, is_mandatory=True).order_by('name')
+                if FeeService._is_current(item, school) and FeeService._applies(item, cls)]
+
+    @staticmethod
     def _same_period(a, b):
         """Do two fee items belong to the same term and year? A blank term or year fits any."""
         return ((not a.term or not b.term or a.term == b.term)
@@ -186,7 +193,7 @@ class FeeService:
         are touched. Returns {'students', 'invoices_removed'}. With apply=False nothing is changed.
         """
         by_student = {}
-        for inv in (FeeInvoice.objects.filter(school=school, amount_paid=0)
+        for inv in (FeeInvoice.objects.filter(school=school, amount_paid=0, payments__isnull=True)
                     .exclude(status='paid').order_by('created_at').prefetch_related('items__fee_item')):
             if any(line.amount_paid > 0 for line in inv.items.all()):
                 continue
@@ -233,10 +240,12 @@ class FeeService:
     def delete_impact(item):
         """What deleting this fee would touch: how many invoices, and how many have payments."""
         invoices = list(FeeInvoice.objects.filter(
-            models.Q(fee_item=item) | models.Q(items__fee_item=item)).distinct().prefetch_related('items'))
+            models.Q(fee_item=item) | models.Q(items__fee_item=item)).distinct()
+            .prefetch_related('items', 'payments'))
         paid = [
             i for i in invoices
-            if i.amount_paid > 0 or any(line.amount_paid > 0 for line in i.items.all())
+            # a reversed payment is still history, so that bill stays too
+            if i.amount_paid > 0 or any(line.amount_paid > 0 for line in i.items.all()) or i.payments.all()
         ]
         return {'invoices': len(invoices), 'with_payments': len(paid)}
 

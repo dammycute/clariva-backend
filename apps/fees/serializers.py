@@ -1,5 +1,6 @@
 from rest_framework import serializers
-from .models import FeeItem, FeeInvoice, FeeInvoiceItem
+from . import payments
+from .models import FeeItem, FeeInvoice, FeeInvoiceItem, FeePayment
 
 
 class FeeItemSerializer(serializers.ModelSerializer):
@@ -39,9 +40,31 @@ class FeeInvoiceItemSerializer(serializers.ModelSerializer):
     class Meta:
         model = FeeInvoiceItem
         fields = ['id', 'fee_item', 'fee_name', 'amount_due', 'amount_paid']
+        read_only_fields = ('amount_paid',)
 
     def get_fee_name(self, obj):
         return obj.fee_item.name if obj.fee_item else None
+
+
+MONEY_FIELDS = ('amount_paid', 'status', 'payment_method', 'payment_ref', 'paid_at')
+# What a brand new bill looks like; sending these on creation is harmless.
+NEW_BILL = {'amount_paid': (0, '0', '0.00', None, ''), 'status': ('unpaid', None, '')}
+
+
+class FeePaymentSerializer(serializers.ModelSerializer):
+    recorded_by_name = serializers.SerializerMethodField()
+    reversed = serializers.SerializerMethodField()
+
+    class Meta:
+        model = FeePayment
+        fields = ['id', 'kind', 'amount', 'method', 'reference', 'reason', 'reverses', 'reversed',
+                  'recorded_by_name', 'created_at']
+
+    def get_recorded_by_name(self, obj):
+        return obj.recorded_by.get_full_name() if obj.recorded_by else None
+
+    def get_reversed(self, obj):
+        return obj.kind == FeePayment.PAYMENT and hasattr(obj, 'reversal')
 
 
 class FeeInvoiceSerializer(serializers.ModelSerializer):
@@ -54,9 +77,12 @@ class FeeInvoiceSerializer(serializers.ModelSerializer):
     class Meta:
         model = FeeInvoice
         fields = '__all__'
-        read_only_fields = ('school',)
+        # Money paid is changed only by recording or reversing a payment (apps.fees.payments).
+        read_only_fields = ('school',) + MONEY_FIELDS
 
     def validate(self, attrs):
+        self._refuse_money_changes()
+        self._check_amount_owed(attrs)
         fee_item = attrs.get('fee_item')
         if fee_item and fee_item.term:
             term = attrs.get('term')
@@ -65,6 +91,41 @@ class FeeInvoiceSerializer(serializers.ModelSerializer):
                     f'Term "{term}" does not match fee item\'s term "{fee_item.term}".'
                 )
         return attrs
+
+    def _refuse_money_changes(self):
+        """Say no out loud. Silently ignoring these would look like a recorded payment."""
+        sent = self.initial_data if isinstance(getattr(self, 'initial_data', None), dict) else {}
+        if self.instance is None:
+            bad = [f for f in MONEY_FIELDS if f in sent and sent[f] not in NEW_BILL.get(f, (None, ''))]
+            lines = sent.get('items') or []
+            if any(isinstance(line, dict) and str(line.get('amount_paid') or '0') not in ('0', '0.00')
+                   for line in (lines if isinstance(lines, list) else [])):
+                bad.append('items')
+        else:
+            bad = [f for f in MONEY_FIELDS + ('items',) if f in sent]
+        if bad:
+            raise serializers.ValidationError(
+                {f: 'This cannot be typed in. Use Record payment or Reverse.' for f in bad})
+
+    def _check_amount_owed(self, attrs):
+        due = attrs.get('amount_due')
+        if due is not None and due <= 0:
+            raise serializers.ValidationError({'amount_due': 'The amount owed must be more than zero.'})
+        if self.instance is None:
+            return
+        if due is not None and due < self.instance.amount_paid:
+            raise serializers.ValidationError(
+                {'amount_due': f'₦{self.instance.amount_paid:,.2f} is already paid. The amount owed cannot be less.'})
+        student = attrs.get('student')
+        if student is not None and student != self.instance.student and payments.has_money(self.instance):
+            raise serializers.ValidationError(
+                {'student': 'Money has been recorded on this bill, so it cannot move to another student.'})
+
+    def update(self, instance, validated_data):
+        instance = super().update(instance, validated_data)
+        if 'amount_due' in validated_data:
+            payments.refresh(instance)
+        return instance
 
     def get_student_name(self, obj):
         return obj.student.get_full_name() if obj.student else None

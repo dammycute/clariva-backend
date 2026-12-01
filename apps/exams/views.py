@@ -23,6 +23,7 @@ from .models import (
     Exam, Question, ExamSession, ExamAnswer,
 )
 from .parsers import parse_question_docx
+from apps.grades.access import may_enter_marks
 
 W_NS = 'http://schemas.openxmlformats.org/wordprocessingml/2006/main'
 
@@ -65,7 +66,9 @@ class SubjectSerializer(serializers.ModelSerializer):
 class SubjectViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
     queryset = Subject.objects.all()
     serializer_class = SubjectSerializer
-    write_roles = STAFF_WRITE_ROLES
+    # Only admin roles write subjects. A teacher who could change a subject's `teacher`
+    # field could make themselves its teacher and then enter its marks.
+    write_roles = ADMIN_ROLES
 
     def get_queryset(self):
         qs = super().get_queryset()
@@ -101,14 +104,51 @@ class StudentSubjectSerializer(serializers.ModelSerializer):
     def get_subject_name(self, obj):
         return obj.subject.name if obj.subject else None
 
+    def validate(self, attrs):
+        user = getattr(self.context.get('request'), 'user', None)
+        instance = self.instance
+        student = attrs.get('student', getattr(instance, 'student', None))
+        subject = attrs.get('subject', getattr(instance, 'subject', None))
+
+        if student is None or subject is None:
+            raise serializers.ValidationError('A student and a subject are required.')
+        school_id = getattr(user, 'school_id', None)
+        if school_id and (student.school_id != school_id or subject.school_id != school_id):
+            raise serializers.ValidationError(
+                'Choose a student and a subject from your own school.'
+            )
+        if getattr(student, 'role', None) != 'student':
+            raise serializers.ValidationError({'student': 'Choose a student account.'})
+        if subject.school_id != student.school_id:
+            raise serializers.ValidationError({'subject': 'That subject is not part of this school.'})
+
+        if getattr(user, 'role', None) not in ADMIN_ROLES:
+            if getattr(user, 'role', None) != 'teacher' or not may_enter_marks(
+                user, subject, student=student,
+            ):
+                raise PermissionDenied('You do not teach this subject or class.')
+        return attrs
+
 
 class StudentSubjectViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
     queryset = StudentSubject.objects.select_related('student', 'subject').all()
     serializer_class = StudentSubjectSerializer
     write_roles = STAFF_WRITE_ROLES
+    read_roles = STAFF_WRITE_ROLES + ('student',)
+
+    def perform_destroy(self, instance):
+        user = self.request.user
+        role = getattr(user, 'role', None)
+        if role not in ADMIN_ROLES and not (
+            role == 'teacher' and may_enter_marks(user, instance.subject, student=instance.student)
+        ):
+            raise PermissionDenied('You do not teach this subject or class.')
+        return super().perform_destroy(instance)
 
     def get_queryset(self):
         qs = super().get_queryset()
+        if self.request.user.role == 'student':
+            qs = qs.filter(student=self.request.user)
         student_id = self.request.query_params.get('student_id')
         subject_id = self.request.query_params.get('subject_id')
         if student_id:
@@ -451,8 +491,8 @@ class ExamViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
             candidates = qs.filter(status__in=('published', 'closed'))
             ids = [e.id for e in candidates if cbt.student_may_sit(e, user)]
             qs = qs.filter(id__in=ids)
-        elif user.role in ('parent',):
-            return qs.none()
+        elif user.role not in ADMIN_ROLES:
+            return qs.none()            # parents, the bursar and any role added later
 
         params = self.request.query_params
         if params.get('status'):
@@ -808,8 +848,8 @@ class QuestionViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
     def get_queryset(self):
         qs = super().get_queryset()
         user = self.request.user
-        if user.role in ('student', 'parent'):
-            return qs.none()  # answer keys must not reach students
+        if user.role not in STAFF_WRITE_ROLES:
+            return qs.none()  # answer keys reach only the people who can manage an exam
         if user.role == 'teacher':
             qs = qs.filter(exam__subject__teacher=user)
         exam_id = self.request.query_params.get('exam')
@@ -879,6 +919,7 @@ class ExamSessionViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
     queryset = ExamSession.objects.select_related('student', 'exam').all()
     serializer_class = ExamSessionSerializer
     write_roles = STAFF_WRITE_ROLES
+    read_roles = STAFF_WRITE_ROLES + ('student',)
     http_method_names = ['get', 'post', 'delete', 'head', 'options']   # no editing of scores or answers
 
     def get_permissions(self):

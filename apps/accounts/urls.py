@@ -3,18 +3,20 @@ from rest_framework_simplejwt.views import TokenRefreshView
 from .authentication import SessionTokenRefreshSerializer
 from rest_framework_simplejwt.views import TokenViewBase
 from .serializers import EmailTokenObtainPairSerializer
+from .throttling import PublicAddressThrottle
 from .views import (
-    AuthRateThrottle, OnboardView, AdminCreateUserView, AdminGenerateLoginView,
+    SIGN_IN_LIMITS, OnboardView, AdminCreateUserView, AdminGenerateLoginView,
     ChangePasswordView, MeView, StudentLoginView, UserListView, LogoutView,
 )
 
 class EmailTokenObtainPairView(TokenViewBase):
     serializer_class = EmailTokenObtainPairSerializer
-    throttle_classes = (AuthRateThrottle,)
+    throttle_classes = SIGN_IN_LIMITS
 
 class SessionTokenRefreshView(TokenRefreshView):
     serializer_class = SessionTokenRefreshSerializer
-
+    # A whole lab refreshes together; renewal is not a guessing route.
+    throttle_classes = (PublicAddressThrottle,)
 
 urlpatterns = [
     path('login/', EmailTokenObtainPairView.as_view(), name='token_obtain_pair'),

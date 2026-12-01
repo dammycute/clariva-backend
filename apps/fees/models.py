@@ -43,3 +43,36 @@ class FeeInvoiceItem(BaseUUIDModel):
 
     def __str__(self):
         return f'{self.fee_item.name if self.fee_item else "Deleted"}'
+
+
+class FeePayment(BaseUUIDModel):
+    """One payment, or the reversal of one. Rows are added and never edited or deleted.
+    Only ``apps.fees.payments`` creates them."""
+
+    PAYMENT, REVERSAL = 'payment', 'reversal'
+
+    school = models.ForeignKey('schools.School', on_delete=models.CASCADE)
+    # RESTRICT: a bill with history cannot be deleted, directly or along with its student.
+    invoice = models.ForeignKey(FeeInvoice, on_delete=models.RESTRICT, related_name='payments')
+    kind = models.CharField(max_length=10, choices=[(PAYMENT, 'Payment'), (REVERSAL, 'Reversal')])
+    amount = models.DecimalField(max_digits=12, decimal_places=2)
+    method = models.CharField(max_length=50)
+    reference = EncryptedCharField(max_length=255, null=True, blank=True)
+    reason = models.CharField(max_length=500, blank=True, default='')
+    reverses = models.OneToOneField('self', null=True, blank=True, on_delete=models.RESTRICT,
+                                    related_name='reversal')
+    # Sent by the screen, so pressing twice or retrying cannot record money twice.
+    request_key = models.UUIDField()
+    recorded_by = models.ForeignKey('accounts.User', on_delete=models.SET_NULL, null=True, blank=True,
+                                    related_name='recorded_fee_payments')
+    created_at = models.DateTimeField()
+
+    class Meta:
+        ordering = ('created_at',)
+        constraints = [
+            models.UniqueConstraint(fields=['school', 'request_key'], name='one_fee_payment_per_request'),
+            models.CheckConstraint(condition=models.Q(amount__gt=0), name='fee_payment_amount_above_zero'),
+        ]
+
+    def __str__(self):
+        return f'{self.kind} ₦{self.amount}'

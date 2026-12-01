@@ -1,15 +1,16 @@
-import json
-from io import StringIO
-from django.core import serializers as dj_serializers
-from django.core.management import call_command
 from django.conf import settings
+from django.core.exceptions import ValidationError
+from django.db import transaction
 from django.utils import timezone
+from django.utils.http import content_disposition_header
 from rest_framework import viewsets, permissions, status
-from rest_framework.decorators import api_view, permission_classes, action
+from rest_framework.decorators import api_view, permission_classes, throttle_classes, action
 from rest_framework.exceptions import PermissionDenied
 from rest_framework.response import Response
+from apps.accounts.throttling import PublicAddressThrottle
 from apps.audit.models import ActivityLog
-from apps.staff.permissions import IsSchoolAdminRole
+from apps.staff.permissions import IsSchoolAdminOnly, IsSchoolAdminRole
+from .backup import collect, encrypt, MIN_PASSPHRASE
 from .models import School, GradingConfig, DEFAULT_GRADE_BOUNDARIES, DEFAULT_COMPONENTS
 from .serializers import SchoolSerializer, GradingConfigSerializer
 from .analytics import get_summary
@@ -74,6 +75,7 @@ def portal_url_for(school, base):
 
 @api_view(['GET'])
 @permission_classes([permissions.AllowAny])
+@throttle_classes([PublicAddressThrottle])
 def school_by_domain(request):
     """Which school owns the address the browser is on.
 
@@ -153,6 +155,10 @@ class SchoolViewSet(viewsets.ModelViewSet):
                 raise PermissionDenied('This school account has been suspended.')
         return School.objects.filter(pk=user.school_id)
 
+    def perform_destroy(self, instance):
+        with transaction.atomic():          # a refused delete (apps.history) rolls back cleanly
+            instance.delete()
+
     def get_permissions(self):
         if self.action in ('destroy', 'create'):
             return [permissions.IsAuthenticated(), IsSuperAdmin()]
@@ -160,8 +166,10 @@ class SchoolViewSet(viewsets.ModelViewSet):
             # School admins reach only their own school (get_queryset), and only the safe
             # fields (SchoolSerializer.get_fields).
             return [permissions.IsAuthenticated(), IsSchoolAdminRole()]
-        if self.action == 'backup':
+        if self.action == 'analytics':
             return [permissions.IsAuthenticated(), IsSchoolAdminRole()]
+        if self.action == 'backup':
+            return [permissions.IsAuthenticated(), IsSchoolAdminOnly()]
         if self.action == 'grading' and self.request.method in ('PUT', 'PATCH'):
             return [permissions.IsAuthenticated(), IsSchoolAdminRole()]
         return [permissions.IsAuthenticated()]
@@ -191,200 +199,79 @@ class SchoolViewSet(viewsets.ModelViewSet):
         serializer.save()
         return Response(serializer.data)
 
-    @action(detail=False, methods=['get'])
+    @action(detail=False, methods=['post'])
     def backup(self, request):
-        if request.user.role == 'super_admin' and not request.user.school_id:
-            school_id = request.query_params.get('school_id')
-            if not school_id:
-                return Response(
-                    {'error': 'school_id query parameter is required'},
-                    status=status.HTTP_400_BAD_REQUEST,
-                )
-            if not School.objects.filter(pk=school_id).exists():
+        """Download an encrypted, allow-listed copy of one school's records.
+
+        It is a POST, not a GET, so the passphrase is not left in a URL or a server
+        access log. The file is useless without the passphrase, and the allow-list in
+        ``apps.schools.backup`` keeps out passwords, payment references and platform
+        billing.
+        """
+        data = request.data if hasattr(request.data, 'get') else {}
+        passphrase = str(data.get('passphrase') or '').strip()
+        if len(passphrase) < MIN_PASSPHRASE:
+            return Response(
+                {'error': f'Choose a backup passphrase of at least {MIN_PASSPHRASE} characters.'},
+                status=status.HTTP_400_BAD_REQUEST,
+            )
+
+        user = request.user
+        if user.role == 'super_admin':
+            requested = (data.get('school_id') or request.query_params.get('school_id')
+                         or user.school_id)
+            if not requested:
+                return Response({'error': 'school_id is required for a platform admin.'},
+                                status=status.HTTP_400_BAD_REQUEST)
+            try:
+                school = School.objects.filter(pk=requested).first()
+            except (ValidationError, ValueError):
+                school = None
+            if school is None:
                 return Response({'error': 'School not found'}, status=status.HTTP_404_NOT_FOUND)
         else:
-            school_id = request.user.school_id
-            if not school_id:
-                return Response({'error': 'No school assigned'}, status=status.HTTP_400_BAD_REQUEST)
+            if not user.school_id:
+                return Response({'error': 'No school assigned'},
+                                status=status.HTTP_400_BAD_REQUEST)
+            school = School.objects.filter(pk=user.school_id).first()
+            if school is None:
+                return Response({'error': 'No school assigned'},
+                                status=status.HTTP_400_BAD_REQUEST)
 
-        from apps.accounts.models import User
-        from apps.classes.models import Class
-        from apps.staff.models import TeacherProfile, StaffProfile
-        from apps.fees.models import FeeItem, FeeInvoice, FeeInvoiceItem
-        from apps.attendance.models import Attendance
-        from apps.grades.models import Grade
-        from apps.exams.models import Subject, TimeTable, ReportCard
-        from apps.comms.models import Announcement
+        if school.status == 'suspended':
+            raise PermissionDenied('This school account has been suspended.')
 
-        models_to_backup = {
-            'students': (User,),
-            'classes': (Class,),
-            'teachers': (TeacherProfile,),
-            'staff': (StaffProfile,),
-            'fee_items': (FeeItem,),
-            'fee_invoices': (FeeInvoice,),
-            'fee_invoice_items': (FeeInvoiceItem,),
-            'attendance': (Attendance,),
-            'grades': (Grade,),
-            'subjects': (Subject,),
-            'timetables': (TimeTable,),
-            'report_cards': (ReportCard,),
-            'announcements': (Announcement,),
-        }
-
-        backup_data = {}
-        counts = {}
-        for name, (model,) in models_to_backup.items():
-            if 'school_id' in [f.name for f in model._meta.get_fields()]:
-                qs = model.objects.filter(school_id=school_id)
-                counts[name] = qs.count()
-                backup_data[name] = dj_serializers.serialize('json', qs)
-            else:
-                counts[name] = 0
-                backup_data[name] = '[]'
+        wrapper = encrypt(collect(school.id), passphrase)
 
         ActivityLog.objects.create(
-            school_id=school_id,
-            user=request.user,
+            school_id=school.id,
+            user=user,
             action='exported',
             model_name='School',
-            object_id=str(school_id),
-            object_repr=f'Backup export of school {school_id}',
+            object_id=str(school.id),
+            object_repr='Encrypted backup export',
             ip_address=request.META.get('REMOTE_ADDR', '')[:45],
         )
 
-        return Response({
-            'school_id': school_id,
-            'version': '1.0',
-            'exported_at': timezone.now().isoformat(),
-            'data': backup_data,
-            'counts': counts,
-        })
+        filename = f'clarriva-backup-{school.subdomain or school.id}-{timezone.now():%Y-%m-%d}.json'
+        response = Response(wrapper)
+        response['Content-Disposition'] = content_disposition_header(True, filename)
+        return response
 
     @action(detail=False, methods=['post'])
     def restore(self, request):
-        if request.user.role not in ('super_admin', 'school_admin'):
-            return Response(
-                {'error': 'Only super admins and school admins can restore data'},
-                status=status.HTTP_403_FORBIDDEN,
-            )
+        """Restore is switched off for every role.
 
-        if request.user.role == 'super_admin':
-            payload_school = (
-                request.data.get('school_id') if isinstance(request.data, dict) else None
-            )
-            school_id = payload_school or request.user.school_id
-        else:
-            school_id = request.user.school_id
-
-        if not school_id:
-            return Response(
-                {'error': 'No school assigned. Include school_id in the backup payload.'},
-                status=status.HTTP_400_BAD_REQUEST,
-            )
-
-        confirm = request.data.get('confirm', False)
-        if not confirm:
-            return Response(
-                {'error': 'Pass confirm=true to proceed with restore. This will overwrite existing data.'},
-                status=status.HTTP_400_BAD_REQUEST,
-            )
-
-        data = request.data
-        if isinstance(data, str):
-            data = json.loads(data)
-
-        raw_data = data.get('data', data)
-        if isinstance(raw_data, str):
-            raw_data = json.loads(raw_data)
-
-        RESTORE_FIELDS = {
-            'accounts.User': {'email', 'username', 'first_name', 'last_name', 'phone', 'role', 'is_active', 'school', 'date_of_birth', 'gender', 'lga_of_origin', 'state_of_origin'},
-            'classes.Class': {'name', 'year_group', 'arm', 'academic_year', 'school'},
-            'staff.TeacherProfile': {'user', 'school', 'status', 'qualification', 'specialization'},
-            'staff.StaffProfile': {'user', 'school', 'department', 'position'},
-            'fees.FeeItem': {'name', 'amount', 'arm', 'term', 'academic_year', 'school'},
-            'fees.FeeInvoice': {'student', 'term', 'academic_year', 'amount_due', 'amount_paid', 'school'},
-            'fees.FeeInvoiceItem': {'invoice', 'fee_item', 'amount_due', 'amount_paid'},
-            'attendance.Attendance': {'student', 'date', 'status', 'remark', 'school'},
-            'grades.Grade': {'student', 'subject', 'term', 'academic_year', 'ca1', 'ca2', 'exam', 'assignment', 'school'},
-            'exams.Subject': {'name', 'code', 'year_group', 'teacher', 'school'},
-            'exams.TimeTable': {'class_group', 'term', 'academic_year', 'school', 'is_published'},
-            'exams.ReportCard': {'student', 'term', 'academic_year', 'grades', 'total_score', 'total_possible', 'average', 'school'},
-            'comms.Announcement': {'title', 'body', 'target_role', 'school'},
-        }
-
-        if isinstance(raw_data, dict):
-            items = raw_data.values()
-        elif isinstance(raw_data, list):
-            items = raw_data
-        else:
-            return Response({'error': 'Invalid data format'}, status=status.HTTP_400_BAD_REQUEST)
-
-        restored_count = 0
-        fees_skipped = 0
-        errors = []
-
-        for item in items:
-            if not isinstance(item, dict) or 'model' not in item or 'fields' not in item:
-                errors.append('Invalid item format — expected {model, fields}')
-                continue
-
-            model_label = item['model']
-            if model_label not in RESTORE_FIELDS:
-                errors.append(f'Model "{model_label}" is not allowed for restore')
-                continue
-
-            # Only the bursar makes fee records, so a school admin's file cannot bring them in.
-            # Skipping is not an error: the rest of the backup still restores.
-            if model_label.startswith('fees.') and request.user.role != 'super_admin':
-                fees_skipped += 1
-                continue
-
-            fields = item['fields']
-            allowed = RESTORE_FIELDS[model_label]
-
-            if fields.get('is_superuser'):
-                errors.append(f'Cannot restore superuser accounts')
-                continue
-
-            item_school = fields.get('school') or fields.get('school_id')
-            if item_school and str(item_school) != str(school_id):
-                errors.append(f'Data belongs to school {item_school}, not your school {school_id}')
-                continue
-
-            safe_fields = {k: v for k, v in fields.items() if k in allowed}
-            safe_fields['school_id'] = school_id
-
-            try:
-                model = self._resolve_model(model_label)
-                if model is None:
-                    errors.append(f'Could not resolve model "{model_label}"')
-                    continue
-                model.objects.create(**safe_fields)
-                restored_count += 1
-            except Exception as e:
-                errors.append(f'{model_label}: {str(e)}')
-
-        if fees_skipped and not restored_count and not errors:
-            return Response({'error': 'Nothing was restored. Fee records cannot be restored by a school admin.',
-                             'fee_records_skipped': fees_skipped}, status=status.HTTP_403_FORBIDDEN)
-
-        return Response({
-            'restored': restored_count > 0,
-            'items_processed': restored_count,
-            'fee_records_skipped': fees_skipped,
-            'errors': errors,
-        }, status=status.HTTP_200_OK if restored_count > 0 and not errors else status.HTTP_400_BAD_REQUEST)
-
-    @staticmethod
-    def _resolve_model(model_label):
-        from django.apps import apps
-        try:
-            app_label, model_name = model_label.split('.')
-            return apps.get_model(app_label, model_name)
-        except (ValueError, LookupError):
-            return None
+        The old endpoint let a school admin create a platform admin account from a
+        pasted file. It is refused here, on the server, not only hidden in the
+        website. A safe restore needs its own design: an allow-list of fields, no
+        password hashes, and a proven trial into an empty database.
+        """
+        return Response(
+            {'error': 'Restore is switched off. A safe restore has not been built yet. '
+                      'Ask the platform team to restore from a database backup.'},
+            status=status.HTTP_403_FORBIDDEN,
+        )
 
 
 @api_view(['GET'])

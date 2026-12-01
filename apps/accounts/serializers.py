@@ -171,6 +171,9 @@ class AdminCreateUserSerializer(serializers.ModelSerializer):
 
     def create(self, validated_data):
         password = validated_data.pop('password')
+        request = self.context.get('request')
+        if request and request.user.role != 'super_admin':
+            validated_data['school'] = request.user.school     # never schoolless, never another's
         username = validated_data.pop('username', None) or validated_data.get('email', '').split('@')[0]
         base = username
         counter = 1

@@ -287,6 +287,66 @@ class EnforcementTests(TestCase):
         self.assertEqual(self.client.get('/api/students/').status_code, 200)
 
 
+class InitializePaymentTests(TestCase):
+    """Pressing Pay ends in one of three ways: Paystack, a clear refusal, or a failed payment."""
+
+    def setUp(self):
+        cache.clear()
+        state = State.objects.create(name='Lagos', code='LA')
+        today = timezone.localdate()
+        for term, days in [('1st Term', -30), ('2nd Term', 40)]:
+            TermCalendar.objects.create(state=state, academic_year='2026/2027', term=term,
+                                        resumes_on=today + timedelta(days=days))
+        self.school = School.objects.create(
+            name='A', subdomain='a', state='Lagos', status='pending', declared_students=40,
+            current_term='1st Term', current_academic_year='2026/2027',
+        )
+        self.admin = User.objects.create_user(
+            username='a@a.test', email='a@a.test', password='pw12345678',
+            school=self.school, role='school_admin',
+        )
+        self.client = APIClient()
+        self.client.force_authenticate(user=self.admin)
+
+    def test_the_server_prices_the_payment_and_never_the_browser(self):
+        address = 'https://checkout.paystack.com/x'
+        with patch('apps.billing.paystack.initialize', return_value={'authorization_url': address}) as call:
+            res = self.client.post('/api/billing/payments/initialize/', {
+                'kind': 'new', 'amount': 100, 'students': 9999,
+                'callback_url': 'https://evil.example/pay',
+            }, format='json')
+        self.assertEqual(res.status_code, 201, res.content)
+        self.assertEqual(res.json()['authorization_url'], address)
+        payment = Payment.objects.get(reference=res.json()['reference'])
+        self.assertEqual(payment.amount, 30000 * 100)              # one block for 40 students
+        self.assertEqual((payment.students_at_payment, payment.blocks_after), (40, 1))
+        sent = call.call_args.kwargs
+        self.assertEqual(sent['amount_kobo'], 30000 * 100)
+        self.assertNotEqual(sent['callback_url'], 'https://evil.example/pay')
+
+    def test_paystack_being_unreachable_is_reported_and_the_payment_is_closed(self):
+        with patch('apps.billing.paystack.initialize',
+                   side_effect=paystack.PaystackError('Paystack could not be reached.')):
+            res = self.client.post('/api/billing/payments/initialize/', {}, format='json')
+        self.assertEqual(res.status_code, 502, res.content)
+        self.assertEqual(res.json()['code'], 'paystack_unavailable')
+        self.assertEqual(Payment.objects.filter(status='failed').count(), 1)
+
+    def test_a_school_without_students_is_told_what_to_do_first(self):
+        self.school.declared_students = 0
+        self.school.save(update_fields=['declared_students'])
+        res = self.client.post('/api/billing/payments/initialize/', {}, format='json')
+        self.assertEqual(res.status_code, 400, res.content)
+        self.assertEqual(res.json()['code'], 'no_students')
+        self.assertEqual(Payment.objects.count(), 0)
+
+    def test_a_teacher_cannot_start_a_payment(self):
+        self.admin.role = 'teacher'
+        self.admin.save(update_fields=['role'])
+        res = self.client.post('/api/billing/payments/initialize/', {}, format='json')
+        self.assertEqual(res.status_code, 403, res.content)
+
+
 class WebhookTests(TestCase):
     def setUp(self):
         cache.clear()

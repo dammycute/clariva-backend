@@ -31,3 +31,19 @@ class StudentProfile(BaseUUIDModel):
 
     def __str__(self):
         return f'Profile — {self.user.get_full_name()}'
+
+
+class PromotionBatch(BaseUUIDModel):
+    """One promotion: who moved, from which class. Kept so it can be seen and undone."""
+    school = models.ForeignKey('schools.School', on_delete=models.CASCADE)
+    target_class = models.ForeignKey('classes.Class', on_delete=models.SET_NULL, null=True, blank=True)
+    moves = models.JSONField(help_text='[{"student": id, "from_class": id or null}]')
+    created_by = models.ForeignKey('accounts.User', on_delete=models.SET_NULL, null=True, blank=True,
+                                   related_name='+')
+    created_at = models.DateTimeField()
+    undone_at = models.DateTimeField(null=True, blank=True)
+    undone_by = models.ForeignKey('accounts.User', on_delete=models.SET_NULL, null=True, blank=True,
+                                  related_name='+')
+
+    def __str__(self):
+        return f'{len(self.moves)} students, {self.created_at:%d %b %Y}'

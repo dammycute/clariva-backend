@@ -1,5 +1,6 @@
 import re
 
+from django.core.exceptions import ValidationError as DjangoValidationError
 from django.db import transaction
 from rest_framework import status, viewsets
 from rest_framework.decorators import action
@@ -7,6 +8,7 @@ from rest_framework.response import Response
 
 from apps.accounts.models import User
 from apps.mixins import SchoolFilterMixin
+from apps.same_school import TEACHING_ROLES
 from .models import Class
 from .serializers import ClassSerializer
 
@@ -33,8 +35,14 @@ class ClassViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         arms = self._arms_from(request.data.get('arms'))
         academic_year = str(request.data.get('academic_year') or '').strip() or None
         form_teacher = request.data.get('form_teacher') or None
-        if form_teacher and not User.objects.filter(pk=form_teacher, school=school).exists():
-            form_teacher = None
+        if form_teacher:
+            try:
+                known = User.objects.filter(pk=form_teacher, school=school, role__in=TEACHING_ROLES).exists()
+            except (DjangoValidationError, ValueError):
+                known = False
+            if not known:
+                return Response({'form_teacher': 'Choose a teacher from your school.'},
+                                status=status.HTTP_400_BAD_REQUEST)
 
         created, skipped = [], []
         with transaction.atomic():
