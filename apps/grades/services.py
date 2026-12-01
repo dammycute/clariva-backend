@@ -1,4 +1,5 @@
 from django.core.exceptions import ValidationError as DjangoValidationError
+from django.db import transaction
 from django.utils import timezone
 from rest_framework.exceptions import PermissionDenied, ValidationError
 
@@ -24,6 +25,20 @@ class GradeService:
         )
 
     @staticmethod
+    def _change(rows, **values):
+        """Set the same values on many grades, one save each.
+
+        A bulk ``update()`` skips signals, so the activity log would show nothing.
+        """
+        with transaction.atomic():
+            grades = list(rows.select_for_update(of=('self',)))
+            for grade in grades:
+                for field, value in values.items():
+                    setattr(grade, field, value)
+                grade.save(update_fields=list(values))
+        return len(grades)
+
+    @staticmethod
     def _class_and_subject(class_id, subject_id, user):
         """The class and subject must belong to the signed-in user's school."""
         from apps.classes.models import Class
@@ -45,10 +60,9 @@ class GradeService:
             raise PermissionDenied('You do not teach this subject or class.')
         qs = GradeService._base_filter(class_id, subject_id, term, academic_year, user.school)
         # A row with no marks yet has nothing to send for review.
-        updated = qs.filter(HAS_MARKS).exclude(results_status='approved').update(
-            results_status='submitted',
-            submitted_by=user,
-            submitted_at=timezone.now(),
+        updated = GradeService._change(
+            qs.filter(HAS_MARKS).exclude(results_status='approved'),
+            results_status='submitted', submitted_by=user, submitted_at=timezone.now(),
         )
         return {'submitted': updated}
 
@@ -58,10 +72,9 @@ class GradeService:
             raise PermissionDenied('Only principals or admins can approve grades.')
         GradeService._class_and_subject(class_id, subject_id, user)
         qs = GradeService._base_filter(class_id, subject_id, term, academic_year, user.school)
-        updated = qs.filter(results_status='submitted').update(
-            results_status='approved',
-            approved_by=user,
-            approved_at=timezone.now(),
+        updated = GradeService._change(
+            qs.filter(results_status='submitted'),
+            results_status='approved', approved_by=user, approved_at=timezone.now(),
         )
         return {'approved': updated}
 
@@ -71,8 +84,8 @@ class GradeService:
             raise PermissionDenied('Only principals or admins can reject grades.')
         GradeService._class_and_subject(class_id, subject_id, user)
         qs = GradeService._base_filter(class_id, subject_id, term, academic_year, user.school)
-        updated = qs.filter(results_status='submitted').update(
-            results_status='rejected',
-            rejection_note=note,
+        updated = GradeService._change(
+            qs.filter(results_status='submitted'),
+            results_status='rejected', rejection_note=note,
         )
         return {'rejected': updated}

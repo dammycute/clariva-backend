@@ -186,8 +186,9 @@ class ReportCardViewSet(SchoolFilterMixin, viewsets.ReadOnlyModelViewSet):
             for position, card in enumerate(ranked, 1):
                 if card.average != previous:
                     place, previous = position, card.average
-                if not card.is_released:
-                    ReportCard.objects.filter(pk=card.pk).update(class_rank=place)
+                if not card.is_released and card.class_rank != place:
+                    card.class_rank = place
+                    card.save(update_fields=['class_rank'])
 
         return Response({'generated': len(generated),
                          'skipped': [s['student'] for s in skipped],

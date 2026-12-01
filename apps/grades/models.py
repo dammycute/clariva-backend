@@ -64,9 +64,13 @@ class Grade(BaseUUIDModel):
             self.grade = config.get_grade(float(self.total))
 
     def save(self, *args, **kwargs):
-        self.recalculate()
-        if kwargs.get('update_fields') is not None:
-            kwargs['update_fields'] = set(kwargs['update_fields']) | {'total', 'grade'}
+        fields = kwargs.get('update_fields')
+        # A save that names its fields and changes no mark (approval, for one) must not rework a
+        # result with whatever the grading settings say today.
+        if fields is None or set(fields) & set(MARKS):
+            self.recalculate()
+            if fields is not None:
+                kwargs['update_fields'] = set(fields) | {'total', 'grade'}
         super().save(*args, **kwargs)
 
     def __str__(self):
