@@ -8,15 +8,17 @@ from .models import Notification
 
 
 @receiver(post_save, sender=Attendance)
-def attendance_notification(sender, instance, created, **kwargs):
-    if not created or not instance.student:
+def attendance_notification(sender, instance, created, update_fields=None, **kwargs):
+    corrected = not created and (update_fields is None or 'status' in update_fields)
+    if not (created or corrected) or not instance.student:
         return
     Notification.objects.create(
         school=instance.school,
         recipient=instance.student,
         notif_type='attendance',
-        title='Attendance Recorded',
-        message=f'Your attendance for {instance.date} was marked as {instance.status}.',
+        title='Attendance Corrected' if corrected else 'Attendance Recorded',
+        message=(f'Your attendance for {instance.date} was changed to {instance.status}.' if corrected
+                 else f'Your attendance for {instance.date} was marked as {instance.status}.'),
     )
 
 
