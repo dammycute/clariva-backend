@@ -46,7 +46,7 @@ class GradeViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         user = self.request.user
 
         if user.role == 'student':
-            return qs.filter(student=user)
+            return qs.filter(student=user, results_status='approved')
 
         if user.role == 'teacher':
             from apps.exams.models import Subject

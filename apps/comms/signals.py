@@ -30,7 +30,8 @@ def exam_notification(sender, instance, created, **kwargs):
             recipient=instance.student,
             notif_type='exam',
             title='Exam Submitted',
-            message=f'Your exam "{instance.exam.title}" has been submitted. Score: {instance.score}/{instance.total_marks}',
+            # No score here: results may be held until the teacher releases them.
+        message=f'Your exam "{instance.exam.title}" has been submitted.',
             link=f'/student/exams',
         )
 

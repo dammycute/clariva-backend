@@ -10,7 +10,7 @@ from apps.billing.services import check_capacity
 from apps.accounts.models import User, StudentAccessCode
 from apps.staff.permissions import IsSchoolAdminRole
 from rest_framework.exceptions import PermissionDenied
-from apps.permissions import IsStaffRole
+from apps.permissions import ADMIN_ROLES, STAFF_WRITE_ROLES, IsStaffRole
 from apps.accounts.sessions import end_session
 from apps.fees.services import FeeService
 from .serializers import StudentSerializer, has_login, new_password, parent_login, platform_domain
@@ -303,44 +303,58 @@ class StudentViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
     def timeline(self, request, pk=None):
         student = self.get_object()
         from apps.attendance.models import Attendance
+        from apps.exams import cbt
         from apps.exams.models import ExamSession
         from apps.fees.models import FeeInvoice
         from apps.grades.models import Grade
 
+        # Each role gets only its part of the story. Families also get only what is released.
+        role = request.user.role
+        family = role == 'student'
+        academic = role in STAFF_WRITE_ROLES or family
+        money = role in ADMIN_ROLES or role == 'bursary' or family
         events = []
 
-        for att in Attendance.objects.filter(student=student).order_by('-date')[:20]:
-            events.append({
-                'type': 'attendance',
-                'date': att.date.isoformat() if att.date else None,
-                'title': f'Attendance: {att.status}',
-                'description': f'Marked as {att.status} on {att.date}',
-            })
-
-        for ses in ExamSession.objects.filter(student=student).select_related('exam').order_by('-submitted_at')[:20]:
-            if ses.submitted_at:
+        if academic:
+            for att in Attendance.objects.filter(student=student).order_by('-date')[:20]:
                 events.append({
-                    'type': 'exam',
-                    'date': ses.submitted_at.isoformat(),
-                    'title': f'Exam: {ses.exam.title}',
-                    'description': f'Score: {ses.score}/{ses.total_marks}',
+                    'type': 'attendance',
+                    'date': att.date.isoformat() if att.date else None,
+                    'title': f'Attendance: {att.status}',
+                    'description': f'Marked as {att.status} on {att.date}',
                 })
 
-        for inv in FeeInvoice.objects.filter(student=student).order_by('-created_at')[:20]:
-            events.append({
-                'type': 'fee',
-                'date': inv.created_at.isoformat(),
-                'title': f'Fee: {inv.fee_item.name if inv.fee_item else "Invoice"}',
-                'description': f'₦{inv.amount_paid:,.2f} paid of ₦{inv.amount_due:,.2f}',
-            })
+            sessions = ExamSession.objects.filter(student=student).select_related('exam')
+            for ses in sessions.order_by('-submitted_at')[:20]:
+                if ses.submitted_at:
+                    shown = not family or cbt.results_visible(ses.exam)
+                    events.append({
+                        'type': 'exam',
+                        'date': ses.submitted_at.isoformat(),
+                        'title': f'Exam: {ses.exam.title}',
+                        'description': f'Score: {ses.score}/{ses.total_marks}' if shown else 'Submitted',
+                    })
 
-        for g in Grade.objects.filter(student=student).select_related('subject').order_by('-created_at')[:20]:
-            events.append({
-                'type': 'grade',
-                'date': g.created_at.isoformat() if g.created_at else None,
-                'title': f'Grade: {g.subject.name if g.subject else "Subject"}',
-                'description': f'Total: {g.total} ({g.grade})',
-            })
+            grades = Grade.objects.filter(student=student).select_related('subject')
+            if family:
+                grades = grades.filter(results_status='approved')
+            for g in grades.order_by('-created_at')[:20]:
+                total = 'no marks yet' if g.total is None else f'{g.total.normalize():f}'
+                events.append({
+                    'type': 'grade',
+                    'date': g.created_at.isoformat() if g.created_at else None,
+                    'title': f'Grade: {g.subject.name if g.subject else "Subject"}',
+                    'description': f'Total: {total} ({g.grade or "-"})',
+                })
+
+        if money:
+            for inv in FeeInvoice.objects.filter(student=student).order_by('-created_at')[:20]:
+                events.append({
+                    'type': 'fee',
+                    'date': inv.created_at.isoformat(),
+                    'title': f'Fee: {inv.fee_item.name if inv.fee_item else "Invoice"}',
+                    'description': f'₦{inv.amount_paid:,.2f} paid of ₦{inv.amount_due:,.2f}',
+                })
 
         events.sort(key=lambda e: e['date'] or '', reverse=True)
         return Response(events[:50])

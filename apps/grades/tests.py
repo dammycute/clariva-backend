@@ -254,13 +254,14 @@ class GradeTenancyTest(GradeTestBase):
         self.assertEqual(rows, [])
 
     def test_a_student_only_sees_their_own_marks(self):
+        # approved: students see only approved marks, and this test is about whose marks
         Grade.objects.create(school=self.school, student=self.student, subject=self.subject,
-                             term='1st Term', academic_year='2025/2026', ca1=5)
+                             term='1st Term', academic_year='2025/2026', ca1=5, results_status='approved')
         other_student = make_user('stu2@a.test', 'student', self.school)
         StudentProfile.objects.create(user=other_student, school=self.school,
                                       admission_no='A-2', class_group=self.cls)
         Grade.objects.create(school=self.school, student=other_student, subject=self.subject,
-                             term='1st Term', academic_year='2025/2026', ca1=7)
+                             term='1st Term', academic_year='2025/2026', ca1=7, results_status='approved')
         rows = self.as_user(self.student).get('/api/grades/').json()
         rows = rows if isinstance(rows, list) else rows.get('results', [])
         self.assertEqual([r['student'] for r in rows], [str(self.student.id)])
@@ -542,7 +543,7 @@ class ReportCardMarksTest(GradeTestBase):
         Grade.objects.create(
             school=self.school, student=self.student, subject=self.subject,
             term='1st Term', academic_year='2025/2026',
-            ca1=None, ca2=None, assignment=None, exam=0,
+            ca1=None, ca2=None, assignment=None, exam=0, results_status='approved',
         )
         res = self.client.post('/api/results/report-cards/generate/', {
             'class_id': str(self.cls.id), 'term': '1st Term', 'academic_year': '2025/2026',
