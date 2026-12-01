@@ -233,8 +233,18 @@ REST_FRAMEWORK = {
         'anon': '30/minute',
         'user': '60/minute',
         'otp': '5/minute',
-        'auth': '10/minute',
         'demo': '5/hour',
+        # Sign-in and sign-up. Several keys, because a school lab shares one address:
+        # one name from one address is tight; one address is generous; one name from
+        # any address is high. See apps/accounts/throttling.py.
+        'auth_name': '5/minute',
+        'auth_name_hour': '20/hour',
+        'auth_addr': '200/minute',
+        'auth_name_all': '30/hour',
+        # New-school sign-up: a school registers once.
+        'signup_addr': '5/hour',
+        # School lookup and token refresh: a lab loads these together.
+        'public': '300/minute',
     },
     # Number of trusted reverse proxies, so throttles see the real client IP.
     'NUM_PROXIES': config('NUM_PROXIES', default=0, cast=int),

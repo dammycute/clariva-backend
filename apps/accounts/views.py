@@ -4,7 +4,6 @@ import string
 
 from rest_framework import generics, permissions, status
 from rest_framework.response import Response
-from rest_framework.throttling import ScopedRateThrottle
 from rest_framework_simplejwt.tokens import RefreshToken
 from django.conf import settings
 from django.contrib.auth.hashers import check_password
@@ -14,9 +13,15 @@ from .serializers import (
 )
 from .models import User
 from .sessions import start_session, end_session
+from .throttling import SignInThrottle, SignUpThrottle
 from apps.base.mail import send_email
 
 logger = logging.getLogger('apps')
+
+# Every way into an account shares the same limits (the order is in throttling.py).
+SIGN_IN_LIMITS = (SignInThrottle,)
+# Signing a school up is not something a computer lab does together.
+SIGN_UP_LIMITS = (SignUpThrottle,)
 
 
 class IsSuperAdmin(permissions.BasePermission):
@@ -41,15 +46,11 @@ class IsAdminRole(permissions.BasePermission):
 INVALID_STUDENT_LOGIN = 'Invalid student ID or password'
 
 
-class AuthRateThrottle(ScopedRateThrottle):
-    scope = 'auth'
-
-
 class OnboardView(generics.CreateAPIView):
     """Public endpoint for new school registration. Only creates school_admin accounts."""
     serializer_class = OnboardSerializer
     permission_classes = (permissions.AllowAny,)
-    throttle_classes = (AuthRateThrottle,)
+    throttle_classes = SIGN_UP_LIMITS
 
     def create(self, request, *args, **kwargs):
         serializer = self.get_serializer(data=request.data)
@@ -185,7 +186,7 @@ class MeView(generics.RetrieveUpdateAPIView):
 
 class StudentLoginView(generics.GenericAPIView):
     permission_classes = (permissions.AllowAny,)
-    throttle_classes = (AuthRateThrottle,)
+    throttle_classes = SIGN_IN_LIMITS
 
     def post(self, request):
         student_id = request.data.get('student_id', '').strip()

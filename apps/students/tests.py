@@ -1,4 +1,5 @@
 """Student accounts: generated logins, the detail page's data, and adding a student."""
+from django.core.cache import cache
 from django.test import SimpleTestCase, TestCase
 from rest_framework.test import APIClient
 
@@ -11,6 +12,7 @@ from apps.students.serializers import school_code
 
 class StudentAccountsTest(TestCase):
     def setUp(self):
+        cache.clear()  # sign-in is rate limited and the cache outlives a test
         self.school = School.objects.create(name='Queens', subdomain='queens-stu')
         self.cls = Class.objects.create(school=self.school, name='JSS1A', year_group='JSS1', arm='A')
         self.admin = User.objects.create_user(username='adm', email='adm@t.com', password='pass1234',

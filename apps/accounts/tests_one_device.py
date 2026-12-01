@@ -1,6 +1,7 @@
 """A student can be signed in on one device at a time. A newer sign-in replaces the older one."""
 from datetime import timedelta
 
+from django.core.cache import cache
 from django.test import SimpleTestCase, TestCase
 from django.utils import timezone
 from rest_framework.test import APIClient
@@ -23,6 +24,7 @@ class DeviceLabelTest(SimpleTestCase):
 
 class OneDeviceBase(TestCase):
     def setUp(self):
+        cache.clear()  # sign-in is rate limited and the cache outlives a test
         self.school = School.objects.create(name='Queens', subdomain='queens-sess')
         self.student = User.objects.create_user(username='stu1', email='stu1@q.test', password=PASSWORD,
                                                 role='student', school=self.school)
