@@ -72,6 +72,7 @@ class FeeInvoiceSerializer(serializers.ModelSerializer):
     fee_name = serializers.SerializerMethodField()
     class_group = serializers.SerializerMethodField()
     class_name = serializers.SerializerMethodField()
+    admission_no = serializers.SerializerMethodField()
     items = FeeInvoiceItemSerializer(many=True, required=False)
 
     class Meta:
@@ -144,6 +145,10 @@ class FeeInvoiceSerializer(serializers.ModelSerializer):
     def get_class_name(self, obj):
         cls = self._class(obj)
         return cls.name if cls else None
+
+    def get_admission_no(self, obj):
+        profile = getattr(obj.student, 'student_profile', None) if obj.student else None
+        return profile.admission_no if profile else None
 
     def create(self, validated_data):
         items_data = validated_data.pop('items', [])
