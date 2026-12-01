@@ -14,6 +14,15 @@ class CustomPagination(PageNumberPagination):
     max_page_size = 500
 
 
+def in_a_fixed_order(qs):
+    """Pages of an unordered list can repeat or miss rows. Oldest first when the model keeps a time."""
+    if qs.ordered:
+        return qs
+    fields = {f.name for f in qs.model._meta.fields}
+    first = next((n for n in ('created_at', 'marked_at', 'generated_at') if n in fields), None)
+    return qs.order_by(*([first] if first else []), 'pk')
+
+
 class SchoolFilterMixin:
     """Auto-filter queryset by request.user.school and set school on create.
 
@@ -43,7 +52,7 @@ class SchoolFilterMixin:
         user = self.request.user
         if not user.school_id:
             if user.is_superuser or user.role == 'super_admin':
-                return self.queryset.all()
+                return in_a_fixed_order(self.queryset.all())
             raise PermissionDenied(
                 'No school is assigned to your account. Contact your administrator.'
             )
@@ -51,7 +60,7 @@ class SchoolFilterMixin:
             school = School.objects.get(pk=user.school_id)
             if school.status == 'suspended':
                 raise PermissionDenied('This school account has been suspended.')
-        return self.queryset.filter(school=user.school)
+        return in_a_fixed_order(self.queryset.filter(school=user.school))
 
     def perform_create(self, serializer):
         instance = serializer.save(school=self.request.user.school)

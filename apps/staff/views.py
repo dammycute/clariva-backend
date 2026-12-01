@@ -24,7 +24,7 @@ def _platform_domain():
 class StaffViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
     queryset = User.objects.filter(
         role__in=('principal', 'teacher', 'bursary', 'school_admin', 'admin_officer')
-    ).select_related('teacher_profile', 'staff_profile').all()
+    ).select_related('teacher_profile', 'staff_profile').prefetch_related('class_set').all()
     serializer_class = StaffSerializer
     read_roles = ADMIN_ROLES
 

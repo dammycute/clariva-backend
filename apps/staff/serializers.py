@@ -4,7 +4,6 @@ from rest_framework import serializers
 
 from apps.accounts.models import User
 from apps.accounts.ranks import require_may_manage
-from apps.classes.models import Class
 from .models import TeacherProfile, StaffProfile
 
 
@@ -59,7 +58,7 @@ class StaffSerializer(serializers.ModelSerializer):
         return obj.has_usable_password()
 
     def get_form_classes(self, obj):
-        return [{'id': str(c.id), 'name': c.name} for c in Class.objects.filter(form_teacher=obj)]
+        return [{'id': str(c.id), 'name': c.name} for c in obj.class_set.all()]   # prefetched
 
     def to_representation(self, instance):
         ret = super().to_representation(instance)
