@@ -29,7 +29,7 @@ from apps.grades.models import Grade
 from apps.guardian.models import GuardianStudent
 from apps.schools.models import GradingConfig, School
 from apps.staff.models import StaffProfile, TeacherProfile
-from apps.students.models import StudentProfile
+from apps.students.models import PromotionBatch, StudentProfile
 
 FORMAT = 'clarriva-backup'
 VERSION = '2.0'
@@ -85,6 +85,9 @@ BACKUP_MODELS = {
     'students': (StudentProfile, [
         'id', 'user', 'admission_no', 'class_group', 'guardian_name', 'guardian_phone',
         'guardian_email', 'student_status', 'academic_year',
+    ], 'school_id'),
+    'promotions': (PromotionBatch, [
+        'id', 'target_class', 'moves', 'created_by', 'created_at', 'undone_at', 'undone_by',
     ], 'school_id'),
     'teachers': (TeacherProfile, [
         'id', 'user', 'qualification', 'subjects', 'date_joined', 'status', 'created_at',

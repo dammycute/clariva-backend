@@ -92,6 +92,13 @@ class FeeService:
         return Decimal(str(item.amount))
 
     @staticmethod
+    def class_fees(school, cls):
+        """The fees a student joining this class is billed for, unless already billed."""
+        return [{'name': item.name, 'amount': str(FeeService._amount(item, cls))}
+                for item in FeeItem.objects.filter(school=school, is_mandatory=True).order_by('name')
+                if FeeService._is_current(item, school) and FeeService._applies(item, cls)]
+
+    @staticmethod
     def _same_period(a, b):
         """Do two fee items belong to the same term and year? A blank term or year fits any."""
         return ((not a.term or not b.term or a.term == b.term)

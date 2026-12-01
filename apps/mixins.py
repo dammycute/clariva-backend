@@ -1,4 +1,4 @@
-from django.db import models
+from django.db import models, transaction
 from rest_framework.exceptions import PermissionDenied
 from rest_framework.permissions import IsAuthenticated
 from rest_framework.pagination import PageNumberPagination
@@ -64,8 +64,10 @@ class SchoolFilterMixin:
         return instance
 
     def perform_destroy(self, instance):
-        self._log_activity(instance, 'deleted')
-        return super().perform_destroy(instance)
+        # Together: a delete that is refused (apps.history) must not be logged as done.
+        with transaction.atomic():
+            self._log_activity(instance, 'deleted')
+            return super().perform_destroy(instance)
 
     def _log_activity(self, instance, action):
         if not self.request.user or not self.request.user.is_authenticated:

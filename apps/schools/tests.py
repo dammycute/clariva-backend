@@ -130,7 +130,9 @@ class BackupExportTests(TestCase):
         body = res.json()
         self.assertEqual((body['format'], body['version']), ('clarriva-backup', '2.0'))
         text = json.dumps(body)
-        self.assertNotIn('Ada', text)                    # the content is encrypted
+        # The content is encrypted. A space never appears in the encrypted block, so this can
+        # only match readable content (three letters such as a first name can match by chance).
+        self.assertNotIn('Backup School', text)
         self.assertNotIn('SECRET-PAYMENT-REF', text)
         self.assertNotIn(self.student.password, text)
 

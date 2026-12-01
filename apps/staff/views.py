@@ -3,6 +3,7 @@ import secrets
 import string
 from datetime import datetime
 
+from django.db import transaction
 from rest_framework import viewsets, status
 from rest_framework.decorators import action
 from rest_framework.exceptions import APIException
@@ -11,6 +12,7 @@ from apps.mixins import SchoolFilterMixin
 from apps.permissions import ADMIN_ROLES
 from apps.accounts.access_status import end_all_sign_ins
 from apps.accounts.models import User
+from apps.history import archive_staff, person_has_history
 from apps.accounts.ranks import require_may_manage, require_not_last_school_admin
 from .models import TeacherProfile, StaffProfile
 from .serializers import StaffSerializer
@@ -68,10 +70,20 @@ class StaffViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
             require_not_last_school_admin(target)
         return super().perform_update(serializer)
 
-    def perform_destroy(self, instance):
-        require_may_manage(self.request.user, instance.role)
-        require_not_last_school_admin(instance)
-        return super().perform_destroy(instance)
+    def destroy(self, request, *args, **kwargs):
+        """A staff member with records is archived: nothing is lost and they cannot sign in."""
+        person = self.get_object()
+        require_may_manage(request.user, person.role)
+        require_not_last_school_admin(person)
+        if not person_has_history(person):
+            self.perform_destroy(person)
+            return Response(status=status.HTTP_204_NO_CONTENT)
+        with transaction.atomic():
+            archive_staff(person)
+            self._log_activity(person, 'archived')
+        return Response({'archived': True,
+                         'detail': 'This person has records, so they were made inactive and cannot '
+                                   'sign in. Nothing was deleted.'})
 
     @action(detail=False, methods=['post'])
     def import_csv(self, request):

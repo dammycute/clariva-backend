@@ -1,5 +1,3 @@
-import uuid
-
 from rest_framework import viewsets, status
 from rest_framework.decorators import action
 from rest_framework.response import Response
@@ -12,7 +10,9 @@ from apps.staff.permissions import IsSchoolAdminRole
 from rest_framework.exceptions import PermissionDenied
 from apps.permissions import ADMIN_ROLES, STAFF_WRITE_ROLES, IsStaffRole
 from apps.accounts.sessions import end_session
+from apps.history import archive_student, person_has_history
 from apps.fees.services import FeeService
+from . import promotion
 from .serializers import StudentSerializer, has_login, new_password, parent_login, platform_domain
 
 
@@ -21,7 +21,7 @@ class StudentViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
     serializer_class = StudentSerializer
 
     def get_permissions(self):
-        admin_only = {'promote'}
+        admin_only = {'promote', 'promote_preview', 'promotions', 'undo_promotion'}
         if self.action in admin_only:
             return [IsSchoolAdminRole()]
         # A form teacher adds students, imports them and hands out the logins for
@@ -167,33 +167,22 @@ class StudentViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         return created, students
 
     @action(detail=False, methods=['post'])
+    def promote_preview(self, request):
+        return Response(promotion.preview(
+            request.user.school, request.data.get('student_ids'), request.data.get('target_class_id')))
+
+    @action(detail=False, methods=['post'])
     def promote(self, request):
-        student_ids = request.data.get('student_ids', [])
-        target_class_id = request.data.get('target_class_id')
-        if not student_ids or not target_class_id:
-            return Response({'error': 'student_ids and target_class_id are required'}, status=status.HTTP_400_BAD_REQUEST)
-        from apps.classes.models import Class
-        from apps.students.models import StudentProfile
-        school = request.user.school
-        if not isinstance(student_ids, list):
-            return Response({'error': 'student_ids must be a list.'}, status=status.HTTP_400_BAD_REQUEST)
-        try:
-            wanted = {str(uuid.UUID(str(s))) for s in student_ids}
-            target = Class.objects.filter(pk=uuid.UUID(str(target_class_id)), school=school).first()
-        except ValueError:
-            return Response({'error': 'Choose students and a class from your school.'},
-                            status=status.HTTP_400_BAD_REQUEST)
-        if target is None:
-            return Response({'error': 'Choose a class from your school.'}, status=status.HTTP_400_BAD_REQUEST)
-        students = list(User.objects.filter(id__in=wanted, school=school, role='student'))
-        if len(students) != len(wanted):
-            return Response({'error': 'Some of those students are not in your school. Nobody was moved.'},
-                            status=status.HTTP_400_BAD_REQUEST)
-        with transaction.atomic():
-            updated = StudentProfile.objects.filter(user__in=students).update(class_group=target)
-            for student in User.objects.filter(pk__in=[s.pk for s in students]):
-                FeeService.invoice_student(student)
-        return Response({'promoted': updated})
+        return Response(promotion.promote(
+            request.user, request.data.get('student_ids'), request.data.get('target_class_id')))
+
+    @action(detail=False, methods=['get'])
+    def promotions(self, request):
+        return Response(promotion.recent(request.user.school))
+
+    @action(detail=False, methods=['post'])
+    def undo_promotion(self, request):
+        return Response(promotion.undo(request.user, request.data.get('batch')))
 
     def _sanitize_admission(self, admission_no):
         return admission_no.replace('/', '-').replace(' ', '-').replace('.', '-').lower()
@@ -358,6 +347,19 @@ class StudentViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
 
         events.sort(key=lambda e: e['date'] or '', reverse=True)
         return Response(events[:50])
+
+    def destroy(self, request, *args, **kwargs):
+        """A student with records is archived: nothing is lost and they cannot sign in."""
+        student = self.get_object()
+        if not person_has_history(student):
+            self.perform_destroy(student)
+            return Response(status=status.HTTP_204_NO_CONTENT)
+        with transaction.atomic():
+            archive_student(student)
+            self._log_activity(student, 'archived')
+        return Response({'archived': True,
+                         'detail': 'This student has records, so they were archived and cannot sign in. '
+                                   'Nothing was deleted.'})
 
     def perform_create(self, serializer):
         school = self.request.user.school

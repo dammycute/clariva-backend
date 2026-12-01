@@ -1,5 +1,6 @@
 from django.conf import settings
 from django.core.exceptions import ValidationError
+from django.db import transaction
 from django.utils import timezone
 from django.utils.http import content_disposition_header
 from rest_framework import viewsets, permissions, status
@@ -153,6 +154,10 @@ class SchoolViewSet(viewsets.ModelViewSet):
             if school.status == 'suspended':
                 raise PermissionDenied('This school account has been suspended.')
         return School.objects.filter(pk=user.school_id)
+
+    def perform_destroy(self, instance):
+        with transaction.atomic():          # a refused delete (apps.history) rolls back cleanly
+            instance.delete()
 
     def get_permissions(self):
         if self.action in ('destroy', 'create'):

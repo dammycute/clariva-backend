@@ -7,3 +7,4 @@ class AccountsConfig(AppConfig):
 
     def ready(self):
         from apps.accounts import access_status  # noqa: F401  connects the status rule
+        from apps import history  # noqa: F401  stops deletes that would wipe records
