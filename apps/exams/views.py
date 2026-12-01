@@ -134,6 +134,7 @@ class StudentSubjectViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
     queryset = StudentSubject.objects.select_related('student', 'subject').all()
     serializer_class = StudentSubjectSerializer
     write_roles = STAFF_WRITE_ROLES
+    read_roles = STAFF_WRITE_ROLES + ('student',)
 
     def perform_destroy(self, instance):
         user = self.request.user
@@ -146,6 +147,8 @@ class StudentSubjectViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
 
     def get_queryset(self):
         qs = super().get_queryset()
+        if self.request.user.role == 'student':
+            qs = qs.filter(student=self.request.user)
         student_id = self.request.query_params.get('student_id')
         subject_id = self.request.query_params.get('subject_id')
         if student_id:
@@ -488,8 +491,8 @@ class ExamViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
             candidates = qs.filter(status__in=('published', 'closed'))
             ids = [e.id for e in candidates if cbt.student_may_sit(e, user)]
             qs = qs.filter(id__in=ids)
-        elif user.role in ('parent',):
-            return qs.none()
+        elif user.role not in ADMIN_ROLES:
+            return qs.none()            # parents, the bursar and any role added later
 
         params = self.request.query_params
         if params.get('status'):
@@ -845,8 +848,8 @@ class QuestionViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
     def get_queryset(self):
         qs = super().get_queryset()
         user = self.request.user
-        if user.role in ('student', 'parent'):
-            return qs.none()  # answer keys must not reach students
+        if user.role not in STAFF_WRITE_ROLES:
+            return qs.none()  # answer keys reach only the people who can manage an exam
         if user.role == 'teacher':
             qs = qs.filter(exam__subject__teacher=user)
         exam_id = self.request.query_params.get('exam')
@@ -916,6 +919,7 @@ class ExamSessionViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
     queryset = ExamSession.objects.select_related('student', 'exam').all()
     serializer_class = ExamSessionSerializer
     write_roles = STAFF_WRITE_ROLES
+    read_roles = STAFF_WRITE_ROLES + ('student',)
     http_method_names = ['get', 'post', 'delete', 'head', 'options']   # no editing of scores or answers
 
     def get_permissions(self):

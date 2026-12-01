@@ -9,6 +9,15 @@ class AttendanceViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
     queryset = Attendance.objects.select_related('student').all()
     serializer_class = AttendanceSerializer
     write_roles = STAFF_WRITE_ROLES
+    read_roles = STAFF_WRITE_ROLES + ('student',)
+
+    def perform_create(self, serializer):
+        instance = serializer.save(school=self.request.user.school, marked_by=self.request.user)
+        self._log_activity(instance, 'created')
+
+    def perform_update(self, serializer):
+        instance = serializer.save(marked_by=self.request.user)
+        self._log_activity(instance, 'updated')
 
     def get_queryset(self):
         qs = super().get_queryset()

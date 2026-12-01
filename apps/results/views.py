@@ -6,6 +6,7 @@ from rest_framework.response import Response
 from django.utils import timezone
 
 from apps.mixins import SchoolFilterMixin
+from apps.permissions import ADMIN_ROLES
 from apps.accounts.models import User
 from apps.exams.models import ReportCard
 from apps.staff.permissions import IsSchoolAdminRole
@@ -15,6 +16,7 @@ from .serializers import ReportCardSerializer
 class ReportCardViewSet(SchoolFilterMixin, viewsets.ReadOnlyModelViewSet):
     queryset = ReportCard.objects.select_related('student', 'student__student_profile__class_group').all()
     serializer_class = ReportCardSerializer
+    read_roles = ADMIN_ROLES + ('student',)
 
     def get_permissions(self):
         admin_only = {'release', 'unrelease', 'generate'}
@@ -26,8 +28,8 @@ class ReportCardViewSet(SchoolFilterMixin, viewsets.ReadOnlyModelViewSet):
         qs = super().get_queryset()
         user = self.request.user
 
-        if user.role in ('parent', 'guardian', 'student'):
-            qs = qs.filter(is_released=True)
+        if user.role == 'student':
+            qs = qs.filter(student=user, is_released=True)
 
         student_id = self.request.query_params.get('student_id')
         class_id = self.request.query_params.get('class_id')

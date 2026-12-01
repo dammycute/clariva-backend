@@ -5,9 +5,13 @@ from datetime import datetime
 
 from rest_framework import viewsets, status
 from rest_framework.decorators import action
+from rest_framework.exceptions import APIException
 from rest_framework.response import Response
 from apps.mixins import SchoolFilterMixin
+from apps.permissions import ADMIN_ROLES
+from apps.accounts.access_status import end_all_sign_ins
 from apps.accounts.models import User
+from apps.accounts.ranks import require_may_manage, require_not_last_school_admin
 from .models import TeacherProfile, StaffProfile
 from .serializers import StaffSerializer
 from .permissions import IsSchoolAdminRole
@@ -35,6 +39,7 @@ class StaffViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         role__in=('principal', 'teacher', 'bursary', 'school_admin', 'admin_officer')
     ).select_related('teacher_profile', 'staff_profile').all()
     serializer_class = StaffSerializer
+    read_roles = ADMIN_ROLES
 
     def get_permissions(self):
         admin_only = {'create_account', 'import_csv'}
@@ -54,6 +59,19 @@ class StaffViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
             qs = qs.filter(first_name__icontains=search) | qs.filter(
                 last_name__icontains=search)
         return qs
+
+    # Changing or removing an account needs a higher rank than the account (apps.accounts.ranks).
+    def perform_update(self, serializer):
+        target = serializer.instance
+        require_may_manage(self.request.user, target.role)
+        if str(serializer.initial_data.get('status') or '').strip().lower() == 'inactive':
+            require_not_last_school_admin(target)
+        return super().perform_update(serializer)
+
+    def perform_destroy(self, instance):
+        require_may_manage(self.request.user, instance.role)
+        require_not_last_school_admin(instance)
+        return super().perform_destroy(instance)
 
     @action(detail=False, methods=['post'])
     def import_csv(self, request):
@@ -77,8 +95,9 @@ class StaffViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
                 continue
             try:
                 username = f'staff_{uuid.uuid4().hex[:12]}'
-                raw_role = row.get('role', 'Teacher').strip()
+                raw_role = (row.get('role') or 'Teacher').strip()
                 profile_role = StaffSerializer._map_role(raw_role)
+                require_may_manage(request.user, profile_role)
                 # Every imported teacher leaves with a working login.
                 password = ''.join(secrets.choice(string.ascii_letters + string.digits) for _ in range(10))
                 joined = _as_date(row.get('date_joined', '').strip())
@@ -120,6 +139,13 @@ class StaffViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
                     'password': password,
                     'role': user.get_role_display(),
                 })
+            except APIException as e:
+                detail = e.detail
+                if isinstance(detail, dict):
+                    detail = ' '.join(str(v[0] if isinstance(v, list) else v) for v in detail.values())
+                elif isinstance(detail, list):
+                    detail = ' '.join(str(v) for v in detail)
+                errors.append(f'Row {i}: {detail}')
             except Exception as e:
                 errors.append(f'Row {i}: {str(e)}')
         return Response({'created': created, 'errors': errors, 'credentials': credentials})
@@ -127,10 +153,15 @@ class StaffViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
     @action(detail=True, methods=['post'])
     def create_account(self, request, pk=None):
         user = self.get_object()
+        require_may_manage(request.user, user.role)
         if not user.email:
             name_part = user.username or f'staff{user.id}'
             user.email = f'{name_part}@{user.school.subdomain}.{_platform_domain()}'
         password = ''.join(secrets.choice(string.ascii_letters + string.digits) for _ in range(10))
         user.set_password(password)
+        # The person who reset it saw this password, so it must be replaced at the next sign-in,
+        # and whoever was signed in with the old one is signed out.
+        user.must_change_password = True
         user.save()
+        end_all_sign_ins(user)
         return Response({'email': user.email, 'password': password}, status=status.HTTP_201_CREATED)

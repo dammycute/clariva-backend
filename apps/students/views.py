@@ -1,3 +1,5 @@
+import uuid
+
 from rest_framework import viewsets, status
 from rest_framework.decorators import action
 from rest_framework.response import Response
@@ -170,12 +172,27 @@ class StudentViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         target_class_id = request.data.get('target_class_id')
         if not student_ids or not target_class_id:
             return Response({'error': 'student_ids and target_class_id are required'}, status=status.HTTP_400_BAD_REQUEST)
+        from apps.classes.models import Class
         from apps.students.models import StudentProfile
-        updated = StudentProfile.objects.filter(
-            user_id__in=student_ids, user__school=request.user.school
-        ).update(class_group_id=target_class_id)
-        for student in User.objects.filter(id__in=student_ids, school=request.user.school, role='student'):
-            FeeService.invoice_student(student)
+        school = request.user.school
+        if not isinstance(student_ids, list):
+            return Response({'error': 'student_ids must be a list.'}, status=status.HTTP_400_BAD_REQUEST)
+        try:
+            wanted = {str(uuid.UUID(str(s))) for s in student_ids}
+            target = Class.objects.filter(pk=uuid.UUID(str(target_class_id)), school=school).first()
+        except ValueError:
+            return Response({'error': 'Choose students and a class from your school.'},
+                            status=status.HTTP_400_BAD_REQUEST)
+        if target is None:
+            return Response({'error': 'Choose a class from your school.'}, status=status.HTTP_400_BAD_REQUEST)
+        students = list(User.objects.filter(id__in=wanted, school=school, role='student'))
+        if len(students) != len(wanted):
+            return Response({'error': 'Some of those students are not in your school. Nobody was moved.'},
+                            status=status.HTTP_400_BAD_REQUEST)
+        with transaction.atomic():
+            updated = StudentProfile.objects.filter(user__in=students).update(class_group=target)
+            for student in User.objects.filter(pk__in=[s.pk for s in students]):
+                FeeService.invoice_student(student)
         return Response({'promoted': updated})
 
     def _sanitize_admission(self, admission_no):

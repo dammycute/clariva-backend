@@ -161,6 +161,8 @@ class SchoolViewSet(viewsets.ModelViewSet):
             # School admins reach only their own school (get_queryset), and only the safe
             # fields (SchoolSerializer.get_fields).
             return [permissions.IsAuthenticated(), IsSchoolAdminRole()]
+        if self.action == 'analytics':
+            return [permissions.IsAuthenticated(), IsSchoolAdminRole()]
         if self.action == 'backup':
             return [permissions.IsAuthenticated(), IsSchoolAdminOnly()]
         if self.action == 'grading' and self.request.method in ('PUT', 'PATCH'):

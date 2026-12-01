@@ -15,6 +15,7 @@ class GradeViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
     queryset = Grade.objects.select_related('student', 'subject').all()
     serializer_class = GradeSerializer
     write_roles = STAFF_WRITE_ROLES
+    read_roles = STAFF_WRITE_ROLES + ('student',)
 
     def create(self, request, *args, **kwargs):
         """A student with no mark typed yet is not a result, so no row is made for them."""

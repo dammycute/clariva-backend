@@ -2,6 +2,7 @@ import re
 
 from django.conf import settings
 from rest_framework import serializers
+from apps.permissions import ADMIN_ROLES
 from .models import School, GradingConfig, DEFAULT_GRADE_BOUNDARIES
 
 # Names that can never belong to a school: they are the product's own addresses.
@@ -39,6 +40,13 @@ class GradingConfigSerializer(serializers.ModelSerializer):
         read_only_fields = ('school',)
 
 
+# Owner contact and platform billing: for the people who run the school, not everyone in it.
+LEADERS_ONLY_FIELDS = (
+    'proprietor_name', 'proprietor_phone', 'plan', 'trial_ends_at', 'paid_blocks', 'access_until',
+    'declared_students',
+)
+
+
 class SchoolSerializer(serializers.ModelSerializer):
     grading_config = GradingConfigSerializer(read_only=True)
     portal_url = serializers.SerializerMethodField()
@@ -58,6 +66,14 @@ class SchoolSerializer(serializers.ModelSerializer):
                     field.required = False
                     field.validators = []
         return fields
+
+    def to_representation(self, instance):
+        data = super().to_representation(instance)
+        request = self.context.get('request')
+        if request is not None and getattr(request.user, 'role', None) not in ADMIN_ROLES:
+            for name in LEADERS_ONLY_FIELDS:
+                data.pop(name, None)
+        return data
 
     def get_portal_url(self, obj):
         domain = (getattr(settings, 'PLATFORM_DOMAIN', '') or '').strip()

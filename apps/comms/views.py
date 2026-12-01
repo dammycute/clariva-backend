@@ -69,9 +69,7 @@ class NotificationViewSet(SchoolFilterMixin, viewsets.ReadOnlyModelViewSet):
     def get_queryset(self):
         qs = super().get_queryset()
         user = self.request.user
-        if user.role == 'student':
-            qs = qs.filter(recipient=user)
-        elif user.role == 'parent':
+        if user.role not in MANAGE_ROLES:
             qs = qs.filter(recipient=user)
         return qs
 

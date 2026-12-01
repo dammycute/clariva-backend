@@ -2,6 +2,7 @@ from rest_framework import viewsets
 from rest_framework.decorators import action
 from rest_framework.response import Response
 from apps.mixins import SchoolFilterMixin
+from apps.permissions import ADMIN_ROLES
 from apps.exams.models import TimeTable, TimeSlot
 from apps.staff.permissions import IsSchoolAdminRole
 from .serializers import TimeTableSerializer
@@ -19,6 +20,8 @@ class TimeTableViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
 
     def get_queryset(self):
         qs = super().get_queryset()
+        if self.request.user.role not in ADMIN_ROLES:
+            qs = qs.filter(is_published=True)
         class_id = self.request.query_params.get('class_id')
         term = self.request.query_params.get('term')
         if class_id:

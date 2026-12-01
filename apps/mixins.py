@@ -5,6 +5,7 @@ from rest_framework.pagination import PageNumberPagination
 from apps.audit.models import ActivityLog
 from apps.schools.models import School
 from apps.permissions import RoleWritePermission
+from apps.same_school import check_same_school
 
 
 class CustomPagination(PageNumberPagination):
@@ -20,6 +21,23 @@ class SchoolFilterMixin:
     """
 
     permission_classes = (IsAuthenticated, RoleWritePermission)
+
+    def get_serializer(self, *args, **kwargs):
+        serializer = super().get_serializer(*args, **kwargs)
+        if 'data' not in kwargs and len(args) < 2:
+            return serializer                    # reading only
+        # Every write: related records must belong to the same school (apps.same_school).
+        validate = serializer.run_validation
+
+        def run_validation(*a, **kw):
+            value = validate(*a, **kw)
+            record = serializer.instance
+            school_id = getattr(record, 'school_id', None) or self.request.user.school_id
+            check_same_school(value, school_id)
+            return value
+
+        serializer.run_validation = run_validation
+        return serializer
 
     def get_queryset(self):
         user = self.request.user

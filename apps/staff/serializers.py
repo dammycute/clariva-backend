@@ -3,6 +3,7 @@ import uuid
 from rest_framework import serializers
 
 from apps.accounts.models import User
+from apps.accounts.ranks import require_may_manage
 from apps.classes.models import Class
 from .models import TeacherProfile, StaffProfile
 
@@ -75,18 +76,44 @@ class StaffSerializer(serializers.ModelSerializer):
         )
         return ret
 
-    @staticmethod
-    def _map_role(staff_role: str) -> str:
-        mapping = {
-            'PRINCIPAL': 'principal',
-            'VICE PRINCIPAL': 'teacher',
-            'HEAD OF DEPARTMENT': 'teacher',
-            'ADMIN': 'school_admin',
-            'ACCOUNTANT': 'bursary',
-            'BURSAR': 'bursary',
-            'ADMIN OFFICER': 'admin_officer',
-        }
-        return mapping.get(staff_role.strip().upper(), 'teacher')
+    # Every job title the website and the import sample offer. Anything else is refused.
+    # shortcut: the app has no role for non-teaching staff, so the last five become teacher
+    # accounts, as before. The owner must decide whether they need accounts at all.
+    JOB_ROLES = {
+        'TEACHER': 'teacher',
+        'VICE PRINCIPAL': 'teacher',
+        'HEAD OF DEPARTMENT': 'teacher',
+        'PRINCIPAL': 'principal',
+        'ADMIN': 'school_admin',
+        'SCHOOL ADMIN': 'school_admin',
+        'ADMIN OFFICER': 'admin_officer',
+        'ACCOUNTANT': 'bursary',
+        'BURSAR': 'bursary',
+        'BURSARY': 'bursary',
+        'NURSE': 'teacher',
+        'LIBRARIAN': 'teacher',
+        'IT SUPPORT': 'teacher',
+        'SECURITY': 'teacher',
+        'DRIVER': 'teacher',
+        'CLEANER': 'teacher',
+    }
+
+    @classmethod
+    def _map_role(cls, staff_role: str) -> str:
+        """The account role for a job title; blank means teacher, unknown is an error."""
+        title = ' '.join(str(staff_role or '').replace('_', ' ').split()).upper()
+        if not title:
+            return 'teacher'
+        if title not in cls.JOB_ROLES:
+            raise serializers.ValidationError({'staff_role': f'"{staff_role}" is not a known role.'})
+        return cls.JOB_ROLES[title]
+
+    def validate(self, attrs):
+        # A role is chosen only when the account is made. Changing it later is not offered.
+        if self.instance is None:
+            actor = self.context['request'].user
+            require_may_manage(actor, self._map_role(attrs.get('staff_role', '')))
+        return attrs
 
     def create(self, validated_data):
         first_name = validated_data.pop('first_name', '')
