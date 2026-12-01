@@ -93,9 +93,10 @@ class RankTest(Base):
         csv = ('first_name,last_name,email,role\nA,One,i1@x.test,ADMIN\nB,Two,i2@x.test,Teacher\n'
                'C,Three,i3@x.test,Wizard\n')
         res = self.api(self.officer).post('/api/staff/import_csv/', {'csv': csv}, format='json')
-        self.assertEqual(res.json()['created'], 1, res.content)
+        # the two refused rows stop the whole file: nothing is made until it is fixed
+        self.assertEqual(res.json()['created'], 0, res.content)
         self.assertEqual(len(res.json()['errors']), 2)
-        self.assertEqual(list(User.objects.filter(email__startswith='i').values_list('email', flat=True)), ['i2@x.test'])
+        self.assertFalse(User.objects.filter(email__startswith='i').exists())
 
     def test_a_staff_password_reset_forces_a_new_password(self):
         res = self.api(self.admin).post(f'/api/staff/{self.teacher.id}/create_account/')
