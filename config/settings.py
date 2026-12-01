@@ -231,7 +231,8 @@ REST_FRAMEWORK = {
     ),
     'DEFAULT_THROTTLE_RATES': {
         'anon': '30/minute',
-        'user': '60/minute',
+        # One signed-in person. High enough for fast screen work; still stops a flood.
+        'user': '300/minute',
         'otp': '5/minute',
         'demo': '5/hour',
         # Sign-in and sign-up. Several keys, because a school lab shares one address:

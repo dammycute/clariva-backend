@@ -4,6 +4,7 @@ from rest_framework.response import Response
 from rest_framework.exceptions import PermissionDenied, ValidationError
 
 from .access import may_change_grade
+from .bulk import save_class_marks
 from .models import Grade, MARKS
 from .serializers import GradeSerializer
 from .services import GradeService
@@ -74,6 +75,18 @@ class GradeViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         if class_id:
             qs = qs.filter(student__student_profile__class_group_id=class_id)
         return qs
+
+    @action(detail=False, methods=['post'])
+    def save_class(self, request):
+        """A whole class's marks for one subject, in one request. See ``bulk``."""
+        counts, refused = save_class_marks(self, request.data)
+        if refused:
+            noun = 'student has' if len(refused) == 1 else 'students have'
+            return Response(
+                {'detail': f'Nothing was saved. {len(refused)} {noun} a problem.', 'rows': refused},
+                status=status.HTTP_400_BAD_REQUEST,
+            )
+        return Response(counts)
 
     @action(detail=False, methods=['post'])
     def submit_class(self, request):
