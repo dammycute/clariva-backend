@@ -1,7 +1,7 @@
-from django.urls import path, include
 from rest_framework.routers import DefaultRouter
-from .views import ClassViewSet
+from .views import ClassViewSet, LevelViewSet
 
 router = DefaultRouter()
+router.register(r'levels', LevelViewSet)      # before the empty prefix, which would read "levels" as an id
 router.register(r'', ClassViewSet)
 urlpatterns = router.urls

@@ -76,4 +76,6 @@ def create_default_subjects(school):
 @receiver(post_save, sender=School)
 def school_post_save(sender, instance, created, **kwargs):
     if created:
+        from apps.classes.levels import create_default_levels
+        create_default_levels(instance)
         create_default_subjects(instance)

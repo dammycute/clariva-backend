@@ -9,8 +9,51 @@ from rest_framework.response import Response
 from apps.accounts.models import User
 from apps.mixins import SchoolFilterMixin
 from apps.same_school import TEACHING_ROLES
-from .models import Class
-from .serializers import ClassSerializer
+from rest_framework.exceptions import ValidationError
+
+from .levels import SECTIONS
+from .models import Class, Level
+from .serializers import ClassSerializer, LevelSerializer, level_in_use
+
+
+class LevelViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
+    """The levels a school teaches. Everyone in the school reads; admins change."""
+    queryset = Level.objects.select_related('next_level').all()
+    serializer_class = LevelSerializer
+
+    def perform_create(self, serializer):
+        last = (Level.objects.filter(school=self.request.user.school)
+                .order_by('-order').values_list('order', flat=True).first() or 0)
+        order = serializer.validated_data.get('order')
+        serializer.validated_data['order'] = last + 10 if order is None else order
+        return super().perform_create(serializer)
+
+    def perform_destroy(self, instance):
+        if level_in_use(instance.school_id, instance.name):
+            raise ValidationError(
+                {'error': f'{instance.name} has classes or fees. Switch it off instead.'})
+        return super().perform_destroy(instance)
+
+    @action(detail=False, methods=['post'])
+    def set_section(self, request):
+        """Switch every level of one section on or off, such as all of Primary."""
+        section = request.data.get('section')
+        if section not in SECTIONS:
+            return Response({'error': 'Choose Early years, Primary, Junior secondary or Senior secondary.'},
+                            status=status.HTTP_400_BAD_REQUEST)
+        active = request.data.get('active')
+        if not isinstance(active, bool):
+            return Response({'error': 'Say whether the section is on or off.'},
+                            status=status.HTTP_400_BAD_REQUEST)
+        school = request.user.school
+        with transaction.atomic():
+            rows = Level.objects.filter(school=school, section=section)
+            rows.update(is_active=active)
+            self._log_activity(rows.first() or Level(school=school, name=section), 'updated')
+        data = LevelSerializer(Level.objects.filter(school=school).select_related('next_level'),
+                               many=True, context={'request': request}).data
+        return Response(data)
+
 
 class ClassViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
     queryset = Class.objects.select_related('form_teacher').all()
@@ -27,10 +70,21 @@ class ClassViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
             return Response({'error': 'No school is assigned to your account.'},
                             status=status.HTTP_400_BAD_REQUEST)
 
-        year_group = str(request.data.get('year_group') or '').strip().upper()
+        year_group = ' '.join(str(request.data.get('year_group') or '').split())
         if not year_group:
-            return Response({'error': 'Choose a year group, such as JSS1.'},
+            return Response({'error': 'Choose a level, such as JSS1.'},
                             status=status.HTTP_400_BAD_REQUEST)
+        level = Level.objects.filter(school=school, name__iexact=year_group).first()
+        if level is not None:
+            if not level.is_active:
+                return Response({'error': f'{level.name} is switched off. Switch it on in your levels first.'},
+                                status=status.HTTP_400_BAD_REQUEST)
+            year_group = level.name
+        elif Level.objects.filter(school=school).exists():
+            return Response({'error': 'That is not one of your levels. Choose a level from your list.'},
+                            status=status.HTTP_400_BAD_REQUEST)
+        else:
+            year_group = year_group.upper()              # a school with no levels saved yet
 
         arms = self._arms_from(request.data.get('arms'))
         academic_year = str(request.data.get('academic_year') or '').strip() or None
