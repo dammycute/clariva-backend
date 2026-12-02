@@ -56,6 +56,7 @@ INSTALLED_APPS = [
     'apps.students',
     'apps.classes',
     'apps.imports',
+    'apps.messaging',
     'apps.staff',
     'apps.fees',
     'apps.locations',
@@ -200,6 +201,19 @@ BILLING_FROM_EMAIL = config('BILLING_FROM_EMAIL', default=DEMO_FROM_EMAIL)
 # instead of coming through the base site first.
 PLATFORM_DOMAIN = config('PLATFORM_DOMAIN', default='clarriva.com')
 
+# Messaging: email through Resend (D15) and text messages and one-time codes through Termii (D16).
+# Every key comes from the environment and is empty by default, so nothing is sent until they are set.
+MESSAGING_BACKEND = config('MESSAGING_BACKEND', default='resend')      # 'memory' keeps messages in a list (tests)
+WEB_BASE_URL = config('WEB_BASE_URL', default='')                       # where links in platform email point
+SUPPORT_EMAIL = config('SUPPORT_EMAIL', default='')                     # reply-to for platform mail, when set
+PLATFORM_ALERT_EMAIL = config('PLATFORM_ALERT_EMAIL', default=DEMO_NOTIFY_EMAIL)
+TERMII_API_KEY = config('TERMII_API_KEY', default='')
+TERMII_SENDER_ID = config('TERMII_SENDER_ID', default='')               # 3 to 11 characters, approved by Termii
+TERMII_BASE_URL = config('TERMII_BASE_URL', default='https://api.ng.termii.com')
+TERMII_CHANNEL = config('TERMII_CHANNEL', default='dnd')                # codes must use the DND route
+TERMII_WEBHOOK_SECRET = config('TERMII_WEBHOOK_SECRET', default='')
+TERMII_DAILY_CAP = config('TERMII_DAILY_CAP', default=200, cast=int)    # most text messages sent in one day
+
 # CORS
 CORS_ALLOWED_ORIGINS = config('CORS_ALLOWED_ORIGINS', default='http://localhost:3000', cast=Csv())
 CORS_ALLOW_CREDENTIALS = True
@@ -212,6 +226,8 @@ CORS_ALLOWED_ORIGIN_REGEXES = (
 if len(sys.argv) > 1 and sys.argv[1] == 'test':
     RESEND_API_KEY = PAYSTACK_SECRET_KEY = PAYSTACK_SIGNING_SECRET = ''
     BILLING_ENFORCE = False                   # tests that need the gate switch it on themselves
+    MESSAGING_BACKEND = 'memory'              # nothing leaves the computer
+    TERMII_API_KEY = TERMII_SENDER_ID = TERMII_WEBHOOK_SECRET = ''
 
 # DRF
 REST_FRAMEWORK = {
@@ -235,6 +251,10 @@ REST_FRAMEWORK = {
         # One signed-in person. High enough for fast screen work; still stops a flood.
         'user': '300/minute',
         'otp': '5/minute',
+        # One-time codes: few per number or address, and a ceiling per place.
+        'code_target': '5/hour',
+        'code_addr': '30/hour',
+        'code_check': '20/hour',
         'demo': '5/hour',
         # Sign-in and sign-up. Several keys, because a school lab shares one address:
         # one name from one address is tight; one address is generous; one name from
