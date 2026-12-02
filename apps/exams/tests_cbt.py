@@ -606,13 +606,26 @@ class CountsAsTest(CBTBase):
 
     def test_a_graded_exam_needs_a_subject(self):
         resp = self.client_for(self.admin).post(reverse('exam-list'), {
-            'title': 'No subject', 'duration_mins': 20, 'component': 'exam'}, format='json')
+            'title': 'No subject', 'duration_mins': 20, 'component': 'ca2'}, format='json')
         self.assertEqual(resp.status_code, 400)
         self.assertIn('subject', resp.json())
 
     def test_what_it_counts_as_is_locked_once_students_have_started(self):
         self.start()                                   # a student begins self.exam (ca1)
         resp = self.client_for(self.teacher).patch(reverse('exam-detail', kwargs={'pk': self.exam.pk}),
-                                                   {'component': 'exam'}, format='json')
+                                                   {'component': 'ca2'}, format='json')
         self.assertEqual(resp.status_code, 400)
         self.assertIn('component', resp.json())
+
+    def test_the_end_of_term_exam_is_no_longer_offered(self):
+        resp = self._create(component='exam')
+        self.assertEqual(resp.status_code, 400)
+        self.assertIn('end-of-term exam', str(resp.json()['component']))
+        legacy = Exam.objects.create(school=self.school, title='Old exam', duration_mins=30, component='exam',
+                                     subject=self.subject)
+        keep = self.client_for(self.admin).patch(reverse('exam-detail', kwargs={'pk': legacy.pk}),
+                                                 {'title': 'Old exam (renamed)'}, format='json')
+        self.assertEqual(keep.status_code, 200, keep.content)
+        same = self.client_for(self.admin).patch(reverse('exam-detail', kwargs={'pk': legacy.pk}),
+                                                 {'component': 'exam'}, format='json')
+        self.assertEqual(same.status_code, 200, same.content)
