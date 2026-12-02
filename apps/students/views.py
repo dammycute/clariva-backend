@@ -294,6 +294,30 @@ class StudentViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         logins = regenerate(students, include_parents=bool(request.data.get('include_parents')))
         return Response({'school_code': school.subdomain, 'logins': logins})
 
+    @action(detail=False, methods=['post'])
+    def link_siblings(self, request):
+        """One shared parent login for brothers and sisters. An admin says who they are: students
+        are never joined by name, and nothing here guesses. Needs at least two students."""
+        from apps.guardian.services import link_siblings
+        if request.user.role not in ADMIN_ROLES:
+            raise PermissionDenied('Only school admins can join brothers and sisters.')
+        ids = request.data.get('students')
+        if not (isinstance(ids, list) and len(ids) >= 2 and all(_is_uuid(i) for i in ids)):
+            return Response({'error': 'Choose at least two students.'}, status=status.HTTP_400_BAD_REQUEST)
+        students = list(User.objects.filter(school=request.user.school, role='student', pk__in=ids))
+        if len(students) != len(set(map(str, ids))):
+            return Response({'error': 'Choose students from your own school.'}, status=status.HTTP_400_BAD_REQUEST)
+        # keep the order the admin gave, so the first listed child keeps their parent login
+        order = {str(i): n for n, i in enumerate(ids)}
+        students.sort(key=lambda s: order[str(s.pk)])
+        parent, removed = link_siblings(students)
+        if parent is None:
+            return Response({'error': 'None of these students has a parent login yet. Make one first.'},
+                            status=status.HTTP_400_BAD_REQUEST)
+        return Response({'linked': len(students), 'separate_logins_removed': removed,
+                         'sign_in_with': [s.student_profile.admission_no for s in students
+                                          if getattr(s, 'student_profile', None)]})
+
     @action(detail=True, methods=['post'])
     def reset_password(self, request, pk=None):
         student = self.get_object()

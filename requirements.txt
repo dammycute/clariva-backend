@@ -8,8 +8,10 @@ django-cors-headers==4.9.0
 djangorestframework==3.18.3
 djangorestframework_simplejwt==5.5.1
 djfernet==0.8.1
+et_xmlfile==2.0.0
 gunicorn==27.0.1
 lxml==6.2.0
+openpyxl==3.1.5
 psycopg2-binary==2.9.13
 pycparser==3.12
 PyJWT==2.15.1

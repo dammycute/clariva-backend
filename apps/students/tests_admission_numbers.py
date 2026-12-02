@@ -191,3 +191,52 @@ class RegenerateLoginsTest(Base):
 
     def test_nothing_is_asked_for_means_an_error(self):
         self.assertEqual(self.regenerate(self.admin_a).status_code, 400)
+
+
+class LinkSiblingsTest(Base):
+    """Brothers and sisters on one parent login, only when an admin says so (decision D9)."""
+
+    def setUp(self):
+        super().setUp()
+        self.ada = make_student(self.a, 'L-1', 'Ada', self.cls_a)
+        self.chi = make_student(self.a, 'L-2', 'Chi', self.cls_a)
+        self.pass_ada = parent_login(self.ada)
+        self.pass_chi = parent_login(self.chi)
+
+    def link(self, user, ids):
+        self.api.force_authenticate(user)
+        return self.api.post('/api/students/link_siblings/', {'students': [str(i) for i in ids]}, format='json')
+
+    def parent_signin(self, number, password):
+        return APIClient().post('/api/auth/login/', {'email': number, 'password': password, 'school': 'alpha-adm'},
+                                format='json')
+
+    def test_the_second_child_joins_the_first_childs_parent(self):
+        res = self.link(self.admin_a, [self.ada.id, self.chi.id])
+        self.assertEqual(res.status_code, 200, res.content)
+        self.assertEqual(res.json()['separate_logins_removed'], 1)
+        self.assertEqual(self.parent_signin('L-1', self.pass_ada).status_code, 200)
+        self.assertEqual(self.parent_signin('L-2', self.pass_ada).status_code, 200)       # same login, other child
+        self.assertEqual(self.parent_signin('L-2', self.pass_chi).status_code, 401)       # the old one is gone
+        parents = User.objects.filter(school=self.a, role='parent')
+        self.assertEqual(parents.count(), 1)
+        self.assertEqual(parents.first().ward_links.count(), 2)
+
+    def test_the_order_chosen_decides_whose_login_is_kept(self):
+        self.link(self.admin_a, [self.chi.id, self.ada.id])
+        self.assertEqual(self.parent_signin('L-1', self.pass_chi).status_code, 200)
+
+    def test_two_students_need_to_be_named(self):
+        self.assertEqual(self.link(self.admin_a, [self.ada.id]).status_code, 400)
+
+    def test_only_admins_can_join_students(self):
+        self.assertEqual(self.link(self.form_a, [self.ada.id, self.chi.id]).status_code, 403)
+        self.assertEqual(User.objects.filter(school=self.a, role='parent').count(), 2)
+
+    def test_students_of_another_school_are_refused(self):
+        stranger = make_student(self.b, 'L-1', 'Dayo')
+        self.assertEqual(self.link(self.admin_a, [self.ada.id, stranger.id]).status_code, 400)
+
+    def test_nothing_changes_when_nobody_has_a_parent_login(self):
+        User.objects.filter(role='parent').delete()
+        self.assertEqual(self.link(self.admin_a, [self.ada.id, self.chi.id]).status_code, 400)
