@@ -14,7 +14,10 @@ from .serializers import (
 from .models import User
 from .sessions import start_session, end_session
 from .throttling import SignInThrottle, SignUpThrottle
-from apps.base.mail import send_email
+from apps.messaging import events
+from apps.messaging.codes import LIFE_MINUTES, issue_code
+from apps.messaging.links import create_set_password_token, set_password_link
+from apps.messaging.send import send_message
 
 logger = logging.getLogger('apps')
 
@@ -61,6 +64,12 @@ class OnboardView(generics.CreateAPIView):
             alert_new_school(user.school)
         except Exception:                      # the school is created; a failed alert must not undo that
             logger.exception('Could not send the new-school term date alert')
+        events.safely(events.welcome, user.school, user)                                   # B1
+        events.safely(events.school_event, user.school, 'New school', 'registered on Clarriva')   # P3
+        code, _ = issue_code('confirm_email', user.email, user)                              # A1: confirm the email
+        if code:
+            events.safely(send_message, 'A1', user.email, {'code': code, 'minutes': str(LIFE_MINUTES),
+                                                          'first_name': user.first_name}, school=user.school)
         refresh = RefreshToken.for_user(user)
         refresh['role'] = user.role
         refresh.access_token['role'] = user.role
@@ -109,6 +118,7 @@ class ChangePasswordView(generics.GenericAPIView):
         serializer = self.get_serializer(data=request.data)
         serializer.is_valid(raise_exception=True)
         serializer.save()
+        events.safely(events.password_changed, request.user)                                 # A3
         return Response({'detail': 'Password changed. Use the new one next time you sign in.'})
 
 
@@ -120,10 +130,10 @@ def platform_sign_in():
 
 
 class AdminGenerateLoginView(generics.GenericAPIView):
-    """Super admin makes another admin from an email.
+    """Super admin invites another admin from an email.
 
-    The login details are emailed to that address, and also come back once, so the
-    password can still be handed over when the email could not be sent."""
+    The invitation is a single-use link to choose a password (never a password). If the email
+    could not be sent, the link comes back once so it can be handed over."""
     serializer_class = GenerateAdminLoginSerializer
     permission_classes = (permissions.IsAuthenticated, IsSuperAdmin)
 
@@ -140,7 +150,6 @@ class AdminGenerateLoginView(generics.GenericAPIView):
             username = f'{base}{counter}'
             counter += 1
 
-        password = generate_password()
         user = User(
             username=username,
             email=email,
@@ -150,26 +159,15 @@ class AdminGenerateLoginView(generics.GenericAPIView):
             is_staff=True,
             must_change_password=True,
         )
-        user.set_password(password)
+        user.set_unusable_password()                       # nobody knows a password: they choose their own
         user.save()
-        name = f'{user.first_name} {user.last_name}'.strip() or user.email
-        emailed = send_email(
-            user.email, 'Your Clarriva admin login',
-            '\n'.join([
-                f'Hello {name},', '',
-                'An admin account has been created for you on Clarriva.', '',
-                f'Sign in at: {platform_sign_in()}',
-                f'Email: {user.email}',
-                f'Password: {password}', '',
-                'You will choose your own password the first time you sign in.',
-            ]),
-        )
-        return Response({
-            'user': UserSerializer(user).data,
-            'email': user.email,
-            'password': password,
-            'emailed': emailed,
-        }, status=status.HTTP_201_CREATED)
+        token = create_set_password_token(user, 'invite')
+        emailed = events.safely(events.platform_admin_invited, user, request.user, token)   # A10
+        body = {'user': UserSerializer(user).data, 'email': user.email, 'emailed': emailed}
+        if not emailed:
+            # The email could not go out: show the single-use link once, so it can be handed over. Never a password.
+            body['link'] = set_password_link(user, token)
+        return Response(body, status=status.HTTP_201_CREATED)
 
 class MeView(generics.RetrieveUpdateAPIView):
     def get_serializer_class(self):

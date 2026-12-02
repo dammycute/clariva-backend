@@ -83,12 +83,15 @@ class GradeService:
     def reject_class(user, class_id, subject_id, term, academic_year, note=''):
         if user.role not in APPROVAL_ROLES:
             raise PermissionDenied('Only principals or admins can reject grades.')
-        GradeService._class_and_subject(class_id, subject_id, user)
+        cls, subject = GradeService._class_and_subject(class_id, subject_id, user)
         qs = GradeService._base_filter(class_id, subject_id, term, academic_year, user.school)
         updated = GradeService._change(
             qs.filter(results_status='submitted'),
             results_status='rejected', rejection_note=note,
         )
+        if updated:
+            from apps.messaging import events
+            events.safely(events.marks_returned_for, subject, cls, user, 'sent back', term, note)     # E4
         return {'rejected': updated}
 
     @staticmethod
@@ -99,11 +102,14 @@ class GradeService:
         reason = (reason or '').strip()
         if not reason:
             raise ValidationError('Say why the marks are being reopened.')
-        GradeService._class_and_subject(class_id, subject_id, user)
+        cls, subject = GradeService._class_and_subject(class_id, subject_id, user)
         qs = GradeService._base_filter(class_id, subject_id, term, academic_year, user.school)
         updated = GradeService._change(
             qs.filter(results_status='approved'),
             results_status='rejected', approved_by=None, approved_at=None,
             rejection_note=f'Reopened by {user.get_full_name() or user.email}: {reason}',
         )
+        if updated:
+            from apps.messaging import events
+            events.safely(events.marks_returned_for, subject, cls, user, 'reopened', term, reason)    # E4
         return {'reopened': updated}

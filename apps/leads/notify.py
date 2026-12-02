@@ -3,7 +3,7 @@ import logging
 
 from django.conf import settings
 
-from apps.base.mail import send_email
+from apps.messaging import events
 
 logger = logging.getLogger('apps')
 
@@ -21,19 +21,12 @@ def recipients():
 
 
 def notify(lead) -> bool:
-    """Send the email. Returns False, and never raises, if it is not set up or fails:
-    the request is already saved, so a mail problem must not lose it."""
-    if not getattr(settings, 'RESEND_API_KEY', ''):
-        return False
+    """Tell the team about a new request (P1) and thank the enquirer if they gave a real email (P2). Returns
+    False, and never raises, if it is not set up or fails: the request is already saved."""
     to = recipients()
     if not to:
         logger.warning('Demo request %s saved but nobody is set to be emailed', lead.pk)
         return False
-    lines = [
-        f'School: {lead.school_name}', f'Name: {lead.name}', f'Role: {lead.get_role_display()}',
-        f'Phone: {lead.phone}', f'Email: {lead.email or "not given"}',
-        f'Students: {lead.students if lead.students else "not given"}',
-        '', lead.message or '(no message)',
-    ]
-    subject = f'Clarriva demo request: {lead.school_name}'.replace('\n', ' ')[:200]
-    return send_email(to, subject, '\n'.join(lines), reply_to=lead.email)
+    told = events.demo_request(lead, to)
+    events.demo_received(lead)
+    return told

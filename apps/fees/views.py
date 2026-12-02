@@ -2,6 +2,7 @@ from rest_framework import viewsets, permissions, status
 from rest_framework.decorators import action
 from rest_framework.response import Response
 from django.db import transaction
+from apps.messaging import events
 from apps.mixins import SchoolFilterMixin
 from .models import FeeItem, FeeInvoice
 from . import payments
@@ -101,6 +102,10 @@ class FeeInvoiceViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         payment, created = payments.record_payment(
             invoice.pk, data.get('amount'), data.get('method'), data.get('reference'),
             request.user, data.get('request_key'))
+        if created:                                                                                 # F2, once, after it is saved
+            invoice.refresh_from_db()
+            events.safely(events.payment_recorded, invoice.school, invoice.student, payment.amount,
+                          invoice.amount_due - invoice.amount_paid, str(payment.pk))
         return Response(FeePaymentSerializer(payment).data,
                         status=status.HTTP_201_CREATED if created else status.HTTP_200_OK)
 
@@ -110,6 +115,10 @@ class FeeInvoiceViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         data = request.data
         reversal, created = payments.reverse_payment(
             invoice.pk, data.get('payment'), data.get('reason'), request.user, data.get('request_key'))
+        if created:                                                                                 # F3
+            invoice.refresh_from_db()
+            events.safely(events.payment_reversed, invoice.school, invoice.student, reversal.amount,
+                          invoice.amount_due - invoice.amount_paid, str(reversal.pk))
         return Response(FeePaymentSerializer(reversal).data,
                         status=status.HTTP_201_CREATED if created else status.HTTP_200_OK)
 

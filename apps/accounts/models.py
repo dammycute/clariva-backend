@@ -57,6 +57,11 @@ class User(AbstractUser):
 
     class Meta(AbstractUser.Meta):
         ordering = ['username']
+        constraints = [
+            # A confirmed phone number belongs to one account only, so signing in by phone is unambiguous.
+            models.UniqueConstraint(fields=['phone_hash'], condition=models.Q(phone_verified_at__isnull=False) & ~models.Q(phone_hash=''),
+                                    name='unique_verified_phone'),
+        ]
 
 
 class StudentAccessCode(BaseUUIDModel):

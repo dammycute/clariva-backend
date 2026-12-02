@@ -1,6 +1,8 @@
 import secrets
 import string
 
+from django.utils import timezone
+
 from django.db import transaction
 from rest_framework import viewsets, status
 from rest_framework.decorators import action
@@ -11,6 +13,9 @@ from apps.accounts.access_status import end_all_sign_ins
 from apps.accounts.models import User
 from apps.history import archive_staff, person_has_history
 from apps.accounts.ranks import require_may_manage, require_not_last_school_admin
+from apps.messaging import events
+from apps.messaging.links import create_set_password_token, set_password_link
+from apps.messaging.send import can_receive_email
 from . import importing
 from .serializers import StaffSerializer
 from .permissions import IsSchoolAdminRole
@@ -95,4 +100,24 @@ class StaffViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         user.must_change_password = True
         user.save()
         end_all_sign_ins(user)
+        events.safely(events.password_reset_by_other, user, request.user,
+                      key=f'reset-by-other:{user.pk}:{timezone.now().isoformat()}')            # A5
         return Response({'email': user.email, 'password': password}, status=status.HTTP_201_CREATED)
+
+    @action(detail=True, methods=['post'])
+    def invite(self, request, pk=None):
+        """Email a staff member a single-use link to choose their own password (A6). They need a real email
+        address: the ones the system makes cannot receive mail. If the email cannot go out, the link is shown
+        once so it can be handed over. Never a password."""
+        user = self.get_object()
+        require_may_manage(request.user, user.role)
+        if not (user.email and can_receive_email(user.email)):
+            return Response({'error': 'This person has no real email address, so there is nobody to write to. '
+                                      'Add their email first, or give them a new password instead.'},
+                            status=status.HTTP_400_BAD_REQUEST)
+        token = create_set_password_token(user, 'invite')
+        sent = events.safely(events.staff_invited, user, request.user, token)
+        body = {'sent': bool(sent), 'email': user.email}
+        if not sent:
+            body['link'] = set_password_link(user, token)
+        return Response(body)

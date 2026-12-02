@@ -7,6 +7,7 @@ from rest_framework.decorators import action
 from rest_framework.response import Response
 from django.utils import timezone
 
+from apps.messaging import events
 from apps.mixins import SchoolFilterMixin
 from apps.permissions import ADMIN_ROLES
 from apps.accounts.models import User
@@ -65,6 +66,7 @@ class ReportCardViewSet(SchoolFilterMixin, viewsets.ReadOnlyModelViewSet):
         card.released_at = timezone.now()
         card.released_by = request.user
         card.save()
+        events.safely(events.report_cards_released, card.school, card.term, card.academic_year, [card.student])   # E1
         return Response({'status': 'released'})
 
     @action(detail=True, methods=['post'])
@@ -89,13 +91,16 @@ class ReportCardViewSet(SchoolFilterMixin, viewsets.ReadOnlyModelViewSet):
                 student__student_profile__class_group_id=class_id, term=term,
                 academic_year=academic_year, is_released=False)
             with transaction.atomic():
-                released = 0
+                released, told = 0, []
                 for card in cards.select_for_update(of=('self',)):
                     card.is_released, card.released_at, card.released_by = True, timezone.now(), request.user
                     card.save()                      # one by one, so each release is audited
                     released += 1
+                    told.append(card)
         except (DjangoValidationError, ValueError):
             return Response({'error': 'Choose a class from your school.'}, status=400)
+        if told:                                                                                   # E1, after the release is saved
+            events.safely(events.report_cards_released, told[0].school, term, academic_year, [c.student for c in told])
         return Response({'released': released})
 
     @action(detail=False, methods=['post'])

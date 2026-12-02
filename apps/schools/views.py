@@ -17,6 +17,7 @@ from apps.audit.models import ActivityLog
 from apps.staff.permissions import IsSchoolAdminOnly, IsSchoolAdminRole
 from .backup import collect, encrypt, MIN_PASSPHRASE
 from apps.classes.levels import SECTIONS
+from apps.messaging import events
 from .grading import check_scale, grading_for, section_of
 from .models import School, GradingConfig, SectionGrading, DEFAULT_GRADE_BOUNDARIES, DEFAULT_COMPONENTS
 from .serializers import SchoolSerializer, GradingConfigSerializer
@@ -167,7 +168,13 @@ class SchoolViewSet(viewsets.ModelViewSet):
             instance.delete()
 
     def perform_update(self, serializer):
+        before = serializer.instance.status
         school = serializer.save()
+        if before != school.status:
+            if school.status == 'suspended':
+                events.safely(events.school_suspended, school)                              # B13
+            elif before == 'suspended':
+                events.safely(events.school_restored, school)                               # B13R
         # Saving the term or year from the settings page is how the school confirms them (setup step 1).
         if any(k in self.request.data for k in ('current_term', 'current_academic_year')) \
                 and not school.setup_marks.get('year_term'):
@@ -340,6 +347,8 @@ class SchoolViewSet(viewsets.ModelViewSet):
         owner.must_change_password = True
         owner.save(update_fields=['password', 'must_change_password'])
         end_all_sign_ins(owner)
+        events.safely(events.password_reset_by_other, owner, request.user,
+                      key=f'owner-reset:{owner.pk}:{timezone.now().isoformat()}')                  # A5
         return Response({'email': owner.email, 'password': password})
 
     @action(detail=False, methods=['post'])
@@ -395,6 +404,7 @@ class SchoolViewSet(viewsets.ModelViewSet):
             object_repr='Encrypted backup export',
             ip_address=request.META.get('REMOTE_ADDR', '')[:45],
         )
+        events.safely(events.backup_downloaded, school, user)                               # D3
 
         filename = f'clarriva-backup-{school.subdomain or school.id}-{timezone.now():%Y-%m-%d}.json'
         response = Response(wrapper)
