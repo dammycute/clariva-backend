@@ -588,3 +588,31 @@ class TermiiAndWebhookTest(Base):
         res = APIClient().post('/api/messaging/unsubscribe/', {'token': 'not-a-real-token'}, format='json')
         self.assertEqual(res.status_code, 400)
         self.assertFalse(OptOut.objects.exists())
+
+
+class MessageSwitchesTest(Base):
+
+    def test_a_school_admin_can_switch_family_mail_and_texts_on_and_only_those(self):
+        res = self.as_user(self.owner).patch(f'/api/schools/{self.school.pk}/', {
+            'message_settings': {'school_life': True, 'sms': True, 'evil': True}}, format='json')
+        self.assertEqual(res.status_code, 200, res.content)
+        self.school.refresh_from_db()
+        self.assertEqual(self.school.message_settings, {'school_life': True, 'sms': True})
+
+    def test_a_teacher_cannot_change_them(self):
+        teacher = make('t@gmail.com', 'teacher', self.school)
+        res = self.as_user(teacher).patch(f'/api/schools/{self.school.pk}/', {'message_settings': {'fees': True}}, format='json')
+        self.assertIn(res.status_code, (403, 404))
+        self.school.refresh_from_db()
+        self.assertEqual(self.school.message_settings, {})
+
+
+class VerifiedFlagsTest(Base):
+
+    def test_me_says_whether_the_phone_and_email_are_confirmed_and_they_cannot_be_set_by_hand(self):
+        client = self.as_user(self.owner)
+        me = client.get('/api/auth/me/').json()
+        self.assertEqual((me['phone_verified'], me['email_verified']), (False, False))
+        client.patch('/api/auth/me/', {'phone_verified': True, 'email_verified': True}, format='json')
+        me = client.get('/api/auth/me/').json()
+        self.assertEqual((me['phone_verified'], me['email_verified']), (False, False))
