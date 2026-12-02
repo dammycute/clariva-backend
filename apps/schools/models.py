@@ -129,6 +129,9 @@ class School(BaseUUIDModel):
     access_until = models.DateField(null=True, blank=True)
     # The count given at onboarding, used for the first quote until real students are added.
     declared_students = models.PositiveIntegerField(default=0)
+    # Setup steps that cannot be worked out from data (the term was confirmed, the sign-in details were
+    # handed out): {'handout': True}. The rest of the checklist is read from real records.
+    setup_marks = models.JSONField(default=dict, blank=True)
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
 

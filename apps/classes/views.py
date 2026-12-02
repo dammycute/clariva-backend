@@ -12,7 +12,7 @@ from apps.exams.models import StudentSubject, Subject
 from apps.same_school import TEACHING_ROLES
 from rest_framework.exceptions import PermissionDenied, ValidationError
 
-from .levels import SECTIONS
+from .levels import SECTIONS, class_name
 from apps.permissions import ADMIN_ROLES, STAFF_WRITE_ROLES
 from .models import Class, Level, SubjectGroup, TeachingAssignment
 from .serializers import (
@@ -286,7 +286,7 @@ class ClassViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         created, skipped = [], []
         with transaction.atomic():
             for arm in arms:
-                name = f'{year_group}{arm}'
+                name = class_name(year_group, arm)
                 if Class.objects.filter(
                         school=school, name=name, academic_year=academic_year).exists():
                     skipped.append(name)
@@ -305,22 +305,86 @@ class ClassViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
 
     @staticmethod
     def _arms_from(raw):
-        """['A', 'B'] out of a list, 'A,B', a span 'A-C', or a count such as '3'."""
+        """Arms out of a list, "A, B", "Gold, Blue", a span "A-C", or a count such as "3".
+
+        Each arm is kept as written (up to 10 characters), so "Gold" stays "Gold"."""
         if raw in (None, '', []):
             return ['']
         if isinstance(raw, (list, tuple)):
-            arms = [str(a).strip().upper() for a in raw if str(a).strip()]
+            arms = [str(a).strip() for a in raw if str(a).strip()]
         else:
-            text = str(raw).strip().upper()
-            span = re.match(r'^([A-Z])\s*[-\u2013]\s*([A-Z])$', text)
-            if span and span.group(1) <= span.group(2):
-                arms = [chr(c) for c in range(ord(span.group(1)), ord(span.group(2)) + 1)]
+            text = str(raw).strip()
+            span = re.match(r'^([A-Za-z])\s*[-\u2013]\s*([A-Za-z])$', text)
+            if span and span.group(1).upper() <= span.group(2).upper():
+                arms = [chr(c) for c in range(ord(span.group(1).upper()), ord(span.group(2).upper()) + 1)]
             elif text.isdigit():
-                arms = [chr(ord('A') + i) for i in range(int(text))]
+                arms = [chr(ord('A') + i) for i in range(min(int(text), 12))]
+            elif re.search(r'[,;\n]', text):
+                arms = [a for a in re.split(r'[,;\n]+', text) if a.strip()]
             else:
-                arms = [a for a in re.split(r'[\s,;]+', text) if a]
-        cleaned = [re.sub(r'[^A-Z0-9]', '', a)[:2] for a in arms]
-        return [a for a in cleaned if a][:12] or ['']
+                arms = [a for a in text.split() if a]
+        out = []
+        for arm in arms:
+            arm = re.sub(r'[^A-Za-z0-9 ]', '', arm).strip()[:10]
+            arm = arm.upper() if len(arm) <= 2 else arm.title()
+            if arm and arm not in out:
+                out.append(arm)
+        return out[:12] or ['']
+
+    @action(detail=False, methods=['post'])
+    def build(self, request):
+        """Make the classes for several levels at once. `levels` is a list of ``{level, arms}`` where
+        arms is "A-C", "3", "Gold, Blue" or a list. With `preview` nothing is made: it only says what
+        would be, so the person sees "This will create 18 classes" first. Classes that already exist
+        are kept, so running it again changes nothing."""
+        school = getattr(request.user, 'school', None)
+        if school is None:
+            return Response({'error': 'No school is assigned to your account.'}, status=status.HTTP_400_BAD_REQUEST)
+        entries = request.data.get('levels')
+        if not isinstance(entries, list) or not entries or len(entries) > 40:
+            return Response({'error': 'Choose the levels and their arms.'}, status=status.HTTP_400_BAD_REQUEST)
+        preview = request.data.get('preview') in (True, 'true', '1', 1)
+        year = str(request.data.get('academic_year') or '').strip() or school.current_academic_year
+        levels = {l.name.lower(): l for l in Level.objects.filter(school=school)}
+        existing = {c.name.lower() for c in Class.objects.filter(school=school)}
+        will_create, already, seen, asked = [], [], set(), 0
+        for entry in entries:
+            if not isinstance(entry, dict):
+                return Response({'error': 'Choose the levels and their arms.'}, status=status.HTTP_400_BAD_REQUEST)
+            name = ' '.join(str(entry.get('level') or '').split())
+            level = levels.get(name.lower())
+            if level is None:
+                return Response({'error': f'"{name}" is not one of your levels.'}, status=status.HTTP_400_BAD_REQUEST)
+            if not level.is_active:
+                return Response({'error': f'{level.name} is switched off. Switch it on in Settings first.'},
+                                status=status.HTTP_400_BAD_REQUEST)
+            if level.pk in seen:
+                return Response({'error': f'{level.name} is listed twice.'}, status=status.HTTP_400_BAD_REQUEST)
+            seen.add(level.pk)
+            if entry.get('arms') in (None, '', []):
+                continue
+            asked += 1
+            for arm in self._arms_from(entry.get('arms')):
+                class_label = class_name(level.name, arm)
+                if class_label.lower() in existing:
+                    already.append(class_label)
+                elif class_label.lower() not in {c['name'].lower() for c in will_create}:
+                    will_create.append({'name': class_label, 'level': level.name, 'arm': arm})
+        if asked == 0:
+            return Response({'error': 'Choose the arms for at least one level.'}, status=status.HTTP_400_BAD_REQUEST)
+        if len(will_create) > 60:
+            return Response({'error': f'That would make {len(will_create)} classes at once. Do the most at a time: 60.'},
+                            status=status.HTTP_400_BAD_REQUEST)
+        created = False
+        if will_create and not preview:
+            with transaction.atomic():
+                Class.objects.bulk_create([
+                    Class(school=school, name=c['name'], year_group=c['level'], arm=c['arm'] or None,
+                          academic_year=year) for c in will_create])
+            created = True
+        return Response({'will_create': will_create, 'already_exist': already, 'count': len(will_create),
+                         'created': created, 'academic_year': year},
+                        status=status.HTTP_201_CREATED if created else status.HTTP_200_OK)
 
     def get_queryset(self):
         qs = super().get_queryset()

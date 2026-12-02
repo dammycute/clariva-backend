@@ -68,3 +68,14 @@ def create_default_levels(school, sections=None, keep_in_use=False):
             existing[name.lower()] = Level.objects.create(
                 school=school, section='junior_secondary', name=name[:20], order=last, is_active=True)
     return list(existing.values())
+
+
+def class_name(level_name, arm):
+    """The class name for a level and an arm: JSS1 + A is JSS1A; JSS1 + Gold is "JSS1 Gold".
+    The import tool and the class builder both use this, so they always agree."""
+    arm = ' '.join(str(arm or '').split())
+    if not arm:
+        return level_name
+    if len(arm) <= 2:
+        return f'{level_name}{arm.upper()}'
+    return f'{level_name} {arm.title()}'

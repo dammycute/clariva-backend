@@ -53,6 +53,7 @@ EXEMPT_PREFIXES = (
 # until someone adds it here deliberately. (Plan 4.0, D19 safe version.)
 OPEN_BEFORE_PAYMENT = (
     re.compile(r'^/api/schools/(?P<school>[0-9a-fA-F-]+)/analytics/$'),
+    re.compile(r'^/api/schools/(?P<school>[0-9a-fA-F-]+)/setup_status/$'),   # counts for the setup checklist
 )
 
 
