@@ -151,6 +151,7 @@ LEFT_OUT = {
     'billing.Payment': 'What the school paid the platform: platform billing.',
     'billing.TermCalendar': 'Term dates are managed by the platform, not the school.',
     'comms.Notification': 'Short-lived alerts made automatically from other records.',
+    'imports.ImportRecord': 'Working copy of an uploaded file while it is checked; wiped when the import finishes. The people it made are exported as students and staff.',
     'leads.DemoRequest': 'Sales enquiries to the platform. They belong to no school.',
     'locations.State': 'Public reference list, loaded again from seed data.',
     'locations.LGA': 'Public reference list, loaded again from seed data.',
