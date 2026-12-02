@@ -103,6 +103,12 @@ def build_plan(record, config, allowed_class_ids=None):
         if email_problem:
             warnings.append(email_problem + ' It is left empty.')
 
+        status_text = data.get('status', '')
+        student_status = values.clean_status(status_text)
+        if student_status is None:
+            warnings.append(f'The status "{status_text}" was not understood, so the student is added as active.')
+            student_status = 'active'
+
         # class
         class_raw = data.get('class') or ' '.join(x for x in (data.get('level'), data.get('arm')) if x)
         class_id, class_create = None, None
@@ -115,11 +121,13 @@ def build_plan(record, config, allowed_class_ids=None):
                 class_id = decision
             elif match.state == 'found':
                 class_id = str(match.klass.pk)
+                if match.note:
+                    warnings.append(match.note)
             elif match.state == 'missing':
                 info = class_groups.setdefault(values.class_key(class_raw), {
                     'raw': class_raw, 'key': values.class_key(class_raw), 'name': match.name,
                     'year_group': match.year_group, 'arm': match.arm, 'count': 0, 'state': 'missing',
-                    'reason': '', 'options': []})
+                    'reason': match.reason or match.note, 'options': []})
                 info['count'] += 1
                 if decision == 'create' and allow_create:
                     class_create = match.name
@@ -170,7 +178,7 @@ def build_plan(record, config, allowed_class_ids=None):
             'dob': dob.isoformat() if dob else '', 'class_raw': class_raw, 'class_id': class_id,
             'class_create': class_create, 'admission_no': adm,
             'guardian_name': values.clean_name(data.get('guardian_name', '')), 'guardian_phone': phone,
-            'guardian_email': email,
+            'guardian_email': email, 'student_status': student_status,
         })
 
     if ambiguous_example and not date_order:
@@ -269,7 +277,8 @@ def _make_student(school, row, class_by_name, confirmed, parents):
     StudentProfile.objects.create(
         user=user, school=school, admission_no=adm, class_group_id=class_id,
         guardian_name=row['guardian_name'] or None, guardian_phone=row['guardian_phone'] or None,
-        guardian_email=row['guardian_email'] or None, student_status='active')
+        guardian_email=row['guardian_email'] or None,
+        student_status=row.get('student_status') or 'active')
     key = next((k for k in (f'phone:{row["guardian_phone"]}', f'email:{row["guardian_email"]}')
                 if k in confirmed and (row['guardian_phone'] or row['guardian_email'])), None)
     parent_password, shared_with = '', ''

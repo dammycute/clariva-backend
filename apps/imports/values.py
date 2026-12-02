@@ -24,9 +24,24 @@ def clean_name(text):
     return ' '.join(words)
 
 
+TITLES = {'mr', 'mrs', 'miss', 'ms', 'mx', 'dr', 'prof', 'professor', 'engr', 'engineer', 'chief', 'alh', 'alhaji',
+          'alhaja', 'hajia', 'haj', 'mal', 'mallam', 'malam', 'pastor', 'rev', 'reverend', 'barr', 'barrister', 'sir',
+          'madam', 'evang', 'evangelist', 'elder', 'deacon', 'deaconess', 'hon', 'sen', 'arc', 'arch', 'pst', 'apostle',
+          'imam', 'sheikh', 'oba', 'high', 'lady', 'dame', 'otunba', 'chief', 'dcn', 'comrade'}
+
+
+def strip_titles(text):
+    """'Dr. Mrs. Funke Oladipo' -> 'Funke Oladipo'. A name that is only a title is left as it is."""
+    words = str(text or '').split()
+    while len(words) > 1 and re.sub(r'[^a-z]', '', words[0].lower()) in TITLES:
+        words.pop(0)
+    return ' '.join(words)
+
+
 def split_name(text, order='first_last'):
-    """(first, last) from one name. `order` says whether the surname comes first or last."""
-    parts = clean_name(text).split(' ')
+    """(first, last) from one name, without titles such as Mr or Dr. `order` says whether the surname
+    comes first or last."""
+    parts = clean_name(strip_titles(text)).split(' ')
     parts = [p for p in parts if p]
     if not parts:
         return '', ''
@@ -57,6 +72,11 @@ def clean_phone(text):
     raw = str(text or '').strip()
     if not raw:
         return '', ''
+    several = [p for p in re.split(r'\s*(?:/|;|,|\bor\b|\band\b|&)\s*', raw, flags=re.I) if p.strip()]
+    if len(several) > 1:
+        first, warning = clean_phone(several[0])
+        extra = 'Only the first of several numbers is kept.'
+        return first, (warning + ' ' + extra).strip() if warning else extra
     digits = re.sub(r'\D', '', raw)
     if digits.startswith('234') and len(digits) == 13:
         digits = '0' + digits[3:]
@@ -77,6 +97,24 @@ def clean_email(text):
     except ValidationError:
         return '', f'"{value}" is not an email address.'
     return value, ''
+
+
+STATUSES = {
+    'active': 'active', 'current': 'active', 'enrolled': 'active', 'continuing': 'active', 'present': 'active',
+    'suspended': 'suspended', 'suspension': 'suspended',
+    'inactive': 'inactive', 'dormant': 'inactive',
+    'graduated': 'graduated', 'alumni': 'graduated', 'alumnus': 'graduated', 'completed': 'graduated',
+    'transferred': 'transferred', 'transfer': 'transferred',
+    'withdrawn': 'withdrawn', 'left': 'withdrawn', 'dropped': 'withdrawn', 'expelled': 'withdrawn',
+}
+
+
+def clean_status(text):
+    """'active', 'suspended' ... or None when it is not understood. Blank means active."""
+    value = re.sub(r'[^a-z]', '', str(text or '').lower())
+    if not value:
+        return 'active'
+    return STATUSES.get(value)
 
 
 # ------------------------------------------------------------------ dates
@@ -151,29 +189,54 @@ def class_key(text):
     return re.sub(r'[^A-Z0-9]', '', str(text or '').upper())
 
 
-def parse_level_arm(text):
-    """('JSS1', 'A') from 'js 1 a', 'Primary 3 Gold' is ('Primary 3', 'GOLD'). (None, None) if not understood."""
+def _arm_label(rest):
+    """The arm as a school writes it: 'a' -> 'A', 'science a' -> 'Science A', 'GOLD' -> 'Gold'."""
+    words = [w for w in re.split(r'[\s.\-_/,]+', str(rest or '').strip()) if w]
+    return ' '.join(w.upper() if len(w) <= 2 else w.capitalize() for w in words)
+
+
+def year_alias(number):
+    """Year 1-6 are Primary 1-6, Year 7-9 are JSS1-3, Year 10-12 are SS1-3 (the usual British-style naming)."""
+    if 1 <= number <= 6:
+        return f'Primary {number}'
+    if 7 <= number <= 9:
+        return f'JSS{number - 6}'
+    if 10 <= number <= 12:
+        return f'SS{number - 9}'
+    return None
+
+
+def parse_level_arm_ex(text):
+    """(level, arm, note). `note` is set when the level was worked out from another naming, such as
+    Year 7 for JSS1, so the person can see the assumption. (None, None, '') if not understood."""
     raw = str(text or '').strip()
     key = class_key(raw)
     if not key:
-        return None, None
+        return None, None, ''
     if key in STANDALONE:
-        return STANDALONE[key], ''
+        return STANDALONE[key], '', ''
     kg = re.fullmatch(r'(?:KG|KINDERGARTEN|KINDER)[12]?([A-Z]{0,2})', key)
     if kg:
-        return 'Kindergarten', kg.group(1)
-    m = re.fullmatch(r'([A-Z]+?)(\d{1,2})([A-Z]*)', key)
-    if m:
-        word, number, rest = m.groups()
-        # "JSS1A": word JSS, number 1, arm A. A longer word may swallow letters: try every split.
-        for cut in range(len(word), 0, -1):
-            head = word[:cut]
-            if head in LEVEL_WORDS:
-                arm = word[cut:] + rest
-                return f'{LEVEL_WORDS[head]}{"" if LEVEL_WORDS[head] in ("JSS", "SS") else " "}{int(number)}', arm
-        return None, None
-    # "PRIMARY GOLD" or "JSS A" with no number
-    return None, None
+        return 'Kindergarten', kg.group(1), ''
+    m = re.match(r'^\s*([A-Za-z]+)[\s.\-_/]*(\d{1,2})[\s.\-_/]*(.*)$', raw)
+    if not m:
+        return None, None, ''
+    word, number, rest = m.group(1).upper(), int(m.group(2)), m.group(3)
+    if word in ('YEAR', 'YR', 'YRS'):
+        name = year_alias(number)
+        if name is None:
+            return None, None, ''
+        return name, _arm_label(rest), f'"Year {number}" is taken as {name}.'
+    if word in LEVEL_WORDS:
+        level = LEVEL_WORDS[word]
+        return f'{level}{"" if level in ("JSS", "SS") else " "}{number}', _arm_label(rest), ''
+    return None, None, ''
+
+
+def parse_level_arm(text):
+    """('JSS1', 'A') from 'js 1 a'. (None, None) if not understood."""
+    level, arm, _ = parse_level_arm_ex(text)
+    return level, arm
 
 
 @dataclass
@@ -186,6 +249,7 @@ class ClassMatch:
     year_group: str = ''
     arm: str = ''
     reason: str = ''
+    note: str = ''                               # an assumption the person should see, such as Year 7 = JSS1
     options: list = field(default_factory=list)
 
 
@@ -204,7 +268,12 @@ class ClassResolver:
         hit = self.by_key.get(class_key(raw))
         if hit is not None:
             return ClassMatch('found', raw, klass=hit)
-        level_name, arm = parse_level_arm(raw)
+        level_name, arm, note = parse_level_arm_ex(raw)
+        literal = re.match(r'^\s*([A-Za-z]+)[\s.\-_/]*(\d{1,2})[\s.\-_/]*(.*)$', raw)
+        if literal and f'{literal.group(1)} {int(literal.group(2))}'.lower() in self.levels:
+            # the school has a level written exactly this way (it renamed JSS1 to "Year 7"): use it
+            level_name = f'{literal.group(1)} {int(literal.group(2))}'
+            arm, note = _arm_label(literal.group(3)), ''
         if not level_name:
             return ClassMatch('unclear', raw, reason=f'"{raw}" does not look like one of your classes. '
                               'Write it like JSS1A or Primary 3B, or pick a class.')
@@ -212,20 +281,19 @@ class ClassResolver:
         if level is None:
             return ClassMatch('unclear', raw, reason=f'"{level_name}" is not one of your levels. '
                               'Turn it on in Settings, or pick a class.')
-        arm = (arm or '').upper()
-        label = arm if len(arm) <= 2 else f' {arm.title()}'
-        canonical = f'{level.name}{label}'
+        arm = (arm or '').strip()
+        canonical = f'{level.name}{arm}' if len(arm) <= 2 else f'{level.name} {arm}'
         hit = self.by_key.get(class_key(canonical))
         if hit is not None:
-            return ClassMatch('found', raw, klass=hit)
+            return ClassMatch('found', raw, klass=hit, note=note)
         if not arm:
             in_level = [c for c in self.classes if (c.year_group or '').lower() == level.name.lower()]
             if len(in_level) == 1:
-                return ClassMatch('found', raw, klass=in_level[0])
+                return ClassMatch('found', raw, klass=in_level[0], note=note)
             if len(in_level) > 1:
                 return ClassMatch('unclear', raw, reason=f'{level.name} has several classes '
                                   f'({", ".join(c.name for c in in_level[:4])}). Say which one.',
                                   options=[c.name for c in in_level])
         if not level.is_active:
             return ClassMatch('unclear', raw, reason=f'{level.name} is switched off. Switch it on in Settings first.')
-        return ClassMatch('missing', raw, name=canonical, year_group=level.name, arm=arm)
+        return ClassMatch('missing', raw, name=canonical, year_group=level.name, arm=arm[:10], reason=note)

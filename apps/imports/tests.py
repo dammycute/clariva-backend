@@ -165,7 +165,7 @@ class ValueTest(SimpleTestCase):
         for text, want in [('JSS1A', ('JSS1', 'A')), ('JSS 1A', ('JSS1', 'A')), ('Js1 A', ('JSS1', 'A')),
                            ('JSS1-A', ('JSS1', 'A')), ('SSS 2 b', ('SS2', 'B')), ('P3C', ('Primary 3', 'C')),
                            ('Basic 4', ('Primary 4', '')), ('Nursery 2', ('Nursery 2', '')),
-                           ('KG', ('Kindergarten', '')), ('Year 7', (None, None))]:
+                           ('KG', ('Kindergarten', '')), ('Year 7', ('JSS1', '')), ('Year 15', (None, None))]:
             self.assertEqual(values.parse_level_arm(text), want, text)
 
 
@@ -766,3 +766,277 @@ class StaffImportTest(ImportBase):
         res = self.as_user(self.admin).post(f'/api/imports/{data["id"]}/undo/', {}, format='json').json()
         self.assertEqual(res['removed'], 2)
         self.assertFalse(User.objects.filter(email='ada@q.test').exists())
+
+
+# --------------------------------------------------------------------- real school files
+# These follow the layout of four real (made-up) files from schools: each names columns, classes,
+# phones and job titles its own way.
+
+ST_ANNES = """
+Matric ID,Student Full Name,Gender,Current Class,Sponsor Name,Sponsor Mobile,Sponsor E-mail,Student Type,Status
+20260101,Oluwadamilola Praise Adeyemi,Female,JSS1A,Mrs. Bola Adeyemi,08031112222 / 08051112222,bola.adeyemi@gmail.com,Day,Active
+20260102,Obinna Samuel Nnamdi,Male,JSS1B,Mr. Emeka Nnamdi,08134445555,emeka@hotmail.com,Boarding,Active
+20260104,Tobiloba Isaac Ogunleye,Male,JSS3C,Pastor Dele Ogunleye,08023334444,pastordele@church.org,Day,Active
+20260105,Miracle Chioma Obi,Female,SS1-Science,Mrs. Ifeoma Obi,09056667777,,Day,Active
+20260106,Farouk Umar Danjuma,Male,SS2-Arts,Alh. Musa Danjuma,08067778888,mdanjuma@abuja.ng,Boarding,Suspended
+"""
+
+CRESCENT = [
+    ['File Ref', 'Given Name', 'Family Name', 'Pupil Gender', 'Form / Class', 'Primary Contact (Mother/Guardian)',
+     'Primary Phone', 'Primary Email', 'Secondary Contact (Father)', 'Secondary Phone', 'Blood Group'],
+    ['CIS-26-104', 'Al-Amin', 'Bello', 'Boy', 'Year 7 - Emerald', 'Hajia Zainab Bello', '08091122334', 'zbello@gmail.com', 'Dr. Kabir Bello', '08039988776', 'O+'],
+    ['CIS-26-105', 'Inioluwa', 'Akintola', 'Girl', 'Year 7 - Ruby', 'Mrs. Ronke Akintola', '08025566778', None, 'Mr. Wale Akintola', '08054433221', 'A+'],
+    ['CIS-26-109', 'Chibuzo', 'Ezeani', 'Boy', 'Year 11 - Gold', 'Mrs. Nneka Ezeani', '08145678901', 'nneka@gmail.com', 'Mr. Okey Ezeani', '08076543210', 'AB+'],
+]
+
+GREENSPRINGS = [
+    ['Reg_No', 'Surname', 'First Name', 'Middle Name', 'Sex', 'DOB', 'Class Level', 'Arm', 'Sport House',
+     'Parent/Guardian Name', 'Parent Phone No', 'Parent Email Address', 'Tuition Status', 'Home Address'],
+    ['GSC/26/001', 'Adebayo', 'Oluwaseun', 'Tunde', 'M', '14/05/2014', 'JSS 1', 'Gold', 'Blue House', 'Mr. Kayode Adebayo', '08033445566', 'k.adebayo@gmail.com', 'Paid', '12 Bodija Estate'],
+    ['GSC/26/002', 'Okonkwo', 'Chidinma', 'Grace', 'F', '03/11/2013', 'JSS 1', 'Silver', 'Red House', 'Mrs. Ngozi Okonkwo', '+2348021122334', 'ngozi@yahoo.com', 'Part-Paid', '45 Ring Road'],
+    ['GSC/26/005', 'Eze', 'Chukwuemeka', 'Daniel', 'M', '09/07/2011', 'SS 1', 'Science A', 'Blue House', 'Engr. Patrick Eze', '08056677889', 'peze@gmail.com', 'Owing', '104 Akobo'],
+]
+
+HERITAGE = [
+    ['Staff ID', 'Staff Full Name', 'Official Email', 'Mobile Number', 'Designation / Role', 'Academic Qualifications',
+     'Teaching Subjects', 'Date of Employment', 'TRCN Number', 'Employment Type'],
+    ['HHS/STF/01', 'Mr. Olumide Babalola', 'olumide@heritage.test', '08034455667', 'VP Academics / Senior Teacher', 'M.Ed, B.Sc (Ed) Mathematics', 'Mathematics, Further Mathematics', '2019-09-10', 'TRCN/OY/1', 'Full-Time'],
+    ['HHS/STF/03', 'Miss Amina Abdullahi', 'amina@heritage.test', '07061122339', 'Subject Teacher', 'B.A (Ed) English Language', 'English Language, Literature-in-English', '2023-09-04', 'TRCN/OY/2', 'Full-Time'],
+    ['HHS/STF/05', 'Mrs. Grace Etim', 'grace@heritage.test', '08058899001', 'School Bursar', 'B.Sc Accounting, ACA', 'Financial Accounting', '2020-05-01', 'N/A', 'Full-Time'],
+    ['HHS/STF/06', 'Dr. Samuel Adeyinka', 'samuel@heritage.test', '08091239876', 'Principal', 'Ph.D Educational Management', 'Civic Education', '2018-08-20', 'TRCN/OY/3', 'Full-Time'],
+    ['HHS/STF/07', 'Mr. Chinedu Okorie', 'chinedu@heritage.test', '09023344556', 'Part-Time Instructor', 'B.Sc Physics', 'Physics', '2025-10-06', 'TRCN/OY/4', 'Contract'],
+]
+
+
+class RealFilesBase(ImportBase):
+
+    def run_plan(self, data, kind='students', user=None, **extra):
+        cfg = {'sheet': data['sheet'], 'header_row': data['header_row'], 'mapping': data['mapping'], **extra}
+        return self.plan(data['id'], user=user, **cfg).json()
+
+    def xlsx_upload(self, rows, kind='students', name='sheet.xlsx', user=None):
+        data = xlsx_bytes({'Sheet1': [[('' if c is None else c) for c in r] for r in rows]})
+        file = SimpleUploadedFile(name, data)
+        res = self.as_user(user or self.admin).post('/api/imports/', {'kind': kind, 'file': file}, format='multipart')
+        self.assertEqual(res.status_code, 201, res.content)
+        return res.json()
+
+
+class StAnnesFileTest(RealFilesBase):
+
+    def test_every_column_is_recognised(self):
+        data = self.start(ST_ANNES)
+        fields = {h['heading']: h['field'] for h in data['headings']}
+        self.assertEqual(fields, {
+            'Matric ID': 'admission_no', 'Student Full Name': 'full_name', 'Gender': 'gender',
+            'Current Class': 'class', 'Sponsor Name': 'guardian_name', 'Sponsor Mobile': 'guardian_phone',
+            'Sponsor E-mail': 'guardian_email', 'Student Type': None, 'Status': 'status'})
+        self.assertEqual(data['row_count'], 5)
+
+    def test_classes_with_streams_are_named_the_way_the_school_wrote_them(self):
+        data = self.start(ST_ANNES)
+        plan = self.run_plan(data)
+        names = sorted(g['name'] for g in plan['class_decisions_needed'])
+        self.assertEqual(names, ['JSS3C', 'SS1 Science', 'SS2 Arts'])
+        self.assertFalse(plan['can_run'])
+
+    def test_it_saves_with_status_numbers_and_the_first_phone(self):
+        data = self.start(ST_ANNES)
+        first = self.run_plan(data)
+        decisions = {g['key']: 'create' for g in first['class_decisions_needed']}
+        plan = self.run_plan(data, class_decisions=decisions)
+        self.assertTrue(plan['can_run'], plan['blockers'])
+        self.run_all(data['id'])
+        farouk = StudentProfile.objects.get(admission_no='20260106')
+        self.assertEqual(farouk.student_status, 'suspended')
+        self.assertEqual(farouk.class_group.name, 'SS2 Arts')
+        self.assertEqual(farouk.class_group.arm, 'Arts')
+        self.assertEqual(farouk.user.first_name, 'Farouk')
+        self.assertEqual(farouk.user.last_name, 'Umar Danjuma')
+        ada = StudentProfile.objects.get(admission_no='20260101')
+        self.assertEqual(ada.guardian_phone, '08031112222')
+        self.assertEqual(ada.student_status, 'active')
+        self.assertEqual(ada.class_group.name, 'JSS1A')                      # an existing class is reused
+        self.assertEqual(Class.objects.filter(school=self.school, name='SS1 Science').count(), 1)
+
+    def test_a_second_phone_number_is_noted_not_lost_silently(self):
+        data = self.start(ST_ANNES)
+        plan = self.run_plan(data)
+        row = next(r for r in plan['attention_rows'] + plan['sample_rows'] if r['row'] == 2)
+        self.assertTrue(any('first of several' in w for w in row['warnings']))
+
+    def test_a_status_the_tool_does_not_know_becomes_active_with_a_note(self):
+        data = self.start('Name,Class,Status\nAda Obi,JSS1A,Probation\n')
+        plan = self.run_plan(data)
+        row = (plan['attention_rows'] + plan['sample_rows'])[0]
+        self.assertTrue(any('not understood' in w for w in row['warnings']))
+
+
+class CrescentFileTest(RealFilesBase):
+
+    def test_year_names_are_read_as_levels_and_the_assumption_is_shown(self):
+        data = self.xlsx_upload(CRESCENT)
+        fields = {h['heading']: h['field'] for h in data['headings']}
+        self.assertEqual(fields['File Ref'], 'admission_no')
+        self.assertEqual(fields['Primary Contact (Mother/Guardian)'], 'guardian_name')
+        self.assertEqual(fields['Primary Phone'], 'guardian_phone')
+        self.assertIsNone(fields['Secondary Contact (Father)'])
+        self.assertIsNone(fields['Blood Group'])
+        plan = self.run_plan(data)
+        groups = {g['name']: g for g in plan['class_decisions_needed']}
+        self.assertEqual(sorted(groups), ['JSS1 Emerald', 'JSS1 Ruby', 'SS2 Gold'])
+        self.assertIn('"Year 7" is taken as JSS1', groups['JSS1 Emerald']['reason'])
+        self.assertEqual(groups['JSS1 Emerald']['count'], 1)
+
+    def test_a_school_that_named_its_levels_year_7_is_matched_exactly(self):
+        Level.objects.filter(school=self.school, name='JSS1').update(name='Year 7')
+        Class.objects.filter(school=self.school, year_group='JSS1').update(year_group='Year 7')
+        data = self.xlsx_upload([['Name', 'Class'], ['Ada Obi', 'Year 7 - B'], ['Bayo Eze', 'Year 7B']])
+        plan = self.run_plan(data)
+        self.assertEqual(plan['class_decisions_needed'][0]['name'], 'Year 7B')
+        self.assertEqual(plan['class_decisions_needed'][0]['count'], 2)
+        self.assertEqual(plan['class_decisions_needed'][0]['reason'], '')
+
+    def test_boy_and_girl_and_blanks_are_handled_and_students_are_saved(self):
+        data = self.xlsx_upload(CRESCENT)
+        first = self.run_plan(data)
+        plan = self.run_plan(data, class_decisions={g['key']: 'create' for g in first['class_decisions_needed']})
+        self.assertTrue(plan['can_run'], plan['blockers'])
+        self.run_all(data['id'])
+        bello = StudentProfile.objects.get(admission_no='CIS-26-104')
+        self.assertEqual(bello.user.gender, 'Male')
+        self.assertEqual(bello.user.first_name, 'Al-Amin')
+        self.assertEqual(bello.guardian_name, 'Hajia Zainab Bello')
+        self.assertEqual(StudentProfile.objects.get(admission_no='CIS-26-105').user.gender, 'Female')
+        self.assertEqual(StudentProfile.objects.get(admission_no='CIS-26-105').guardian_email, None)
+
+
+class GreenspringsFileTest(RealFilesBase):
+
+    def test_level_and_arm_columns_and_middle_names(self):
+        data = self.xlsx_upload(GREENSPRINGS)
+        fields = {h['heading']: h['field'] for h in data['headings']}
+        self.assertEqual(fields['Class Level'], 'level')
+        self.assertEqual(fields['Arm'], 'arm')
+        self.assertEqual(fields['Middle Name'], 'other_names')
+        self.assertIsNone(fields['Tuition Status'])           # not the student's status
+        self.assertIsNone(fields['Sport House'])
+        plan = self.run_plan(data, date_order='dmy')
+        self.assertEqual(sorted(g['name'] for g in plan['class_decisions_needed']),
+                         ['JSS1 Gold', 'JSS1 Silver', 'SS1 Science A'])
+
+    def test_a_date_like_03_11_2013_is_asked(self):
+        data = self.xlsx_upload(GREENSPRINGS)
+        plan = self.run_plan(data)
+        self.assertEqual(plan['questions'][0]['key'], 'date_order')
+
+    def test_names_dates_and_phones_are_cleaned_when_saved(self):
+        data = self.xlsx_upload(GREENSPRINGS)
+        first = self.run_plan(data, date_order='dmy')
+        self.run_plan(data, date_order='dmy', class_decisions={g['key']: 'create' for g in first['class_decisions_needed']})
+        self.run_all(data['id'])
+        chidinma = StudentProfile.objects.get(admission_no='GSC/26/002')
+        self.assertEqual((chidinma.user.first_name, chidinma.user.last_name), ('Chidinma Grace', 'Okonkwo'))
+        self.assertEqual(chidinma.user.date_of_birth, date(2013, 11, 3))
+        self.assertEqual(chidinma.guardian_phone, '08021122334')
+        self.assertEqual(chidinma.class_group.name, 'JSS1 Silver')
+        self.assertEqual(StudentProfile.objects.get(admission_no='GSC/26/005').class_group.name, 'SS1 Science A')
+
+
+class HeritageStaffFileTest(RealFilesBase):
+
+    def setUp(self):
+        super().setUp()
+        Subject.objects.filter(school=self.school).delete()          # start from the subjects this test names
+        for name in ('Mathematics', 'English Language', 'Civic Education', 'Physics'):
+            Subject.objects.get_or_create(school=self.school, name=name, year_group='JSS1')
+
+    def test_every_staff_column_is_recognised(self):
+        data = self.xlsx_upload(HERITAGE, kind='staff')
+        fields = {h['heading']: h['field'] for h in data['headings']}
+        self.assertEqual(fields['Staff Full Name'], 'full_name')
+        self.assertEqual(fields['Official Email'], 'email')
+        self.assertEqual(fields['Designation / Role'], 'role')
+        self.assertEqual(fields['Teaching Subjects'], 'subjects')
+        self.assertEqual(fields['Academic Qualifications'], 'qualification')
+        self.assertEqual(fields['Date of Employment'], 'date_joined')
+        self.assertIsNone(fields['Staff ID'])
+        self.assertIsNone(fields['TRCN Number'])
+
+    def test_titles_are_dropped_and_free_text_job_titles_get_the_safest_role(self):
+        data = self.xlsx_upload(HERITAGE, kind='staff')
+        plan = self.run_plan(data, kind='staff')
+        self.assertTrue(plan['can_run'], plan['blockers'])
+        self.run_all(data['id'])
+        olumide = User.objects.get(email='olumide@heritage.test')
+        self.assertEqual((olumide.first_name, olumide.last_name), ('Olumide', 'Babalola'))
+        self.assertEqual(olumide.role, 'teacher')                      # "VP ... Senior Teacher": not promoted
+        self.assertEqual(User.objects.get(email='grace@heritage.test').role, 'bursary')
+        self.assertEqual(User.objects.get(email='samuel@heritage.test').role, 'principal')
+        self.assertEqual(User.objects.get(email='chinedu@heritage.test').role, 'teacher')
+        self.assertEqual(User.objects.get(email='samuel@heritage.test').first_name, 'Samuel')
+
+    def test_a_guessed_role_is_shown_to_the_person(self):
+        data = self.xlsx_upload(HERITAGE, kind='staff')
+        plan = self.run_plan(data, kind='staff')
+        notes = [w for r in plan['attention_rows'] for w in r['warnings'] if 'Teacher' in w]
+        self.assertTrue(any('VP Academics' in n for n in notes))
+        self.assertTrue(any('Part-Time Instructor' in n for n in notes))
+
+    def test_a_vice_principal_is_never_made_a_principal(self):
+        data = self.xlsx_upload([['Name', 'Email', 'Role'], ['Ada Obi', 'ada@h.test', 'Vice Principal (Academics)']], kind='staff')
+        self.run_plan(data, kind='staff')
+        self.run_all(data['id'])
+        self.assertEqual(User.objects.get(email='ada@h.test').role, 'teacher')
+
+    def test_a_school_admin_is_never_guessed_from_loose_words(self):
+        data = self.xlsx_upload([['Name', 'Email', 'Role'], ['Ada Obi', 'ada@h.test', 'Administrator of the school']], kind='staff')
+        self.run_plan(data, kind='staff')
+        self.run_all(data['id'])
+        self.assertEqual(User.objects.get(email='ada@h.test').role, 'teacher')
+
+    def test_loosely_written_subjects_match_the_schools_own(self):
+        data = self.xlsx_upload([['Name', 'Email', 'Subjects', 'Classes'],
+                                 ['Ada Obi', 'ada@h.test', 'English, Mathematics, Cooking', 'JSS1A']], kind='staff')
+        plan = self.run_plan(data, kind='staff')
+        row = plan['attention_rows'][0]
+        self.assertTrue(any('Cooking' in w for w in row['warnings']))
+        self.assertFalse(any('English' in w or 'Mathematics' in w for w in row['warnings']))
+        self.run_all(data['id'])
+        names = set(TeachingAssignment.objects.filter(teacher__email='ada@h.test').values_list('subject__name', flat=True))
+        self.assertEqual(names, {'English Language', 'Mathematics'})
+
+    def test_dates_of_employment_are_kept(self):
+        data = self.xlsx_upload(HERITAGE, kind='staff')
+        self.run_plan(data, kind='staff')
+        self.run_all(data['id'])
+        profile = User.objects.get(email='amina@heritage.test').teacher_profile
+        self.assertEqual(profile.date_joined, date(2023, 9, 4))
+        self.assertEqual(profile.qualification, 'B.A (Ed) English Language')
+
+
+class TitlesAndNamesTest(SimpleTestCase):
+
+    def test_titles_are_removed_from_names(self):
+        for text, want in [('Mr. Olumide Babalola', ('Olumide', 'Babalola')), ('Dr. Mrs. Funke Oladipo', ('Funke', 'Oladipo')),
+                           ('Alhaji Suleiman Ibrahim', ('Suleiman', 'Ibrahim')), ('Pastor Dele Ogunleye', ('Dele', 'Ogunleye')),
+                           ('Engr. Patrick Eze', ('Patrick', 'Eze')), ('Mal. Abdullahi Yusuf', ('Abdullahi', 'Yusuf'))]:
+            self.assertEqual(values.split_name(text), want, text)
+
+    def test_a_name_that_is_only_a_title_is_left_alone(self):
+        self.assertEqual(values.split_name('Chief'), ('Chief', ''))
+
+    def test_two_numbers_in_one_cell_keep_the_first(self):
+        number, note = values.clean_phone('08031112222 / 08051112222')
+        self.assertEqual(number, '08031112222')
+        self.assertIn('first of several', note)
+
+    def test_statuses(self):
+        for text, want in [('Active', 'active'), ('Suspended', 'suspended'), ('', 'active'), ('Left', 'withdrawn'),
+                           ('Alumni', 'graduated'), ('Probation', None)]:
+            self.assertEqual(values.clean_status(text), want, text)
+
+    def test_arms_are_kept_as_written(self):
+        for text, want in [('SS 1 Science A', ('SS1', 'Science A')), ('SS1-Science', ('SS1', 'Science')),
+                           ('JSS 1 gold', ('JSS1', 'Gold')), ('JSS1A', ('JSS1', 'A')), ('Year 10 - Gold', ('SS1', 'Gold'))]:
+            self.assertEqual(values.parse_level_arm(text), want, text)

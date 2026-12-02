@@ -8,6 +8,7 @@ import uuid
 from django.db import transaction
 from django.utils import timezone
 from rest_framework.exceptions import APIException
+from rest_framework.exceptions import ValidationError as DRFValidationError
 
 from apps.accounts.models import User
 from apps.accounts.ranks import require_may_manage
@@ -25,6 +26,41 @@ TEACHING = ('teacher', 'principal')
 
 def _list(text):
     return [p.strip() for p in re.split(r'[,;/\n]| and ', str(text or ''), flags=re.I) if p.strip()]
+
+
+def role_for_title(title):
+    """(role, note) for a job title written any way. Exactly known titles are used as they are. Others
+    are read for clear words only; anything unclear becomes a teacher, the account with the least
+    power, and the note tells the person so they can change it. A school admin is never guessed."""
+    try:
+        return StaffSerializer._map_role(title), ''
+    except DRFValidationError:
+        pass
+    low = ' '.join(re.sub(r'[^a-z]+', ' ', str(title).lower()).split())
+    teacher = 'teacher'
+    if re.search(r'\b(vice|vp|deputy|assistant|asst)\b', low):
+        return teacher, f'"{title}" is added as a Teacher. Change the role later if they need more.'
+    if re.search(r'\b(bursar|bursary|accountant)\b', low):
+        return 'bursary', f'"{title}" is added as a Bursar.'
+    if re.search(r'\b(principal|headmaster|headmistress|head teacher)\b', low) and 'head of' not in low:
+        return 'principal', f'"{title}" is added as a Principal.'
+    if re.search(r'\badmin(istrative)? officer\b', low):
+        return 'admin_officer', f'"{title}" is added as an Admin Officer.'
+    return teacher, f'"{title}" is added as a Teacher. Change the role later if needed.'
+
+
+def _plain(text):
+    return ' '.join(re.sub(r'[^a-z0-9]+', ' ', str(text).lower()).split())
+
+
+def match_subject(name, known):
+    """The school's own name for a subject written loosely: 'English Language' for 'English'. `known` is
+    ``{plain name: actual name}``. None when nothing fits."""
+    plain = _plain(name)
+    if plain in known:
+        return known[plain]
+    close = [actual for key, actual in known.items() if key.startswith(plain + ' ') or plain.startswith(key + ' ')]
+    return close[0] if len(set(close)) == 1 else None
 
 
 def _message(error):
@@ -49,9 +85,7 @@ def build_plan(record, config, actor):
 
     classes = list(Class.objects.filter(school=school))
     resolver = values.ClassResolver(classes, list(Level.objects.filter(school=school)))
-    subjects = {}
-    for s in Subject.objects.filter(school=school):
-        subjects.setdefault(s.name.strip().lower(), []).append(s)
+    known_subjects = {_plain(n): n for n in Subject.objects.filter(school=school).values_list('name', flat=True)}
     taken = {e.lower() for e in User.objects.filter(email__gt='').values_list('email', flat=True)}
     name_order = config.get('name_order') or 'first_last'
 
@@ -80,8 +114,10 @@ def build_plan(record, config, actor):
         title = data.get('role', '')
         role = None
         try:
-            role = StaffSerializer._map_role(title)
+            role, role_note = role_for_title(title)
             require_may_manage(actor, role)
+            if role_note:
+                warnings.append(role_note)
         except APIException as error:
             issues.append(_message(error))
         phone, phone_warning = values.clean_phone(data.get('phone', ''))
@@ -95,8 +131,9 @@ def build_plan(record, config, actor):
 
         subject_names, found_subjects = _list(data.get('subjects', '')), []
         for name in subject_names:
-            if name.lower() in subjects:
-                found_subjects.append(name.lower())
+            actual = match_subject(name, known_subjects)
+            if actual:
+                found_subjects.append(actual.lower())
             else:
                 warnings.append(f'The subject "{name}" is not one of your subjects, so it is left out.')
         class_ids = []

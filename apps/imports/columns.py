@@ -20,6 +20,7 @@ STUDENT_FIELDS = {
     'guardian_name': {'label': 'Parent or guardian name', 'help': 'Who we contact.'},
     'guardian_phone': {'label': 'Parent or guardian phone', 'help': 'Used to find brothers and sisters.'},
     'guardian_email': {'label': 'Parent or guardian email', 'help': 'Only if it is a real email address.'},
+    'status': {'label': 'Student status', 'help': 'Active, Suspended, Inactive, Graduated, Transferred or Withdrawn. Empty means Active.'},
 }
 
 STAFF_FIELDS = {
@@ -37,40 +38,55 @@ STAFF_FIELDS = {
 
 SYNONYMS = {
     'students': {
-        'full_name': ['name', 'names', 'full name', 'fullname', 'student name', 'pupil name', 'name of student',
+        'full_name': ['name', 'names', 'full name', 'fullname', 'student name', 'pupil name', 'name of student', 'student full name',
+                      'pupil full name', 'full names',
                       'name of pupil', 'student', 'pupil', 'pupils name', 'students name', 'candidate name'],
-        'first_name': ['first name', 'firstname', 'given name', 'forename', 'first', 'christian name'],
+        'first_name': ['first name', 'firstname', 'given name', 'forename', 'first', 'christian name', 'given names'],
         'last_name': ['surname', 'last name', 'lastname', 'family name', 'sur name', 'last'],
         'other_names': ['other names', 'other name', 'middle name', 'middlename', 'othernames', 'middle names'],
-        'gender': ['gender', 'sex', 'm f', 'male female'],
+        'gender': ['gender', 'sex', 'm f', 'male female', 'pupil gender', 'student gender', 'pupil sex', 'student sex'],
         'class': ['class', 'class name', 'classroom', 'current class', 'class arm', 'class and arm', 'form',
-                  'class grade', 'grade'],
-        'level': ['level', 'year', 'year group', 'class level', 'grade level', 'yr', 'year of study'],
+                  'class grade', 'grade', 'form class', 'class form', 'year class', 'class year', 'current form'],
+        'level': ['level', 'year', 'year group', 'class level', 'grade level', 'yr', 'year of study', 'level of study'],
         'arm': ['arm', 'section', 'stream', 'division', 'class arm only', 'house'],
-        'admission_no': ['admission no', 'admission number', 'adm no', 'adm number', 'admission', 'reg no',
+        'admission_no': ['admission no', 'admission number', 'adm no', 'adm number', 'admission', 'reg no', 'matric id',
+                         'matric no', 'matric number', 'matric', 'file ref', 'file reference', 'file no', 'file number',
+                         'reference', 'ref', 'ref no', 'student ref', 'pupil id',
                          'registration number', 'registration no', 'student id', 'pupil no', 'student number',
                          'admission num', 'adm', 'reg number', 'id number', 'student no'],
         'date_of_birth': ['dob', 'date of birth', 'birth date', 'birthday', 'birth', 'd o b', 'born'],
-        'guardian_name': ['parent', 'parent name', 'guardian', 'guardian name', 'parents name', 'parent guardian',
+        'guardian_name': ['parent', 'parent name', 'guardian', 'guardian name', 'parents name', 'parent guardian', 'sponsor',
+                          'sponsor name', 'primary contact', 'primary contact name', 'primary contact mother guardian',
+                          'primary guardian', 'main contact', 'contact name', 'contact person', 'parent contact name',
                           'father', 'mother', 'fathers name', 'mothers name', 'name of parent', 'next of kin',
                           'parent or guardian', 'parent guardian name'],
-        'guardian_phone': ['phone', 'parent phone', 'guardian phone', 'phone number', 'mobile', 'parent number',
+        'guardian_phone': ['phone', 'parent phone', 'guardian phone', 'phone number', 'mobile', 'parent number', 'sponsor mobile',
+                           'sponsor phone', 'sponsor number', 'primary phone', 'primary mobile', 'primary number',
+                           'parent phone no', 'parent mobile number', 'guardian mobile',
                            'contact', 'guardian number', 'parent contact', 'telephone', 'whatsapp', 'tel',
                            'parent phone number', 'phone no', 'mobile number', 'contact number', 'parent mobile',
                            'guardian phone number', 'parent s phone', 'parents phone'],
-        'guardian_email': ['email', 'parent email', 'guardian email', 'e mail', 'email address', 'parents email'],
+        'guardian_email': ['email', 'parent email', 'guardian email', 'e mail', 'email address', 'parents email',
+                           'sponsor email', 'sponsor e mail', 'primary email', 'parent email address',
+                           'guardian email address', 'parent e mail'],
+        'status': ['status', 'student status', 'pupil status', 'enrolment status', 'enrollment status'],
     },
     'staff': {
-        'full_name': ['name', 'full name', 'fullname', 'staff name', 'teacher', 'teachers name', 'names'],
+        'full_name': ['name', 'full name', 'fullname', 'staff name', 'teacher', 'teachers name', 'names', 'staff full name',
+                      'name of staff', 'name of teacher', 'employee name', 'full names'],
         'first_name': ['first name', 'firstname', 'given name', 'forename'],
         'last_name': ['surname', 'last name', 'lastname', 'family name'],
-        'email': ['email', 'email address', 'e mail', 'mail'],
-        'phone': ['phone', 'phone number', 'mobile', 'telephone', 'tel', 'contact', 'whatsapp', 'mobile number'],
-        'role': ['role', 'job title', 'title', 'designation', 'position', 'job', 'post', 'rank'],
-        'qualification': ['qualification', 'qualifications', 'degree', 'education'],
-        'subjects': ['subjects', 'subject', 'subjects taught', 'teaches', 'subject taught', 'courses'],
+        'email': ['email', 'email address', 'e mail', 'mail', 'official email', 'work email', 'school email', 'staff email'],
+        'phone': ['phone', 'phone number', 'mobile', 'telephone', 'tel', 'contact', 'whatsapp', 'mobile number',
+                  'official phone', 'phone no'],
+        'role': ['role', 'job title', 'title', 'designation', 'position', 'job', 'post', 'rank', 'designation role',
+                 'designation and role', 'role designation', 'staff role', 'job role'],
+        'qualification': ['qualification', 'qualifications', 'degree', 'education', 'academic qualification',
+                          'academic qualifications'],
+        'subjects': ['subjects', 'subject', 'subjects taught', 'teaches', 'subject taught', 'courses', 'teaching subjects',
+                     'teaching subject', 'subjects handled'],
         'classes': ['classes', 'class', 'classes taught', 'class taught', 'assigned classes', 'arms'],
-        'date_joined': ['date joined', 'date of employment', 'joined', 'start date', 'employed', 'date employed',
+        'date_joined': ['date joined', 'date of employment', 'employment date', 'date employed', 'joined', 'start date', 'employed', 'date employed',
                         'date of joining', 'date of appointment'],
     },
 }
@@ -126,50 +142,90 @@ def guess_header_row(rows, kind):
     return best
 
 
-def guess_mapping(kind, headers, columns, remembered=None):
+# Single words that are safe to match inside a longer heading ("Pupil Gender" is a gender). Words such
+# as "name", "student", "contact" or "status" are not: "Student Type" is not a name, "Tuition Status" is
+# not the student's status, "Secondary Contact" is not a phone number.
+SAFE_WORDS = {'email', 'phone', 'mobile', 'gender', 'sex', 'surname', 'class', 'level', 'arm', 'dob', 'subjects',
+              'subject', 'qualification', 'qualifications', 'role', 'designation', 'telephone', 'whatsapp'}
+NO_LOOSE = {'status', 'full_name'}              # only the exact headings count for these
+STOP_HINTS = ('tuition', 'fee', 'payment', 'balance', 'address', 'house', 'blood', 'religion', 'tribe', 'nationality',
+              'secondary', 'second', 'alternate', 'emergency', 'type', 'trcn')
+
+
+def _fits(field, samples):
+    """Do the values in the column look like what this field holds?"""
+    values = [v for v in samples if v]
+    if len(values) < 2 or field not in ('guardian_phone', 'phone', 'guardian_email', 'email', 'date_of_birth',
+                                         'date_joined', 'gender'):
+        return True
+    if field in ('guardian_phone', 'phone'):
+        ok = lambda v: bool(PHONE.match(v.split('/')[0].split(',')[0].strip()))
+    elif field in ('guardian_email', 'email'):
+        ok = lambda v: '@' in v
+    elif field == 'gender':
+        ok = lambda v: v.lower() in {'m', 'f', 'male', 'female', 'boy', 'girl', 'b', 'g'}
+    else:
+        ok = lambda v: bool(DATEISH.match(v)) or bool(re.search(r'\d{4}', v))
+    return sum(1 for v in values if ok(v)) * 2 >= len(values)
+
+
+def guess_mapping(kind, headings, columns, remembered=None):
     """For each column: ``{'index', 'heading', 'field', 'sure', 'why', 'samples'}``.
 
     `remembered` is ``{normalised heading: field or None}`` from this school's earlier imports.
-    A field is given to at most one column; the first sure match wins.
+    A field goes to at most one column. Exact headings are settled first, then looser ones, then what
+    the values look like, so a vague heading cannot take a field from a clear one.
     """
     synonyms = SYNONYMS[kind]
     remembered = remembered or {}
-    out, taken = [], set()
-    for index, heading in enumerate(headers):
-        samples = [r[index] for r in columns if index < len(r)][:5]
-        key = norm(heading)
-        field, sure, why = None, False, ''
-        if not key and not any(samples):
-            out.append({'index': index, 'heading': heading, 'field': None, 'sure': True,
-                        'why': 'Empty column', 'samples': samples})
-            continue
-        if key in remembered and (remembered[key] is None or remembered[key] not in taken):
-            field, sure, why = remembered[key], True, 'Same as your last import'
-        elif key in ROW_NUMBER_HEADINGS:
-            field, sure, why = None, True, 'Looks like a row number'
-        else:
-            exact = [f for f, words in synonyms.items() if key in {norm(w) for w in words}]
-            if exact:
-                field, sure, why = exact[0], True, 'The heading matches'
-            else:
-                # "Parent's phone no." etc: every word of a known heading appears in this one
-                words = set(key.split())
-                loose = [(f, w) for f, ws in synonyms.items() for w in ws
-                         if len(norm(w)) > 3 and set(norm(w).split()) <= words]
-                if loose:
-                    field = max(loose, key=lambda fw: len(fw[1]))[0]
-                    sure, why = False, 'The heading looks like this'
-                else:
-                    hint = _content_hint(kind, samples)
-                    if hint:
-                        field, sure, why = hint, False, 'The values look like this'
-        if field in taken:
-            field, sure, why = None, False, 'Another column was already matched to this'
+    exact_words = {f: {norm(w) for w in ws} for f, ws in synonyms.items()}
+    guesses = [None] * len(headings)
+    taken = set()
+
+    def give(i, field, sure, why):
+        guesses[i] = {'field': field, 'sure': sure, 'why': why}
         if field:
             taken.add(field)
-        out.append({'index': index, 'heading': heading, 'field': field, 'sure': sure,
-                    'why': why, 'samples': samples})
-    return out
+
+    samples_of = [[r[i] for r in columns if i < len(r)][:5] for i in range(len(headings))]
+    keys = [norm(h) for h in headings]
+
+    # 1. what this school chose last time, and clearly named columns
+    for i, key in enumerate(keys):
+        if not key and not any(samples_of[i]):
+            give(i, None, True, 'Empty column')
+        elif key in remembered and (remembered[key] is None or remembered[key] not in taken):
+            give(i, remembered[key], True, 'Same as your last import')
+        elif key in ROW_NUMBER_HEADINGS:
+            give(i, None, True, 'Looks like a row number')
+    for i, key in enumerate(keys):
+        if guesses[i] is None:
+            exact = [f for f in exact_words if key in exact_words[f] and f not in taken]
+            exact = [f for f in exact if _fits(f, samples_of[i])]
+            if exact:
+                give(i, exact[0], True, 'The heading matches')
+
+    # 2. headings that contain a known heading, then what the values look like
+    for i, key in enumerate(keys):
+        if guesses[i] is not None:
+            continue
+        words = set(key.split())
+        blocked = any(h in key for h in STOP_HINTS)
+        loose = [] if blocked else [
+            (f, w) for f, ws in synonyms.items() if f not in NO_LOOSE and f not in taken for w in ws
+            if (len(norm(w).split()) >= 2 or norm(w) in SAFE_WORDS) and set(norm(w).split()) <= words
+            and _fits(f, samples_of[i])]
+        if loose:
+            give(i, max(loose, key=lambda fw: len(fw[1]))[0], False, 'The heading looks like this')
+            continue
+        hint = None if blocked else _content_hint(kind, samples_of[i])
+        if hint and hint not in taken:
+            give(i, hint, False, 'The values look like this')
+            continue
+        give(i, None, False, '')
+
+    return [{'index': i, 'heading': headings[i], 'field': guesses[i]['field'], 'sure': guesses[i]['sure'],
+             'why': guesses[i]['why'], 'samples': samples_of[i]} for i in range(len(headings))]
 
 
 def missing_for(kind, mapping):
