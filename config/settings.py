@@ -55,6 +55,7 @@ INSTALLED_APPS = [
     'apps.schools.apps.SchoolsConfig',
     'apps.students',
     'apps.classes',
+    'apps.imports',
     'apps.staff',
     'apps.fees',
     'apps.locations',

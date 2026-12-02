@@ -3,6 +3,7 @@ from django.core.validators import MinValueValidator, MaxValueValidator
 from fernet_fields import EncryptedCharField, EncryptedTextField
 
 from apps.base.models import BaseUUIDModel
+from apps.classes.models import SECTION_CHOICES
 
 TERM_CHOICES = [
     ('1st Term', '1st Term'),
@@ -33,10 +34,10 @@ DEFAULT_COMPONENTS = [
 ]
 
 
-class GradingConfig(BaseUUIDModel):
-    school = models.OneToOneField('schools.School', on_delete=models.CASCADE, related_name='grading_config')
-    components = models.JSONField(default=list, help_text='[{"key":"ca1","label":"CA 1","max":30,"enabled":true},...]')
-    grade_boundaries = models.JSONField(default=list, help_text='[{"name":"A1","min_pct":75},...]')
+class GradingMethods:
+    """What a set of components and grade boundaries can answer. Shared by every scale."""
+    components = ()
+    grade_boundaries = ()
 
     @property
     def total_possible(self):
@@ -49,18 +50,59 @@ class GradingConfig(BaseUUIDModel):
 
     def get_grade(self, score: float) -> str:
         if not self.grade_boundaries or self.total_possible == 0:
-            return '—'
+            return '\u2014'
         pct = (score / self.total_possible) * 100
         for g in sorted(self.grade_boundaries, key=lambda x: x['min_pct'], reverse=True):
             if pct >= g['min_pct']:
                 return g['name']
-        return self.grade_boundaries[-1]['name'] if self.grade_boundaries else '—'
+        return self.grade_boundaries[-1]['name'] if self.grade_boundaries else '\u2014'
+
+
+# Starting scales by section. Secondary has none of its own: it uses the school's default
+# (DEFAULT_COMPONENTS and DEFAULT_GRADE_BOUNDARIES above). A school or an education adviser
+# should check these before launch. Early years has no marks until comment reports exist.
+PRIMARY_COMPONENTS = [
+    {"key": "ca1", "label": "CA 1", "max": 20, "enabled": True},
+    {"key": "ca2", "label": "CA 2", "max": 20, "enabled": True},
+    {"key": "assignment", "label": "Assignment", "max": 0, "enabled": False},
+    {"key": "exam", "label": "Exam", "max": 60, "enabled": True},
+]
+PRIMARY_GRADE_BOUNDARIES = [
+    {"name": "A", "min_pct": 70}, {"name": "B", "min_pct": 60}, {"name": "C", "min_pct": 50},
+    {"name": "D", "min_pct": 40}, {"name": "E", "min_pct": 30}, {"name": "F", "min_pct": 0},
+]
+EARLY_YEARS_COMPONENTS = [
+    {"key": c["key"], "label": c["label"], "max": 0, "enabled": False} for c in DEFAULT_COMPONENTS
+]
+
+
+class GradingConfig(GradingMethods, BaseUUIDModel):
+    school = models.OneToOneField('schools.School', on_delete=models.CASCADE, related_name='grading_config')
+    components = models.JSONField(default=list, help_text='[{"key":"ca1","label":"CA 1","max":30,"enabled":true},...]')
+    grade_boundaries = models.JSONField(default=list, help_text='[{"name":"A1","min_pct":75},...]')
 
     class Meta:
         verbose_name = 'Grading Configuration'
 
     def __str__(self):
         return f'{self.school.name} Grading'
+
+
+class SectionGrading(GradingMethods, BaseUUIDModel):
+    """A school's own scale for one section (early years, primary ...). Without one, the
+    section's starting scale applies (see apps.schools.grading)."""
+    school = models.ForeignKey('schools.School', on_delete=models.CASCADE, related_name='section_gradings')
+    section = models.CharField(max_length=20, choices=SECTION_CHOICES)
+    components = models.JSONField(default=list)
+    grade_boundaries = models.JSONField(default=list)
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(fields=['school', 'section'], name='unique_section_grading_per_school'),
+        ]
+
+    def __str__(self):
+        return f'{self.school.name} {self.section} grading'
 
 
 class School(BaseUUIDModel):
@@ -87,6 +129,9 @@ class School(BaseUUIDModel):
     access_until = models.DateField(null=True, blank=True)
     # The count given at onboarding, used for the first quote until real students are added.
     declared_students = models.PositiveIntegerField(default=0)
+    # Setup steps that cannot be worked out from data (the term was confirmed, the sign-in details were
+    # handed out): {'handout': True}. The rest of the checklist is read from real records.
+    setup_marks = models.JSONField(default=dict, blank=True)
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
 

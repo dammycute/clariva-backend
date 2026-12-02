@@ -1,3 +1,6 @@
+import secrets
+import string
+
 from django.conf import settings
 from django.core.exceptions import ValidationError
 from django.db import transaction
@@ -7,11 +10,15 @@ from rest_framework import viewsets, permissions, status
 from rest_framework.decorators import api_view, permission_classes, throttle_classes, action
 from rest_framework.exceptions import PermissionDenied
 from rest_framework.response import Response
+from apps.accounts.access_status import end_all_sign_ins
+from apps.accounts.models import User
 from apps.accounts.throttling import PublicAddressThrottle
 from apps.audit.models import ActivityLog
 from apps.staff.permissions import IsSchoolAdminOnly, IsSchoolAdminRole
 from .backup import collect, encrypt, MIN_PASSPHRASE
-from .models import School, GradingConfig, DEFAULT_GRADE_BOUNDARIES, DEFAULT_COMPONENTS
+from apps.classes.levels import SECTIONS
+from .grading import check_scale, grading_for, section_of
+from .models import School, GradingConfig, SectionGrading, DEFAULT_GRADE_BOUNDARIES, DEFAULT_COMPONENTS
 from .serializers import SchoolSerializer, GradingConfigSerializer
 from .analytics import get_summary
 
@@ -159,6 +166,68 @@ class SchoolViewSet(viewsets.ModelViewSet):
         with transaction.atomic():          # a refused delete (apps.history) rolls back cleanly
             instance.delete()
 
+    def perform_update(self, serializer):
+        school = serializer.save()
+        # Saving the term or year from the settings page is how the school confirms them (setup step 1).
+        if any(k in self.request.data for k in ('current_term', 'current_academic_year')) \
+                and not school.setup_marks.get('year_term'):
+            school.setup_marks = {**school.setup_marks, 'year_term': True}
+            school.save(update_fields=['setup_marks'])
+
+    SETUP_MARKS = ('year_term', 'grading', 'handout')
+
+    @action(detail=True, methods=['get'])
+    def setup_status(self, request, pk=None):
+        """The setup checklist, worked out from the school's real records. Counts only, no personal details."""
+        from django.db.models import Q
+        from apps.classes.models import Class, Level
+        from apps.exams.models import Subject
+        from apps.fees.models import FeeItem
+        from apps.students.models import StudentProfile
+
+        school = self.get_object()
+        marks = school.setup_marks or {}
+        on = list(Level.objects.filter(school=school, is_active=True).order_by('order').values_list('name', flat=True))
+        classes = Class.objects.filter(school=school).count()
+        subjects = Subject.objects.filter(school=school, year_group__in=on)
+        total_subjects = subjects.count()
+        with_teacher = subjects.filter(Q(teacher__isnull=False) | Q(teaching_assignments__isnull=False)).distinct().count()
+        staff = User.objects.filter(school=school).exclude(role__in=('student', 'parent', 'school_admin')).count()
+        students = StudentProfile.objects.filter(school=school).count()
+        fee_items = FeeItem.objects.filter(school=school).count()
+        grading = (GradingConfig.objects.filter(school=school).exists()
+                   or SectionGrading.objects.filter(school=school).exists() or bool(marks.get('grading')))
+
+        def plural(n, one, many):
+            return f'{n} {one if n == 1 else many}'
+
+        now = f'{school.current_term} {school.current_academic_year}'
+        steps = [
+            {'id': 1, 'done': bool(marks.get('year_term')), 'detail': now if marks.get('year_term') else f'Now set to {now}'},
+            {'id': 2, 'done': bool(on), 'detail': f'{len(on)} levels on ({on[0]} to {on[-1]})' if on else 'No level is switched on'},
+            {'id': 3, 'done': classes > 0, 'detail': plural(classes, 'class', 'classes')},
+            {'id': 4, 'done': total_subjects > 0, 'detail': plural(total_subjects, 'subject', 'subjects')},
+            {'id': 5, 'done': grading, 'detail': 'Saved' if grading else 'The standard scales are in use'},
+            {'id': 6, 'done': staff > 0, 'detail': plural(staff, 'staff member', 'staff members')},
+            {'id': 7, 'done': with_teacher > 0,
+             'detail': f'{with_teacher} of {total_subjects} subjects {"has" if with_teacher == 1 else "have"} a teacher'},
+            {'id': 8, 'done': students > 0, 'detail': plural(students, 'student', 'students')},
+            {'id': 9, 'done': bool(marks.get('handout')), 'detail': 'Handed out' if marks.get('handout') else 'Not yet'},
+            {'id': 10, 'done': fee_items > 0, 'detail': plural(fee_items, 'fee', 'fees')},
+        ]
+        return Response({'steps': steps})
+
+    @action(detail=True, methods=['post'])
+    def setup_mark(self, request, pk=None):
+        """Tick a setup step that cannot be worked out from data: year_term, grading or handout."""
+        school = self.get_object()
+        step = request.data.get('step')
+        if step not in self.SETUP_MARKS:
+            return Response({'error': 'That step cannot be ticked by hand.'}, status=status.HTTP_400_BAD_REQUEST)
+        school.setup_marks = {**(school.setup_marks or {}), step: True}
+        school.save(update_fields=['setup_marks'])
+        return Response({'marked': step})
+
     def get_permissions(self):
         if self.action in ('destroy', 'create'):
             return [permissions.IsAuthenticated(), IsSuperAdmin()]
@@ -166,11 +235,11 @@ class SchoolViewSet(viewsets.ModelViewSet):
             # School admins reach only their own school (get_queryset), and only the safe
             # fields (SchoolSerializer.get_fields).
             return [permissions.IsAuthenticated(), IsSchoolAdminRole()]
-        if self.action == 'analytics':
+        if self.action in ('analytics', 'setup_status', 'setup_mark'):
             return [permissions.IsAuthenticated(), IsSchoolAdminRole()]
         if self.action == 'backup':
             return [permissions.IsAuthenticated(), IsSchoolAdminOnly()]
-        if self.action == 'grading' and self.request.method in ('PUT', 'PATCH'):
+        if self.action == 'grading' and self.request.method in ('PUT', 'PATCH', 'DELETE'):
             return [permissions.IsAuthenticated(), IsSchoolAdminRole()]
         return [permissions.IsAuthenticated()]
 
@@ -183,9 +252,18 @@ class SchoolViewSet(viewsets.ModelViewSet):
         data['current_academic_year'] = school.current_academic_year
         return Response(data)
 
-    @action(detail=True, methods=['get', 'put', 'patch'])
+    @action(detail=True, methods=['get', 'put', 'patch', 'delete'])
     def grading(self, request, pk=None):
+        """The school's grading. `?section=primary` is one section's scale (saved with PUT or
+        PATCH, put back to the starting scale with DELETE); `?year_group=Primary 2` is the scale
+        that year group is marked with. Without either it is the school default, as before."""
         school = self.get_object()
+        section = request.query_params.get('section')
+        year_group = request.query_params.get('year_group')
+
+        if section or year_group or request.method == 'DELETE':
+            return self._section_grading(request, school, section, year_group)
+
         config, _ = GradingConfig.objects.get_or_create(
             school=school,
             defaults={'grade_boundaries': DEFAULT_GRADE_BOUNDARIES, 'components': DEFAULT_COMPONENTS},
@@ -198,6 +276,71 @@ class SchoolViewSet(viewsets.ModelViewSet):
         serializer.is_valid(raise_exception=True)
         serializer.save()
         return Response(serializer.data)
+
+    @staticmethod
+    def _scale_payload(scale, section):
+        return {
+            'section': section,
+            'is_custom': isinstance(scale, SectionGrading) and not scale._state.adding,
+            'components': scale.components,
+            'grade_boundaries': scale.grade_boundaries,
+            'total_possible': scale.total_possible,
+        }
+
+    def _section_grading(self, request, school, section, year_group):
+        if year_group and not section:
+            if request.method != 'GET':
+                return Response({'error': 'Choose a section to change.'}, status=status.HTTP_400_BAD_REQUEST)
+            section = section_of(school.id, year_group)
+            return Response(self._scale_payload(grading_for(school.id, year_group), section))
+
+        if section not in SECTIONS:
+            return Response({'error': 'Choose Early years, Primary, Junior secondary or Senior secondary.'},
+                            status=status.HTTP_400_BAD_REQUEST)
+
+        if request.method == 'GET':
+            return Response(self._scale_payload(grading_for(school.id, section=section), section))
+
+        saved = SectionGrading.objects.filter(school=school, section=section)
+        if request.method == 'DELETE':
+            saved.delete()
+            return Response(self._scale_payload(grading_for(school.id, section=section), section))
+
+        current = grading_for(school.id, section=section)
+        components = request.data.get('components', current.components if request.method == 'PATCH' else None)
+        boundaries = request.data.get('grade_boundaries',
+                                      current.grade_boundaries if request.method == 'PATCH' else None)
+        problems = check_scale(components, boundaries)
+        if problems:
+            return Response({'error': problems[0], 'errors': problems}, status=status.HTTP_400_BAD_REQUEST)
+        boundaries = sorted(boundaries, key=lambda b: b['min_pct'], reverse=True)
+        row, _ = SectionGrading.objects.update_or_create(
+            school=school, section=section,
+            defaults={'components': components, 'grade_boundaries': boundaries})
+        return Response(self._scale_payload(row, section))
+
+    @action(detail=True, methods=['post'])
+    def reset_owner_password(self, request, pk=None):
+        """The platform admin gives a locked-out school admin a new one-time password.
+
+        The admin's email must be typed to confirm who is being reset. The new password is
+        shown once, must be replaced at the next sign-in, and old sign-ins are ended.
+        """
+        if request.user.role != 'super_admin':
+            raise PermissionDenied('Only the platform admin can reset a school admin password.')
+        school = self.get_object()
+        email = str(request.data.get('email') or '').strip().lower()
+        owner = User.objects.filter(school=school, role='school_admin',
+                                    email__iexact=email).first() if email else None
+        if owner is None:
+            return Response({'error': 'No school admin of this school has that email address.'},
+                            status=status.HTTP_404_NOT_FOUND)
+        password = ''.join(secrets.choice(string.ascii_letters + string.digits) for _ in range(12))
+        owner.set_password(password)
+        owner.must_change_password = True
+        owner.save(update_fields=['password', 'must_change_password'])
+        end_all_sign_ins(owner)
+        return Response({'email': owner.email, 'password': password})
 
     @action(detail=False, methods=['post'])
     def backup(self, request):

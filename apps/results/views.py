@@ -9,7 +9,6 @@ from django.utils import timezone
 
 from apps.mixins import SchoolFilterMixin
 from apps.permissions import ADMIN_ROLES
-from apps.schools.models import DEFAULT_COMPONENTS
 from apps.accounts.models import User
 from apps.exams.models import ReportCard
 from apps.staff.permissions import IsSchoolAdminRole
@@ -109,7 +108,7 @@ class ReportCardViewSet(SchoolFilterMixin, viewsets.ReadOnlyModelViewSet):
         from apps.classes.models import Class
         from apps.exams.models import Subject
         from apps.grades.models import HAS_MARKS, Grade
-        from apps.schools.models import GradingConfig
+        from apps.schools.grading import grading_for
 
         class_id = request.data.get('class_id')
         term = request.data.get('term')
@@ -140,8 +139,9 @@ class ReportCardViewSet(SchoolFilterMixin, viewsets.ReadOnlyModelViewSet):
                 {'error': f'No subjects found for year group {cls.year_group}. Add subjects before generating report cards.'},
                 status=400)
 
-        config = GradingConfig.objects.filter(school=school).first()
-        max_per_subject = config.total_possible if config else sum(c['max'] for c in DEFAULT_COMPONENTS)
+        scale = grading_for(school.id, cls.year_group)
+        max_per_subject = scale.total_possible
+        grading_key = sorted(scale.grade_boundaries or [], key=lambda b: b['min_pct'], reverse=True)
         period = {'school': school, 'term': term, 'academic_year': academic_year}
 
         marks = {}
@@ -174,6 +174,7 @@ class ReportCardViewSet(SchoolFilterMixin, viewsets.ReadOnlyModelViewSet):
                         'grades': [_card_line(g) for g in rows],
                         'total_score': total,
                         'total_possible': Decimal(str(len(totals) * max_per_subject)),
+                        'grading_key': grading_key,
                         'average': (total / len(totals)).quantize(Decimal('0.01')) if totals else None,
                     },
                 )

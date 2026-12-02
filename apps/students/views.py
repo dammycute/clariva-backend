@@ -16,6 +16,15 @@ from . import promotion
 from .serializers import StudentSerializer, has_login, new_password, parent_login, platform_domain
 
 
+def _is_uuid(value):
+    import uuid
+    try:
+        uuid.UUID(str(value))
+        return True
+    except (ValueError, AttributeError, TypeError):
+        return False
+
+
 class StudentViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
     queryset = User.objects.filter(role='student').select_related('student_profile__class_group').all()
     serializer_class = StudentSerializer
@@ -28,7 +37,7 @@ class StudentViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         # their own class, so these are open to staff. The checks below still keep
         # them inside their own class.
         if self.action in ('bulk_create_accounts', 'reset_password', 'reset_parent_password',
-                           'create_account', 'sign_out_everywhere',
+                           'create_account', 'sign_out_everywhere', 'regenerate_logins',
                            'create', 'import_csv'):
             return [IsStaffRole()]
         return super().get_permissions()
@@ -47,6 +56,10 @@ class StudentViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         if user.role == 'teacher':
             # Their form classes only. A teacher with none sees nothing, not everybody.
             teacher_classes = user.class_set.values_list('id', flat=True)
+            if self.request.method in ('GET', 'HEAD', 'OPTIONS'):
+                # Reading: also the classes they teach a subject in. Changing a student stays with the form teacher.
+                from apps.teaching import classes_taught_by
+                teacher_classes = classes_taught_by(user).values_list('id', flat=True)
             qs = qs.filter(student_profile__class_group_id__in=teacher_classes)
 
         student_status = self.request.query_params.get('status')
@@ -198,16 +211,8 @@ class StudentViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
 
     def _give_login(self, student):
         """A new login for a student who has none. Returns the details to hand out."""
-        sp = getattr(student, 'student_profile', None)
-        identifier = sp.admission_no if sp and sp.admission_no else str(student.id)
-        suffix = self._sanitize_admission(identifier)
-        email = f'{suffix}@{student.school.subdomain}.{platform_domain()}'
-        password = new_password()
-        student.username = self._generate_student_username(identifier, student.school)
-        student.email = email
-        student.set_password(password)
-        student.save()
-        return {'admission_no': identifier, 'email': email, 'password': password}
+        from .logins import give_login
+        return give_login(student)
 
     @action(detail=True, methods=['post'])
     def create_account(self, request, pk=None):
@@ -247,6 +252,71 @@ class StudentViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
             if details['password'] or details['parent_password']:
                 created.append({'name': student.get_full_name(), **details})
         return Response({'created': created})
+
+    @action(detail=False, methods=['post'])
+    def regenerate_logins(self, request):
+        """New passwords for students who already have logins: a whole class (`class_id`) or a
+        list (`students`). `include_parents` also makes a new parent password for each child.
+
+        Old passwords and sign-ins stop working. The passwords are shown once, so the answer also
+        carries the school code to print on the slips.
+        """
+        from apps.classes.models import Class
+        school = request.user.school
+        if school is None:
+            return Response({'error': 'No school is assigned to your account.'}, status=status.HTTP_400_BAD_REQUEST)
+        mine = None
+        if request.user.role == 'teacher':
+            mine = set(Class.objects.filter(school=school, form_teacher=request.user).values_list('id', flat=True))
+
+        class_id, ids = request.data.get('class_id'), request.data.get('students')
+        if class_id:
+            cls = Class.objects.filter(pk=class_id, school=school).first() if _is_uuid(class_id) else None
+            if cls is None:
+                return Response({'error': 'Choose a class from your school.'}, status=status.HTTP_404_NOT_FOUND)
+            if mine is not None and cls.id not in mine:
+                return Response({'error': 'That class is not one of yours.'}, status=status.HTTP_403_FORBIDDEN)
+            students = list(User.objects.filter(school=school, role='student',
+                                                student_profile__class_group=cls).select_related('student_profile'))
+        elif isinstance(ids, list) and ids and all(_is_uuid(i) for i in ids):
+            students = list(User.objects.filter(school=school, role='student', pk__in=ids)
+                            .select_related('student_profile'))
+            if len(students) != len(set(map(str, ids))):
+                return Response({'error': 'Choose students from your own school.'}, status=status.HTTP_400_BAD_REQUEST)
+            if mine is not None and any(
+                    getattr(getattr(st, 'student_profile', None), 'class_group_id', None) not in mine for st in students):
+                return Response({'error': 'You can only do this for students in your own class.'},
+                                status=status.HTTP_403_FORBIDDEN)
+        else:
+            return Response({'error': 'Choose a class or some students.'}, status=status.HTTP_400_BAD_REQUEST)
+
+        from .logins import regenerate
+        logins = regenerate(students, include_parents=bool(request.data.get('include_parents')))
+        return Response({'school_code': school.subdomain, 'logins': logins})
+
+    @action(detail=False, methods=['post'])
+    def link_siblings(self, request):
+        """One shared parent login for brothers and sisters. An admin says who they are: students
+        are never joined by name, and nothing here guesses. Needs at least two students."""
+        from apps.guardian.services import link_siblings
+        if request.user.role not in ADMIN_ROLES:
+            raise PermissionDenied('Only school admins can join brothers and sisters.')
+        ids = request.data.get('students')
+        if not (isinstance(ids, list) and len(ids) >= 2 and all(_is_uuid(i) for i in ids)):
+            return Response({'error': 'Choose at least two students.'}, status=status.HTTP_400_BAD_REQUEST)
+        students = list(User.objects.filter(school=request.user.school, role='student', pk__in=ids))
+        if len(students) != len(set(map(str, ids))):
+            return Response({'error': 'Choose students from your own school.'}, status=status.HTTP_400_BAD_REQUEST)
+        # keep the order the admin gave, so the first listed child keeps their parent login
+        order = {str(i): n for n, i in enumerate(ids)}
+        students.sort(key=lambda s: order[str(s.pk)])
+        parent, removed = link_siblings(students)
+        if parent is None:
+            return Response({'error': 'None of these students has a parent login yet. Make one first.'},
+                            status=status.HTTP_400_BAD_REQUEST)
+        return Response({'linked': len(students), 'separate_logins_removed': removed,
+                         'sign_in_with': [s.student_profile.admission_no for s in students
+                                          if getattr(s, 'student_profile', None)]})
 
     @action(detail=True, methods=['post'])
     def reset_password(self, request, pk=None):

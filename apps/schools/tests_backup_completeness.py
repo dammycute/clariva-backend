@@ -93,7 +93,7 @@ class ExportHoldsTheSchoolsRecordsTest(TestCase):
     def test_another_schools_exam_records_stay_out(self):
         other = School.objects.create(name='Other', subdomain='complete-b')
         self.assertEqual(sum(len(v) for k, v in collect(other.id)['records'].items()
-                             if k not in ('school', 'subjects', 'grading_settings')), 0)
+                             if k not in ('school', 'subjects', 'grading_settings', 'levels')), 0)
 
 
 class OpenBackupCommandTest(TestCase):
