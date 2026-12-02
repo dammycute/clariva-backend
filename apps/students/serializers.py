@@ -44,7 +44,7 @@ def next_admission_no(school):
     seq = StudentProfile.objects.filter(school=school).count() + 1
     while True:
         candidate = f'{code}/{year}/{seq:05d}'
-        if not StudentProfile.objects.filter(admission_no=candidate).exists():
+        if not StudentProfile.objects.filter(school=school, admission_no=candidate).exists():
             return candidate
         seq += 1
 

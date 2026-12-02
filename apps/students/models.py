@@ -17,7 +17,8 @@ class StudentProfile(BaseUUIDModel):
         blank=True,
         help_text='Denormalized from user.school for direct querying',
     )
-    admission_no = models.CharField(max_length=50, unique=True, null=True, blank=True)
+    # The school's own number. Unique inside a school; two schools may use the same text.
+    admission_no = models.CharField(max_length=50, null=True, blank=True)
     class_group = models.ForeignKey(
         'classes.Class',
         on_delete=models.SET_NULL,
@@ -28,6 +29,13 @@ class StudentProfile(BaseUUIDModel):
     guardian_email = EncryptedEmailField(null=True, blank=True)
     student_status = models.CharField(max_length=20, default='active')
     academic_year = models.CharField(max_length=20, null=True, blank=True)
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(fields=['school', 'admission_no'],
+                                    condition=models.Q(admission_no__isnull=False),
+                                    name='unique_admission_no_per_school'),
+        ]
 
     def __str__(self):
         return f'Profile — {self.user.get_full_name()}'

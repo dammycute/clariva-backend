@@ -2,6 +2,7 @@ from django.contrib.auth.password_validation import validate_password
 from rest_framework import serializers
 from rest_framework.exceptions import AuthenticationFailed
 from rest_framework_simplejwt.serializers import TokenObtainPairSerializer
+from apps.guardian.models import GuardianStudent
 from apps.guardian.services import generated_parent
 from .models import User
 from .sessions import start_session
@@ -22,9 +23,15 @@ class EmailTokenObtainPairSerializer(TokenObtainPairSerializer):
         login = attrs.pop('email').strip()
         if '@' not in login:
             # a parent signs in with their child's admission number
-            parent = generated_parent(student__student_profile__admission_no__in=[login, login.upper()])
-            if parent:
-                login = parent.username
+            # The same number can belong to two schools; the school (when sent) tells them apart.
+            filters = {'student__student_profile__admission_no__in': [login, login.upper()]}
+            if school:
+                filters['student__school__subdomain__iexact'] = school
+            parents = {p.pk: p for p in (generated_parent(student__pk=pk) for pk in
+                       GuardianStudent.objects.filter(guardian__role='parent', **filters)
+                       .values_list('student_id', flat=True)[:3]) if p}
+            if len(parents) == 1:
+                login = next(iter(parents.values())).username
         attrs['username'] = login
         data = super().validate(attrs)
         user = self.user
