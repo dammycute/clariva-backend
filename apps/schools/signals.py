@@ -57,11 +57,32 @@ NERDC_SUBJECTS = {
 }
 
 
-def create_default_subjects(school):
+# Starter subjects for primary levels. A school or an education adviser should check them.
+# Early years has none: nursery pupils get comment reports later, not subject marks.
+PRIMARY_SUBJECT_LIST = [
+    ('English Studies', 'ENG'), ('Mathematics', 'MTH'), ('Basic Science and Technology', 'BST'),
+    ('Social Studies', 'SOS'), ('Civic Education', 'CVE'), ('Christian Religious Studies', 'CRS'),
+    ('Cultural and Creative Arts', 'CCA'), ('Physical and Health Education', 'PHE'),
+    ('Computer Studies', 'CSC'),
+]
+STARTER_SUBJECTS = {
+    **NERDC_SUBJECTS,
+    **{f'Primary {n}': PRIMARY_SUBJECT_LIST for n in range(1, 7)},
+}
+
+
+def create_default_subjects(school, year_groups=None):
+    """Starter subjects for the given year groups (default: every level the school has switched on).
+
+    Safe to run again: a subject that already exists under that name is left alone.
+    """
     from apps.exams.models import Subject
+    from apps.classes.models import Level
+    if year_groups is None:
+        year_groups = list(Level.objects.filter(school=school, is_active=True).values_list('name', flat=True))
     created_count = 0
-    for year_group, subjects in NERDC_SUBJECTS.items():
-        for name, code in subjects:
+    for year_group in year_groups:
+        for name, code in STARTER_SUBJECTS.get(year_group, []):
             _, was_created = Subject.objects.get_or_create(
                 school=school,
                 name=name,

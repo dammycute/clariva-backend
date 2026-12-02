@@ -77,8 +77,8 @@ class SubjectViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         teacher_id = self.request.query_params.get('teacher_id')
 
         if teacher_id == 'me' and user.role == 'teacher':
-            if hasattr(user, 'teacher_profile'):
-                qs = qs.filter(teacher=user)
+            from apps.teaching import subjects_taught_by
+            qs = qs.filter(pk__in=subjects_taught_by(user).values('pk'))
         elif teacher_id:
             qs = qs.filter(teacher_id=teacher_id)
 
@@ -261,7 +261,8 @@ def _manages_subject(user, subject) -> bool:
     """Admins manage every subject. A teacher manages only the subjects they teach."""
     if user.role in ADMIN_ROLES:
         return True
-    return user.role == 'teacher' and subject is not None and subject.teacher_id == user.id
+    from apps.teaching import teaches
+    return user.role == 'teacher' and teaches(user, subject)
 
 
 def _check_can_manage(user, exam):
@@ -484,8 +485,8 @@ class ExamViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
                           n_marks=Sum('question__mark')))
 
         if user.role == 'teacher':
-            subject_ids = Subject.objects.filter(teacher=user).values_list('id', flat=True)
-            qs = qs.filter(subject_id__in=subject_ids)
+            from apps.teaching import subjects_taught_by
+            qs = qs.filter(subject_id__in=subjects_taught_by(user).values('pk'))
         elif user.role == 'student':
             # Students see only published or closed exams made for their class.
             candidates = qs.filter(status__in=('published', 'closed'))
@@ -851,7 +852,8 @@ class QuestionViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         if user.role not in STAFF_WRITE_ROLES:
             return qs.none()  # answer keys reach only the people who can manage an exam
         if user.role == 'teacher':
-            qs = qs.filter(exam__subject__teacher=user)
+            from apps.teaching import subjects_taught_by
+            qs = qs.filter(exam__subject_id__in=subjects_taught_by(user).values('pk'))
         exam_id = self.request.query_params.get('exam')
         if exam_id:
             qs = qs.filter(exam_id=exam_id)
@@ -936,7 +938,8 @@ class ExamSessionViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         if user.role == 'parent':
             return qs.none()
         if user.role == 'teacher':
-            qs = qs.filter(exam__subject__teacher=user)
+            from apps.teaching import subjects_taught_by
+            qs = qs.filter(exam__subject_id__in=subjects_taught_by(user).values('pk'))
         exam_id = self.request.query_params.get('exam_id') or self.request.query_params.get('exam')
         if exam_id:
             # Opening the results of an exam also closes attempts that ran out of time.

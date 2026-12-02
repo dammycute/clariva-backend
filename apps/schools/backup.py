@@ -18,7 +18,7 @@ from django.core.serializers.json import DjangoJSONEncoder
 
 from apps.accounts.models import User
 from apps.attendance.models import Attendance
-from apps.classes.models import Class
+from apps.classes.models import Class, Level, SubjectGroup, TeachingAssignment
 from apps.comms.models import Announcement
 from apps.exams.models import (
     Exam, ExamAnswer, ExamSession, Question, ReportCard, StudentSubject, Subject, TimeSlot,
@@ -27,7 +27,7 @@ from apps.exams.models import (
 from apps.fees.models import FeeInvoice, FeeInvoiceItem, FeeItem, FeePayment
 from apps.grades.models import Grade
 from apps.guardian.models import GuardianStudent
-from apps.schools.models import GradingConfig, School
+from apps.schools.models import GradingConfig, School, SectionGrading
 from apps.staff.models import StaffProfile, TeacherProfile
 from apps.students.models import PromotionBatch, StudentProfile
 
@@ -52,6 +52,7 @@ BACKUP_MODELS = {
         'lga_of_origin',
     ], 'school_id'),
     'grading_settings': (GradingConfig, ['id', 'components', 'grade_boundaries'], 'school_id'),
+    'section_grading': (SectionGrading, ['id', 'section', 'components', 'grade_boundaries'], 'school_id'),
     'guardian_links': (GuardianStudent, ['id', 'guardian', 'student', 'created_at'], 'student__school_id'),
     'student_subjects': (StudentSubject, [
         'id', 'student', 'subject', 'academic_year', 'created_at',
@@ -82,6 +83,12 @@ BACKUP_MODELS = {
     'classes': (Class, [
         'id', 'name', 'year_group', 'arm', 'form_teacher', 'academic_year', 'created_at',
     ], 'school_id'),
+    'levels': (Level, ['id', 'section', 'name', 'order', 'next_level', 'is_active'], 'school_id'),
+    'teaching_assignments': (TeachingAssignment, [
+        'id', 'teacher', 'subject', 'class_group', 'created_at',
+    ], 'school_id'),
+    'subject_groups': (SubjectGroup, ['id', 'name', 'year_group', 'created_at'], 'school_id'),
+    'subject_group_subjects': (SubjectGroup.subjects.through, ['subjectgroup', 'subject'], 'subjectgroup__school_id'),
     'students': (StudentProfile, [
         'id', 'user', 'admission_no', 'class_group', 'guardian_name', 'guardian_phone',
         'guardian_email', 'student_status', 'academic_year',
@@ -106,7 +113,7 @@ BACKUP_MODELS = {
     ], 'school_id'),
     'report_cards': (ReportCard, [
         'id', 'student', 'term', 'academic_year', 'grades', 'total_score', 'total_possible',
-        'average', 'class_rank', 'is_released', 'released_at', 'released_by', 'generated_at',
+        'average', 'class_rank', 'grading_key', 'is_released', 'released_at', 'released_by', 'generated_at',
     ], 'school_id'),
     'attendance': (Attendance, [
         'id', 'student', 'class_group', 'date', 'status', 'marked_by', 'marked_at',

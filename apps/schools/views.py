@@ -16,7 +16,9 @@ from apps.accounts.throttling import PublicAddressThrottle
 from apps.audit.models import ActivityLog
 from apps.staff.permissions import IsSchoolAdminOnly, IsSchoolAdminRole
 from .backup import collect, encrypt, MIN_PASSPHRASE
-from .models import School, GradingConfig, DEFAULT_GRADE_BOUNDARIES, DEFAULT_COMPONENTS
+from apps.classes.levels import SECTIONS
+from .grading import check_scale, grading_for, section_of
+from .models import School, GradingConfig, SectionGrading, DEFAULT_GRADE_BOUNDARIES, DEFAULT_COMPONENTS
 from .serializers import SchoolSerializer, GradingConfigSerializer
 from .analytics import get_summary
 
@@ -175,7 +177,7 @@ class SchoolViewSet(viewsets.ModelViewSet):
             return [permissions.IsAuthenticated(), IsSchoolAdminRole()]
         if self.action == 'backup':
             return [permissions.IsAuthenticated(), IsSchoolAdminOnly()]
-        if self.action == 'grading' and self.request.method in ('PUT', 'PATCH'):
+        if self.action == 'grading' and self.request.method in ('PUT', 'PATCH', 'DELETE'):
             return [permissions.IsAuthenticated(), IsSchoolAdminRole()]
         return [permissions.IsAuthenticated()]
 
@@ -188,9 +190,18 @@ class SchoolViewSet(viewsets.ModelViewSet):
         data['current_academic_year'] = school.current_academic_year
         return Response(data)
 
-    @action(detail=True, methods=['get', 'put', 'patch'])
+    @action(detail=True, methods=['get', 'put', 'patch', 'delete'])
     def grading(self, request, pk=None):
+        """The school's grading. `?section=primary` is one section's scale (saved with PUT or
+        PATCH, put back to the starting scale with DELETE); `?year_group=Primary 2` is the scale
+        that year group is marked with. Without either it is the school default, as before."""
         school = self.get_object()
+        section = request.query_params.get('section')
+        year_group = request.query_params.get('year_group')
+
+        if section or year_group or request.method == 'DELETE':
+            return self._section_grading(request, school, section, year_group)
+
         config, _ = GradingConfig.objects.get_or_create(
             school=school,
             defaults={'grade_boundaries': DEFAULT_GRADE_BOUNDARIES, 'components': DEFAULT_COMPONENTS},
@@ -203,6 +214,48 @@ class SchoolViewSet(viewsets.ModelViewSet):
         serializer.is_valid(raise_exception=True)
         serializer.save()
         return Response(serializer.data)
+
+    @staticmethod
+    def _scale_payload(scale, section):
+        return {
+            'section': section,
+            'is_custom': isinstance(scale, SectionGrading) and not scale._state.adding,
+            'components': scale.components,
+            'grade_boundaries': scale.grade_boundaries,
+            'total_possible': scale.total_possible,
+        }
+
+    def _section_grading(self, request, school, section, year_group):
+        if year_group and not section:
+            if request.method != 'GET':
+                return Response({'error': 'Choose a section to change.'}, status=status.HTTP_400_BAD_REQUEST)
+            section = section_of(school.id, year_group)
+            return Response(self._scale_payload(grading_for(school.id, year_group), section))
+
+        if section not in SECTIONS:
+            return Response({'error': 'Choose Early years, Primary, Junior secondary or Senior secondary.'},
+                            status=status.HTTP_400_BAD_REQUEST)
+
+        if request.method == 'GET':
+            return Response(self._scale_payload(grading_for(school.id, section=section), section))
+
+        saved = SectionGrading.objects.filter(school=school, section=section)
+        if request.method == 'DELETE':
+            saved.delete()
+            return Response(self._scale_payload(grading_for(school.id, section=section), section))
+
+        current = grading_for(school.id, section=section)
+        components = request.data.get('components', current.components if request.method == 'PATCH' else None)
+        boundaries = request.data.get('grade_boundaries',
+                                      current.grade_boundaries if request.method == 'PATCH' else None)
+        problems = check_scale(components, boundaries)
+        if problems:
+            return Response({'error': problems[0], 'errors': problems}, status=status.HTTP_400_BAD_REQUEST)
+        boundaries = sorted(boundaries, key=lambda b: b['min_pct'], reverse=True)
+        row, _ = SectionGrading.objects.update_or_create(
+            school=school, section=section,
+            defaults={'components': components, 'grade_boundaries': boundaries})
+        return Response(self._scale_payload(row, section))
 
     @action(detail=True, methods=['post'])
     def reset_owner_password(self, request, pk=None):

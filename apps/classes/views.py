@@ -8,12 +8,16 @@ from rest_framework.response import Response
 
 from apps.accounts.models import User
 from apps.mixins import SchoolFilterMixin
+from apps.exams.models import StudentSubject, Subject
 from apps.same_school import TEACHING_ROLES
-from rest_framework.exceptions import ValidationError
+from rest_framework.exceptions import PermissionDenied, ValidationError
 
 from .levels import SECTIONS
-from .models import Class, Level
-from .serializers import ClassSerializer, LevelSerializer, level_in_use
+from apps.permissions import ADMIN_ROLES, STAFF_WRITE_ROLES
+from .models import Class, Level, SubjectGroup, TeachingAssignment
+from .serializers import (
+    ClassSerializer, LevelSerializer, SubjectGroupSerializer, TeachingAssignmentSerializer, level_in_use,
+)
 
 
 class LevelViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
@@ -27,6 +31,14 @@ class LevelViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         order = serializer.validated_data.get('order')
         serializer.validated_data['order'] = last + 10 if order is None else order
         return super().perform_create(serializer)
+
+    def perform_update(self, serializer):
+        was_on = serializer.instance.is_active
+        level = super().perform_update(serializer)
+        if level.is_active and not was_on:
+            from apps.schools.signals import create_default_subjects
+            create_default_subjects(level.school, year_groups=[level.name])
+        return level
 
     def perform_destroy(self, instance):
         if level_in_use(instance.school_id, instance.name):
@@ -49,10 +61,183 @@ class LevelViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         with transaction.atomic():
             rows = Level.objects.filter(school=school, section=section)
             rows.update(is_active=active)
+            if active:
+                from apps.schools.signals import create_default_subjects
+                create_default_subjects(school, year_groups=list(rows.values_list('name', flat=True)))
             self._log_activity(rows.first() or Level(school=school, name=section), 'updated')
         data = LevelSerializer(Level.objects.filter(school=school).select_related('next_level'),
                                many=True, context={'request': request}).data
         return Response(data)
+
+
+
+class TeachingAssignmentViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
+    """Which teacher has which class for a subject. Admins write; a teacher reads their own."""
+    queryset = TeachingAssignment.objects.select_related('teacher', 'subject', 'class_group').all()
+    serializer_class = TeachingAssignmentSerializer
+    read_roles = STAFF_WRITE_ROLES
+
+    def get_queryset(self):
+        qs = super().get_queryset()
+        if self.request.user.role == 'teacher':
+            qs = qs.filter(teacher=self.request.user)
+        return qs
+
+    @action(detail=False, methods=['post'])
+    def assign(self, request):
+        """Set who teaches a subject in some classes, in one go.
+
+        `classes` is a list of class ids, or 'all' for every class of the subject's year group.
+        With a teacher, those classes get that teacher (replacing anyone given before). With
+        'all' it also sets the subject's default teacher and clears the exceptions: "the same
+        teacher for all JSS1". Without a teacher, the listed classes go back to the default.
+        """
+        school = request.user.school
+        subject = (Subject.objects.filter(pk=request.data.get('subject'), school=school).first()
+                   if _is_id(request.data.get('subject')) else None)
+        if subject is None:
+            return Response({'error': 'Choose a subject from your school.'}, status=status.HTTP_400_BAD_REQUEST)
+
+        teacher_id = request.data.get('teacher') or None
+        teacher = None
+        if teacher_id:
+            teacher = (User.objects.filter(pk=teacher_id, school=school, role__in=TEACHING_ROLES).first()
+                       if _is_id(teacher_id) else None)
+            if teacher is None:
+                return Response({'error': 'Choose a teacher from your school.'}, status=status.HTTP_400_BAD_REQUEST)
+
+        year_classes = Class.objects.filter(school=school, year_group__iexact=subject.year_group or '')
+        raw = request.data.get('classes')
+        every_class = raw == 'all'
+        if every_class:
+            chosen = list(year_classes)
+        else:
+            ids = raw if isinstance(raw, list) else []
+            if not ids or not all(_is_id(i) for i in ids):
+                return Response({'error': 'Choose at least one class.'}, status=status.HTTP_400_BAD_REQUEST)
+            chosen = list(year_classes.filter(pk__in=ids))
+            if len(chosen) != len(set(map(str, ids))):
+                return Response(
+                    {'error': f'Every class must be a {subject.year_group} class of your school, '
+                              f'because {subject.name} is a {subject.year_group} subject (year group mismatch).'},
+                    status=status.HTTP_400_BAD_REQUEST)
+
+        with transaction.atomic():
+            if every_class and teacher is not None:
+                subject.teacher = teacher
+                subject.save(update_fields=['teacher'])
+                TeachingAssignment.objects.filter(subject=subject).delete()
+            else:
+                TeachingAssignment.objects.filter(subject=subject, class_group__in=chosen).delete()
+                if teacher is not None:
+                    TeachingAssignment.objects.bulk_create([
+                        TeachingAssignment(school=school, teacher=teacher, subject=subject, class_group=c)
+                        for c in chosen])
+        return Response({'subject': str(subject.pk), 'classes': [str(c.pk) for c in chosen],
+                         'teacher': str(teacher.pk) if teacher else None})
+
+    @action(detail=False, methods=['get'])
+    def grid(self, request):
+        """Subjects by classes of one year group, each cell showing who teaches it today.
+
+        Without `year_group` it lists every class and subject of the school's levels.
+        `unmatched_subjects` are all subjects whose year group is not one of the school's levels.
+        """
+        if request.user.role not in ADMIN_ROLES:
+            raise PermissionDenied('Only school staff who manage the school can open this.')
+        school = request.user.school
+        if school is None:
+            return Response({'classes': [], 'subjects': [], 'unmatched_subjects': []})
+        year_group = (request.query_params.get('year_group') or '').strip()
+
+        classes = Class.objects.filter(school=school).select_related('form_teacher')
+        subjects = Subject.objects.filter(school=school).select_related('teacher')
+        if year_group:
+            classes = classes.filter(year_group__iexact=year_group)
+            subjects = subjects.filter(year_group__iexact=year_group)
+        classes = list(classes.order_by('year_group', 'name'))
+        subjects = list(subjects.order_by('year_group', 'name'))
+
+        overrides = {}
+        for row in TeachingAssignment.objects.filter(school=school).select_related('teacher'):
+            overrides.setdefault((row.subject_id, row.class_group_id), []).append(row.teacher)
+
+        def cell(subject, cls):
+            if (subject.year_group or '').lower() != (cls.year_group or '').lower():
+                return None
+            given = overrides.get((subject.pk, cls.pk))
+            teacher = given[0] if given else subject.teacher
+            return {
+                'class_id': str(cls.pk),
+                'teacher_id': str(teacher.pk) if teacher else None,
+                'teacher_name': teacher.get_full_name() if teacher else None,
+                'is_override': bool(given),
+                'teacher_ids': [str(t.pk) for t in given] if given else None,
+            }
+
+        known = {n.lower() for n in Level.objects.filter(school=school).values_list('name', flat=True)}
+        unmatched = [s for s in Subject.objects.filter(school=school).order_by('year_group', 'name')
+                     if (s.year_group or '').lower() not in known]
+        matched = [s for s in subjects if (s.year_group or '').lower() in known or year_group]
+        return Response({
+            'classes': [{'id': str(c.pk), 'name': c.name, 'year_group': c.year_group,
+                         'form_teacher': str(c.form_teacher_id) if c.form_teacher_id else None,
+                         'form_teacher_name': c.form_teacher.get_full_name() if c.form_teacher_id else None}
+                        for c in classes],
+            'subjects': [{'id': str(s.pk), 'name': s.name, 'year_group': s.year_group,
+                          'default_teacher': str(s.teacher_id) if s.teacher_id else None,
+                          'cells': [c for c in (cell(s, k) for k in classes) if c]}
+                         for s in matched],
+            'unmatched_subjects': [{'id': str(s.pk), 'name': s.name, 'year_group': s.year_group}
+                                   for s in unmatched],
+        })
+
+
+def _is_id(value):
+    import uuid
+    try:
+        uuid.UUID(str(value))
+        return True
+    except (ValueError, AttributeError, TypeError):
+        return False
+
+
+class SubjectGroupViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
+    """Named sets of subjects for a year group, such as Science in SS1. Admins write."""
+    queryset = SubjectGroup.objects.prefetch_related('subjects').all()
+    serializer_class = SubjectGroupSerializer
+    read_roles = STAFF_WRITE_ROLES
+
+    @action(detail=True, methods=['post'])
+    def apply(self, request, pk=None):
+        """Tick the group's subjects for students: a list of `students`, or a whole `class_id`."""
+        group = self.get_object()
+        school = request.user.school
+        year = str(request.data.get('academic_year') or '').strip()
+        if not year:
+            return Response({'error': 'Choose the academic year.'}, status=status.HTTP_400_BAD_REQUEST)
+        if request.data.get('class_id'):
+            if not _is_id(request.data.get('class_id')):
+                return Response({'error': 'Choose a class from your school.'}, status=status.HTTP_400_BAD_REQUEST)
+            students = list(User.objects.filter(
+                school=school, role='student', student_profile__class_group_id=request.data['class_id'],
+                student_profile__student_status='active'))
+        else:
+            ids = request.data.get('students')
+            if not isinstance(ids, list) or not ids or not all(_is_id(i) for i in ids):
+                return Response({'error': 'Choose at least one student.'}, status=status.HTTP_400_BAD_REQUEST)
+            students = list(User.objects.filter(school=school, role='student', pk__in=ids))
+            if len(students) != len(set(map(str, ids))):
+                return Response({'error': 'Choose students from your own school.'},
+                                status=status.HTTP_400_BAD_REQUEST)
+        added = 0
+        with transaction.atomic():
+            for student in students:
+                for subject in group.subjects.all():
+                    _, created = StudentSubject.objects.get_or_create(
+                        school=school, student=student, subject=subject, academic_year=year)
+                    added += created
+        return Response({'students': len(students), 'subjects_added': added})
 
 
 class ClassViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
@@ -143,7 +328,8 @@ class ClassViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         teacher_id = self.request.query_params.get('teacher_id')
 
         if teacher_id == 'me' and user.role == 'teacher':
-            qs = qs.filter(form_teacher=user)
+            from apps.teaching import classes_taught_by
+            qs = qs.filter(pk__in=classes_taught_by(user).values('pk'))
         elif teacher_id:
             qs = qs.filter(form_teacher_id=teacher_id)
         return qs

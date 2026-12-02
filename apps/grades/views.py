@@ -50,17 +50,8 @@ class GradeViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
             return qs.filter(student=user, results_status='approved')
 
         if user.role == 'teacher':
-            from apps.exams.models import Subject
-            try:
-                teacher_subjects = set(Subject.objects.filter(teacher=user).values_list('id', flat=True))
-                form_class_ygs = user.class_set.exclude(year_group=None).values_list('year_group', flat=True)
-                for yg in form_class_ygs:
-                    teacher_subjects.update(
-                        Subject.objects.filter(year_group=yg).values_list('id', flat=True)
-                    )
-                qs = qs.filter(subject_id__in=teacher_subjects)
-            except AttributeError:
-                pass
+            from apps.teaching import marks_visible_to
+            qs = qs.filter(marks_visible_to(user))
 
         filters = {
             'student_id': self.request.query_params.get('student_id'),
