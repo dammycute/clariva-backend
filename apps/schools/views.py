@@ -399,11 +399,14 @@ def setup_overview(request):
     Counts only. A school is "stuck" when it is over a week old and fewer than 8 of the 10 steps are done."""
     from datetime import timedelta
     from django.utils import timezone
+    from django.db.models import Count
     from apps.students.models import StudentProfile
     from .setup import setup_steps
     now = timezone.now()
     rows = []
-    for school in School.objects.filter(status='active').order_by('-created_at')[:60]:
+    schools = list(School.objects.filter(status='active').order_by('-created_at')[:60])
+    counts = dict(StudentProfile.objects.filter(school__in=schools).values_list('school').annotate(n=Count('id')))
+    for school in schools:
         steps = setup_steps(school)
         done = sum(1 for st in steps if st['done'])
         first_open = next((st['id'] for st in steps if not st['done']), None)
@@ -411,7 +414,7 @@ def setup_overview(request):
         rows.append({
             'id': str(school.id), 'name': school.name, 'subdomain': school.subdomain, 'age_days': age_days,
             'done': done, 'total': len(steps), 'next_step': first_open,
-            'students': StudentProfile.objects.filter(school=school).count(),
+            'students': counts.get(school.id, 0),
             'stuck': age_days >= 7 and done < 8,
         })
     rows.sort(key=lambda r: (not r['stuck'], r['done']))

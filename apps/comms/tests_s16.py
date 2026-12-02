@@ -126,6 +126,18 @@ class PublishingTest(Base):
         self.assertEqual(self.api.post(f'/api/comms/{item["id"]}/unpublish/').status_code, 200)
         self.assertEqual(self.titles(self.parent), [])
 
+    def test_withdrawn_students_are_not_emailed(self):
+        gone = person('gone@n.test', 'student', self.school)
+        StudentProfile.objects.create(user=gone, school=self.school, admission_no='N-2', student_status='withdrawn')
+        from unittest import mock
+        with mock.patch('apps.comms.views.events.announcement') as told:
+            item = self.news('Break', published=False)
+            self.api.force_authenticate(self.admin)
+            self.api.post(f'/api/comms/{item.id}/publish/')
+        sent_to = [u.pk for u in told.call_args[0][3]]
+        self.assertIn(self.student.pk, sent_to)
+        self.assertNotIn(gone.pk, sent_to)
+
     def test_only_managers_can_publish(self):
         item = self.news('Draft', published=False)
         self.api.force_authenticate(self.teacher)

@@ -31,3 +31,14 @@ class CodeTriesTest(TestCase):
 class SignatureTest(TestCase):
     def test_non_ascii_header_is_refused_not_a_crash(self):
         self.assertFalse(valid_signature('secret', b'{}', 'é' * 128))
+
+
+class InactiveInviteeTest(TestCase):
+    def test_a_link_for_a_deactivated_user_does_not_work(self):
+        from apps.accounts.models import User
+        from apps.messaging.links import create_set_password_token, read_token
+        user = User.objects.create_user(username='x@example.com', email='x@example.com', password='Long-enough-1', role='teacher')
+        raw = create_set_password_token(user)
+        self.assertIsNotNone(read_token(raw))
+        User.objects.filter(pk=user.pk).update(is_active=False)
+        self.assertIsNone(read_token(raw))

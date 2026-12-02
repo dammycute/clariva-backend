@@ -489,6 +489,13 @@ class PublishChecksTest(CBTBase):
         self.assertEqual(resp.status_code, 400)
         self.assertIn('classes', str(resp.json()))
 
+    def test_cannot_publish_a_multiple_choice_question_with_no_options(self):
+        Question.objects.create(school=self.school, exam=self.draft, body='?', question_type='mcq', options=[], correct_answer='A')
+        self.draft.classes.add(self.cls_a)
+        resp = self._publish()
+        self.assertEqual(resp.status_code, 400)
+        self.assertIn('options', str(resp.json()))
+
     def test_cannot_publish_with_end_before_start(self):
         Question.objects.create(school=self.school, exam=self.draft, body='?', question_type='short_answer', correct_answer='x')
         self.draft.classes.add(self.cls_a)
