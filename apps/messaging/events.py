@@ -260,7 +260,7 @@ def report_cards_released(school, term, year, students):                      # 
 
 
 def announcement(school, title, body, students):                              # E2
-    return sum(_tell_family('E2', s, school, {'title': title, 'body': body}, f'announce:{_h(title, body)}:{s.pk}') for s in students)
+    return sum(_tell_family('E2', s, school, {'title': title, 'body': body}, f'announce:{_h(title, body)}:{timezone.localdate()}:{s.pk}') for s in students)
 
 
 def marks_waiting(school, principal_emails, count):                           # E3
@@ -287,12 +287,12 @@ def marks_returned_for(subject, cls, by_user, action, term, note=''):          #
 
 
 def results_released(school, title, students):                                # E5
-    return sum(_tell_family('E5', s, school, {'title': title}, f'results:{_h(title)}:{s.pk}') for s in students)
+    return sum(_tell_family('E5', s, school, {'title': title}, f'results:{_h(title)}:{timezone.localdate()}:{s.pk}') for s in students)
 
 
 def exam_changed(school, title, action, when, minutes, students):             # E6
     return sum(_tell_family('E6', s, school, {'title': title, 'action': action, 'date': when, 'minutes': str(minutes)},
-                            f'exam:{_h(title, when)}:{s.pk}') for s in students)
+                            f'exam:{_h(title, when)}:{timezone.localdate()}:{s.pk}') for s in students)
 
 
 def repeated_absence(school, student, days):                                  # E7

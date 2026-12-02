@@ -7,7 +7,7 @@ import secrets
 from datetime import timedelta
 
 from django.db import transaction
-from django.db.models import F
+from django.db.models import F, Sum
 from django.utils import timezone
 
 from apps.base.encryption import hash_value
@@ -19,6 +19,7 @@ MAX_TRIES = 5
 RESEND_WAIT_SECONDS = 60
 PER_TARGET_PER_HOUR = 5
 PER_USER_PER_DAY = 10
+TRIES_PER_HOUR = 10    # wrong guesses across all codes for one target, so a new code does not reset the count
 
 
 def _hash(purpose, target, code):
@@ -57,6 +58,11 @@ def check_code(purpose, target, code):
                .filter(purpose=purpose, target_hash=hash_value(target), used_at__isnull=True, expires_at__gt=timezone.now())
                .first())
         if row is None or row.tries >= MAX_TRIES:
+            return False
+        spent = (OneTimeCode.objects.filter(purpose=purpose, target_hash=hash_value(target),
+                                            created_at__gte=timezone.now() - timedelta(hours=1))
+                 .aggregate(n=Sum('tries'))['n'] or 0)
+        if spent >= TRIES_PER_HOUR:
             return False
         OneTimeCode.objects.filter(pk=row.pk).update(tries=F('tries') + 1)
         import hmac

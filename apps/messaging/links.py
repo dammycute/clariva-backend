@@ -31,6 +31,6 @@ def set_password_link(user, raw):
 
 def read_token(raw):
     """The unused, unexpired token row for this raw token, or None."""
-    row = SetPasswordToken.objects.filter(token_hash=hash_value(str(raw or '')), used_at__isnull=True,
+    row = SetPasswordToken.objects.filter(token_hash=hash_value(str(raw or '')), used_at__isnull=True, user__is_active=True,
                                           expires_at__gt=timezone.now()).select_related('user').first()
     return row

@@ -72,7 +72,7 @@ class AnnouncementViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         if announcement.audience in ('Teachers Only',):
             return
         from apps.students.models import StudentProfile
-        students = [p.user for p in StudentProfile.objects.filter(school=announcement.school).select_related('user')]
+        students = [p.user for p in StudentProfile.objects.filter(school=announcement.school, student_status='active').select_related('user')]
         events.safely(events.announcement, announcement.school, announcement.title, announcement.body, students)
 
     @action(detail=True, methods=['post'])
