@@ -13,7 +13,7 @@ from django.conf import settings
 from django.core.cache import cache
 from django.utils import timezone
 
-from apps.base.mail import send_email
+from apps.messaging import events
 from apps.locations.models import State
 from apps.schools.models import School
 from .exceptions import PaymentProblem
@@ -139,12 +139,25 @@ def _digest_text(states, unmatched):
     return '\n'.join(lines)
 
 
+def _summary(states, unmatched):
+    """The digest as one short paragraph for the shared email layout."""
+    parts = []
+    missing = [s for s in states if s['missing']]
+    if missing:
+        parts.append('Missing: ' + '; '.join(f"{s['state'].name} ({s['schools']} school(s)): {_words(s['missing'])}" for s in missing))
+    unconfirmed = [s for s in states if s['unconfirmed']]
+    if unconfirmed:
+        parts.append('Provisional, please confirm: ' + '; '.join(f"{s['state'].name}: {_words(s['unconfirmed'])}" for s in unconfirmed))
+    if unmatched:
+        parts.append('Schools with no state from the list: ' + ', '.join(unmatched))
+    domain = getattr(settings, 'PLATFORM_DOMAIN', '')
+    parts.append(f'Enter the dates at https://{domain}/admin/calendars' if domain else 'Open Term calendars in the admin console.')
+    return ' | '.join(parts)
+
+
 def _send(states, unmatched):
-    needing = len([s for s in states if s['missing']])
-    subject = (f'Clarriva: term dates missing for {needing} state(s)' if needing
-               else 'Clarriva: term dates need attention')
     to = recipients()
-    return bool(to) and send_email(to, subject, _digest_text(states, unmatched))
+    return bool(to) and events.term_dates_digest(to, _summary(states, unmatched))
 
 
 def send_digest(today=None):

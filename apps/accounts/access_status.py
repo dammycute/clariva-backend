@@ -35,6 +35,9 @@ def set_access(user, allowed):
     user.save(update_fields=['is_active'])
     if not allowed:
         end_all_sign_ins(user)
+    if user.role not in ('student', 'parent'):
+        from apps.messaging import events
+        events.safely(events.access_changed, user, allowed)             # A9: staff are told by email
 
 
 def end_all_sign_ins(user):

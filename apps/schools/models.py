@@ -132,6 +132,9 @@ class School(BaseUUIDModel):
     # Setup steps that cannot be worked out from data (the term was confirmed, the sign-in details were
     # handed out): {'handout': True}. The rest of the checklist is read from real records.
     setup_marks = models.JSONField(default=dict, blank=True)
+    # Which optional kinds of email and text the school lets go to families: {'school_life': True, 'fees': True}.
+    # Off until the school switches them on.
+    message_settings = models.JSONField(default=dict, blank=True)
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
 

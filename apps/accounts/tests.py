@@ -51,32 +51,28 @@ class GeneratedAdminEmailTests(TestCase):
     def post(self, email='new@example.com'):
         return self.client.post('/api/auth/admin/generate-login/', {'email': email}, format='json')
 
-    @override_settings(**MAIL)
-    def test_the_new_admin_is_emailed_their_login(self):
-        with mock.patch('apps.base.mail.urlopen') as sent:
-            res = self.post()
+    def test_the_new_admin_is_emailed_a_set_password_link(self):
+        from apps.messaging import send as sending
+        sending.OUTBOX.clear()
+        res = self.post()
         self.assertEqual(res.status_code, 201)
-        body = json.loads(sent.call_args[0][0].data)
-        self.assertEqual(body['to'], ['new@example.com'])
-        self.assertEqual(body['subject'], 'Your Clarriva admin login')
-        self.assertIn(res.json()['password'], body['text'])
-        self.assertIn('new@example.com', body['text'])
-        self.assertIn('/login', body['text'])
+        mail = sending.OUTBOX[-1]
+        self.assertEqual(mail['to'], 'new@example.com')
+        self.assertIn('/set-password?token=', mail['text'])
+        self.assertNotIn('password', res.json())
         self.assertTrue(res.json()['emailed'])
 
-    @override_settings(RESEND_API_KEY='')
+    @override_settings(MESSAGING_BACKEND='resend', RESEND_API_KEY='')
     def test_the_login_still_works_when_email_is_not_set_up(self):
-        with mock.patch('apps.base.mail.urlopen') as sent:
-            res = self.post()
+        res = self.post()
         self.assertEqual(res.status_code, 201)
-        sent.assert_not_called()
         self.assertFalse(res.json()['emailed'])
-        self.assertTrue(res.json()['password'])
+        self.assertIn('/set-password?token=', res.json()['link'])
 
-    @override_settings(**MAIL)
     def test_a_failed_email_does_not_lose_the_new_admin(self):
-        with mock.patch('apps.base.mail.urlopen', side_effect=OSError('down')):
+        with mock.patch('apps.messaging.send._deliver', side_effect=OSError('down')):
             res = self.post()
         self.assertEqual(res.status_code, 201)
         self.assertFalse(res.json()['emailed'])
+        self.assertTrue(res.json()['link'])
         self.assertTrue(User.objects.filter(email='new@example.com').exists())

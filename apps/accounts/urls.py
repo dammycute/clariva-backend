@@ -4,6 +4,7 @@ from .authentication import SessionTokenRefreshSerializer
 from rest_framework_simplejwt.views import TokenViewBase
 from .serializers import EmailTokenObtainPairSerializer
 from .throttling import PublicAddressThrottle
+from . import identity
 from .views import (
     SIGN_IN_LIMITS, OnboardView, AdminCreateUserView, AdminGenerateLoginView,
     ChangePasswordView, MeView, StudentLoginView, UserListView, LogoutView,
@@ -28,5 +29,15 @@ urlpatterns = [
     path('me/', MeView.as_view(), name='me'),
     path('student-login/', StudentLoginView.as_view(), name='student-login'),
     path('logout/', LogoutView.as_view(), name='logout'),
+    path('phone/send-code/', identity.PhoneSendCodeView.as_view()),
+    path('phone/verify/', identity.PhoneVerifyView.as_view()),
+    path('phone-login/send-code/', identity.PhoneLoginSendView.as_view()),
+    path('phone-login/verify/', identity.PhoneLoginVerifyView.as_view()),
+    path('password-reset/request/', identity.PasswordResetRequestView.as_view()),
+    path('password-reset/confirm/', identity.PasswordResetConfirmView.as_view()),
+    path('email/send-code/', identity.EmailSendCodeView.as_view()),
+    path('email/verify/', identity.EmailVerifyView.as_view()),
+    path('set-password/check/', identity.SetPasswordCheckView.as_view()),
+    path('set-password/', identity.SetPasswordView.as_view()),
     path('users/', UserListView.as_view(), name='user-list'),
 ]

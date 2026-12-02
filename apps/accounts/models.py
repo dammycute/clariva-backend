@@ -23,6 +23,11 @@ class User(AbstractUser):
     id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
     school = models.ForeignKey('schools.School', on_delete=models.CASCADE, null=True, blank=True)
     phone = EncryptedCharField(max_length=20, null=True, blank=True)
+    # The phone in +234 form as a keyed fingerprint (the phone itself is encrypted, so it cannot be searched),
+    # and when a code sent to it was confirmed. Only a confirmed phone can sign in.
+    phone_hash = models.CharField(max_length=64, blank=True, default='', db_index=True)
+    phone_verified_at = models.DateTimeField(null=True, blank=True)
+    email_verified_at = models.DateTimeField(null=True, blank=True)
     role = models.CharField(max_length=20, choices=ROLE_CHOICES, default='school_admin')
     avatar_url = models.URLField(null=True, blank=True)
     photo_url = models.URLField(null=True, blank=True)
@@ -52,6 +57,11 @@ class User(AbstractUser):
 
     class Meta(AbstractUser.Meta):
         ordering = ['username']
+        constraints = [
+            # A confirmed phone number belongs to one account only, so signing in by phone is unambiguous.
+            models.UniqueConstraint(fields=['phone_hash'], condition=models.Q(phone_verified_at__isnull=False) & ~models.Q(phone_hash=''),
+                                    name='unique_verified_phone'),
+        ]
 
 
 class StudentAccessCode(BaseUUIDModel):

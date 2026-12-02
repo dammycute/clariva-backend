@@ -46,41 +46,38 @@ class DemoRequestTest(TestCase):
         res = self.post(GOOD, HTTP_AUTHORIZATION='Bearer not-a-real-token')
         self.assertEqual(res.status_code, 201)
 
-    @override_settings(**MAIL)
-    def test_the_owner_is_emailed_through_resend(self):
-        with mock.patch('apps.base.mail.urlopen') as sent:
-            self.post(GOOD)
-        req = sent.call_args[0][0]
-        body = json.loads(req.data)
-        self.assertEqual(req.full_url, 'https://api.resend.com/emails')
-        self.assertEqual(req.get_header('Authorization'), 'Bearer re_test')
-        self.assertEqual(req.get_header('User-agent'), 'clarriva-backend')
-        self.assertEqual(body['to'], ['owner@example.com'])
-        self.assertEqual(body['reply_to'], 'ngozi@example.com')
-        self.assertIn('Queens College', body['subject'])
-        self.assertIn('0803 123 4567', body['text'])
+    @override_settings(DEMO_NOTIFY_EMAIL='owner@example.com')
+    def test_the_owner_is_emailed_with_a_reply_to_the_enquirer(self):
+        from apps.messaging import send as sending
+        sending.OUTBOX.clear()
+        self.post(GOOD)
+        mail = [m for m in sending.OUTBOX if m['to'] == 'owner@example.com'][0]
+        self.assertEqual(mail['reply_to'], 'ngozi@example.com')
+        self.assertIn('Queens College', mail['subject'])
+        self.assertIn('0803 123 4567', mail['text'])
         self.assertTrue(DemoRequest.objects.get().emailed)
 
-    @override_settings(**MAIL)
+    @override_settings(DEMO_NOTIFY_EMAIL='owner@example.com')
     def test_a_failing_email_does_not_lose_the_request(self):
-        with mock.patch('apps.base.mail.urlopen', side_effect=OSError('down')):
+        with mock.patch('apps.messaging.send._deliver', side_effect=OSError('down')):
             res = self.post(GOOD)
         self.assertEqual(res.status_code, 201)
         self.assertFalse(DemoRequest.objects.get().emailed)
 
-    @override_settings(RESEND_API_KEY='', DEMO_NOTIFY_EMAIL='')
+    @override_settings(MESSAGING_BACKEND='resend', RESEND_API_KEY='', DEMO_NOTIFY_EMAIL='')
     def test_without_email_settings_nothing_is_sent(self):
         with mock.patch('apps.base.mail.urlopen') as sent:
             self.assertEqual(self.post(GOOD).status_code, 201)
         sent.assert_not_called()
 
-    @override_settings(RESEND_API_KEY='re_test', DEMO_NOTIFY_EMAIL='')
+    @override_settings(DEMO_NOTIFY_EMAIL='')
     def test_platform_admins_are_emailed_when_no_address_is_configured(self):
+        from apps.messaging import send as sending
+        sending.OUTBOX.clear()
         User.objects.create_user(username='owner', email='owner@example.com',
                                  password='owner-pass-1', role='super_admin')
-        with mock.patch('apps.base.mail.urlopen') as sent:
-            self.assertEqual(self.post(GOOD).status_code, 201)
-        self.assertEqual(json.loads(sent.call_args[0][0].data)['to'], ['owner@example.com'])
+        self.assertEqual(self.post(GOOD).status_code, 201)
+        self.assertIn('owner@example.com', [m['to'] for m in sending.OUTBOX])
         self.assertTrue(DemoRequest.objects.get().emailed)
 
     def test_a_sixth_request_in_an_hour_is_refused(self):

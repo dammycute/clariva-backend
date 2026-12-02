@@ -78,7 +78,7 @@ class WhatIsDueTest(Base):
 
 class DailyEmailTest(Base):
     def run_digest(self, day):
-        with patch('apps.billing.term_dates.send_email', return_value=True) as send:
+        with patch('apps.billing.term_dates.events.term_dates_digest', return_value=True) as send:
             count = term_dates.send_digest(day)
         return count, send
 
@@ -96,13 +96,13 @@ class DailyEmailTest(Base):
         self.school('Kano')
         _, send = self.run_digest(NOV)
         self.assertEqual(send.call_count, 1)
-        text = send.call_args[0][2]
+        text = send.call_args[0][1]
         self.assertIn('Lagos', text)
         self.assertIn('Kano', text)
 
     def test_a_failed_send_is_tried_again(self):
         self.school()
-        with patch('apps.billing.term_dates.send_email', return_value=False):
+        with patch('apps.billing.term_dates.events.term_dates_digest', return_value=False):
             self.assertEqual(term_dates.send_digest(NOV), 0)
         self.assertEqual(self.run_digest(NOV)[0], 1)
 
@@ -130,7 +130,7 @@ class DailyEmailTest(Base):
 
     def test_the_first_school_in_a_state_raises_the_alarm_at_once(self):
         first = self.school()
-        with patch('apps.billing.term_dates.send_email', return_value=True) as send:
+        with patch('apps.billing.term_dates.events.term_dates_digest', return_value=True) as send:
             self.assertTrue(term_dates.alert_new_school(first, NOV))
             second = self.school()
             self.assertFalse(term_dates.alert_new_school(second, NOV))

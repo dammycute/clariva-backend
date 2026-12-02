@@ -10,6 +10,14 @@ AUDIENCE_FOR_ROLE = {
     'parent': ('All', 'Parents Only'),
 }
 MANAGE_ROLES = ('super_admin', 'school_admin', 'admin_officer', 'principal')
+STAFF_READERS = ('school_admin', 'admin_officer', 'principal', 'bursary', 'teacher')
+
+
+def audiences_for(role):
+    """The audiences whose announcements this role reads. Staff of every kind get the staff ones."""
+    if role in STAFF_READERS:
+        return ('All', 'Teachers Only')
+    return AUDIENCE_FOR_ROLE.get(role, ('All',))
 
 class Announcement(BaseUUIDModel):
     school = models.ForeignKey('schools.School', on_delete=models.CASCADE)
@@ -22,6 +30,16 @@ class Announcement(BaseUUIDModel):
 
     def __str__(self):
         return self.title
+
+
+class AnnouncementRead(BaseUUIDModel):
+    """One person has opened one announcement. It is what makes the unread marks."""
+    announcement = models.ForeignKey(Announcement, on_delete=models.CASCADE, related_name='reads')
+    user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name='announcement_reads')
+    read_at = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        constraints = [models.UniqueConstraint(fields=['announcement', 'user'], name='one_read_per_person')]
 
 
 class Notification(BaseUUIDModel):

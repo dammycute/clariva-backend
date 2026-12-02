@@ -222,6 +222,9 @@ def run_chunk(record, size=20):
         record.finished_at = timezone.now()
         record.save_data({'summary': {'created': record.created_count, 'failed': record.failed_count}})
     record.save()
+    if not remaining and (record.total >= 20 or record.failed_count):
+        from apps.messaging import events
+        events.safely(events.import_finished, record)                  # D2: a large or troubled import
     return {'done': record.created_count + record.failed_count, 'total': record.total,
             'finished': not remaining, 'created': made,
             'failed': [{'row': int(k), 'error': v['error']} for k, v in done.items() if v['status'] == 'failed']}
