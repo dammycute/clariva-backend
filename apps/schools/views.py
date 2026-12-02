@@ -186,43 +186,8 @@ class SchoolViewSet(viewsets.ModelViewSet):
     @action(detail=True, methods=['get'])
     def setup_status(self, request, pk=None):
         """The setup checklist, worked out from the school's real records. Counts only, no personal details."""
-        from django.db.models import Q
-        from apps.classes.models import Class, Level
-        from apps.exams.models import Subject
-        from apps.fees.models import FeeItem
-        from apps.students.models import StudentProfile
-
-        school = self.get_object()
-        marks = school.setup_marks or {}
-        on = list(Level.objects.filter(school=school, is_active=True).order_by('order').values_list('name', flat=True))
-        classes = Class.objects.filter(school=school).count()
-        subjects = Subject.objects.filter(school=school, year_group__in=on)
-        total_subjects = subjects.count()
-        with_teacher = subjects.filter(Q(teacher__isnull=False) | Q(teaching_assignments__isnull=False)).distinct().count()
-        staff = User.objects.filter(school=school).exclude(role__in=('student', 'parent', 'school_admin')).count()
-        students = StudentProfile.objects.filter(school=school).count()
-        fee_items = FeeItem.objects.filter(school=school).count()
-        grading = (GradingConfig.objects.filter(school=school).exists()
-                   or SectionGrading.objects.filter(school=school).exists() or bool(marks.get('grading')))
-
-        def plural(n, one, many):
-            return f'{n} {one if n == 1 else many}'
-
-        now = f'{school.current_term} {school.current_academic_year}'
-        steps = [
-            {'id': 1, 'done': bool(marks.get('year_term')), 'detail': now if marks.get('year_term') else f'Now set to {now}'},
-            {'id': 2, 'done': bool(on), 'detail': f'{len(on)} levels on ({on[0]} to {on[-1]})' if on else 'No level is switched on'},
-            {'id': 3, 'done': classes > 0, 'detail': plural(classes, 'class', 'classes')},
-            {'id': 4, 'done': total_subjects > 0, 'detail': plural(total_subjects, 'subject', 'subjects')},
-            {'id': 5, 'done': grading, 'detail': 'Saved' if grading else 'The standard scales are in use'},
-            {'id': 6, 'done': staff > 0, 'detail': plural(staff, 'staff member', 'staff members')},
-            {'id': 7, 'done': with_teacher > 0,
-             'detail': f'{with_teacher} of {total_subjects} subjects {"has" if with_teacher == 1 else "have"} a teacher'},
-            {'id': 8, 'done': students > 0, 'detail': plural(students, 'student', 'students')},
-            {'id': 9, 'done': bool(marks.get('handout')), 'detail': 'Handed out' if marks.get('handout') else 'Not yet'},
-            {'id': 10, 'done': fee_items > 0, 'detail': plural(fee_items, 'fee', 'fees')},
-        ]
-        return Response({'steps': steps})
+        from .setup import setup_steps
+        return Response({'steps': setup_steps(self.get_object())})
 
     @action(detail=True, methods=['post'])
     def setup_mark(self, request, pk=None):
@@ -425,6 +390,32 @@ class SchoolViewSet(viewsets.ModelViewSet):
                       'Ask the platform team to restore from a database backup.'},
             status=status.HTTP_403_FORBIDDEN,
         )
+
+
+@api_view(['GET'])
+@permission_classes([permissions.IsAuthenticated, IsSuperAdmin])
+def setup_overview(request):
+    """How far each recent school has got with setup, so the platform team can help the ones that stopped.
+    Counts only. A school is "stuck" when it is over a week old and fewer than 8 of the 10 steps are done."""
+    from datetime import timedelta
+    from django.utils import timezone
+    from apps.students.models import StudentProfile
+    from .setup import setup_steps
+    now = timezone.now()
+    rows = []
+    for school in School.objects.filter(status='active').order_by('-created_at')[:60]:
+        steps = setup_steps(school)
+        done = sum(1 for st in steps if st['done'])
+        first_open = next((st['id'] for st in steps if not st['done']), None)
+        age_days = (now - school.created_at).days if school.created_at else 0
+        rows.append({
+            'id': str(school.id), 'name': school.name, 'subdomain': school.subdomain, 'age_days': age_days,
+            'done': done, 'total': len(steps), 'next_step': first_open,
+            'students': StudentProfile.objects.filter(school=school).count(),
+            'stuck': age_days >= 7 and done < 8,
+        })
+    rows.sort(key=lambda r: (not r['stuck'], r['done']))
+    return Response(rows)
 
 
 @api_view(['GET'])
