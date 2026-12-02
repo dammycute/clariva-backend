@@ -24,7 +24,7 @@ def valid_signature(secret, body, header):
     if not (secret and header):
         return False
     expected = hmac.new(secret.encode(), body, hashlib.sha512).hexdigest()
-    return hmac.compare_digest(expected, str(header).strip().lower())
+    return hmac.compare_digest(expected.encode(), str(header).strip().lower().encode())
 
 
 class TermiiWebhookView(APIView):

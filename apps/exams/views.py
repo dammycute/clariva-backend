@@ -486,6 +486,10 @@ class ExamSerializer(serializers.ModelSerializer):
             class_list = classes if classes is not None else list(instance.classes.all())
             if not class_list and not instance.class_group_id and not attrs.get('class_group'):
                 raise serializers.ValidationError({'classes': 'Choose which classes this exam is for before publishing.'})
+            if not (attrs.get('subject') or instance.subject_id):
+                raise serializers.ValidationError({'subject': 'Choose a subject before publishing.'})
+            if any(not (q.options or []) for q in Question.objects.filter(exam=instance, question_type='mcq')):
+                raise serializers.ValidationError({'status': 'A multiple-choice question has no options.'})
         return attrs
 
     def _sync_legacy_class(self, instance, validated):
