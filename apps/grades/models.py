@@ -9,20 +9,18 @@ MARKS = ('ca1', 'ca2', 'assignment', 'exam')
 HAS_MARKS = Q(ca1__isnull=False) | Q(ca2__isnull=False) | Q(assignment__isnull=False) | Q(exam__isnull=False)
 
 
-def config_for_school(school_id):
-    """The school's grading settings, read fresh so a saved change applies at once.
+def config_for_school(school_id, year_group=None):
+    """The grading scale for a school, or for one of its year groups, read fresh so a saved
+    change applies at once.
 
     A school that has never opened its grading settings is still marked on the defaults, so a
     mark always gets a letter (which is what the mark limits already use).
     """
-    from apps.schools.models import DEFAULT_COMPONENTS, DEFAULT_GRADE_BOUNDARIES, GradingConfig
+    from apps.schools.grading import grading_for
 
     if not school_id:
         return None
-    config = GradingConfig.objects.filter(school_id=school_id).first()
-    if config is not None:
-        return config
-    return GradingConfig(components=DEFAULT_COMPONENTS, grade_boundaries=DEFAULT_GRADE_BOUNDARIES)
+    return grading_for(school_id, year_group)
 
 
 class Grade(BaseUUIDModel):
@@ -59,7 +57,7 @@ class Grade(BaseUUIDModel):
         entered = [getattr(self, field) for field in MARKS if getattr(self, field) is not None]
         self.total = sum(entered) if entered else None
         self.grade = None
-        config = config_for_school(self.school_id)
+        config = config_for_school(self.school_id, self.subject.year_group)
         if self.total is not None and config is not None:
             self.grade = config.get_grade(float(self.total))
 

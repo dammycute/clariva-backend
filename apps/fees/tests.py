@@ -107,6 +107,11 @@ class AutoInvoiceTest(FeeBase):
         self.assertEqual(rows[0]['class_name'], 'JSS1A')
         self.assertEqual(rows[0]['class_group'], str(self.jss1a.id))
 
+    def test_an_invoice_carries_the_admission_number_for_receipts(self):
+        self._fee()
+        rows = self.api.get('/api/fees/invoices/', {'class_group': str(self.jss1a.id)}).json()['results']
+        self.assertEqual(rows[0]['admission_no'], self.s1.student_profile.admission_no)
+
     def test_creating_an_announcement_works(self):
         res = self.admin_api.post('/api/comms/', {'title': 'Hi', 'body': 'School resumes'}, format='json')
         self.assertEqual(res.status_code, 201, res.content)

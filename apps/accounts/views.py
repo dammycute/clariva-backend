@@ -192,17 +192,23 @@ class StudentLoginView(generics.GenericAPIView):
         student_id = request.data.get('student_id', '').strip()
         password = request.data.get('password', '')
         school_id = request.data.get('school_id')
+        school_code = str(request.data.get('school') or '').strip().lower()
 
         if not student_id:
             return Response({'detail': 'Student ID is required'}, status=status.HTTP_400_BAD_REQUEST)
         if not password:
             return Response({'detail': 'Password is required'}, status=status.HTTP_400_BAD_REQUEST)
-        # Admission numbers are unique across the system, so the school is optional.
+        # A school keeps its own admission numbers, so two schools can share one. The school (its
+        # address name) is optional while the number is only used once; a shared number needs it.
         # The generated login email or username also works.
         students = User.objects.filter(role='student')
         if school_id:
             students = students.filter(school_id=school_id)
-        user = (students.filter(student_profile__admission_no__in=[student_id, student_id.upper()]).first()
+        if school_code:
+            students = students.filter(school__subdomain__iexact=school_code)
+        by_number = list(students.filter(
+            student_profile__admission_no__in=[student_id, student_id.upper()])[:2])
+        user = (by_number[0] if len(by_number) == 1 else None
                 or students.filter(email__iexact=student_id).first()
                 or students.filter(username__iexact=student_id).first())
         if user is None:

@@ -1,24 +1,27 @@
 """Who may enter marks for a subject or class.
 
-Until the role table is approved (Step 6/8), this uses the links that already exist:
-the subject's own teacher, and the class's form teacher.
+The rule itself is in apps.teaching: a subject's teacher (its default, or the one given to a
+class) and a class's form teacher.
 """
 
 ADMIN_WRITE_ROLES = {'super_admin', 'school_admin', 'admin_officer', 'principal'}
 
 
 def may_enter_marks(user, subject, student=None, class_obj=None):
+    """Admins always. A teacher for the subject in the student's class (apps.teaching), or the
+    form teacher of that class for any subject."""
+    from apps.teaching import teaches
     role = getattr(user, 'role', None)
     if role in ADMIN_WRITE_ROLES:
         return True
     if role != 'teacher':
         return False
-    if subject is not None and subject.teacher_id == user.id:
-        return True
     if class_obj is None and student is not None:
         profile = getattr(student, 'student_profile', None)
         class_obj = getattr(profile, 'class_group', None) if profile else None
-    return bool(class_obj and class_obj.form_teacher_id == user.id)
+    if class_obj is not None and class_obj.form_teacher_id == user.id:
+        return True
+    return teaches(user, subject, class_obj)
 
 
 def may_change_grade(user, grade):

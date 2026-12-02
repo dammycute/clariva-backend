@@ -164,6 +164,7 @@ class ReportCard(BaseUUIDModel):
     total_possible = models.DecimalField(max_digits=7, decimal_places=2, null=True, blank=True)
     average = models.DecimalField(max_digits=5, decimal_places=2, null=True, blank=True)
     class_rank = models.IntegerField(null=True, blank=True)
+    grading_key = models.JSONField(default=list, blank=True, help_text='The grade boundaries these marks were graded with')
     is_released = models.BooleanField(default=False)
     released_at = models.DateTimeField(null=True, blank=True)
     released_by = models.ForeignKey('accounts.User', on_delete=models.SET_NULL, null=True, blank=True, related_name='released_cards')

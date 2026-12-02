@@ -79,6 +79,16 @@ class SchoolSerializer(serializers.ModelSerializer):
         domain = (getattr(settings, 'PLATFORM_DOMAIN', '') or '').strip()
         return f'https://{obj.subdomain}.{domain}' if domain and obj.subdomain else ''
 
+    def validate_current_academic_year(self, value):
+        """One shape for every screen: 2026/2027, the second year one after the first."""
+        text = str(value or '').strip()
+        if self.instance is not None and text == self.instance.current_academic_year:
+            return text                               # an older value that is not being changed
+        match = re.fullmatch(r'(\d{4})/(\d{4})', text)
+        if not match or int(match.group(2)) != int(match.group(1)) + 1:
+            raise serializers.ValidationError('Write the academic year like 2026/2027.')
+        return text
+
     def validate_subdomain(self, value):
         if self.instance is not None and value == self.instance.subdomain:
             return value                              # an older address that is not being changed

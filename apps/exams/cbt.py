@@ -96,13 +96,14 @@ def results_visible(exam: Exam) -> bool:
     return exam.release_mode == 'immediate' or exam.results_released
 
 
-def component_max(school, component: str):
-    """The maximum marks the school gave this component (CA 1, exam ...), else the old defaults."""
-    config = getattr(school, 'grading_config', None)
-    if config:
-        for c in config.components or []:
-            if c.get('key') == component and c.get('enabled', True) and c.get('max'):
-                return Decimal(str(c['max']))
+def component_max(school, component: str, year_group=None):
+    """The maximum marks the school gave this component (CA 1, exam ...) for a year group, else the old defaults."""
+    from apps.schools.grading import grading_for
+
+    scale = grading_for(school.id, year_group)
+    for c in scale.components or []:
+        if c.get('key') == component and c.get('enabled', True) and c.get('max'):
+            return Decimal(str(c['max']))
     return Decimal(EXAM_DEFAULT_MAX if component == 'exam' else CA_DEFAULT_MAX)
 
 
@@ -113,7 +114,7 @@ def post_grade(session: ExamSession) -> None:
     exam = session.exam
     if not (exam.component and exam.subject_id and session.total_marks):
         return
-    maximum = component_max(exam.school, exam.component)
+    maximum = component_max(exam.school, exam.component, exam.subject.year_group)
     scaled = (Decimal(session.score) / Decimal(session.total_marks) * maximum).quantize(Decimal('0.01'))
 
     grade, created = Grade.objects.get_or_create(

@@ -74,7 +74,7 @@ class GradeSerializer(serializers.ModelSerializer):
             if not self._may_write(user, subject, student):
                 raise PermissionDenied('You do not teach this subject or class.')
 
-        self._check_marks(attrs, school)
+        self._check_marks(attrs, school, subject)
         return attrs
 
     @staticmethod
@@ -86,8 +86,8 @@ class GradeSerializer(serializers.ModelSerializer):
         return may_enter_marks(user, subject, student=student)
 
     @staticmethod
-    def _check_marks(attrs, school):
-        config = config_for_school(school.id)
+    def _check_marks(attrs, school, subject=None):
+        config = config_for_school(school.id, getattr(subject, 'year_group', None))
         components = config.components if config else DEFAULT_COMPONENTS
         limits = {
             c.get('key'): c for c in components if c.get('key') in MARKS
