@@ -282,6 +282,79 @@ def _ensure_no_attempts(exam):
         })
 
 
+COMPONENT_NAMES = {'ca1': 'Test 1', 'ca2': 'Test 2', 'assignment': 'Assignment', 'exam': 'End-of-term exam'}
+
+
+def _overlaps(a, b):
+    return all((a.start_time, a.end_time, b.start_time, b.end_time)) and a.start_time < b.end_time and b.start_time < a.end_time
+
+
+def publish_check(exam, user):
+    """Everything the publish page shows. `blocking` stops publishing; `warnings` do not."""
+    from apps.students.models import StudentProfile
+    from apps.teaching import exam_class_problem
+    classes = list(exam.classes.all()) or ([exam.class_group] if exam.class_group_id else [])
+    questions = list(Question.objects.filter(exam=exam))
+    total = sum(q.mark or 0 for q in questions)
+    blocking, warnings = [], []
+    if not questions:
+        blocking.append('Add at least one question.')
+    if not classes:
+        blocking.append('Choose which classes this is for.')
+    if exam.subject is None:
+        blocking.append('Choose a subject.')
+    elif classes:
+        problem = exam_class_problem(user, exam.subject, classes)
+        if problem:
+            blocking.append(problem)
+    for q in questions:
+        if q.question_type == 'mcq' and not (q.options or []):
+            blocking.append('A multiple-choice question has no options.')
+            break
+    if exam.start_time and exam.end_time:
+        window = (exam.end_time - exam.start_time).total_seconds() / 60
+        if window < exam.duration_mins:
+            warnings.append(f'It is open for {int(window)} minutes but students are given {exam.duration_mins}. Some will be stopped early.')
+    clashes = []
+    others = Exam.objects.filter(school=exam.school, status__in=('draft', 'published')).exclude(pk=exam.pk)
+    for other in others.prefetch_related('classes'):
+        shared = {c.name for c in (list(other.classes.all()) or ([other.class_group] if other.class_group_id else []))} & {c.name for c in classes}
+        if shared and _overlaps(exam, other):
+            clashes.append({'title': other.title, 'classes': sorted(shared)})
+    for clash in clashes:
+        warnings.append(f"{', '.join(clash['classes'])} also has \"{clash['title']}\" at the same time.")
+    students = StudentProfile.objects.filter(school=exam.school, class_group__in=classes).count() if classes else 0
+    graded = exam.component in GRADED_COMPONENTS
+    return {
+        'title': exam.title, 'status': exam.status,
+        'subject': exam.subject.name if exam.subject else None,
+        'classes': [c.name for c in classes], 'students': students,
+        'questions': len(questions), 'total_marks': total,
+        'duration_mins': exam.duration_mins, 'start_time': exam.start_time, 'end_time': exam.end_time,
+        'component': exam.component, 'counts_as': COMPONENT_NAMES.get(exam.component) if graded else None,
+        'scores': 'held until you release them' if exam.release_mode == 'on_release' else 'shown to students right after they finish',
+        'blocking': blocking, 'warnings': warnings, 'can_publish': not blocking and exam.status == 'draft',
+    }
+
+
+def exam_rule_problems(school):
+    """Every exam of this school whose classes do not take its subject, or that has no subject. The
+    old data is not changed or hidden; this only lists it so an admin can fix it."""
+    from apps.teaching import class_takes_subject
+    rows = []
+    exams = Exam.objects.filter(school=school).exclude(status='archived').select_related('subject').prefetch_related('classes')
+    for exam in exams:
+        classes = list(exam.classes.all()) or ([exam.class_group] if exam.class_group_id else [])
+        if exam.subject is None:
+            rows.append({'id': str(exam.id), 'title': exam.title, 'status': exam.status, 'problem': 'It has no subject.'})
+            continue
+        wrong = [c.name for c in classes if not class_takes_subject(c, exam.subject)]
+        if wrong:
+            rows.append({'id': str(exam.id), 'title': exam.title, 'status': exam.status,
+                         'problem': f"{', '.join(wrong)} does not take {exam.subject.name}."})
+    return rows
+
+
 class ExamSerializer(serializers.ModelSerializer):
     subject_name = serializers.SerializerMethodField()
     class_name = serializers.SerializerMethodField()
@@ -372,6 +445,24 @@ class ExamSerializer(serializers.ModelSerializer):
         subject = attrs.get('subject')
         if subject is not None and subject.school_id != user.school_id:
             raise serializers.ValidationError({'subject': 'Choose a subject from your own school.'})
+
+        # Plan S13: the classes must take the subject, and a teacher must teach them. Checked when the
+        # subject or classes change, or when the exam is published, so an old exam that breaks the rule
+        # can still have its title or time edited.
+        publishing_now = attrs.get('status') == 'published' and (instance is None or instance.status != 'published')
+        if 'subject' in attrs or 'classes' in attrs or publishing_now:
+            chosen_subject = attrs.get('subject', getattr(instance, 'subject', None))
+            if 'classes' in attrs:
+                chosen_classes = list(attrs['classes'])
+            elif instance is not None:
+                chosen_classes = list(instance.classes.all()) or ([instance.class_group] if instance.class_group_id else [])
+            else:
+                chosen_classes = []
+            if chosen_subject is not None:
+                from apps.teaching import exam_class_problem
+                problem = exam_class_problem(user, chosen_subject, chosen_classes)
+                if problem:
+                    raise serializers.ValidationError({'classes': problem})
 
         start = attrs.get('start_time', getattr(instance, 'start_time', None))
         end = attrs.get('end_time', getattr(instance, 'end_time', None))
@@ -546,6 +637,39 @@ class ExamViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
             raise ValidationError({'error': 'Students have taken this exam. Archive it instead of deleting it.'})
         return super().perform_destroy(instance)
 
+    @action(detail=False, methods=['get'])
+    def choices(self, request):
+        """Step 1 of making an exam: the subjects this person may set one for, each with the classes
+        that take it (and, for a teacher, that they teach it in). Nothing else is offered."""
+        user = request.user
+        if user.role not in STAFF_WRITE_ROLES:
+            raise PermissionDenied('Only staff can set tests and assignments.')
+        from apps.teaching import classes_taking_subject, teaches
+        subjects = Subject.objects.filter(school_id=user.school_id).order_by('year_group', 'name')
+        rows = []
+        for subject in subjects:
+            classes = classes_taking_subject(subject)
+            if user.role == 'teacher':
+                classes = [c for c in classes if teaches(user, subject, c)]
+            if classes:
+                rows.append({'subject': str(subject.id), 'name': subject.name, 'year_group': subject.year_group,
+                             'classes': [{'id': str(c.id), 'name': c.name} for c in sorted(classes, key=lambda c: c.name)]})
+        return Response(rows)
+
+    @action(detail=True, methods=['get'])
+    def publish_check(self, request, pk=None):
+        """The last page before publishing: what students will see, and what is wrong or worth knowing."""
+        exam = self.get_object()
+        _check_can_manage(request.user, exam)
+        return Response(publish_check(exam, request.user))
+
+    @action(detail=False, methods=['get'])
+    def rule_problems(self, request):
+        """Exams already saved that break the class rules (plan S13). Admins only; nothing is changed."""
+        if request.user.role not in ADMIN_ROLES:
+            raise PermissionDenied('Only school admins can see this.')
+        return Response(exam_rule_problems(request.user.school))
+
     # -- student: start or resume --
     @action(detail=True, methods=['post'])
     def start(self, request, pk=None):
@@ -614,6 +738,19 @@ class ExamViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         original = self.get_object()
         _check_can_manage(request.user, original)
 
+        # "Copy for another class": the same rules as making an exam apply to the classes chosen.
+        chosen = None
+        if request.data.get('classes') is not None:
+            ids = request.data.get('classes') or []
+            chosen = list(Class.objects.filter(school_id=original.school_id, pk__in=ids))
+            if not chosen or len(chosen) != len(set(map(str, ids))):
+                raise ValidationError({'classes': 'Choose classes from your own school.'})
+            if original.subject is not None:
+                from apps.teaching import exam_class_problem
+                problem = exam_class_problem(request.user, original.subject, chosen)
+                if problem:
+                    raise ValidationError({'classes': problem})
+
         new_exam = Exam.objects.create(
             school=original.school,
             title=f'Copy of {original.title}',
@@ -631,7 +768,10 @@ class ExamViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
             time_limit_enforced=original.time_limit_enforced,
             status='draft',
         )
-        new_exam.classes.set(original.classes.all())
+        new_exam.classes.set(chosen if chosen is not None else original.classes.all())
+        if chosen:
+            new_exam.class_group = sorted(chosen, key=lambda c: c.name)[0]
+            new_exam.save(update_fields=['class_group'])
         for q in Question.objects.filter(exam=original):
             Question.objects.create(
                 school=original.school, exam=new_exam, body=q.body, image_url=q.image_url,
