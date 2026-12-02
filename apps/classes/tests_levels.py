@@ -241,8 +241,9 @@ from django.test import TransactionTestCase
 class BackfillMigrationTest(TransactionTestCase):
     """Schools that exist before levels were saved get theirs, and nothing is renamed."""
 
-    before = [('classes', '0002_level')]
-    after = [('classes', '0003_fill_levels_for_existing_schools')]
+    # The schools migration is pinned too, so the old-state School model has every column the table has.
+    before = [('classes', '0002_level'), ('schools', '0005_setup_marks')]
+    after = [('classes', '0003_fill_levels_for_existing_schools'), ('schools', '0005_setup_marks')]
 
     def migrate(self, targets):
         executor = MigrationExecutor(connection)

@@ -17,7 +17,7 @@ RESERVED_SUBDOMAINS = {
 # (which decides the billing calendar) stay with the platform admin.
 SCHOOL_ADMIN_EDITABLE = {
     'name', 'logo_url', 'accent_color', 'address', 'lga', 'school_type', 'proprietor_name',
-    'proprietor_phone', 'current_term', 'current_academic_year', 'single_device_students',
+    'proprietor_phone', 'current_term', 'current_academic_year', 'single_device_students', 'message_settings',
 }
 
 
@@ -74,6 +74,16 @@ class SchoolSerializer(serializers.ModelSerializer):
             for name in LEADERS_ONLY_FIELDS:
                 data.pop(name, None)
         return data
+
+    def validate_message_settings(self, value):
+        """Only the three known switches, each on or off. Nothing else is stored."""
+        if not isinstance(value, dict):
+            raise serializers.ValidationError('Send the message switches as a list of on or off values.')
+        clean = {}
+        for key in ('school_life', 'fees', 'sms'):
+            if key in value:
+                clean[key] = bool(value[key]) if isinstance(value[key], bool) else str(value[key]).lower() == 'true'
+        return clean
 
     def get_portal_url(self, obj):
         domain = (getattr(settings, 'PLATFORM_DOMAIN', '') or '').strip()

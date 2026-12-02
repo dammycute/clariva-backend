@@ -164,6 +164,8 @@ class InitializePaymentView(APIView):
             )
         except paystack.PaystackError as exc:
             Payment.objects.filter(pk=payment.pk).update(status='failed')
+            from apps.messaging import events
+            events.safely(events.payment_failed, school, payment.reference)                       # B4
             raise PaymentProblem(str(exc), code='paystack_unavailable', status_code=502)
 
         return Response({

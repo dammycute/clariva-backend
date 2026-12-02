@@ -55,3 +55,35 @@ def marks_visible_to(user):
     return (Q(Exists(mine))
             | (Q(subject__teacher=user) & ~Q(Exists(anyone)))
             | Q(student__student_profile__class_group__form_teacher=user))
+
+
+def _level_key(value):
+    """'JSS 1', 'jss1' and 'JSS1' are the same level."""
+    return ''.join(str(value or '').split()).lower()
+
+
+def class_takes_subject(class_obj, subject):
+    """Does this class take this subject? A subject with no year group is open to every class;
+    otherwise the class must be in that year group (plan S13)."""
+    if class_obj is None or subject is None:
+        return False
+    if not _level_key(subject.year_group):
+        return True
+    return _level_key(class_obj.year_group) == _level_key(subject.year_group)
+
+
+def classes_taking_subject(subject):
+    """The classes of the subject's school that take it."""
+    classes = Class.objects.filter(school_id=subject.school_id)
+    return [c for c in classes if class_takes_subject(c, subject)]
+
+
+def exam_class_problem(user, subject, classes):
+    """The plain-words reason these classes cannot sit an exam in this subject, or ''.
+    Every class must take the subject; a teacher must also teach each of them."""
+    for class_obj in classes:
+        if not class_takes_subject(class_obj, subject):
+            return f'{class_obj.name} does not take {subject.name}. Choose only classes that take it.'
+        if getattr(user, 'role', None) == 'teacher' and not teaches(user, subject, class_obj):
+            return f'You do not teach {subject.name} in {class_obj.name}.'
+    return ''

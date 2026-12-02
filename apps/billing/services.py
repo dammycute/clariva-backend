@@ -372,6 +372,7 @@ def fulfil_payment(payment, payload):
         if locked.status == 'paid':
             return locked
         problem = _needs_review(locked, school)
+        was_lapsed = billing_state(school.access_until) == 'lapsed' if school.access_until else False
         locked.status = 'paid'
         locked.channel = (data.get('channel') or '')[:30]
         paid_at = data.get('paid_at')
@@ -394,8 +395,11 @@ def fulfil_payment(payment, payload):
 
     invalidate(locked.school_id)
     try:
+        from apps.messaging import events
         from .emails import send_receipt
-        send_receipt(locked)
+        send_receipt(locked)                                                     # B3 (and P3 for the team)
+        if was_lapsed and not problem:
+            events.safely(events.access_restored, School.objects.get(pk=locked.school_id))     # B9R
     except Exception:                                  # a mail problem must not undo a payment
         pass
     return locked
@@ -416,6 +420,11 @@ def apply_manual_payment(school, blocks, academic_year, term, access_until, cove
     )
     School.objects.filter(pk=school.pk, status='pending').update(status='active')
     invalidate(school.pk)
+    from apps.messaging import events
+    if kind in ('refund', 'correction', 'reversal'):
+        events.safely(events.payment_corrected, school, payment.reference, amount, note or kind)   # B12
+    else:
+        events.safely(events.cover_changed, school, note or f'{kind}: cover until {access_until:%d %b %Y}', blocks * 50 + 10)   # B11
     return payment
 
 

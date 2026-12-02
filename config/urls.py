@@ -3,6 +3,8 @@ from django.contrib import admin
 from django.urls import path, include
 from .views import health_check
 
+from apps.home import home as home_view
+
 urlpatterns = [
     path('health/', health_check, name='health-check'),
     path('api/auth/', include('apps.accounts.urls')),
@@ -10,6 +12,7 @@ urlpatterns = [
     path('api/students/', include('apps.students.urls')),
     path('api/classes/', include('apps.classes.urls')),
     path('api/imports/', include('apps.imports.urls')),
+    path('api/messaging/', include('apps.messaging.urls')),
     path('api/staff/', include('apps.staff.urls')),
     path('api/fees/', include('apps.fees.urls')),
     path('api/locations/', include('apps.locations.urls')),
@@ -21,6 +24,7 @@ urlpatterns = [
     path('api/comms/', include('apps.comms.urls')),
     path('api/audit/', include('apps.audit.urls')),
     path('api/portal/', include('apps.guardian.urls')),
+    path('api/home/', home_view),
     path('api/leads/', include('apps.leads.urls')),
     path('api/billing/', include('apps.billing.urls')),
 ]

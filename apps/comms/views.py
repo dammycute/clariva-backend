@@ -1,7 +1,10 @@
 from django.db.models import Q
+from django.utils import timezone
 from rest_framework import serializers, viewsets
+from rest_framework.decorators import action
 from rest_framework.response import Response
 from apps.mixins import SchoolFilterMixin
+from apps.messaging import events
 from .models import AUDIENCES, AUDIENCE_FOR_ROLE, MANAGE_ROLES, Announcement, Notification
 
 
@@ -53,6 +56,43 @@ class AnnouncementViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         # `school` is read-only on the serializer, so it must be set here or the insert fails.
         instance = serializer.save(school=self.request.user.school, created_by=self.request.user)
         self._log_activity(instance, 'created')
+        if instance.published_at:
+            self._tell_families(instance)
+
+    def perform_update(self, serializer):
+        was_published = bool(serializer.instance.published_at)
+        instance = serializer.save()
+        self._log_activity(instance, 'updated')
+        if instance.published_at and not was_published:
+            self._tell_families(instance)
+
+    def _tell_families(self, announcement):
+        """Email the families it is for, once, when it is published. Off unless the school switched school
+        mail on, and a mail problem never undoes the publishing."""
+        if announcement.audience in ('Teachers Only',):
+            return
+        from apps.students.models import StudentProfile
+        students = [p.user for p in StudentProfile.objects.filter(school=announcement.school).select_related('user')]
+        events.safely(events.announcement, announcement.school, announcement.title, announcement.body, students)
+
+    @action(detail=True, methods=['post'])
+    def publish(self, request, pk=None):
+        item = self.get_object()
+        if not item.published_at:
+            item.published_at = timezone.now()
+            item.save(update_fields=['published_at'])
+            self._log_activity(item, 'published')
+            self._tell_families(item)
+        return Response(self.get_serializer(item).data)
+
+    @action(detail=True, methods=['post'])
+    def unpublish(self, request, pk=None):
+        item = self.get_object()
+        if item.published_at:
+            item.published_at = None
+            item.save(update_fields=['published_at'])
+            self._log_activity(item, 'unpublished')
+        return Response(self.get_serializer(item).data)
 
 
 class NotificationSerializer(serializers.ModelSerializer):

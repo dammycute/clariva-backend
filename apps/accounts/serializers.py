@@ -210,6 +210,8 @@ class UserSerializer(serializers.ModelSerializer):
     guardian_email = serializers.SerializerMethodField()
     student_status = serializers.SerializerMethodField()
     academic_year = serializers.SerializerMethodField()
+    phone_verified = serializers.SerializerMethodField()
+    email_verified = serializers.SerializerMethodField()
 
     class Meta:
         model = User
@@ -219,11 +221,18 @@ class UserSerializer(serializers.ModelSerializer):
             'date_of_birth', 'gender', 'lga_of_origin', 'state_of_origin',
             'admission_no', 'class_group', 'class_name', 'guardian_name',
             'guardian_phone', 'guardian_email', 'student_status', 'academic_year',
+            'phone_verified', 'email_verified',
         )
         read_only_fields = (
             'id', 'username', 'email', 'role', 'is_active', 'must_change_password', 'walkthrough_done',
             'school', 'school_id',
         )
+
+    def get_phone_verified(self, obj):
+        return bool(obj.phone_verified_at and obj.phone)
+
+    def get_email_verified(self, obj):
+        return bool(obj.email_verified_at and obj.email)
 
     def get_class_name(self, obj):
         sp = getattr(obj, 'student_profile', None)
