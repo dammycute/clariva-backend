@@ -182,3 +182,13 @@ def missing_for(kind, mapping):
     if kind == 'staff' and 'email' not in chosen:
         problems.append('Staff need an email address. Say which column holds it.')
     return problems
+
+
+def describe_fields(kind):
+    """What the tool understands, for the on-screen instructions: each field, what it means, the
+    headings it also recognises, and whether it is needed."""
+    out = []
+    for key, info in fields_for(kind).items():
+        also = [w.title() for w in SYNONYMS[kind].get(key, [])][:6]
+        out.append({'key': key, **info, 'also_called': also})
+    return out

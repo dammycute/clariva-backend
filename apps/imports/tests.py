@@ -272,6 +272,23 @@ class AnalyseTest(ImportBase):
         self.assertEqual(self.as_user(self.other_admin).get(f'/api/imports/{data["id"]}/').status_code, 403)
 
 
+class InstructionsTest(ImportBase):
+
+    def test_the_fields_come_with_help_and_other_names(self):
+        res = self.as_user(self.admin).get('/api/imports/fields/?kind=students')
+        self.assertEqual(res.status_code, 200, res.content)
+        fields = {f['key']: f for f in res.json()['fields']}
+        self.assertIn('Surname', fields['last_name']['also_called'])
+        self.assertTrue(fields['gender']['help'])
+        self.assertEqual(res.json()['max_rows'], 2000)
+
+    def test_only_people_who_may_import_read_the_instructions(self):
+        student = make_user('s@q.test', 'student', self.school)
+        self.assertEqual(self.as_user(student).get('/api/imports/fields/?kind=students').status_code, 403)
+        self.assertEqual(self.as_user(self.form).get('/api/imports/fields/?kind=staff').status_code, 403)
+        self.assertEqual(self.as_user(self.admin).get('/api/imports/fields/?kind=pets').status_code, 400)
+
+
 class PlanTest(ImportBase):
 
     def config(self, data, **extra):

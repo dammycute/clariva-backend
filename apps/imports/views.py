@@ -63,6 +63,16 @@ class ImportViewSet(viewsets.ViewSet):
             rows = [r for r in rows if r.created_by_id == request.user.id]
         return Response([self._summary(r) for r in rows if self._may_import(request.user, r.kind)])
 
+    def fields(self, request):
+        """The columns the tool understands, with plain-words help, for the instructions page."""
+        kind = request.query_params.get('kind')
+        if kind not in ('students', 'staff'):
+            return Response({'error': 'Say whether you are importing students or staff.'}, status=400)
+        if not self._may_import(request.user, kind):
+            raise PermissionDenied('You cannot import this.')
+        return Response({'kind': kind, 'fields': columns.describe_fields(kind),
+                         'max_rows': reader.MAX_ROWS, 'max_mb': reader.MAX_BYTES // (1024 * 1024)})
+
     def create(self, request):
         kind = request.data.get('kind')
         if kind not in ('students', 'staff'):

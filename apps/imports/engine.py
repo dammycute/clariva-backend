@@ -61,7 +61,7 @@ def analyze(record, sheet_index=None, header_row=None):
         'mapping': mapping,
         'row_count': len(body),
         'too_many': len(body) > MAX_ROWS,
-        'fields': [{'key': k, **v} for k, v in fields.items()],
+        'fields': columns.describe_fields(record.kind),
         'problems': columns.missing_for(record.kind, mapping),
     }
 
