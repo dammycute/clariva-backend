@@ -282,7 +282,7 @@ def _ensure_no_attempts(exam):
         })
 
 
-COMPONENT_NAMES = {'ca1': 'Test 1', 'ca2': 'Test 2', 'assignment': 'Assignment', 'exam': 'End-of-term exam'}
+COMPONENT_NAMES = {'ca1': 'Test 1', 'ca2': 'Test 2', 'assignment': 'Assignment', 'exam': 'Exam'}
 
 
 def _overlaps(a, b):
@@ -418,15 +418,6 @@ class ExamSerializer(serializers.ModelSerializer):
         value = {'ongoing': 'published', 'completed': 'closed'}.get(value, value)
         if value not in Exam.STATUS_CHOICES:
             raise serializers.ValidationError('Status must be draft, published, closed or archived.')
-        return value
-
-    def validate_component(self, value):
-        """Tests and assignments only. The end-of-term exam is not taken on screen, so it is no longer
-        offered; an exam already saved as counting towards it can still be edited without changing that."""
-        if value == 'exam' and not (self.instance and self.instance.component == 'exam'):
-            raise serializers.ValidationError(
-                'A test or assignment can count as Test 1, Test 2 or Assignment. '
-                'The end-of-term exam is not taken on this system.')
         return value
 
     def validate_duration_mins(self, value):
