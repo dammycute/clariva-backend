@@ -1,3 +1,5 @@
+import re
+
 from django.contrib.auth.password_validation import validate_password
 from rest_framework import serializers
 from rest_framework.exceptions import AuthenticationFailed
@@ -76,12 +78,26 @@ class OnboardSerializer(serializers.ModelSerializer):
     school_lga = serializers.CharField(max_length=100, write_only=True, required=False, allow_blank=True)
     # How many students the school has. It is the first quote, before any student is added.
     school_students = serializers.IntegerField(write_only=True, min_value=1, max_value=100000)
+    # The session and term the school is in now (for example 2026/2027, 1st Term). Billing finds the term dates
+    # from them, so they must be right. Left out, today's date decides.
+    school_session = serializers.CharField(max_length=20, write_only=True, required=False, allow_blank=True)
+    school_term = serializers.ChoiceField(choices=['1st Term', '2nd Term', '3rd Term'], write_only=True,
+                                          required=False, allow_blank=True)
 
     class Meta:
         model = User
         fields = ('username', 'email', 'password', 'first_name', 'last_name', 'phone',
                   'school_name', 'school_subdomain', 'school_type', 'school_address',
-                  'school_state', 'school_lga', 'school_students')
+                  'school_state', 'school_lga', 'school_students', 'school_session', 'school_term')
+
+    def validate_school_session(self, value):
+        text = (value or '').strip()
+        if not text:
+            return ''
+        match = re.fullmatch(r'(\d{4})/(\d{4})', text)
+        if not match or int(match.group(2)) != int(match.group(1)) + 1:
+            raise serializers.ValidationError('Write the session like 2026/2027.')
+        return text
 
     def validate_email(self, value):
         if User.objects.filter(email=value).exists():
@@ -108,7 +124,11 @@ class OnboardSerializer(serializers.ModelSerializer):
 
         # Every school pays online first: no trial, no free period. Until it pays, it is
         # `pending` and sees only its billing page.
+        from apps.schools.session import guess_session_and_term
+        guessed_session, guessed_term = guess_session_and_term()
         school_data = {
+            'current_academic_year': validated_data.pop('school_session', '') or guessed_session,
+            'current_term': validated_data.pop('school_term', '') or guessed_term,
             'name': validated_data.pop('school_name'),
             'subdomain': validated_data.pop('school_subdomain'),
             'school_type': validated_data.pop('school_type', '') or '',
