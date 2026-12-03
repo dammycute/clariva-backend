@@ -624,15 +624,9 @@ class CountsAsTest(CBTBase):
         self.assertEqual(resp.status_code, 400)
         self.assertIn('component', resp.json())
 
-    def test_the_end_of_term_exam_is_no_longer_offered(self):
-        resp = self._create(component='exam')
-        self.assertEqual(resp.status_code, 400)
-        self.assertIn('end-of-term exam', str(resp.json()['component']))
-        legacy = Exam.objects.create(school=self.school, title='Old exam', duration_mins=30, component='exam',
-                                     subject=self.subject)
-        keep = self.client_for(self.admin).patch(reverse('exam-detail', kwargs={'pk': legacy.pk}),
-                                                 {'title': 'Old exam (renamed)'}, format='json')
-        self.assertEqual(keep.status_code, 200, keep.content)
-        same = self.client_for(self.admin).patch(reverse('exam-detail', kwargs={'pk': legacy.pk}),
-                                                 {'component': 'exam'}, format='json')
-        self.assertEqual(same.status_code, 200, same.content)
+    def test_an_exam_can_be_set_like_a_test_or_an_assignment(self):
+        for component in ('ca1', 'ca2', 'assignment', 'exam'):
+            resp = self._create(component=component)
+            self.assertEqual(resp.status_code, 201, resp.content)
+            self.assertEqual(resp.json()['component'], component)
+        self.assertEqual(self._create(component='nonsense').status_code, 400)
