@@ -1040,3 +1040,50 @@ class TitlesAndNamesTest(SimpleTestCase):
         for text, want in [('SS 1 Science A', ('SS1', 'Science A')), ('SS1-Science', ('SS1', 'Science')),
                            ('JSS 1 gold', ('JSS1', 'Gold')), ('JSS1A', ('JSS1', 'A')), ('Year 10 - Gold', ('SS1', 'Gold'))]:
             self.assertEqual(values.parse_level_arm(text), want, text)
+
+
+SHEET_ID = 'A' * 44
+
+
+class GoogleSheetTest(ImportBase):
+    """Importing from a Google Sheet that anyone with the link can view."""
+
+    def post(self, link, **extra):
+        return self.as_user(self.admin).post('/api/imports/', {'kind': 'students', 'sheet_url': link, **extra}, format='multipart')
+
+    def test_a_shared_sheet_is_read_like_an_uploaded_file(self):
+        from unittest import mock
+        data = xlsx_bytes({'Students': [['Surname', 'Other names', 'Sex', 'Class'], ['Obi', 'Ada', 'F', 'JSS1A']]})
+        with mock.patch('apps.imports.reader._fetch', return_value=(data, 'application/octet-stream')) as fetched:
+            res = self.post(f'https://docs.google.com/spreadsheets/d/{SHEET_ID}/edit?usp=sharing#gid=0')
+        self.assertEqual(res.status_code, 201, res.content)
+        self.assertEqual(res.json()['row_count'], 1)
+        # only the sheet's id was taken from the link; the address called is built on Google's own host
+        self.assertEqual(fetched.call_args[0][0], f'https://docs.google.com/spreadsheets/d/{SHEET_ID}/export?format=xlsx')
+
+    def test_a_private_sheet_says_how_to_share_it(self):
+        from unittest import mock
+        with mock.patch('apps.imports.reader._fetch', return_value=(b'<html>sign in</html>', 'text/html; charset=utf-8')):
+            res = self.post(f'https://docs.google.com/spreadsheets/d/{SHEET_ID}/edit')
+        self.assertEqual(res.status_code, 400)
+        self.assertIn('Anyone with the link', res.json()['error'])
+
+    def test_links_to_other_places_are_never_fetched(self):
+        from unittest import mock
+        for link in ('https://evil.example/spreadsheets/d/' + SHEET_ID, 'http://docs.google.com/spreadsheets/d/' + SHEET_ID,
+                     'https://docs.google.com.evil.example/spreadsheets/d/' + SHEET_ID, 'http://169.254.169.254/latest/',
+                     'https://docs.google.com/spreadsheets/d/short', 'not a link'):
+            with mock.patch('apps.imports.reader._fetch') as fetched:
+                res = self.post(link)
+            self.assertEqual(res.status_code, 400, link)
+            fetched.assert_not_called()
+
+    def test_a_redirect_away_from_google_is_refused(self):
+        import urllib.request
+        from apps.imports import reader
+        handler = reader._GoogleOnly()
+        req = urllib.request.Request('https://docs.google.com/x')
+        with self.assertRaises(reader.ImportFileError):
+            handler.redirect_request(req, None, 302, 'Found', {}, 'https://evil.example/steal')
+        with self.assertRaises(reader.ImportFileError):
+            handler.redirect_request(req, None, 302, 'Found', {}, 'http://doc-0.googleusercontent.com/x')

@@ -89,6 +89,8 @@ class ImportViewSet(viewsets.ViewSet):
             if upload is not None:
                 sheets = reader.read_upload(upload.name, upload.read(reader.MAX_BYTES + 1))
                 filename = upload.name
+            elif request.data.get('sheet_url'):
+                sheets, filename = reader.read_google_sheet(request.data.get('sheet_url')), 'Google Sheet'
             else:
                 sheets, filename = reader.read_pasted(request.data.get('text')), 'Pasted rows'
         except reader.ImportFileError as error:

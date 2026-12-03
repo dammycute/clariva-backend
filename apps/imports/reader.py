@@ -5,6 +5,9 @@ cell becomes text. Size, row and column limits keep one upload from tying up the
 """
 import csv
 import io
+import re
+import urllib.parse
+import urllib.request
 import zipfile
 from datetime import date, datetime, time
 
@@ -142,3 +145,45 @@ def read_pasted(text):
     if not rows:
         raise ImportFileError('There is nothing to read. Paste the rows, or choose a file.')
     return [{'name': 'Pasted rows', 'rows': rows}]
+
+
+# ---- Google Sheets -------------------------------------------------------------------------------------------
+# A sheet shared as "Anyone with the link can view" can be downloaded as an Excel file. Only the sheet's ID is taken
+# from what the person pasted; the address that is called is always built here, on Google's own host, and a redirect
+# may only go to another Google host. So a pasted link can never make the server call any other address.
+_SHEET_LINK = re.compile(r'^https://docs\.google\.com/spreadsheets/d/([A-Za-z0-9_-]{20,})(?:[/?#]|$)')
+_GOOGLE_HOSTS = ('docs.google.com', 'googleusercontent.com')
+
+
+class _GoogleOnly(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        parts = urllib.parse.urlsplit(newurl)
+        host = parts.hostname or ''
+        if parts.scheme != 'https' or not any(host == h or host.endswith('.' + h) for h in _GOOGLE_HOSTS):
+            raise ImportFileError('The sheet could not be read.')
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+def _fetch(url):
+    """The bytes at a Google address, never more than the size limit. A separate function so tests can replace it."""
+    opener = urllib.request.build_opener(_GoogleOnly)
+    with opener.open(urllib.request.Request(url, headers={'User-Agent': 'Clarriva-import'}), timeout=20) as reply:
+        return reply.read(MAX_BYTES + 1), reply.headers.get('Content-Type', '')
+
+
+def read_google_sheet(link):
+    """The sheets of a Google Sheet that anyone with the link can view."""
+    match = _SHEET_LINK.match(str(link or '').strip())
+    if not match:
+        raise ImportFileError('This is not a Google Sheets link. Copy the address from your browser while the sheet is open.')
+    url = f'https://docs.google.com/spreadsheets/d/{match.group(1)}/export?format=xlsx'
+    try:
+        data, kind = _fetch(url)
+    except ImportFileError:
+        raise
+    except Exception:
+        raise ImportFileError('The sheet could not be reached. Check the link and your internet, then try again.')
+    if 'html' in kind.lower() or data[:2] != b'PK':
+        raise ImportFileError('The sheet is private. In Google Sheets press Share, choose "Anyone with the link" as '
+                              'Viewer, then try again.')
+    return read_upload('google-sheet.xlsx', data)

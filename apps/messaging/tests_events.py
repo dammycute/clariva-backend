@@ -304,7 +304,8 @@ class FamilyAndSchoolLifeTest(Base):
         card = ReportCard.objects.create(school=self.school, student=student, term='1st Term', academic_year='2026/2027',
                                          grades=[{'subject': 'Maths', 'total': 87, 'grade': 'A1'}], total_score=87, average=87)
         self.as_user(self.owner).post(f'/api/results/report-cards/{card.pk}/release/', {}, format='json')
-        text = sending.OUTBOX[-1]['text']
+        # The unsubscribe link holds a random token, which can contain any two digits; only the message is checked.
+        text = sending.OUTBOX[-1]['text'].split('To stop this kind of email')[0]
         for secret in ('87', 'A1', 'Maths'):
             self.assertNotIn(secret, text)
 
