@@ -170,6 +170,8 @@ class SchoolViewSet(viewsets.ModelViewSet):
     def perform_update(self, serializer):
         before = serializer.instance.status
         school = serializer.save()
+        from .session import apply_auto_session
+        apply_auto_session(school)               # an automatic school's term follows the date, not a typed value
         if before != school.status:
             if school.status == 'suspended':
                 events.safely(events.school_suspended, school)                              # B13
