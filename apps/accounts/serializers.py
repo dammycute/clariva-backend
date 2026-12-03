@@ -124,11 +124,16 @@ class OnboardSerializer(serializers.ModelSerializer):
 
         # Every school pays online first: no trial, no free period. Until it pays, it is
         # `pending` and sees only its billing page.
-        from apps.schools.session import guess_session_and_term
+        from apps.schools.session import guess_session_and_term, offset_for
         guessed_session, guessed_term = guess_session_and_term()
+        session = validated_data.pop('school_session', '') or guessed_session
+        term = validated_data.pop('school_term', '') or guessed_term
         school_data = {
-            'current_academic_year': validated_data.pop('school_session', '') or guessed_session,
-            'current_term': validated_data.pop('school_term', '') or guessed_term,
+            'current_academic_year': session,
+            'current_term': term,
+            # New schools follow the date. What was typed is kept as a shift, so it still holds next year.
+            'session_auto': True,
+            'session_offset': offset_for(session, term),
             'name': validated_data.pop('school_name'),
             'subdomain': validated_data.pop('school_subdomain'),
             'school_type': validated_data.pop('school_type', '') or '',
