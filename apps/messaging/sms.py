@@ -19,7 +19,7 @@ SMS_OUTBOX = []          # the 'memory' backend (tests) keeps every text here
 
 
 def sent_today():
-    return MessageLog.objects.filter(channel='sms', status__in=('sent', 'delivered'),
+    return MessageLog.objects.filter(channel='sms', status__in=('sent', 'delivered', 'queued'),
                                      created_at__date=timezone.localdate()).count()
 
 
@@ -44,7 +44,7 @@ def send_sms(kind, phone, text, *, school=None, key=None):
     if key:
         log, created = MessageLog.objects.get_or_create(
             key=key[:160], defaults=dict(kind=kind, channel='sms', to_masked=mask_phone(number), school=school, status='queued'))
-        if not created and log.status in ('sent', 'delivered'):
+        if not created and log.status in ('sent', 'delivered', 'queued'):
             return 'duplicate'
     else:
         log = None
@@ -57,6 +57,17 @@ def send_sms(kind, phone, text, *, school=None, key=None):
             MessageLog.objects.create(kind=kind, channel='sms', to_masked=mask_phone(number), school=school,
                                       status='skipped', reason='daily_cap')
         return 'skipped_daily_cap'
+    from .send import _defer
+    if _defer():
+        if log is None:
+            log = MessageLog.objects.create(kind=kind, channel='sms', to_masked=mask_phone(number), school=school, status='queued')
+        else:
+            log.status = 'queued'
+            log.save(update_fields=['status', 'updated_at'])
+        from apps.background import after_response
+        from .delivery import deliver_sms
+        after_response(deliver_sms, str(log.pk), number, text)
+        return 'queued'
     if memory:
         SMS_OUTBOX.append({'to': number, 'text': text, 'kind': kind})
         sent, provider_id = True, ''

@@ -87,7 +87,8 @@ python manage.py shell -c "from apps.accounts.models import User; print(User.obj
 - In Cloudflare DNS, point `api` at the load balancer. Set SSL/TLS to **Full (strict)**.
 
 ## 8. Billing reminders
-`vercel.json` schedules do not run on AWS. Use **EventBridge Scheduler** to run an ECS task once a day (06:00 UTC):
+Once the worker in section 9 is running, the worker sends them (a daily job at 06:00 UTC), so no outside scheduler is needed.
+Until then, `vercel.json` schedules do not run on AWS. Use **EventBridge Scheduler** to run a task once a day:
 
 ```bash
 python manage.py billing_reminders
@@ -107,6 +108,19 @@ set `TASK_BACKEND=queue` on the API. Without a worker, queued work just waits. C
 ```bash
 python manage.py queue_check
 ```
+
+What the worker does:
+
+- **All email and text.** With `TASK_BACKEND=queue` a message is checked and logged during the request and sent by the
+  worker. A provider that is down or slow is tried again up to 3 times; a refusal (bad address, unverified domain) is not.
+  Texts are never tried twice, because the provider cannot tell a repeat from a new text.
+- **Daily jobs** (listed in the database after every `migrate`, see `queue_check`; pause one from the Django admin under
+  Scheduled tasks): the turn of the term for automatic schools (00:10 UTC), clearing old failed tasks (03:00), billing
+  reminders (06:00), and the family message when a student has been absent three school days in a row (14:00).
+- If both the worker and the Vercel cron in `vercel.json` run the billing reminders, one of them is redundant. Remove the
+  cron from `vercel.json` once the worker runs for that environment.
+
+Failed tasks keep their arguments, which can hold a sign-in code, so they are cleared after two days.
 
 The test API (on Vercel) cannot run a worker. Run a second worker container with the **test** settings on the same
 server and set `TASK_BACKEND=queue` on the test API too. Do not set `QUEUE_WORKERS` above 2 on a small server.

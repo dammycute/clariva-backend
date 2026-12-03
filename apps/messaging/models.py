@@ -14,6 +14,7 @@ class MessageLog(BaseUUIDModel):
     # A unique key makes a send safe to repeat: the same key is never sent twice.
     key = models.CharField(max_length=160, unique=True, null=True, blank=True)
     provider_id = models.CharField(max_length=80, blank=True, db_index=True)
+    attempts = models.PositiveSmallIntegerField(default=0)       # tries made by the background worker
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
 
