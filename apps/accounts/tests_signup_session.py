@@ -75,3 +75,30 @@ class SignupSessionTest(TestCase):
         with CaptureQueriesContext(connection) as q:
             self.assertEqual(self.post().status_code, 201)
         self.assertLess(len(q), 90, f'{len(q)} queries to sign up a school')
+
+
+class SignupEmailsTest(TestCase):
+    """The confirmation code and the welcome message are sent when the owner gives a real address."""
+
+    def setUp(self):
+        cache.clear()
+        from apps.messaging import send
+        send.OUTBOX.clear()
+
+    def sent(self):
+        from apps.messaging import send
+        return [(m['to'], m['subject']) for m in send.OUTBOX]
+
+    def test_a_real_address_gets_the_code_and_the_welcome(self):
+        res = APIClient().post('/api/auth/onboard/', payload(email='owner@gmail.com'), format='json')
+        self.assertEqual(res.status_code, 201, res.content)
+        to_owner = [subject for to, subject in self.sent() if to == 'owner@gmail.com']
+        self.assertEqual(len(to_owner), 2, self.sent())
+        self.assertTrue(any('confirm' in s.lower() or 'code' in s.lower() for s in to_owner), to_owner)
+        self.assertTrue(any('welcome' in s.lower() for s in to_owner), to_owner)
+
+    def test_an_address_the_system_made_up_is_never_written_to(self):
+        # The sign-up form fills admin@<school>.clarriva.com when the email box is left empty.
+        res = APIClient().post('/api/auth/onboard/', payload(email='admin@signup-school.clarriva.com'), format='json')
+        self.assertEqual(res.status_code, 201, res.content)
+        self.assertEqual([to for to, _ in self.sent() if to.endswith('clarriva.com')], [])
