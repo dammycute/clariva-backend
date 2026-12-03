@@ -13,7 +13,7 @@ from apps.accounts.sessions import end_session
 from apps.history import archive_student, person_has_history
 from apps.fees.services import FeeService
 from . import promotion
-from .serializers import StudentSerializer, has_login, new_password, parent_login, platform_domain
+from .serializers import StudentSerializer, has_login, new_password, parent_login
 
 
 def _is_uuid(value):

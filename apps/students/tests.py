@@ -88,10 +88,12 @@ class StudentAccountsTest(TestCase):
         made = self.api.post('/api/students/bulk_create_accounts/', {'class_id': str(self.cls.id)}, format='json')
         self.assertEqual(len(made.json()['created']), 2)           # Ada (imported) and Dayo (added by hand)
 
-    def test_the_generated_email_also_works_as_a_login(self):
+    def test_a_generated_student_has_no_made_up_email_and_signs_in_with_the_admission_number(self):
         row = self._generate()
+        self.assertEqual(row['email'], '')
+        self.assertEqual(User.objects.get(student_profile__admission_no=row['admission_no']).email, '')
         res = APIClient().post('/api/auth/student-login/',
-                               {'student_id': row['email'], 'password': row['password']}, format='json')
+                               {'student_id': row['admission_no'], 'password': row['password']}, format='json')
         self.assertEqual(res.status_code, 200, res.content)
 
     def test_import_ignores_admission_no_and_generates_it(self):

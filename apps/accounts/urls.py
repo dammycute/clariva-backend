@@ -37,6 +37,7 @@ urlpatterns = [
     path('password-reset/confirm/', identity.PasswordResetConfirmView.as_view()),
     path('email/send-code/', identity.EmailSendCodeView.as_view()),
     path('email/verify/', identity.EmailVerifyView.as_view()),
+    path('email/set/', identity.EmailSetView.as_view()),
     path('set-password/check/', identity.SetPasswordCheckView.as_view()),
     path('set-password/', identity.SetPasswordView.as_view()),
     path('users/', UserListView.as_view(), name='user-list'),

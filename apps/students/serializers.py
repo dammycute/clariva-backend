@@ -58,12 +58,6 @@ def unique_username(admission_no):
     return username
 
 
-def platform_domain():
-    """The domain student and staff addresses are made on."""
-    from django.conf import settings
-    return (getattr(settings, 'PLATFORM_DOMAIN', '') or 'clarriva.com').strip()
-
-
 def new_password():
     return ''.join(secrets.choice(string.ascii_letters + string.digits) for _ in range(8))
 
@@ -94,7 +88,6 @@ def parent_login(student, reset=False):
             n += 1
         parent = User(
             school=student.school, role='parent', username=username,
-            email=f'{username}@{student.school.subdomain}.{platform_domain()}',
             first_name='Parent of', last_name=student.get_full_name()[:150],
         )
         parent.set_password(password)
@@ -109,17 +102,11 @@ def parent_login(student, reset=False):
 def student_credentials(school, admission_no):
     """The username, email and password a new student signs in with.
 
-    The address uses the school's own subdomain, so it points at the school's
-    portal and cannot collide with another school's student.
+    A student signs in with the admission number, so no email is made up: it stays empty until the
+    student adds a real one from their account page. (The email slot stays in the answer so callers
+    keep working.)
     """
-    suffix = sanitize_admission(admission_no)
-    username = unique_username(admission_no)
-    domain = platform_domain()
-    email, n = f'{suffix}@{school.subdomain}.{domain}', 1
-    while User.objects.filter(email__iexact=email).exists():
-        email = f'{suffix}{n}@{school.subdomain}.{domain}'
-        n += 1
-    return username, email, new_password()
+    return unique_username(admission_no), '', new_password()
 
 
 class StudentSerializer(serializers.ModelSerializer):
