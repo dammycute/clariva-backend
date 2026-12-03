@@ -96,11 +96,11 @@ def results_visible(exam: Exam) -> bool:
     return exam.release_mode == 'immediate' or exam.results_released
 
 
-def component_max(school, component: str, year_group=None):
+def component_max(school, component: str, year_group=None, subject=None):
     """The maximum marks the school gave this component (CA 1, exam ...) for a year group, else the old defaults."""
     from apps.schools.grading import grading_for
 
-    scale = grading_for(school.id, year_group)
+    scale = grading_for(school.id, year_group, subject=subject)
     for c in scale.components or []:
         if c.get('key') == component and c.get('enabled', True) and c.get('max'):
             return Decimal(str(c['max']))
@@ -123,7 +123,7 @@ def refresh_part(school, student, subject, term, academic_year, component):
     ).select_related('exam') if results_visible(s.exam)]
     if not sessions:
         return
-    maximum = component_max(school, component, subject.year_group)
+    maximum = component_max(school, component, subject.year_group, subject=subject)
     average = sum(Decimal(s.score) / Decimal(s.total_marks) for s in sessions) / len(sessions)
     scaled = (average * maximum).quantize(Decimal('0.01'))
 

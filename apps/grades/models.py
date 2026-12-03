@@ -9,7 +9,7 @@ MARKS = ('ca1', 'ca2', 'assignment', 'exam')
 HAS_MARKS = Q(ca1__isnull=False) | Q(ca2__isnull=False) | Q(assignment__isnull=False) | Q(exam__isnull=False)
 
 
-def config_for_school(school_id, year_group=None):
+def config_for_school(school_id, year_group=None, subject=None):
     """The grading scale for a school, or for one of its year groups, read fresh so a saved
     change applies at once.
 
@@ -20,7 +20,7 @@ def config_for_school(school_id, year_group=None):
 
     if not school_id:
         return None
-    return grading_for(school_id, year_group)
+    return grading_for(school_id, year_group, subject=subject)
 
 
 class Grade(BaseUUIDModel):
@@ -57,7 +57,7 @@ class Grade(BaseUUIDModel):
         entered = [getattr(self, field) for field in MARKS if getattr(self, field) is not None]
         self.total = sum(entered) if entered else None
         self.grade = None
-        config = config_for_school(self.school_id, self.subject.year_group)
+        config = config_for_school(self.school_id, self.subject.year_group, subject=self.subject)
         if self.total is not None and config is not None:
             self.grade = config.get_grade(float(self.total))
 

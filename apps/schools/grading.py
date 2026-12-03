@@ -5,7 +5,7 @@ early years), then the school's default scale. Secondary schools that changed no
 marked exactly as before.
 """
 from .models import (
-    DEFAULT_COMPONENTS, DEFAULT_GRADE_BOUNDARIES, EARLY_YEARS_COMPONENTS, PRIMARY_COMPONENTS,
+    GradingMethods, DEFAULT_COMPONENTS, DEFAULT_GRADE_BOUNDARIES, EARLY_YEARS_COMPONENTS, PRIMARY_COMPONENTS,
     PRIMARY_GRADE_BOUNDARIES, GradingConfig, SectionGrading,
 )
 
@@ -38,8 +38,27 @@ def default_scale(school_id):
     return config or GradingConfig(components=DEFAULT_COMPONENTS, grade_boundaries=DEFAULT_GRADE_BOUNDARIES)
 
 
-def grading_for(school_id, year_group=None, section=None):
-    """The scale to mark a year group with. Always returns one."""
+class SubjectScale(GradingMethods):
+    """A subject's own marks on top of the school's grade letters. Not saved; built when asked for."""
+    is_subject_own = True
+
+    def __init__(self, components, grade_boundaries):
+        self.components = components
+        self.grade_boundaries = grade_boundaries
+
+
+def grading_for(school_id, year_group=None, section=None, subject=None):
+    """The scale to mark a year group, or one subject of it, with. Always returns one."""
+    base = _level_scale(school_id, year_group, section)
+    if subject is not None:
+        from apps.exams.models import SubjectGrading
+        own = SubjectGrading.objects.filter(subject=subject).values_list('components', flat=True).first()
+        if own:
+            return SubjectScale(own, base.grade_boundaries)
+    return base
+
+
+def _level_scale(school_id, year_group=None, section=None):
     section = section or section_of(school_id, year_group)
     if section:
         saved = SectionGrading.objects.filter(school_id=school_id, section=section).first()
@@ -52,6 +71,19 @@ def grading_for(school_id, year_group=None, section=None):
 
 
 COMPONENT_KEYS = ('ca1', 'ca2', 'assignment', 'exam')
+
+
+def check_subject_marks(components, base):
+    """Plain-words errors for a subject's own split; empty when fine. Same rules as a school scale, and the total
+    must match the school's, so a subject cannot be worth more or less than the others."""
+    errors = check_scale(components, base.grade_boundaries)
+    if errors:
+        return errors
+    wanted = base.total_possible
+    given = sum(c['max'] for c in components if c.get('enabled', True) is not False)
+    if given != wanted:
+        return [f'The marks must add up to {wanted:g}, like the rest of the school. They add up to {given:g}.']
+    return []
 
 
 def check_scale(components, boundaries):
