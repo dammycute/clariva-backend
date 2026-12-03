@@ -76,13 +76,21 @@ class QueueCheckTest(TestCase):
     def test_it_reports_the_setup_and_warns_when_work_waits_with_no_worker(self):
         from django_q.tasks import async_task
         async_task(announce_new_school, 'nobody', '', sync=False)
+        from datetime import timedelta
+        from django.utils import timezone
         out = io.StringIO()
         with override_settings(TASK_BACKEND='queue'):
             call_command('queue_check', stdout=out)
         text = out.getvalue()
         self.assertIn('TASK_BACKEND: queue', text)
         self.assertIn('Waiting in the queue: 1', text)
-        self.assertIn('Is the worker running?', text)
+        self.assertNotIn('Is the worker running?', text)                 # it was only just queued
+        out = io.StringIO()
+        later = timezone.now() + timedelta(minutes=10)
+        with override_settings(TASK_BACKEND='queue'), \
+                mock.patch('apps.messaging.management.commands.queue_check.timezone.now', return_value=later):
+            call_command('queue_check', stdout=out)
+        self.assertIn('Is the worker running?', out.getvalue())
 
     def test_it_says_when_nothing_uses_a_worker(self):
         out = io.StringIO()

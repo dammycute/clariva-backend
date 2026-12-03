@@ -52,7 +52,7 @@ def _ngn(amount):
 def _told(result):
     """True if at least one message went out or had already gone out."""
     values = result.values() if isinstance(result, dict) else [result]
-    return any(v in ('sent', 'duplicate') for v in values)
+    return any(v in ('sent', 'queued', 'duplicate') for v in values)
 
 
 def _name(user):
@@ -248,7 +248,7 @@ def _tell_family(template, student, school, ctx, key):
         told |= _told(send_message(template, address, ctx, school=school, key=f'{key}:{address}'))
     for phone in _family_phones(student):
         result = sms.send_family_sms(template, phone, ctx, school=school, key=f'{key}:sms:{phone}')
-        told |= result in ('sent', 'duplicate')
+        told |= result in ('sent', 'queued', 'duplicate')
     return told
 
 

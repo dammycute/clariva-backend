@@ -159,9 +159,15 @@ def _deliver(to, subject, text, html, reply_to, sender_name, key):
                                idempotency_key=key or '')
 
 
+def _defer():
+    """True when a background worker does the delivery (TASK_BACKEND=queue), so a request never waits on the provider."""
+    return getattr(settings, 'TASK_BACKEND', 'thread') == 'queue'
+
+
 def send_message(template_id, to, context, *, school=None, key=None, reply_to=''):
-    """Send one message. Returns 'sent', 'duplicate', 'failed' or 'skipped_<why>'. Never raises for a
-    send problem (the work the message is about must stand); a missing value raises MessageError."""
+    """Send one message. Returns 'sent', 'queued' (the worker will send it), 'duplicate', 'failed' or
+    'skipped_<why>'. Never raises for a send problem (the work the message is about must stand); a missing
+    value raises MessageError."""
     template = CATALOG[template_id]
     address = str(to or '').strip().lower()
     if not can_receive_email(address):
@@ -177,8 +183,19 @@ def send_message(template_id, to, context, *, school=None, key=None, reply_to=''
     if key:
         log, created = MessageLog.objects.get_or_create(
             key=key[:160], defaults=dict(kind=template.id, channel='email', to_masked=mask(address), school=school, status='queued'))
-        if not created and log.status in ('sent', 'delivered'):
+        if not created and (log.status in ('sent', 'delivered') or (log.status == 'queued' and _defer())):
             return 'duplicate'
+    if _defer():
+        if log is None:
+            log = MessageLog.objects.create(kind=template.id, channel='email', to_masked=mask(address), school=school, status='queued')
+        else:
+            log.status, log.reason = 'queued', ''
+            log.save(update_fields=['status', 'reason', 'updated_at'])
+        from apps.background import after_response
+        from .delivery import deliver_email
+        after_response(deliver_email, str(log.pk), address, subject, text, html,
+                       _reply_to(template, school, reply_to), _sender_name(template, school), key)
+        return 'queued'
     try:
         sent, why = _deliver(address, subject, text, html, _reply_to(template, school, reply_to),
                              _sender_name(template, school), key)
