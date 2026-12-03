@@ -66,6 +66,10 @@ def build_plan(record, config, allowed_class_ids=None):
         data = engine.cells_by_field(cells, mapping)
         data.update({k: str(v) for k, v in (fixes.get(str(number)) or {}).items()})
         issues, warnings = [], []
+        fix = []                                  # which boxes the person should be given to put this row right
+        if 'full_name' in (fixes.get(str(number)) or {}):
+            for part in ('first_name', 'last_name', 'other_names'):
+                data.pop(part, None)              # a typed name replaces the columns
 
         # name: separate parts win; a single full-name column is split by the chosen order
         part_first, part_last = data.get('first_name', ''), data.get('last_name', '')
@@ -81,6 +85,7 @@ def build_plan(record, config, allowed_class_ids=None):
             first = last = ''
         if not (first or last):
             issues.append('There is no name on this row.')
+            fix.append('full_name')
         if first and not last:
             warnings.append('Only one name was found.')
 
@@ -120,6 +125,7 @@ def build_plan(record, config, allowed_class_ids=None):
             decision = _class_decision(config, class_raw)
             if decision == 'skip':
                 issues.append(f'You chose to leave out students in "{class_raw}".')
+                fix.append('class')
             elif decision and decision not in ('create',) and decision in by_id:
                 class_id = decision
             elif match.state == 'found':
@@ -136,6 +142,7 @@ def build_plan(record, config, allowed_class_ids=None):
                     class_create = match.name
                 else:
                     issues.append(f'The class "{class_raw}" does not exist yet.')
+                    fix.append('class')
             else:
                 info = class_groups.setdefault(values.class_key(class_raw), {
                     'raw': class_raw, 'key': values.class_key(class_raw), 'name': '', 'year_group': '', 'arm': '',
@@ -143,6 +150,7 @@ def build_plan(record, config, allowed_class_ids=None):
                     'options': match.options})
                 info['count'] += 1
                 issues.append(match.reason)
+                fix.append('class')
         elif default is not None:
             class_id = str(default.pk)
         else:
@@ -150,6 +158,7 @@ def build_plan(record, config, allowed_class_ids=None):
 
         if class_id is not None and allowed_class_ids is not None and class_id not in {str(c) for c in allowed_class_ids}:
             issues.append('That class is not one of yours.')
+            fix.append('class')
 
         # admission number
         adm = data.get('admission_no', '').strip()
@@ -158,8 +167,10 @@ def build_plan(record, config, allowed_class_ids=None):
             key = adm.lower()
             if len(adm) > 50:
                 issues.append('The admission number is too long (the most is 50 characters).')
+                fix.append('admission_no')
             elif key in seen_adm:
                 issues.append(f'The admission number {adm} is on this file twice.')
+                fix.append('admission_no')
             elif key in existing_adm:
                 status, reason = 'skip', f'{adm} is already a student of your school ({existing_adm[key].user.get_full_name()}).'
             seen_adm.add(key)
@@ -176,7 +187,7 @@ def build_plan(record, config, allowed_class_ids=None):
         if issues:
             status, reason = 'problem', ' '.join(issues)
         rows.append({
-            'row': number, 'status': status, 'reason': reason, 'warnings': warnings,
+            'row': number, 'status': status, 'reason': reason, 'warnings': warnings, 'fix': fix if status == 'problem' else [],
             'first': first, 'last': last, 'name': f'{first} {last}'.strip(), 'gender': gender,
             'dob': dob.isoformat() if dob else '', 'class_raw': class_raw, 'class_id': class_id,
             'class_create': class_create, 'admission_no': adm,

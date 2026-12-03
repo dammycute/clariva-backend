@@ -94,6 +94,9 @@ def build_plan(record, config, actor):
         data = engine.cells_by_field(cells, mapping)
         data.update({k: str(v) for k, v in (fixes.get(str(number)) or {}).items()})
         issues, warnings, status, reason = [], [], 'add', ''
+        fix = []                                  # which boxes the person should be given to put this row right
+        if 'full_name' in (fixes.get(str(number)) or {}):
+            data.pop('first_name', None), data.pop('last_name', None)    # a typed name replaces the columns
         first, last = data.get('first_name', ''), data.get('last_name', '')
         if first or last:
             first, last = values.clean_name(first), values.clean_name(last)
@@ -101,13 +104,17 @@ def build_plan(record, config, actor):
             first, last = values.split_name(data['full_name'], name_order)
         if not (first or last):
             issues.append('There is no name on this row.')
+            fix.append('full_name')
         email, problem = values.clean_email(data.get('email', ''))
         if not data.get('email'):
             issues.append('The email is empty. Staff sign in with their email.')
+            fix.append('email')
         elif problem:
             issues.append(problem)
+            fix.append('email')
         elif email in seen:
             issues.append(f'{email} is on this file twice.')
+            fix.append('email')
         elif email in taken:
             status, reason = 'skip', f'{email} already has an account.'
         seen.add(email)
@@ -120,6 +127,7 @@ def build_plan(record, config, actor):
                 warnings.append(role_note)
         except APIException as error:
             issues.append(_message(error))
+            fix.append('role')
         phone, phone_warning = values.clean_phone(data.get('phone', ''))
         if phone_warning:
             warnings.append(phone_warning)
@@ -146,7 +154,7 @@ def build_plan(record, config, actor):
         if issues:
             status, reason = 'problem', ' '.join(issues)
         rows.append({
-            'row': number, 'status': status, 'reason': reason, 'warnings': warnings,
+            'row': number, 'status': status, 'reason': reason, 'warnings': warnings, 'fix': fix if status == 'problem' else [],
             'first': first, 'last': last, 'name': f'{first} {last}'.strip(), 'email': email, 'role': role,
             'title': title, 'phone': phone, 'qualification': data.get('qualification', ''),
             'joined': joined.isoformat() if joined else '', 'designation': title,

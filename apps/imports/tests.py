@@ -747,6 +747,22 @@ class StaffImportTest(ImportBase):
         self.assertEqual(plan['summary']['problems'], 1)
         self.assertFalse(plan['can_run'])
 
+    def test_each_problem_row_says_which_box_will_fix_it(self):
+        text = 'First name,Surname,Email' + chr(10) + 'Ada,Obi,' + chr(10) + 'Bola,Ajayi,bola.ajayi.example.com' + chr(10) + ',,c@q.test' + chr(10)
+        _, _, plan = self.ready(text)
+        self.assertEqual([r['fix'] for r in plan['attention_rows']], [['email'], ['email'], ['full_name']])
+
+    def test_a_typed_email_fixes_a_staff_row_and_leaves_the_name_alone(self):
+        data, cfg, _ = self.ready('First name,Surname,Email' + chr(10) + 'Ada,Obi,' + chr(10))
+        plan = self.plan(data['id'], **cfg, row_fixes={'2': {'email': 'ada@q.test'}}).json()
+        self.assertTrue(plan['can_run'], plan['blockers'])
+        self.assertEqual(plan['sample_rows'][0]['name'], 'Ada Obi')
+
+    def test_a_typed_name_replaces_separate_name_columns(self):
+        data, cfg, _ = self.ready('First name,Surname,Email' + chr(10) + ',,c@q.test' + chr(10))
+        plan = self.plan(data['id'], **cfg, row_fixes={'2': {'full_name': 'Chi Ola'}}).json()
+        self.assertTrue(plan['can_run'], plan['blockers'])
+
     def test_the_same_email_twice_in_a_file_is_a_problem(self):
         _, _, plan = self.ready('First name,Surname,Email\nAda,Obi,a@q.test\nBayo,Eze,A@q.test\n')
         self.assertEqual(plan['summary']['problems'], 1)
