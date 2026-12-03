@@ -227,6 +227,13 @@ TERMII_DAILY_CAP = config('TERMII_DAILY_CAP', default=200, cast=int)    # most t
 
 # CORS
 CORS_ALLOWED_ORIGINS = config('CORS_ALLOWED_ORIGINS', default='http://localhost:3000', cast=Csv())
+# The platform's own site is allowed whatever CORS_ALLOWED_ORIGINS says: the website at https://<PLATFORM_DOMAIN> (and www)
+# signs people in. The pattern below covers a school's address, which always has a name in front, so it cannot match the
+# bare domain. Without this a test server on test.example.com is refused by its own API.
+CORS_ALLOWED_ORIGINS = list(CORS_ALLOWED_ORIGINS)
+for _origin in ((f'https://{PLATFORM_DOMAIN}', f'https://www.{PLATFORM_DOMAIN}') if PLATFORM_DOMAIN else ()):
+    if _origin not in CORS_ALLOWED_ORIGINS:
+        CORS_ALLOWED_ORIGINS.append(_origin)
 CORS_ALLOW_CREDENTIALS = True
 # Every school address under the platform domain, such as https://queens.clarriva.com.
 CORS_ALLOWED_ORIGIN_REGEXES = (
