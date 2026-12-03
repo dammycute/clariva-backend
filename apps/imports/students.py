@@ -12,6 +12,9 @@ from apps.guardian.models import GuardianStudent
 from apps.guardian.services import generated_parent
 from apps.history import person_has_history
 from apps.students.models import StudentProfile
+from apps.accounts.hashing import hash_generated
+from apps.audit.signals import batched_activity_log
+from apps.students.logins import new_credentials
 from apps.students.serializers import next_admission_no, parent_login, student_credentials
 
 from . import columns, engine, values
@@ -262,8 +265,11 @@ def _sibling_groups(school, rows, config):
 
 # ----------------------------------------------------------------------- saving
 
-def _make_student(school, row, class_by_name, confirmed, parents):
-    """Create one student and their logins. Returns the details to hand out."""
+def _make_student(school, row, class_by_name, confirmed, parents, credentials=(None, None)):
+    """Create one student and their logins. Returns the details to hand out.
+
+    ``credentials`` is a ready (password, hash) pair for the student and one for a new parent login, made together
+    for the whole chunk so the hashing runs in parallel."""
     first, last = row['first'], row['last']
     adm = row['admission_no'] or next_admission_no(school)
     username, email, password = student_credentials(school, adm)
@@ -271,7 +277,11 @@ def _make_student(school, row, class_by_name, confirmed, parents):
                 gender=row['gender'] or None, role='student')
     if row['dob']:
         user.date_of_birth = datetime.strptime(row['dob'], '%Y-%m-%d').date()
-    user.set_password(password)
+    student_credential, parent_credential = credentials
+    if student_credential:
+        password, user.password = student_credential
+    else:
+        user.password = hash_generated(password)
     user.save()
     class_id = row['class_id'] or (class_by_name.get(row['class_create'].lower()) if row['class_create'] else None)
     StudentProfile.objects.create(
@@ -286,7 +296,7 @@ def _make_student(school, row, class_by_name, confirmed, parents):
         GuardianStudent.objects.get_or_create(guardian_id=parents[key]['id'], student=user)
         shared_with = parents[key]['admission_no']
     else:
-        parent_password = parent_login(user)
+        parent_password = parent_login(user, credential=parent_credential, known=None)   # a new student has no parent yet
         if key:
             link = generated_parent(student=user)
             if link is not None:
@@ -317,10 +327,12 @@ def run_chunk(record, size=20):
         by_name = {c.name.lower(): str(c.pk) for c in Class.objects.filter(school=school)}
 
     made = []
-    for row in todo[:size]:
+    batch = todo[:size]
+    ready = new_credentials(2 * len(batch))            # all the passwords hashed at once, not one student at a time
+    for i, row in enumerate(batch):
         try:
-            with transaction.atomic():
-                user, details = _make_student(school, row, by_name, confirmed, parents)
+            with transaction.atomic(), batched_activity_log():
+                user, details = _make_student(school, row, by_name, confirmed, parents, (ready[2 * i], ready[2 * i + 1]))
             done[str(row['row'])] = {'status': 'created', 'id': str(user.pk), 'admission_no': details['admission_no']}
             made.append({'row': row['row'], 'name': row['name'], 'class': row['class_raw'], **details})
         except Exception as error:                                   # one bad row never stops the others

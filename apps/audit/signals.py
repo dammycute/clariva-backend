@@ -3,6 +3,7 @@ from django.dispatch import receiver
 from django.contrib.contenttypes.models import ContentType
 from .models import ActivityLog
 import threading
+from contextlib import contextmanager
 
 _IGNORE_MODELS = {'ActivityLog', 'Session', 'LogEntry', 'ContentType', 'Token'}
 _thread_local = threading.local()
@@ -12,6 +13,42 @@ def get_current_request():
     return getattr(_thread_local, 'request', None)
 
 
+def _actor(request, user, action):
+    """(user, school) to log against, or None when the signed-in user no longer exists. Whether they and their
+    school still exist is looked up once per request, not at every save; a delete looks again, since it is the one
+    thing that can remove them."""
+    cached = getattr(_thread_local, 'actor', None)
+    if action != 'delete' and cached is not None and cached[0] is request:
+        return cached[1]
+    result = None
+    if user.__class__.objects.filter(pk=user.pk).exists():
+        school = getattr(user, 'school', None)
+        if school and not school.__class__.objects.filter(pk=school.pk).exists():
+            school = None
+        result = (user, school)
+    _thread_local.actor = None if action == 'delete' else (request, result)
+    return result
+
+
+@contextmanager
+def batched_activity_log():
+    """Collect the activity rows of a bulk job and write them in one go when it finishes well (and drop them if
+    it fails, since its changes are rolled back too). Without this a class of 100 students means hundreds of
+    one-row writes."""
+    outer = getattr(_thread_local, 'batch', None)
+    if outer is not None:           # already inside one: the outer one writes
+        yield
+        return
+    _thread_local.batch = []
+    try:
+        yield
+        rows = _thread_local.batch
+    finally:
+        _thread_local.batch = None
+    if rows:
+        ActivityLog.objects.bulk_create(rows, batch_size=500)
+
+
 def log_activity(sender, instance, action, request=None, **kwargs):
     model_name = sender.__name__
     if model_name in _IGNORE_MODELS:
@@ -19,12 +56,11 @@ def log_activity(sender, instance, action, request=None, **kwargs):
     user = getattr(request, 'user', None) if request else None
     if not user or not user.is_authenticated:
         return
-    if not user.__class__.objects.filter(pk=user.pk).exists():
+    actor = _actor(request, user, action)
+    if actor is None:
         return
-    school = getattr(user, 'school', None)
-    if school and not school.__class__.objects.filter(pk=school.pk).exists():
-        school = None
-    ActivityLog.objects.create(
+    user, school = actor
+    row = ActivityLog(
         school=school,
         user=user,
         action=action,
@@ -33,6 +69,11 @@ def log_activity(sender, instance, action, request=None, **kwargs):
         object_repr=str(instance)[:255],
         ip_address=request.META.get('REMOTE_ADDR', '')[:45] if request else None,
     )
+    batch = getattr(_thread_local, 'batch', None)
+    if batch is not None:
+        batch.append(row)
+    else:
+        row.save()
 
 
 # Auto-log all model saves and deletes (excluding ignored models)
@@ -62,5 +103,12 @@ class RequestMiddleware:
 
     def __call__(self, request):
         _thread_local.request = request
-        response = self.get_response(request)
-        return response
+        _thread_local.actor = None
+        _thread_local.batch = None
+        try:
+            return self.get_response(request)
+        finally:
+            # The request is over: a later save (a test, a script) must not be logged against its user.
+            _thread_local.request = None
+            _thread_local.actor = None
+            _thread_local.batch = None

@@ -9,6 +9,17 @@ def generated_parent(**child):
     return link.guardian if link else None
 
 
+def generated_parents(students):
+    """{student id: their parent login or None} for many students, in one query. Same rule as generated_parent."""
+    links = (GuardianStudent.objects.filter(guardian__role='parent', student__in=students)
+             .exclude(guardian__email__endswith='@parent.clariva.ng')
+             .select_related('guardian').order_by('created_at'))
+    found = {}
+    for link in links:
+        found.setdefault(link.student_id, link.guardian)
+    return {s.pk: found.get(s.pk) for s in students}
+
+
 def link_siblings(students):
     """Give brothers and sisters one shared parent login.
 

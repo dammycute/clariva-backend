@@ -40,6 +40,18 @@ def set_access(user, allowed):
         events.safely(events.access_changed, user, allowed)             # A9: staff are told by email
 
 
+def end_all_sign_ins_many(users):
+    """end_all_sign_ins for a list of people: the tokens are stopped in two queries, not two per token."""
+    from rest_framework_simplejwt.token_blacklist.models import BlacklistedToken, OutstandingToken
+
+    from apps.accounts.sessions import end_session
+    users = list(users)
+    tokens = OutstandingToken.objects.filter(user__in=users).exclude(blacklistedtoken__isnull=False)
+    BlacklistedToken.objects.bulk_create([BlacklistedToken(token=t) for t in tokens], ignore_conflicts=True)
+    for user in users:
+        end_session(user)
+
+
 def end_all_sign_ins(user):
     """Stop every refresh token this account holds, and a student's device sessions."""
     from rest_framework_simplejwt.token_blacklist.models import BlacklistedToken, OutstandingToken
@@ -65,6 +77,9 @@ def _field(sender):
 @receiver(pre_save, sender=StaffProfile)
 def remember_old_status(sender, instance, raw=False, **kwargs):
     if raw:
+        return
+    if instance._state.adding:           # a new profile has no earlier status to look up
+        instance._old_status = None
         return
     old = sender.objects.filter(pk=instance.pk).values_list(_field(sender), flat=True).first()
     instance._old_status = None if old is None else _norm(old)
@@ -94,7 +109,5 @@ def apply_status(sender, instance, raw=False, **kwargs):
 @receiver(post_save, sender=GuardianStudent)
 def block_a_new_parent_of_a_gone_child(sender, instance, created, raw=False, **kwargs):
     """Linking (or making) a parent login must not open a door for a child who has left."""
-    if created and not raw and instance.guardian.role == 'parent' \
-            and not parent_has_a_child_in_school(instance.guardian) \
-            and StudentProfile.objects.filter(user=instance.student).exists():
+    if created and not raw and instance.guardian.role == 'parent'             and not parent_has_a_child_in_school(instance.guardian)             and StudentProfile.objects.filter(user=instance.student).exists():
         set_access(instance.guardian, False)
