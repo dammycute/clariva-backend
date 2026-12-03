@@ -118,6 +118,10 @@ class School(BaseUUIDModel):
     proprietor_phone = EncryptedCharField(max_length=20, null=True, blank=True)
     current_term = models.CharField(max_length=50, choices=TERM_CHOICES, default='1st Term')
     current_academic_year = models.CharField(max_length=20, default='2025/2026')
+    # Automatic: the session and term follow the date (apps.schools.session). The offset is in whole terms.
+    session_auto = models.BooleanField(default=False)
+    session_offset = models.IntegerField(default=0)
+    session_changed_on = models.DateField(null=True, blank=True)
     plan = models.CharField(max_length=50, default='trial')
     # A student can be signed in on one device at a time.
     single_device_students = models.BooleanField(default=True)
