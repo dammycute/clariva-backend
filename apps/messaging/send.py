@@ -18,7 +18,7 @@ from django.core.validators import validate_email
 from django.core.exceptions import ValidationError
 
 from apps.base.encryption import hash_value
-from apps.base.mail import send_email
+from apps.base.mail import send_email_detailed
 
 from .catalog import CATALOG, WHY, HELP
 from .layout import render
@@ -154,9 +154,9 @@ def _deliver(to, subject, text, html, reply_to, sender_name, key):
     if getattr(settings, 'MESSAGING_BACKEND', 'resend') == 'memory':
         OUTBOX.append({'to': to, 'subject': subject, 'text': text, 'html': html, 'reply_to': reply_to,
                        'from_name': sender_name, 'key': key})
-        return True
-    return send_email(to, subject, text, reply_to=reply_to, html=html, sender_name=sender_name,
-                      idempotency_key=key or '')
+        return True, ''
+    return send_email_detailed(to, subject, text, reply_to=reply_to, html=html, sender_name=sender_name,
+                               idempotency_key=key or '')
 
 
 def send_message(template_id, to, context, *, school=None, key=None, reply_to=''):
@@ -180,17 +180,18 @@ def send_message(template_id, to, context, *, school=None, key=None, reply_to=''
         if not created and log.status in ('sent', 'delivered'):
             return 'duplicate'
     try:
-        sent = _deliver(address, subject, text, html, _reply_to(template, school, reply_to),
-                        _sender_name(template, school), key)
+        sent, why = _deliver(address, subject, text, html, _reply_to(template, school, reply_to),
+                             _sender_name(template, school), key)
     except Exception as exc:                       # a mail problem must never undo the work it is about
         logger.warning('Message %s failed: %s', template_id, type(exc).__name__)
-        sent = False
+        sent, why = False, type(exc).__name__.lower()
     status = 'sent' if sent else 'failed'
+    reason = '' if sent else why             # why it failed, so a school can be told (see the email_check command)
     if log is not None:
-        log.status, log.reason = status, ''
+        log.status, log.reason = status, reason[:80]
         log.save(update_fields=['status', 'reason', 'updated_at'])
     else:
-        _log(template, address, school, status, '', key=None)
+        _log(template, address, school, status, reason, key=None)
     return status
 
 

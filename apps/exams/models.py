@@ -22,6 +22,21 @@ class Subject(BaseUUIDModel):
     def __str__(self):
         return f'{self.name} ({self.year_group or "All"})'
 
+class SubjectGrading(BaseUUIDModel):
+    """One subject's own split of the marks (for example CA 30 and exam 70, where the school uses 40 and 60).
+
+    Only the marks are the subject's own. The grade letters still come from the school's scale for that level, and
+    the marks must add up to the same total as the school's scale, so totals and averages stay comparable."""
+    subject = models.OneToOneField(Subject, on_delete=models.CASCADE, related_name='own_grading')
+    school = models.ForeignKey('schools.School', on_delete=models.CASCADE)
+    components = models.JSONField(default=list)
+    updated_by = models.ForeignKey('accounts.User', on_delete=models.SET_NULL, null=True, blank=True, related_name='+')
+    updated_at = models.DateTimeField(auto_now=True)
+
+    def __str__(self):
+        return f'{self.subject} own grading'
+
+
 class StudentSubject(BaseUUIDModel):
     school = models.ForeignKey('schools.School', on_delete=models.CASCADE)
     student = models.ForeignKey('accounts.User', on_delete=models.CASCADE)

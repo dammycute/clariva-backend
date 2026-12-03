@@ -80,18 +80,13 @@ def create_default_subjects(school, year_groups=None):
     from apps.classes.models import Level
     if year_groups is None:
         year_groups = list(Level.objects.filter(school=school, is_active=True).values_list('name', flat=True))
-    created_count = 0
-    for year_group in year_groups:
-        for name, code in STARTER_SUBJECTS.get(year_group, []):
-            _, was_created = Subject.objects.get_or_create(
-                school=school,
-                name=name,
-                year_group=year_group,
-                defaults={'code': code, 'is_core': True},
-            )
-            if was_created:
-                created_count += 1
-    return created_count
+    have = set(Subject.objects.filter(school=school).values_list('name', 'year_group'))
+    # One insert for the whole list. These are manual-grading subjects, so no draft exams follow from them.
+    new = [Subject(school=school, name=name, code=code, year_group=year_group, is_core=True)
+           for year_group in year_groups for name, code in STARTER_SUBJECTS.get(year_group, [])
+           if (name, year_group) not in have]
+    Subject.objects.bulk_create(new, ignore_conflicts=True)
+    return len(new)
 
 
 @receiver(post_save, sender=School)

@@ -21,7 +21,7 @@ from apps.attendance.models import Attendance
 from apps.classes.models import Class, Level, SubjectGroup, TeachingAssignment
 from apps.comms.models import Announcement
 from apps.exams.models import (
-    Exam, ExamAnswer, ExamSession, Question, ReportCard, StudentSubject, Subject, TimeSlot,
+    Exam, ExamAnswer, ExamSession, Question, ReportCard, StudentSubject, Subject, SubjectGrading, TimeSlot,
     TimeTable,
 )
 from apps.fees.models import FeeInvoice, FeeInvoiceItem, FeeItem, FeePayment
@@ -53,6 +53,7 @@ BACKUP_MODELS = {
     ], 'school_id'),
     'grading_settings': (GradingConfig, ['id', 'components', 'grade_boundaries'], 'school_id'),
     'section_grading': (SectionGrading, ['id', 'section', 'components', 'grade_boundaries'], 'school_id'),
+    'subject_grading': (SubjectGrading, ['id', 'subject', 'components', 'updated_at'], 'school_id'),
     'guardian_links': (GuardianStudent, ['id', 'guardian', 'student', 'created_at'], 'student__school_id'),
     'student_subjects': (StudentSubject, [
         'id', 'student', 'subject', 'academic_year', 'created_at',

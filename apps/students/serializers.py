@@ -9,6 +9,7 @@ from rest_framework import serializers
 from apps.accounts.models import User
 from apps.classes.models import Class
 from apps.fees.services import FeeService
+from apps.accounts.hashing import hash_generated
 from apps.guardian.services import generated_parent
 from apps.guardian.models import GuardianStudent
 from .models import StudentProfile
@@ -62,13 +63,43 @@ def new_password():
     return ''.join(secrets.choice(string.ascii_letters + string.digits) for _ in range(8))
 
 
-@transaction.atomic
-def parent_login(student, reset=False):
+_ASK = object()
+
+
+def taken_usernames(bases):
+    """{username: user id} for every username that starts like one of these, in one query. Lets a batch pick free
+    usernames without asking the database once per name."""
+    from functools import reduce
+    from operator import or_
+
+    from django.db.models import Q
+    bases = list(bases)
+    if not bases:
+        return {}
+    return dict(User.objects.filter(reduce(or_, (Q(username__startswith=b) for b in bases)))
+                .values_list('username', 'pk'))
+
+
+def free_username(base, own_pk, taken):
+    """`base`, or `base1`, `base2` ... the first one nobody else has; it is then marked as used."""
+    username, n = base, 1
+    while taken.get(username, own_pk) != own_pk:
+        username = f'{base}{n}'
+        n += 1
+    taken[username] = own_pk
+    return username
+
+
+@transaction.atomic(savepoint=False)    # no extra round trips inside a batch
+def parent_login(student, reset=False, credential=None, known=_ASK, taken=None):
     """The parent account that goes with a student's login. A parent signs in with the child's
     admission number and this password, which is never the student's own.
 
     Returns the new password, or '' when nothing changed: the parent already has an account
     (and no reset was asked for), or the student has no admission number to sign in with.
+
+    A batch passes what it already looked up, so nothing is asked per child: ``credential`` is a ready
+    (password, hash) pair, ``known`` the child's existing parent (or None), ``taken`` the usernames in use.
 
     shortcut: one parent account per child, so two children mean two sign-ins. Link siblings
     to one account when parents ask for it.
@@ -76,25 +107,22 @@ def parent_login(student, reset=False):
     profile = getattr(student, 'student_profile', None)
     if not (profile and profile.admission_no):
         return ''
-    parent = generated_parent(student=student)
+    parent = generated_parent(student=student) if known is _ASK else known
     if parent and not reset:
         return ''
-    password = new_password()
+    password, hashed = credential or (lambda p: (p, hash_generated(p)))(new_password())
     if parent is None:
         name = f'parent.{sanitize_admission(profile.admission_no)}'
-        username, n = name, 1
-        while User.objects.filter(username=username).exists():
-            username = f'{name}{n}'
-            n += 1
+        username = free_username(name, object(), taken if taken is not None else taken_usernames([name]))
         parent = User(
             school=student.school, role='parent', username=username,
             first_name='Parent of', last_name=student.get_full_name()[:150],
         )
-        parent.set_password(password)
+        parent.password = hashed
         parent.save()
         GuardianStudent.objects.create(guardian=parent, student=student)
     else:
-        parent.set_password(password)
+        parent.password = hashed
         parent.save(update_fields=['password'])
     return password
 

@@ -45,20 +45,26 @@ def create_default_levels(school, sections=None, keep_in_use=False):
     on = set(sections if sections is not None else sections_for(school.school_type))
     existing = {l.name.lower(): l for l in Level.objects.filter(school=school)}
     order = 0
-    chain = []
+    chain, new = [], []
     for section, names in TEMPLATE:
         for name in names:
             order += 10
             level = existing.get(name.lower())
             if level is None:
-                level = Level.objects.create(school=school, section=section, name=name,
-                                             order=order, is_active=section in on)
+                level = Level(school=school, section=section, name=name, order=order, is_active=section in on)
                 existing[name.lower()] = level
+                new.append(level)
             chain.append(level)
+    relinked = []
     for current, following in zip(chain, chain[1:]):
         if current.next_level_id is None:
-            current.next_level = following
-            current.save(update_fields=['next_level'])
+            current.next_level_id = following.id             # the id is made when the object is made
+            if current not in new:
+                relinked.append(current)
+    # One insert for the new levels and one update for the old ones, not a save each.
+    Level.objects.bulk_create(new)
+    if relinked:
+        Level.objects.bulk_update(relinked, ['next_level'])
     if keep_in_use:
         last = max([l.order for l in existing.values()] or [0])
         for name in sorted(used_year_groups(school), key=str.lower):

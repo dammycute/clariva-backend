@@ -87,7 +87,7 @@ class GradeSerializer(serializers.ModelSerializer):
 
     @staticmethod
     def _check_marks(attrs, school, subject=None):
-        config = config_for_school(school.id, getattr(subject, 'year_group', None))
+        config = config_for_school(school.id, getattr(subject, 'year_group', None), subject=subject)
         components = config.components if config else DEFAULT_COMPONENTS
         limits = {
             c.get('key'): c for c in components if c.get('key') in MARKS

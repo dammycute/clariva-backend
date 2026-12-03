@@ -200,7 +200,7 @@ class SendingRulesTest(SendBase):
         self.assertEqual(self.send('B3', key='r:1'), 'duplicate')
 
     def test_a_provider_that_says_no_is_a_failed_status_not_an_error(self):
-        with mock.patch('apps.messaging.send._deliver', return_value=False):
+        with mock.patch('apps.messaging.send._deliver', return_value=(False, 'http_403')):
             self.assertEqual(self.send('B3'), 'failed')
 
     def test_a_missing_value_is_a_programming_error_and_nothing_is_sent_or_logged(self):
