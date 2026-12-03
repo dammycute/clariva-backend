@@ -18,6 +18,7 @@ RESERVED_SUBDOMAINS = {
 SCHOOL_ADMIN_EDITABLE = {
     'name', 'logo_url', 'accent_color', 'address', 'lga', 'school_type', 'proprietor_name',
     'proprietor_phone', 'current_term', 'current_academic_year', 'single_device_students', 'message_settings',
+    'session_auto', 'session_offset',
 }
 
 
@@ -74,6 +75,11 @@ class SchoolSerializer(serializers.ModelSerializer):
             for name in LEADERS_ONLY_FIELDS:
                 data.pop(name, None)
         return data
+
+    def validate_session_offset(self, value):
+        if not -12 <= value <= 12:
+            raise serializers.ValidationError('Move by up to 12 terms either way.')
+        return value
 
     def validate_message_settings(self, value):
         """Only the three known switches, each on or off. Nothing else is stored."""
