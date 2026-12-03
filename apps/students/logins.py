@@ -9,7 +9,7 @@ from django.db import transaction
 from apps.accounts.access_status import end_all_sign_ins
 from apps.accounts.models import User
 from apps.guardian.services import generated_parent
-from .serializers import has_login, new_password, parent_login, platform_domain
+from .serializers import has_login, new_password, parent_login
 
 
 def _slug(admission_no):
@@ -26,13 +26,11 @@ def give_login(student):
     while User.objects.filter(username=username).exclude(pk=student.pk).exists():
         username = f'{base}{n}'
         n += 1
-    email = f'{suffix}@{student.school.subdomain}.{platform_domain()}'
     password = new_password()
     student.username = username
-    student.email = email
     student.set_password(password)
     student.save()
-    return {'admission_no': identifier, 'email': email, 'password': password}
+    return {'admission_no': identifier, 'email': student.email, 'password': password}
 
 
 def regenerate(students, include_parents=False):

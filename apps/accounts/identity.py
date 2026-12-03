@@ -11,13 +11,14 @@ from django.core.exceptions import ValidationError as DjangoValidationError
 from django.utils import timezone
 from rest_framework import permissions, status
 from rest_framework.response import Response
+from django.core.validators import validate_email
 from rest_framework.views import APIView
 
 from apps.messaging import sms
 from apps.messaging.codes import check_code, issue_code, LIFE_MINUTES
 from apps.messaging.links import read_token
 from apps.messaging.phone import mask_phone, normalize_phone, phone_fingerprint
-from apps.messaging.send import can_receive_email, link, send_message
+from apps.messaging.send import can_receive_email, link, made_up_address, send_message
 from apps.messaging.throttling import CHECK_LIMITS, SEND_LIMITS
 
 from .access_status import end_all_sign_ins
@@ -204,6 +205,31 @@ class EmailSendCodeView(APIView):
                 return Response({'detail': LATER[why]}, status=status.HTTP_429_TOO_MANY_REQUESTS)
             send_message('A1', user.email, {'code': code, 'minutes': str(LIFE_MINUTES), 'first_name': user.first_name}, school=_school(user))
         return Response({'detail': SENT})
+
+
+class EmailSetView(APIView):
+    """A student or parent adds, changes or removes their own email. It is optional: they sign in with the
+    admission number, and a teacher can reset a password. A new address starts unconfirmed; the code flow
+    below confirms it. Staff keep their email as the school gave it."""
+    permission_classes = (permissions.IsAuthenticated,)
+    throttle_classes = SEND_LIMITS
+
+    def post(self, request):
+        user = request.user
+        if user.role not in ('student', 'parent'):
+            return Response({'detail': 'Ask your school admin to change this email.'}, status=status.HTTP_403_FORBIDDEN)
+        email = str(request.data.get('email') or '').strip().lower()
+        if email:
+            try:
+                validate_email(email)
+            except DjangoValidationError:
+                return Response({'detail': 'That does not look like an email address.'}, status=status.HTTP_400_BAD_REQUEST)
+            taken = User.objects.filter(email__iexact=email).exclude(pk=user.pk).exists()
+            if made_up_address(email) or taken:
+                return Response({'detail': 'That email cannot be used. Try a different one.'}, status=status.HTTP_400_BAD_REQUEST)
+        if email != user.email:
+            User.objects.filter(pk=user.pk).update(email=email, email_verified_at=None)
+        return Response({'email': email})
 
 
 class EmailVerifyView(APIView):
