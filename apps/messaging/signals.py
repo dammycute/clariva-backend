@@ -14,9 +14,11 @@ from .send import can_receive_email, mask, send_message
 
 
 @receiver(pre_save, sender=User)
-def remember_old_contact(sender, instance, raw=False, **kwargs):
+def remember_old_contact(sender, instance, raw=False, update_fields=None, **kwargs):
     if raw or instance._state.adding:
         return
+    if update_fields is not None and not {'email', 'phone'} & set(update_fields):
+        return          # a save that names its fields and leaves the contact alone (a password reset) needs no look
     old = sender.objects.filter(pk=instance.pk).values('email', 'phone').first()
     instance._old_contact = old
 

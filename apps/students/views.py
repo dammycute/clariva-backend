@@ -13,6 +13,7 @@ from apps.accounts.sessions import end_session
 from apps.history import archive_student, person_has_history
 from apps.fees.services import FeeService
 from . import promotion
+from apps.accounts.hashing import hash_generated
 from .serializers import StudentSerializer, has_login, new_password, parent_login
 
 
@@ -160,7 +161,7 @@ class StudentViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
                                 first_name=item['first'], last_name=item['last'],
                                 gender=row.get('gender') or None, role='student')
                     # The import makes a working login, not just a record.
-                    user.set_password(password)
+                    user.password = hash_generated(password)
                     user.save()
                     StudentProfile.objects.create(
                         user=user, school=school, admission_no=adm,
@@ -240,18 +241,8 @@ class StudentViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         students = User.objects.filter(
             student_profile__class_group_id=class_id, school=request.user.school, role='student',
         ).select_related('student_profile', 'school')
-        created = []
-        for student in students:
-            with transaction.atomic():
-                if has_login(student):
-                    sp = student.student_profile
-                    details = {'admission_no': sp.admission_no, 'email': student.email, 'password': ''}
-                else:
-                    details = self._give_login(student)
-                details['parent_password'] = parent_login(student)
-            if details['password'] or details['parent_password']:
-                created.append({'name': student.get_full_name(), **details})
-        return Response({'created': created})
+        from .logins import make_missing
+        return Response({'created': make_missing(students)})
 
     @action(detail=False, methods=['post'])
     def regenerate_logins(self, request):
@@ -277,10 +268,10 @@ class StudentViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
             if mine is not None and cls.id not in mine:
                 return Response({'error': 'That class is not one of yours.'}, status=status.HTTP_403_FORBIDDEN)
             students = list(User.objects.filter(school=school, role='student',
-                                                student_profile__class_group=cls).select_related('student_profile'))
+                                                student_profile__class_group=cls).select_related('student_profile', 'school'))
         elif isinstance(ids, list) and ids and all(_is_uuid(i) for i in ids):
             students = list(User.objects.filter(school=school, role='student', pk__in=ids)
-                            .select_related('student_profile'))
+                            .select_related('student_profile', 'school'))
             if len(students) != len(set(map(str, ids))):
                 return Response({'error': 'Choose students from your own school.'}, status=status.HTTP_400_BAD_REQUEST)
             if mine is not None and any(
@@ -324,7 +315,7 @@ class StudentViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         if not has_login(student):
             return Response({'error': 'No account exists for this student'}, status=status.HTTP_400_BAD_REQUEST)
         password = new_password()
-        student.set_password(password)
+        student.password = hash_generated(password)
         student.save()
         sp = getattr(student, 'student_profile', None)
         return Response({'admission_no': sp.admission_no if sp else None, 'email': student.email,

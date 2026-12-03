@@ -143,6 +143,17 @@ else:
 # It is on in development and off in production unless ENABLE_ADMIN=true.
 ENABLE_ADMIN = config('ENABLE_ADMIN', default=DEBUG, cast=bool)
 
+# Passwords the system makes for students and parents are random (8 letters and digits). They are hashed with
+# fewer rounds than a password a person chooses, so a class of 100 is made in seconds, not minutes. See
+# apps/accounts/hashing.py.
+GENERATED_PASSWORD_ITERATIONS = config('GENERATED_PASSWORD_ITERATIONS', default=200_000, cast=int)
+
+if 'test' in sys.argv:
+    # Hashing is the slowest thing in the test suite. MD5 is listed first only so test users are cheap to make;
+    # PBKDF2 stays listed so a real hash still checks.
+    PASSWORD_HASHERS = ['django.contrib.auth.hashers.MD5PasswordHasher', 'django.contrib.auth.hashers.PBKDF2PasswordHasher']
+    GENERATED_PASSWORD_ITERATIONS = 1_000
+
 AUTH_PASSWORD_VALIDATORS = [
     {'NAME': 'django.contrib.auth.password_validation.UserAttributeSimilarityValidator'},
     {'NAME': 'django.contrib.auth.password_validation.MinimumLengthValidator', 'OPTIONS': {'min_length': 8}},
