@@ -50,6 +50,7 @@ INSTALLED_APPS = [
     'corsheaders',
     'rest_framework_simplejwt.token_blacklist',
     'fernet_fields',
+    'django_q',
     # Local apps
     'apps.accounts',
     'apps.schools.apps.SchoolsConfig',
@@ -224,6 +225,23 @@ TERMII_BASE_URL = config('TERMII_BASE_URL', default='https://api.ng.termii.com')
 TERMII_CHANNEL = config('TERMII_CHANNEL', default='dnd')                # codes must use the DND route
 TERMII_WEBHOOK_SECRET = config('TERMII_WEBHOOK_SECRET', default='')
 TERMII_DAILY_CAP = config('TERMII_DAILY_CAP', default=200, cast=int)    # most text messages sent in one day
+
+# Background work. `thread` runs it inside the web process; `queue` saves it in the database for a worker
+# (`python manage.py qcluster`, see docs/DEPLOY_AWS.md). Switch to `queue` only once a worker is running.
+TASK_BACKEND = config('TASK_BACKEND', default='thread')
+Q_CLUSTER = {
+    'name': 'clarriva',
+    'orm': 'default',                  # the queue lives in the same Postgres, so there is no Redis to run
+    'workers': config('QUEUE_WORKERS', default=2, cast=int),
+    'timeout': 90,                     # a task still running after this is stopped
+    'retry': 120,                      # a task nobody finished comes back after this many seconds
+    'max_attempts': 3,
+    'queue_limit': 50,
+    'save_limit': -1,                  # do not keep finished tasks (they hold codes); failures are kept
+    'catch_up': False,                 # after downtime, run a schedule once, not once per missed day
+    'label': 'Background work',
+    'sync': 'test' in sys.argv,
+}
 
 # CORS
 CORS_ALLOWED_ORIGINS = config('CORS_ALLOWED_ORIGINS', default='http://localhost:3000', cast=Csv())

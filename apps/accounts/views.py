@@ -3,6 +3,8 @@ import secrets
 import string
 
 from apps.background import after_response
+
+from .announce import announce_new_school
 from rest_framework import generics, permissions, status
 from rest_framework.response import Response
 from rest_framework_simplejwt.tokens import RefreshToken
@@ -56,26 +58,12 @@ class OnboardView(generics.CreateAPIView):
     permission_classes = (permissions.AllowAny,)
     throttle_classes = SIGN_UP_LIMITS
 
-    @staticmethod
-    def _announce(user, code):
-        """The welcome, the owner's alerts and the email-confirmation code. Each one may fail on its own."""
-        try:
-            from apps.billing.term_dates import alert_new_school
-            alert_new_school(user.school)
-        except Exception:                      # the school is created; a failed alert must not undo that
-            logger.exception('Could not send the new-school term date alert')
-        events.safely(events.welcome, user.school, user)                                   # B1
-        events.safely(events.school_event, user.school, 'New school', 'registered on Clarriva')   # P3
-        if code:
-            events.safely(send_message, 'A1', user.email, {'code': code, 'minutes': str(LIFE_MINUTES),
-                                                          'first_name': user.first_name}, school=user.school)
-
     def create(self, request, *args, **kwargs):
         serializer = self.get_serializer(data=request.data)
         serializer.is_valid(raise_exception=True)
         user = serializer.save()
         code, _ = issue_code('confirm_email', user.email, user)                              # A1: confirm the email
-        after_response(self._announce, user, code)         # the emails go out after the answer, not before it
+        after_response(announce_new_school, str(user.pk), code)     # the emails go out after the answer, not before it
         refresh = RefreshToken.for_user(user)
         refresh['role'] = user.role
         refresh.access_token['role'] = user.role

@@ -93,7 +93,25 @@ python manage.py shell -c "from apps.accounts.models import User; print(User.obj
 python manage.py billing_reminders
 ```
 
-## 9. Website
+## 9. Background worker
+Sign-up emails (and, later, all email, schedules and long jobs) run on a queue kept in the same Postgres. Run one
+extra container from the same image and settings, next to the `api` one, and let it restart on its own:
+
+```bash
+python manage.py qcluster
+```
+
+Order matters: run `python manage.py migrate` first (it creates the queue tables), start the worker, and only then
+set `TASK_BACKEND=queue` on the API. Without a worker, queued work just waits. Check it any time with:
+
+```bash
+python manage.py queue_check
+```
+
+The test API (on Vercel) cannot run a worker. Run a second worker container with the **test** settings on the same
+server and set `TASK_BACKEND=queue` on the test API too. Do not set `QUEUE_WORKERS` above 2 on a small server.
+
+## 10. Website
 In the Cloudflare **build** settings set `NEXT_PUBLIC_API_URL=https://api.clarriva.com/api` and
 `NEXT_PUBLIC_PLATFORM_DOMAIN=clarriva.com`, then rebuild. These values are fixed at build time.
 

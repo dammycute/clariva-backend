@@ -5,6 +5,8 @@ cffi==2.1.1
 cryptography==50.0.2
 Django==5.2.19
 django-cors-headers==4.9.0
+django-picklefield==3.4.0
+django-q2==1.11.1
 djangorestframework==3.18.3
 djangorestframework_simplejwt==5.5.1
 djfernet==0.8.1
