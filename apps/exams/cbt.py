@@ -107,24 +107,57 @@ def component_max(school, component: str, year_group=None):
     return Decimal(EXAM_DEFAULT_MAX if component == 'exam' else CA_DEFAULT_MAX)
 
 
-def post_grade(session: ExamSession) -> None:
-    """Write this attempt's score into the student's Grade. An approved grade is never changed."""
+def refresh_part(school, student, subject, term, academic_year, component):
+    """Work out one part of a student's grade (CA 1, Assignment, Exam ...) from every CBT that counts towards it.
+
+    Each CBT is scaled to the part's maximum and the scaled scores are averaged, so a school can set any
+    number of tests or assignments. A CBT the student did not sit is skipped, not counted as zero, and one
+    whose scores are still held is not counted yet. An approved grade is never changed. With no CBT
+    counting, the part is left as it is, so marks typed by hand are not wiped.
+    """
     from apps.grades.models import Grade
 
+    sessions = [s for s in ExamSession.objects.filter(
+        student=student, status='submitted', total_marks__gt=0, exam__school=school, exam__subject=subject,
+        exam__term=term or '', exam__academic_year=academic_year or '', exam__component=component,
+    ).select_related('exam') if results_visible(s.exam)]
+    if not sessions:
+        return
+    maximum = component_max(school, component, subject.year_group)
+    average = sum(Decimal(s.score) / Decimal(s.total_marks) for s in sessions) / len(sessions)
+    scaled = (average * maximum).quantize(Decimal('0.01'))
+
+    grade, created = Grade.objects.get_or_create(
+        school=school, student=student, subject=subject, term=term or '', academic_year=academic_year or '',
+        defaults={component: scaled},
+    )
+    if not created and grade.results_status != 'approved':
+        setattr(grade, component, scaled)
+        grade.save()
+
+
+def post_grade(session: ExamSession) -> None:
+    """Write this attempt's score into the student's Grade (see refresh_part)."""
     exam = session.exam
     if not (exam.component and exam.subject_id and session.total_marks):
         return
-    maximum = component_max(exam.school, exam.component, exam.subject.year_group)
-    scaled = (Decimal(session.score) / Decimal(session.total_marks) * maximum).quantize(Decimal('0.01'))
+    refresh_part(exam.school, session.student, exam.subject, exam.term, exam.academic_year, exam.component)
 
-    grade, created = Grade.objects.get_or_create(
-        school=exam.school, student=session.student, subject=exam.subject,
-        term=exam.term or '', academic_year=exam.academic_year or '',
-        defaults={exam.component: scaled},
-    )
-    if not created and grade.results_status != 'approved':
-        setattr(grade, exam.component, scaled)
-        grade.save()
+
+@transaction.atomic
+def set_counts_towards(exam: Exam, component: str) -> int:
+    """Change which part of the grade a CBT counts towards ('' = none) and rework the grades it touches.
+    Returns how many students' grades were looked at."""
+    old = exam.component
+    exam.component = component or None
+    exam.save(update_fields=['component'])
+    sessions = list(ExamSession.objects.filter(exam=exam, status='submitted').select_related(
+        'exam', 'exam__school', 'exam__subject', 'student'))
+    for s in sessions:
+        for part in {old, component}:
+            if part and exam.subject_id:
+                refresh_part(exam.school, s.student, exam.subject, exam.term, exam.academic_year, part)
+    return len(sessions)
 
 
 # ── Finishing an attempt ─────────────────────────────────────────

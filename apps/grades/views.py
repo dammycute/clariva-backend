@@ -1,9 +1,10 @@
+from django.core.exceptions import ValidationError as DjangoValidationError
 from rest_framework import status, viewsets
 from rest_framework.decorators import action
 from rest_framework.response import Response
 from rest_framework.exceptions import PermissionDenied, ValidationError
 
-from .access import may_change_grade
+from .access import may_change_grade, may_enter_marks
 from .bulk import save_class_marks
 from .models import Grade, MARKS
 from .serializers import GradeSerializer
@@ -66,6 +67,57 @@ class GradeViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         if class_id:
             qs = qs.filter(student__student_profile__class_group_id=class_id)
         return qs
+
+    @action(detail=False, methods=['get'])
+    def assessments(self, request):
+        """Every CBT set for this class and subject this term, and which part of the grade each counts towards."""
+        from django.db.models import Q
+        from apps.classes.models import Class
+        from apps.exams.cbt import results_visible
+        from apps.exams.models import Exam, ExamSession, Subject
+        from apps.students.models import StudentProfile
+
+        q = request.query_params
+        try:
+            cls = Class.objects.get(pk=q.get('class_id'), school=request.user.school)
+            subject = Subject.objects.get(pk=q.get('subject_id'), school=request.user.school)
+        except (Class.DoesNotExist, Subject.DoesNotExist, DjangoValidationError, ValueError):
+            raise PermissionDenied('That class or subject is not part of your school.')
+        if not may_enter_marks(request.user, subject, class_obj=cls):
+            raise PermissionDenied('You do not teach this subject or class.')
+        exams = (Exam.objects.filter(school=request.user.school, subject=subject, term=q.get('term'),
+                                     academic_year=q.get('academic_year'))
+                 .filter(Q(classes=cls) | Q(class_group=cls)).exclude(status__in=('draft', 'archived'))
+                 .distinct().order_by('created_at'))
+        class_students = StudentProfile.objects.filter(school=request.user.school, class_group=cls).values_list('user_id', flat=True)
+        rows = []
+        for exam in exams:
+            taken = ExamSession.objects.filter(exam=exam, status='submitted', student_id__in=class_students).count()
+            rows.append({'id': str(exam.id), 'title': exam.title, 'component': exam.component or '',
+                         'status': exam.status, 'taken': taken, 'students': len(class_students),
+                         'scores_visible': results_visible(exam)})
+        return Response(rows)
+
+    @action(detail=False, methods=['post'])
+    def count_assessment(self, request):
+        """Choose which part of the grade a CBT counts towards (or none). The scores are reworked."""
+        from apps.classes.models import Class
+        from apps.exams.cbt import set_counts_towards
+        from apps.exams.models import Exam
+        from apps.exams.views import GRADED_COMPONENTS
+
+        component = request.data.get('component') or ''
+        if component and component not in GRADED_COMPONENTS:
+            raise ValidationError({'component': 'Choose CA 1, CA 2, Assignment, Exam or none.'})
+        try:
+            exam = Exam.objects.select_related('subject').get(pk=request.data.get('exam_id'), school=request.user.school)
+            cls = Class.objects.get(pk=request.data.get('class_id'), school=request.user.school)
+        except (Exam.DoesNotExist, Class.DoesNotExist, DjangoValidationError, ValueError):
+            raise PermissionDenied('That exam or class is not part of your school.')
+        if exam.subject is None or not may_enter_marks(request.user, exam.subject, class_obj=cls):
+            raise PermissionDenied('You do not teach this subject or class.')
+        set_counts_towards(exam, component)
+        return Response({'id': str(exam.id), 'component': component})
 
     @action(detail=False, methods=['post'])
     def save_class(self, request):
