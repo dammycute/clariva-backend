@@ -361,10 +361,11 @@ class ClassViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
             if level.pk in seen:
                 return Response({'error': f'{level.name} is listed twice.'}, status=status.HTTP_400_BAD_REQUEST)
             seen.add(level.pk)
-            if entry.get('arms') in (None, '', []):
+            single = entry.get('single') in (True, 'true', '1', 1)         # one class with no arm, like Creche
+            if entry.get('arms') in (None, '', []) and not single:
                 continue
             asked += 1
-            for arm in self._arms_from(entry.get('arms')):
+            for arm in self._arms_from('' if single else entry.get('arms')):
                 class_label = class_name(level.name, arm)
                 if class_label.lower() in existing:
                     already.append(class_label)
