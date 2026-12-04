@@ -125,6 +125,11 @@ Failed tasks keep their arguments, which can hold a sign-in code, so they are cl
 The test API (on Vercel) cannot run a worker. Run a second worker container with the **test** settings on the same
 server and set `TASK_BACKEND=queue` on the test API too. Do not set `QUEUE_WORKERS` above 2 on a small server.
 
+### Backup files on Cloudflare R2
+The Backup button makes the file on the worker and keeps it in a private R2 bucket for 7 days (a daily job deletes older files). The admin gets a link that works for 15 minutes. One bucket per environment: `clarrivatest` for the test API, `clarrivaprod` for production, each with its own API token limited to that bucket (Object Read & Write).
+
+Set `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY` and `R2_BUCKET` (AWS Secrets Manager for production, Vercel env for test). Never put the keys in the repository or in chat. The worker needs them too, so give them to the `worker` containers. Without all four the button still downloads straight from the request, as before. Backups need a worker (`TASK_BACKEND=queue`); on the thread default the file is made on a thread inside the web process.
+
 ## 10. Website
 In the Cloudflare **build** settings set `NEXT_PUBLIC_API_URL=https://api.clarriva.com/api` and
 `NEXT_PUBLIC_PLATFORM_DOMAIN=clarriva.com`, then rebuild. These values are fixed at build time.

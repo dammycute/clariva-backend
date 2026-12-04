@@ -15,8 +15,11 @@ from apps.accounts.models import User
 from apps.accounts.throttling import PublicAddressThrottle
 from apps.audit.models import ActivityLog
 from apps.staff.permissions import IsSchoolAdminOnly, IsSchoolAdminRole
+from . import storage
 from .backup import collect, encrypt, MIN_PASSPHRASE
+from .backup_jobs import make_backup
 from apps.classes.levels import SECTIONS
+from apps.background import after_response
 from apps.messaging import events
 from .grading import check_scale, grading_for, section_of
 from .models import School, GradingConfig, SectionGrading, DEFAULT_GRADE_BOUNDARIES, DEFAULT_COMPONENTS
@@ -211,7 +214,7 @@ class SchoolViewSet(viewsets.ModelViewSet):
             return [permissions.IsAuthenticated(), IsSchoolAdminRole()]
         if self.action in ('analytics', 'setup_status', 'setup_mark'):
             return [permissions.IsAuthenticated(), IsSchoolAdminRole()]
-        if self.action == 'backup':
+        if self.action in ('backup', 'backup_status'):
             return [permissions.IsAuthenticated(), IsSchoolAdminOnly()]
         if self.action == 'grading' and self.request.method in ('PUT', 'PATCH', 'DELETE'):
             return [permissions.IsAuthenticated(), IsSchoolAdminRole()]
@@ -318,23 +321,8 @@ class SchoolViewSet(viewsets.ModelViewSet):
                       key=f'owner-reset:{owner.pk}:{timezone.now().isoformat()}')                  # A5
         return Response({'email': owner.email, 'password': password})
 
-    @action(detail=False, methods=['post'])
-    def backup(self, request):
-        """Download an encrypted, allow-listed copy of one school's records.
-
-        It is a POST, not a GET, so the passphrase is not left in a URL or a server
-        access log. The file is useless without the passphrase, and the allow-list in
-        ``apps.schools.backup`` keeps out passwords, payment references and platform
-        billing.
-        """
-        data = request.data if hasattr(request.data, 'get') else {}
-        passphrase = str(data.get('passphrase') or '').strip()
-        if len(passphrase) < MIN_PASSPHRASE:
-            return Response(
-                {'error': f'Choose a backup passphrase of at least {MIN_PASSPHRASE} characters.'},
-                status=status.HTTP_400_BAD_REQUEST,
-            )
-
+    def _backup_school(self, request, data):
+        """The school a backup is for, or a Response to return when it cannot be."""
         user = request.user
         if user.role == 'super_admin':
             requested = (data.get('school_id') or request.query_params.get('school_id')
@@ -359,9 +347,10 @@ class SchoolViewSet(viewsets.ModelViewSet):
 
         if school.status == 'suspended':
             raise PermissionDenied('This school account has been suspended.')
+        return school
 
-        wrapper = encrypt(collect(school.id), passphrase)
-
+    def _log_backup(self, request, school):
+        user = request.user
         ActivityLog.objects.create(
             school_id=school.id,
             user=user,
@@ -372,6 +361,59 @@ class SchoolViewSet(viewsets.ModelViewSet):
             ip_address=request.META.get('REMOTE_ADDR', '')[:45],
         )
         events.safely(events.backup_downloaded, school, user)                               # D3
+
+    @action(detail=False, methods=['get'], url_path='backup-status')
+    def backup_status(self, request):
+        """How a background backup is going. When it is done, a link that works for fifteen minutes."""
+        from .models import BackupFile
+        school = self._backup_school(request, request.query_params)
+        if isinstance(school, Response):
+            return school
+        try:
+            row = BackupFile.objects.filter(school=school, pk=request.query_params.get('id')).first()
+        except (ValidationError, ValueError):
+            row = None
+        if row is None:
+            return Response({'error': 'Backup not found'}, status=status.HTTP_404_NOT_FOUND)
+        out = {'id': str(row.pk), 'status': row.status, 'reason': row.reason}
+        if row.status == 'done':
+            filename = f'clarriva-backup-{school.subdomain or school.id}-{row.created_at:%Y-%m-%d}.json'
+            out['url'] = storage.link(row.object_key, filename)
+            out['expires_in'] = storage.LINK_SECONDS
+        return Response(out)
+
+    @action(detail=False, methods=['post'])
+    def backup(self, request):
+        """Download an encrypted, allow-listed copy of one school's records.
+
+        It is a POST, not a GET, so the passphrase is not left in a URL or a server
+        access log. The file is useless without the passphrase, and the allow-list in
+        ``apps.schools.backup`` keeps out passwords, payment references and platform
+        billing.
+        """
+        data = request.data if hasattr(request.data, 'get') else {}
+        passphrase = str(data.get('passphrase') or '').strip()
+        if len(passphrase) < MIN_PASSPHRASE:
+            return Response(
+                {'error': f'Choose a backup passphrase of at least {MIN_PASSPHRASE} characters.'},
+                status=status.HTTP_400_BAD_REQUEST,
+            )
+
+        school = self._backup_school(request, data)
+        if isinstance(school, Response):
+            return school
+
+        if storage.configured():
+            # In the background: the file is made by the worker and kept in the bucket for a week.
+            from .models import BackupFile
+            row = BackupFile.objects.create(school=school, requested_by=request.user, sealed_passphrase=passphrase)
+            after_response(make_backup, str(row.pk))
+            self._log_backup(request, school)
+            return Response({'id': str(row.pk), 'status': row.status}, status=status.HTTP_202_ACCEPTED)
+
+        wrapper = encrypt(collect(school.id), passphrase)
+
+        self._log_backup(request, school)
 
         filename = f'clarriva-backup-{school.subdomain or school.id}-{timezone.now():%Y-%m-%d}.json'
         response = Response(wrapper)

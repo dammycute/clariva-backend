@@ -151,6 +151,7 @@ LEFT_OUT = {
     'audit.ActivityLog': 'The platform audit trail is not a school record to hand out.',
     'billing.Payment': 'What the school paid the platform: platform billing.',
     'billing.TermCalendar': 'Term dates are managed by the platform, not the school.',
+    'schools.BackupFile': 'Where finished backup files are kept for a week. It is the delivery record of a backup, not school data.',
     'comms.Notification': 'Short-lived alerts made automatically from other records.',
     'comms.AnnouncementRead': 'Who opened which announcement. Only drives unread marks; the announcements themselves are exported.',
     'imports.ImportRecord': 'Working copy of an uploaded file while it is checked; wiped when the import finishes. The people it made are exported as students and staff.',

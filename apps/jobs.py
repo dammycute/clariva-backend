@@ -16,6 +16,7 @@ ABSENT_DAYS = 3                    # tell the family on the day a run of absence
 SCHEDULES = (
     ('follow-the-date', 'apps.jobs.follow_the_date', time(0, 10)),
     ('purge-failed-tasks', 'apps.jobs.purge_failed_tasks', time(3, 0)),
+    ('purge-old-backups', 'apps.schools.backup_jobs.purge_old_backups', time(3, 30)),
     ('billing-reminders', 'apps.jobs.billing_reminders', time(6, 0)),
     ('absence-alerts', 'apps.jobs.absence_alerts', time(14, 0)),
 )
