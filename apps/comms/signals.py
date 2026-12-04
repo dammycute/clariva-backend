@@ -19,6 +19,7 @@ def attendance_notification(sender, instance, created, update_fields=None, **kwa
         title='Attendance Corrected' if corrected else 'Attendance Recorded',
         message=(f'Your attendance for {instance.date} was changed to {instance.status}.' if corrected
                  else f'Your attendance for {instance.date} was marked as {instance.status}.'),
+        link='/student/attendance',
     )
 
 
@@ -49,5 +50,5 @@ def fee_notification(sender, instance, created, **kwargs):
         notif_type='fee',
         title=f'Fee Invoice {action.title()}',
         message=f'Invoice for {instance.fee_item.name if instance.fee_item else "fee"} — ₦{instance.amount_due:,.2f}',
-        link=f'/student/fees',
+        link='/student',                      # there is no student fees page yet, so this opens the student's home
     )
