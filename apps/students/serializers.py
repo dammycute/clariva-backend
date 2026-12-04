@@ -50,6 +50,22 @@ def next_admission_no(school):
         seq += 1
 
 
+def next_admission_nos(school, count):
+    """The next ``count`` admission numbers nobody has used, found with two queries instead of two per number."""
+    year = date.today().year
+    code = school_code(school)
+    seq = StudentProfile.objects.filter(school=school).count() + 1
+    used = set(StudentProfile.objects.filter(school=school, admission_no__startswith=f'{code}/{year}/')
+               .values_list('admission_no', flat=True))
+    out = []
+    while len(out) < count:
+        candidate = f'{code}/{year}/{seq:05d}'
+        if candidate not in used:
+            out.append(candidate)
+        seq += 1
+    return out
+
+
 def unique_username(admission_no):
     base = f'student.{sanitize_admission(admission_no)}'
     username, n = base, 1

@@ -1,4 +1,5 @@
 """Importing students: check the whole file, ask about anything unclear, then save in small groups."""
+import logging
 from datetime import datetime
 
 from django.db import transaction
@@ -15,10 +16,13 @@ from apps.students.models import StudentProfile
 from apps.accounts.hashing import hash_generated
 from apps.audit.signals import batched_activity_log
 from apps.students.logins import new_credentials
-from apps.students.serializers import next_admission_no, parent_login, student_credentials
+from apps.students.serializers import (free_username, new_password, next_admission_no, next_admission_nos, parent_login,
+                                       sanitize_admission, student_credentials, taken_usernames)
 
 from . import columns, engine, values
 from .reader import MAX_ROWS
+
+logger = logging.getLogger(__name__)
 
 
 def _class_decision(config, raw):
@@ -276,14 +280,19 @@ def _sibling_groups(school, rows, config):
 
 # ----------------------------------------------------------------------- saving
 
-def _make_student(school, row, class_by_name, confirmed, parents, credentials=(None, None)):
+def _make_student(school, row, class_by_name, confirmed, parents, credentials=(None, None), adm=None, taken=None, billing=None):
     """Create one student and their logins. Returns the details to hand out.
 
     ``credentials`` is a ready (password, hash) pair for the student and one for a new parent login, made together
-    for the whole chunk so the hashing runs in parallel."""
+    for the whole chunk so the hashing runs in parallel. A chunk also passes ``adm`` (the admission number to use when the
+    row has none), ``taken`` (the usernames already in use, looked up once) and ``billing`` (a list to collect the new
+    students in, so their fees are billed together afterwards). Left out, each is worked out here, one student at a time."""
     first, last = row['first'], row['last']
-    adm = row['admission_no'] or next_admission_no(school)
-    username, email, password = student_credentials(school, adm)
+    adm = row['admission_no'] or adm or next_admission_no(school)
+    if taken is None:
+        username, email, password = student_credentials(school, adm)
+    else:
+        username, email, password = free_username(f'student.{sanitize_admission(adm)}', object(), taken), '', new_password()
     user = User(school=school, username=username, email=email, first_name=first[:150], last_name=last[:150],
                 gender=row['gender'] or None, role='student')
     if row['dob']:
@@ -307,12 +316,15 @@ def _make_student(school, row, class_by_name, confirmed, parents, credentials=(N
         GuardianStudent.objects.get_or_create(guardian_id=parents[key]['id'], student=user)
         shared_with = parents[key]['admission_no']
     else:
-        parent_password = parent_login(user, credential=parent_credential, known=None)   # a new student has no parent yet
+        parent_password = parent_login(user, credential=parent_credential, known=None, taken=taken)   # a new student has no parent yet
         if key:
             link = generated_parent(student=user)
             if link is not None:
                 parents[key] = {'id': str(link.pk), 'admission_no': adm}
-    FeeService.invoice_student(user)
+    if billing is None:
+        FeeService.invoice_student(user)
+    else:
+        billing.append(user)
     return user, {'admission_no': adm, 'email': email, 'password': password,
                   'parent_password': parent_password, 'shares_parent_with': shared_with}
 
@@ -340,14 +352,20 @@ def run_chunk(record, size=20):
     made = []
     batch = todo[:size]
     ready = new_credentials(2 * len(batch))            # all the passwords hashed at once, not one student at a time
+    pool = next_admission_nos(school, sum(1 for r in batch if not r['admission_no']))   # numbers for the rows that have none
+    numbers = [r['admission_no'] or pool[sum(1 for x in batch[:i] if not x['admission_no'])] for i, r in enumerate(batch)]
+    taken = taken_usernames(f'{kind}.{sanitize_admission(n)}' for n in numbers for kind in ('student', 'parent'))
+    billing = []
     for i, row in enumerate(batch):
         try:
             with transaction.atomic(), batched_activity_log():
-                user, details = _make_student(school, row, by_name, confirmed, parents, (ready[2 * i], ready[2 * i + 1]))
+                user, details = _make_student(school, row, by_name, confirmed, parents, (ready[2 * i], ready[2 * i + 1]),
+                                              adm=numbers[i], taken=taken, billing=billing)
             done[str(row['row'])] = {'status': 'created', 'id': str(user.pk), 'admission_no': details['admission_no']}
             made.append({'row': row['row'], 'name': row['name'], 'class': row['class_raw'], **details})
         except Exception as error:                                   # one bad row never stops the others
             done[str(row['row'])] = {'status': 'failed', 'error': str(error)[:300]}
+    _bill_fees(billing)
     record.results = results
     record.created_count = sum(1 for v in done.values() if v['status'] == 'created')
     record.failed_count = sum(1 for v in done.values() if v['status'] == 'failed')
@@ -364,6 +382,22 @@ def run_chunk(record, size=20):
     return {'done': record.created_count + record.failed_count, 'total': record.total,
             'finished': not remaining, 'created': made,
             'failed': [{'row': int(k), 'error': v['error']} for k, v in done.items() if v['status'] == 'failed']}
+
+
+def _bill_fees(students):
+    """Bill the students a chunk just made, all together. If that fails, try one by one so one problem
+    does not leave the whole chunk unbilled."""
+    if not students:
+        return
+    try:
+        with transaction.atomic():
+            FeeService.invoice_students(students)
+    except Exception:
+        for student in students:
+            try:
+                FeeService.invoice_student(student)
+            except Exception:
+                logger.exception('Could not bill fees for imported student %s', student.pk)
 
 
 def _make_classes(record, plan, results):
