@@ -153,3 +153,23 @@ class School(BaseUUIDModel):
 
     def __str__(self):
         return self.name
+
+
+class BackupFile(BaseUUIDModel):
+    """One backup made in the background. The file itself lives in the bucket; this row says how far it got.
+
+    The passphrase is kept sealed (encrypted with the server key) only until the worker has used it, then wiped.
+    """
+    STATUS = [('waiting', 'Waiting'), ('done', 'Done'), ('failed', 'Failed')]
+    school = models.ForeignKey(School, on_delete=models.CASCADE, related_name='backup_files')
+    requested_by = models.ForeignKey('accounts.User', null=True, on_delete=models.SET_NULL, related_name='+')
+    status = models.CharField(max_length=10, choices=STATUS, default='waiting')
+    object_key = models.CharField(max_length=300, blank=True)
+    size = models.PositiveIntegerField(default=0)
+    reason = models.CharField(max_length=200, blank=True)
+    sealed_passphrase = EncryptedCharField(max_length=200, blank=True)
+    created_at = models.DateTimeField(auto_now_add=True)
+    finished_at = models.DateTimeField(null=True, blank=True)
+
+    class Meta:
+        ordering = ['-created_at']

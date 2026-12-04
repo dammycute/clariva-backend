@@ -226,6 +226,14 @@ TERMII_CHANNEL = config('TERMII_CHANNEL', default='dnd')                # codes 
 TERMII_WEBHOOK_SECRET = config('TERMII_WEBHOOK_SECRET', default='')
 TERMII_DAILY_CAP = config('TERMII_DAILY_CAP', default=200, cast=int)    # most text messages sent in one day
 
+# Backup files are kept in a private Cloudflare R2 bucket for a week. Without these the Backup button still
+# downloads straight from the request. The keys come from the environment and never go in the repository.
+R2_ACCOUNT_ID = config('R2_ACCOUNT_ID', default='')
+R2_ACCESS_KEY_ID = config('R2_ACCESS_KEY_ID', default='')
+R2_SECRET_ACCESS_KEY = config('R2_SECRET_ACCESS_KEY', default='')
+R2_BUCKET = config('R2_BUCKET', default='')
+BACKUP_STORE = config('BACKUP_STORE', default='')
+
 # Background work. `thread` runs it inside the web process; `queue` saves it in the database for a worker
 # (`python manage.py qcluster`, see docs/DEPLOY_AWS.md). Switch to `queue` only once a worker is running.
 TASK_BACKEND = config('TASK_BACKEND', default='thread')
