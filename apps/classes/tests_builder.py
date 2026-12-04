@@ -96,6 +96,25 @@ class BuilderTest(TestCase):
         self.assertEqual(res.json()['count'], 1)
         self.assertEqual(self.build([]).status_code, 400)
 
+    def test_a_level_can_have_one_class_with_no_arm(self):
+        levels = [{'level': 'Creche', 'arms': '', 'single': True}, {'level': 'Primary 1', 'arms': '', 'single': True},
+                  {'level': 'JSS1', 'arms': 'A-B'}]
+        res = self.build(levels)
+        self.assertEqual(res.status_code, 201, res.content)
+        rows = Class.objects.filter(school=self.school).order_by('name')
+        self.assertEqual([(c.name, c.year_group, c.arm) for c in rows],
+                         [('Creche', 'Creche', None), ('JSS1A', 'JSS1', 'A'), ('JSS1B', 'JSS1', 'B'), ('Primary 1', 'Primary 1', None)])
+        self.assertEqual(self.build(levels).json()['count'], 0)                  # again: nothing new
+
+    def test_only_no_arm_levels_is_a_valid_request(self):
+        res = self.build([{'level': 'Creche', 'arms': '', 'single': True}], preview=True)
+        self.assertEqual((res.status_code, res.json()['count']), (200, 1))
+
+    def test_one_level_can_be_made_with_no_arms_at_all(self):
+        res = self.api.post('/api/classes/create_level/', {'year_group': 'Nursery 1', 'arms': []}, format='json')
+        self.assertEqual(res.status_code, 201, res.content)
+        self.assertEqual([(c.name, c.arm) for c in Class.objects.filter(school=self.school)], [('Nursery 1', None)])
+
     def test_the_same_level_twice_is_refused(self):
         self.assertEqual(self.build([{'level': 'JSS1', 'arms': 'A'}, {'level': 'JSS1', 'arms': 'B'}]).status_code, 400)
 
