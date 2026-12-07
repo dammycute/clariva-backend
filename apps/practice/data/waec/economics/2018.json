@@ -621,6 +621,32 @@
    "explanation": "The key gives C, solar energy.",
    "topic": "Natural resources",
    "check": "An iron rod (A) is man-made, so it is not a natural resource. Solar energy (C, the source key) is natural. Check the original key."
+  },
+  {
+   "number": 48,
+   "text": "use the table to answer the following question\n$\\begin{array}{l|l} \\text{quantity} & \\text{total cost} \\\\ \\hline \\text{0} & \\text{20} \\\\ \\hline \\text{1} & \\text{25} \\\\ \\hline \\text{2} & \\text{28} \\\\ \\hline \\text{3} & \\text{30} \\\\ \\hline \\text{4} & \\text{38} \\\\ \\hline \\text{5} & \\text{55} \\\\ \\hline \\text{6} & \\text{92} \\\\ \\hline \\text{7} & \\text{135} \\end{array}$\nthe total fixed cost is?",
+   "options": {
+    "A": "\\$7.00",
+    "B": "\\$30.00",
+    "C": "\\$20.00",
+    "D": "\\$135.00"
+   },
+   "answer": "C",
+   "explanation": "Fixed cost is the cost paid even when nothing is produced. At quantity 0 total cost is 20, so total fixed cost is \\$20.00.",
+   "topic": "Cost and revenue"
+  },
+  {
+   "number": 49,
+   "text": "use the table to answer the following question\n$\\begin{array}{l|l} \\text{quantity} & \\text{total cost} \\\\ \\hline \\text{0} & \\text{20} \\\\ \\hline \\text{1} & \\text{25} \\\\ \\hline \\text{2} & \\text{28} \\\\ \\hline \\text{3} & \\text{30} \\\\ \\hline \\text{4} & \\text{38} \\\\ \\hline \\text{5} & \\text{55} \\\\ \\hline \\text{6} & \\text{92} \\\\ \\hline \\text{7} & \\text{135} \\end{array}$\nat output level 5, the total variable cost is?",
+   "options": {
+    "A": "\\$5.00",
+    "B": "\\$20.00",
+    "C": "\\$55.00",
+    "D": "\\$35.00"
+   },
+   "answer": "D",
+   "explanation": "Total variable cost = total cost - fixed cost = 55 - 20 = \\$35.00 at output 5.",
+   "topic": "Cost and revenue"
   }
  ]
 }

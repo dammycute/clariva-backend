@@ -177,7 +177,7 @@
   },
   {
    "number": 14,
-   "text": "$\\begin{array}{l|l|l} \\text{Units of quantity consumed} & \\text{Total utility} & \\text{Marginal utility} \\\\ \\hline \\text{0} & \\text{-} & \\text{-} \\\\ \\hline \\text{1} & \\text{10} & \\text{10} \\\\ \\hline \\text{2} & \\text{15} & \\text{5} \\\\ \\hline \\text{3} & \\text{17} & \\text{2} \\\\ \\hline \\text{4} & \\text{18} & \\text{1} \\\\ \\hline \\text{5} & \\text{18} & \\text{0} \\end{array}$\nThe table above illustrates the law of?",
+   "text": "Table 1\n$\\begin{array}{l|l|l} \\text{Units of quantity consumed} & \\text{Total utility} & \\text{Marginal utility} \\\\ \\hline \\text{0} & \\text{-} & \\text{-} \\\\ \\hline \\text{1} & \\text{10} & \\text{10} \\\\ \\hline \\text{2} & \\text{15} & \\text{5} \\\\ \\hline \\text{3} & \\text{17} & \\text{2} \\\\ \\hline \\text{4} & \\text{18} & \\text{1} \\\\ \\hline \\text{5} & \\text{18} & \\text{0} \\end{array}$\nThe table above illustrates the law of?",
    "options": {
     "A": "diminishing returns",
     "B": "diminishing marginal productivity",

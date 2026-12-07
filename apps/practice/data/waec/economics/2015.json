@@ -610,6 +610,32 @@
    "answer": "A",
    "explanation": "The World Bank (IBRD) gives member countries long-term loans for development projects.",
    "topic": "International organisations"
+  },
+  {
+   "number": 47,
+   "text": "EXPECTED REVENUE\n$\\begin{array}{l|l} \\text{Items} & \\text{Amount (\\$m)} \\\\ \\hline \\text{Rents and royalties} & \\text{75.00} \\\\ \\hline \\text{Company income tax} & \\text{150.00} \\\\ \\hline \\text{Custom and excise duties} & \\text{300.20} \\\\ \\hline \\text{personal income tax} & \\text{80.00} \\\\ \\hline \\text{Fees and fines} & \\text{60.00} \\\\ \\hline \\text{value added tax} & \\text{100.00} \\end{array}$\nUse the information to answer the following question\nwhat is the total revenue from indirect tax",
+   "options": {
+    "A": "\\$686.0 m",
+    "B": "\\$400.20 m",
+    "C": "\\$135.80 m",
+    "D": "\\$100.00 m"
+   },
+   "answer": "B",
+   "explanation": "Indirect taxes are taxes on goods: customs and excise duties plus value added tax = 300.20 + 100.00 = \\$400.20 m. Income taxes are direct.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 48,
+   "text": "EXPECTED REVENUE\n$\\begin{array}{l|l} \\text{Items} & \\text{Amount (\\$m)} \\\\ \\hline \\text{Rents and royalties} & \\text{75.00} \\\\ \\hline \\text{Company income tax} & \\text{150.00} \\\\ \\hline \\text{Custom and excise duties} & \\text{300.20} \\\\ \\hline \\text{personal income tax} & \\text{80.00} \\\\ \\hline \\text{Fees and fines} & \\text{60.00} \\\\ \\hline \\text{value added tax} & \\text{100.00} \\end{array}$\nUse the information to answer the following question\nwhat is the total revenue from non tax sources",
+   "options": {
+    "A": "\\$400.20 m",
+    "B": "\\$375.20 m",
+    "C": "\\$135.00 m",
+    "D": "\\$75.00 m"
+   },
+   "answer": "C",
+   "explanation": "Non-tax revenue is money that is not a tax: rents and royalties plus fees and fines = 75.00 + 60.00 = \\$135.00 m.",
+   "topic": "Public finance"
   }
  ]
 }
