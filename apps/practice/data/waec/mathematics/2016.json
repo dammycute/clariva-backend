@@ -1,0 +1,658 @@
+{
+ "exam": "waec",
+ "subject": "Mathematics",
+ "year": 2016,
+ "source": "WAEC_Mathematics_2010-2025_Past_Questions.pdf",
+ "questions": [
+  {
+   "number": 1,
+   "text": "If $23_x + 101_x = 130_x$, find the value of $x$.",
+   "options": {
+    "A": "7",
+    "B": "6",
+    "C": "5",
+    "D": "4"
+   },
+   "answer": "D",
+   "explanation": "Write each number in base ten: $23_x = 2x + 3$, $101_x = x^2 + 1$ and $130_x = x^2 + 3x$. So $x^2 + 2x + 4 = x^2 + 3x$, which gives $x = 4$.",
+   "topic": "Number bases"
+  },
+  {
+   "number": 2,
+   "text": "Simplify: $\\left(\\frac{3}{4} - \\frac{2}{3}\\right) \\times 1\\frac{1}{5}$",
+   "options": {
+    "A": "$\\frac{1}{60}$",
+    "B": "$\\frac{5}{72}$",
+    "C": "$\\frac{1}{10}$",
+    "D": "$1\\frac{7}{10}$"
+   },
+   "answer": "C",
+   "explanation": "$\\frac{3}{4} - \\frac{2}{3} = \\frac{9 - 8}{12} = \\frac{1}{12}$. Then $\\frac{1}{12} \\times \\frac{6}{5} = \\frac{6}{60} = \\frac{1}{10}$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 3,
+   "text": "Simplify: $\\left(\\frac{10\\sqrt{3}}{\\sqrt{5}} - \\sqrt{15}\\right)^2$",
+   "options": {
+    "A": "75.00",
+    "B": "15.00",
+    "C": "8.66",
+    "D": "3.87"
+   },
+   "answer": "B",
+   "explanation": "Rationalise: $\\frac{10\\sqrt{3}}{\\sqrt{5}} = \\frac{10\\sqrt{15}}{5} = 2\\sqrt{15}$. So the bracket is $2\\sqrt{15} - \\sqrt{15} = \\sqrt{15}$, and $(\\sqrt{15})^2 = 15$.",
+   "topic": "Surds"
+  },
+  {
+   "number": 4,
+   "text": "The distance, $d$, through which a stone falls from rest varies directly as the square of the time, $t$, taken. If the stone falls 45 cm in 3 seconds, how far will it fall in 6 seconds?",
+   "options": {
+    "A": "90 cm",
+    "B": "135 cm",
+    "C": "180 cm",
+    "D": "225 cm"
+   },
+   "answer": "C",
+   "explanation": "$d = kt^2$. From $45 = k \\times 9$, $k = 5$. So $d = 5 \\times 6^2 = 180$ cm.",
+   "topic": "Variation"
+  },
+  {
+   "number": 5,
+   "text": "Which of the following is a valid conclusion from the premise \"Nigerian footballers are good footballers\"?",
+   "options": {
+    "A": "Joseph plays football in Nigeria, therefore he is a good footballer",
+    "B": "Joseph is a good footballer, therefore he is a Nigerian footballer",
+    "C": "Joseph is a Nigerian footballer, therefore he is a good footballer",
+    "D": "Joseph plays good football, therefore he is a Nigerian footballer"
+   },
+   "answer": "C",
+   "explanation": "The premise says: if someone is a Nigerian footballer, then he is a good footballer. Only C goes in that direction. Playing football in Nigeria does not make you a Nigerian footballer (A), and B and D reverse the statement, which is not valid.",
+   "topic": "Logic"
+  },
+  {
+   "number": 6,
+   "text": "On a map, 1 cm represents 5 km. Find the area on the map that represents $100\\text{ km}^2$.",
+   "options": {
+    "A": "$2\\text{ cm}^2$",
+    "B": "$4\\text{ cm}^2$",
+    "C": "$8\\text{ cm}^2$",
+    "D": "$20\\text{ cm}^2$"
+   },
+   "answer": "B",
+   "explanation": "1 cm stands for 5 km, so $1\\text{ cm}^2$ stands for $5 \\times 5 = 25\\text{ km}^2$. Then $100\\text{ km}^2$ is $\\frac{100}{25} = 4\\text{ cm}^2$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 7,
+   "text": "Simplify: $\\frac{3^{n-1} \\times 27^{n+1}}{81^n}$",
+   "options": {
+    "A": "$3^{2n}$",
+    "B": "9",
+    "C": "$3^n$",
+    "D": "$3^{n+1}$"
+   },
+   "answer": "B",
+   "explanation": "Write all as powers of 3: $\\frac{3^{n-1} \\times 3^{3n+3}}{3^{4n}} = 3^{n - 1 + 3n + 3 - 4n} = 3^2 = 9$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 8,
+   "text": "What sum of money will amount to D10,400 in 5 years at 6% simple interest?",
+   "options": {
+    "A": "D8,000.00",
+    "B": "D10,000.00",
+    "C": "D12,000.00",
+    "D": "D16,000.00"
+   },
+   "answer": "A",
+   "explanation": "In 5 years at 6% the interest is 30% of the principal, so the amount is $1.3P$. $1.3P = 10\\,400$ gives $P = 8\\,000$, so D8,000.00.",
+   "topic": "Commercial arithmetic"
+  },
+  {
+   "number": 9,
+   "text": "The roots of a quadratic equation are $\\frac{4}{3}$ and $-\\frac{3}{7}$. Find the equation.",
+   "options": {
+    "A": "$21x^2 - 19x - 12 = 0$",
+    "B": "$21x^2 + 37x - 12 = 0$",
+    "C": "$21x^2 - x + 12 = 0$",
+    "D": "$21x^2 + 7x - 4 = 0$"
+   },
+   "answer": "A",
+   "explanation": "The factors are $(3x - 4)$ and $(7x + 3)$. Multiply: $21x^2 + 9x - 28x - 12 = 21x^2 - 19x - 12$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 10,
+   "text": "Find the values of $y$ for which the expression $\\frac{y^2 - 9y + 18}{y^2 + 4y - 21}$ is undefined.",
+   "options": {
+    "A": "6, −7",
+    "B": "3, −6",
+    "C": "3, −7",
+    "D": "−3, −7"
+   },
+   "answer": "C",
+   "explanation": "A fraction is undefined when the denominator is zero. $y^2 + 4y - 21 = (y + 7)(y - 3) = 0$, so $y = 3$ or $y = -7$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 11,
+   "text": "Given that $2x + y = 7$ and $3x - 2y = 3$, by how much is $7x$ greater than 10?",
+   "options": {
+    "A": "1",
+    "B": "3",
+    "C": "7",
+    "D": "17"
+   },
+   "answer": "C",
+   "explanation": "Double the first equation: $4x + 2y = 14$. Add the second: $7x = 17$. So $7x$ is $17 - 10 = 7$ more than 10.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 12,
+   "text": "Simplify: $\\frac{2}{1 - x} - \\frac{1}{x}$",
+   "options": {
+    "A": "$\\frac{x + 1}{x(1 - x)}$",
+    "B": "$\\frac{3x - 1}{x(1 - x)}$",
+    "C": "$\\frac{3x + 1}{x(1 - x)}$",
+    "D": "$\\frac{x - 1}{x(1 - x)}$"
+   },
+   "answer": "B",
+   "explanation": "Use the common denominator $x(1 - x)$: $\\frac{2x - (1 - x)}{x(1 - x)} = \\frac{3x - 1}{x(1 - x)}$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 13,
+   "text": "Make $s$ the subject of the relation: $p = s + \\frac{sm^2}{nr}$",
+   "options": {
+    "A": "$s = \\frac{mrp}{nr + m^2}$",
+    "B": "$s = \\frac{nr + m^2}{mrp}$",
+    "C": "$s = \\frac{nrp}{mr + m^2}$",
+    "D": "$s = \\frac{nrp}{nr + m^2}$"
+   },
+   "answer": "D",
+   "explanation": "Multiply by $nr$: $nrp = nrs + sm^2 = s(nr + m^2)$. So $s = \\frac{nrp}{nr + m^2}$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 14,
+   "text": "Factorize: $(2x + 3y)^2 - (x - 4y)^2$",
+   "options": {
+    "A": "$(3x - y)(x + 7y)$",
+    "B": "$(3x + y)(2x - 7y)$",
+    "C": "$(3x + y)(x - 7y)$",
+    "D": "$(3x - y)(2x + 7y)$"
+   },
+   "answer": "A",
+   "explanation": "Use $a^2 - b^2 = (a + b)(a - b)$: $(2x + 3y + x - 4y)(2x + 3y - x + 4y) = (3x - y)(x + 7y)$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 15,
+   "text": "The curved surface area of a cylinder 5 cm high is $110\\text{ cm}^2$. Find the radius of its base. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "2.6 cm",
+    "B": "3.5 cm",
+    "C": "3.6 cm",
+    "D": "7.0 cm"
+   },
+   "answer": "B",
+   "explanation": "Curved area $= 2\\pi rh$. So $2 \\times \\frac{22}{7} \\times r \\times 5 = 110$, which is $\\frac{220r}{7} = 110$, so $r = 3.5$ cm.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 16,
+   "text": "The volume of a pyramid with height 15 cm is $90\\text{ cm}^3$. If its base is a rectangle with dimensions $x$ cm by 6 cm, find the value of $x$.",
+   "options": {
+    "A": "3",
+    "B": "5",
+    "C": "6",
+    "D": "8"
+   },
+   "answer": "A",
+   "explanation": "Volume $= \\frac{1}{3} \\times \\text{base} \\times \\text{height} = \\frac{1}{3} \\times 6x \\times 15 = 30x$. So $30x = 90$ and $x = 3$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 17,
+   "text": "A straight line passes through the points $P(1, 2)$ and $Q(5, 8)$. Calculate the gradient of the line PQ.",
+   "options": {
+    "A": "$\\frac{3}{5}$",
+    "B": "$\\frac{2}{3}$",
+    "C": "$\\frac{3}{2}$",
+    "D": "$\\frac{5}{3}$"
+   },
+   "answer": "C",
+   "explanation": "Gradient $= \\frac{8 - 2}{5 - 1} = \\frac{6}{4} = \\frac{3}{2}$.",
+   "topic": "Coordinate geometry and graphs"
+  },
+  {
+   "number": 18,
+   "text": "A straight line passes through the points $P(1, 2)$ and $Q(5, 8)$. Calculate the length PQ.",
+   "options": {
+    "A": "$4\\sqrt{11}$",
+    "B": "$4\\sqrt{10}$",
+    "C": "$2\\sqrt{17}$",
+    "D": "$2\\sqrt{13}$"
+   },
+   "answer": "D",
+   "explanation": "$PQ = \\sqrt{(5 - 1)^2 + (8 - 2)^2} = \\sqrt{16 + 36} = \\sqrt{52} = 2\\sqrt{13}$.",
+   "topic": "Coordinate geometry and graphs"
+  },
+  {
+   "number": 19,
+   "text": "If $\\cos\\theta = x$ and $\\sin 60^\\circ = x + 0.5$, $0^\\circ < \\theta < 90^\\circ$, find, correct to the nearest degree, the value of $\\theta$.",
+   "options": {
+    "A": "$32^\\circ$",
+    "B": "$40^\\circ$",
+    "C": "$60^\\circ$",
+    "D": "$69^\\circ$"
+   },
+   "answer": "D",
+   "explanation": "$\\sin 60^\\circ = 0.8660$, so $x = 0.8660 - 0.5 = 0.3660$. Then $\\cos\\theta = 0.3660$ gives $\\theta = 68.5^\\circ \\approx 69^\\circ$.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 20,
+   "text": "$\\begin{array}{c|ccccc} \\text{Age (years)} & 13 & 14 & 15 & 16 & 17 \\\\ \\hline \\text{Frequency} & 10 & 24 & 8 & 5 & 3 \\end{array}$\n\nThe table shows the ages of students in a club. How many students are in the club?",
+   "options": {
+    "A": "50",
+    "B": "55",
+    "C": "60",
+    "D": "65"
+   },
+   "answer": "A",
+   "explanation": "Add the frequencies: $10 + 24 + 8 + 5 + 3 = 50$.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 21,
+   "text": "$\\begin{array}{c|ccccc} \\text{Age (years)} & 13 & 14 & 15 & 16 & 17 \\\\ \\hline \\text{Frequency} & 10 & 24 & 8 & 5 & 3 \\end{array}$\n\nThe table shows the ages of students in a club. Find the median age.",
+   "options": {
+    "A": "13",
+    "B": "14",
+    "C": "15",
+    "D": "16"
+   },
+   "answer": "B",
+   "explanation": "There are 50 students, so the median is between the 25th and 26th. Ages 13 cover students 1 to 10, and age 14 covers students 11 to 34. Both the 25th and 26th are 14, so the median age is 14.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 22,
+   "text": "In the diagram, YW is a tangent to the circle at X, $|UV| = |VX|$ and $\\angle VXW = 50^\\circ$. Find the value of $\\angle UXY$.",
+   "options": {
+    "A": "$70^\\circ$",
+    "B": "$80^\\circ$",
+    "C": "$105^\\circ$",
+    "D": "$110^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "By the alternate segment theorem, $\\angle XUV = \\angle VXW = 50^\\circ$. Since $|UV| = |VX|$, triangle UVX is isosceles, so $\\angle UXV = \\angle XUV = 50^\\circ$. Angles on the straight line YW add to $180^\\circ$: $\\angle UXY = 180^\\circ - 50^\\circ - 50^\\circ = 80^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2016-22.png"
+  },
+  {
+   "number": 23,
+   "text": "In the diagram, PF, QT and RG intersect at S and $PQ \\parallel RG$. If $\\angle SPQ = 113^\\circ$ and $\\angle RST = 22^\\circ$, find $\\angle PSQ$.",
+   "options": {
+    "A": "$22^\\circ$",
+    "B": "$45^\\circ$",
+    "C": "$67^\\circ$",
+    "D": "$89^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "PQ and SG are parallel, so co-interior angles add to $180^\\circ$: $\\angle PSG = 180^\\circ - 113^\\circ = 67^\\circ$. $\\angle QSG = \\angle RST = 22^\\circ$ (vertically opposite). So $\\angle PSQ = 67^\\circ - 22^\\circ = 45^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2016-23.png"
+  },
+  {
+   "number": 24,
+   "text": "In the diagram, O is the centre of the circle, the reflex angle XOZ is $(10m)^\\circ$ and $\\angle XWZ = m^\\circ$. Calculate the value of $m$.",
+   "options": {
+    "A": "30",
+    "B": "36",
+    "C": "40",
+    "D": "72"
+   },
+   "answer": "A",
+   "explanation": "$\\angle XWZ$ stands on arc XYZ, so the angle at the centre on that arc is $2m^\\circ$. The reflex angle XOZ is the rest of the full turn: $360 - 2m = 10m$. So $12m = 360$ and $m = 30$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2016-24.png"
+  },
+  {
+   "number": 25,
+   "text": "Kweku walked 8 m up a slope and was 3 m above the ground. If he walks 12 m further up the slope, how far above the ground will he be?",
+   "options": {
+    "A": "4.5 m",
+    "B": "6.0 m",
+    "C": "7.5 m",
+    "D": "9.0 m"
+   },
+   "answer": "C",
+   "explanation": "The slope is constant, so height grows in proportion to distance walked: $\\frac{3}{8}$ m up for every metre. After $8 + 12 = 20$ m he is $\\frac{3}{8} \\times 20 = 7.5$ m above the ground.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 26,
+   "text": "In the diagram, TS is a tangent to the circle at S, $|PR| = |RS|$ and $\\angle PQR = 117^\\circ$. Calculate $\\angle PST$.",
+   "options": {
+    "A": "$54^\\circ$",
+    "B": "$44^\\circ$",
+    "C": "$34^\\circ$",
+    "D": "$27^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "PQRS is cyclic, so $\\angle PSR = 180^\\circ - 117^\\circ = 63^\\circ$. Triangle PRS is isosceles with $|PR| = |RS|$, so $\\angle RPS = \\angle RSP = 63^\\circ$ and $\\angle PRS = 180^\\circ - 126^\\circ = 54^\\circ$. By the alternate segment theorem, $\\angle PST = \\angle PRS = 54^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2016-26.png"
+  },
+  {
+   "number": 27,
+   "text": "In the diagram, $PR \\parallel SV \\parallel WY$, $TX \\parallel QY$, $\\angle PQT = 48^\\circ$ and $\\angle TXW = 60^\\circ$. Find $\\angle TQU$.",
+   "options": {
+    "A": "$120^\\circ$",
+    "B": "$108^\\circ$",
+    "C": "$72^\\circ$",
+    "D": "$60^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "QY is parallel to TX and PR is parallel to WY, so the angle between QY and QR equals $\\angle TXW = 60^\\circ$. Angles on the straight line PR add to $180^\\circ$: $\\angle TQU = 180^\\circ - 48^\\circ - 60^\\circ = 72^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2016-27.png"
+  },
+  {
+   "number": 28,
+   "text": "In the diagram, TX is perpendicular to UW, $|UX| = 1$ cm and $|TX| = |WX| = \\sqrt{3}$ cm. Find $\\angle UTW$.",
+   "options": {
+    "A": "$135^\\circ$",
+    "B": "$105^\\circ$",
+    "C": "$75^\\circ$",
+    "D": "$60^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "In triangle TXW, $|TX| = |WX|$ and the angle at X is $90^\\circ$, so $\\angle XTW = 45^\\circ$. In triangle TXU, $\\tan \\angle UTX = \\frac{1}{\\sqrt{3}}$, so $\\angle UTX = 30^\\circ$. So $\\angle UTW = 30^\\circ + 45^\\circ = 75^\\circ$.",
+   "topic": "Trigonometry",
+   "figure": "/practice/waec/mathematics/2016-28.png"
+  },
+  {
+   "number": 29,
+   "text": "The figure is a pie chart which represents the expenditure of a family in a year. If the total income of the family was Le 10,800,000.00, how much was spent on food?",
+   "options": {
+    "A": "Le 2,250,000.00",
+    "B": "Le 22,700,000.00",
+    "C": "Le 3,600,000.00",
+    "D": "Le 4,500,000.00"
+   },
+   "answer": "C",
+   "explanation": "Education is a right angle, $90^\\circ$. Food takes $360^\\circ - 90^\\circ - 70^\\circ - 80^\\circ = 120^\\circ$. So food is $\\frac{120}{360} \\times 10\\,800\\,000 = 3\\,600\\,000$, which is Le 3,600,000.00.",
+   "topic": "Statistics",
+   "figure": "/practice/waec/mathematics/2016-29.png"
+  },
+  {
+   "number": 30,
+   "text": "A fair die is thrown two times. What is the probability that the sum of the scores is at least 10?",
+   "options": {
+    "A": "$\\frac{5}{36}$",
+    "B": "$\\frac{1}{6}$",
+    "C": "$\\frac{5}{18}$",
+    "D": "$\\frac{2}{3}$"
+   },
+   "answer": "B",
+   "explanation": "There are 36 outcomes. Sums of 10 or more: (4, 6), (5, 5), (6, 4), (5, 6), (6, 5), (6, 6). That is 6 outcomes, so the probability is $\\frac{6}{36} = \\frac{1}{6}$.",
+   "topic": "Probability"
+  },
+  {
+   "number": 31,
+   "text": "The marks of eight students in a test are: 3, 10, 4, 5, 14, 13, 16 and 7. Find the range.",
+   "options": {
+    "A": "16",
+    "B": "14",
+    "C": "13",
+    "D": "11"
+   },
+   "answer": "C",
+   "explanation": "Range = highest − lowest $= 16 - 3 = 13$.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 32,
+   "text": "If $\\log_2(3x - 1) = 5$, find $x$.",
+   "options": {
+    "A": "2.00",
+    "B": "3.67",
+    "C": "8.67",
+    "D": "11"
+   },
+   "answer": "D",
+   "explanation": "$3x - 1 = 2^5 = 32$, so $3x = 33$ and $x = 11$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 33,
+   "text": "A sphere of radius $r$ cm has the same volume as a cylinder of radius 3 cm and height 4 cm. Find the value of $r$.",
+   "options": {
+    "A": "$\\frac{2}{3}$",
+    "B": "2",
+    "C": "3",
+    "D": "6"
+   },
+   "answer": "C",
+   "explanation": "$\\frac{4}{3}\\pi r^3 = \\pi \\times 3^2 \\times 4 = 36\\pi$. So $r^3 = 27$ and $r = 3$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 34,
+   "text": "Express 1975 correct to 2 significant figures.",
+   "options": {
+    "A": "20",
+    "B": "1,900",
+    "C": "1,980",
+    "D": "2,000"
+   },
+   "answer": "D",
+   "explanation": "The first two figures are 1 and 9. The next figure is 7, which is 5 or more, so round up: 1975 becomes 2,000 (keeping the place value).",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 35,
+   "text": "In the diagram, MOPQ is a trapezium with $QP \\parallel MO$, $MQ \\parallel NP$, $NQ \\parallel OP$, $|QP| = 9$ cm and the height of $\\triangle QNP$ is 6 cm. Calculate the area of the trapezium.",
+   "options": {
+    "A": "$96\\text{ cm}^2$",
+    "B": "$90\\text{ cm}^2$",
+    "C": "$81\\text{ cm}^2$",
+    "D": "$27\\text{ cm}^2$"
+   },
+   "answer": "C",
+   "explanation": "MNPQ and NOPQ are parallelograms, so $|MN| = |NO| = |QP| = 9$ cm and $|MO| = 18$ cm. The height is 6 cm. Area $= \\frac{1}{2}(18 + 9) \\times 6 = 81\\text{ cm}^2$.",
+   "topic": "Mensuration",
+   "figure": "/practice/waec/mathematics/2016-35.png"
+  },
+  {
+   "number": 36,
+   "text": "The perimeter of a sector of a circle of radius 21 cm is 64 cm. Find the angle of the sector. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "$70^\\circ$",
+    "B": "$60^\\circ$",
+    "C": "$55^\\circ$",
+    "D": "$42^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "Perimeter = 2 radii + arc, so the arc is $64 - 42 = 22$ cm. $\\frac{\\theta}{360} \\times 2 \\times \\frac{22}{7} \\times 21 = 22$ gives $\\frac{\\theta}{360} \\times 132 = 22$, so $\\theta = 60^\\circ$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 37,
+   "text": "Find $M' \\cap N$ from the Venn diagram.",
+   "options": {
+    "A": "$\\{f, g\\}$",
+    "B": "$\\{e\\}$",
+    "C": "$\\{e, f, g\\}$",
+    "D": "$\\{c, f, g\\}$"
+   },
+   "answer": "A",
+   "explanation": "$M'$ is everything outside M: $\\{e, f, g\\}$. N is $\\{c, f, g\\}$. The elements in both are $\\{f, g\\}$.",
+   "topic": "Sets",
+   "figure": "/practice/waec/mathematics/2016-37.png"
+  },
+  {
+   "number": 38,
+   "text": "If $20 \\pmod 9$ is equivalent to $y \\pmod 6$, find $y$.",
+   "options": {
+    "A": "1",
+    "B": "2",
+    "C": "3",
+    "D": "4"
+   },
+   "answer": "B",
+   "explanation": "$20 = 2 \\times 9 + 2$, so $20 \\equiv 2 \\pmod 9$. So $y \\equiv 2 \\pmod 6$, and from the options $y = 2$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 39,
+   "text": "Simplify: $\\frac{(p - r)^2 - r^2}{2p^2 - 4pr}$",
+   "options": {
+    "A": "$\\frac{1}{2}$",
+    "B": "$p - 2r$",
+    "C": "$\\frac{1}{p - 2r}$",
+    "D": "$\\frac{2p}{p - 2r}$"
+   },
+   "answer": "A",
+   "explanation": "Top: difference of squares, $(p - r - r)(p - r + r) = p(p - 2r)$. Bottom: $2p(p - 2r)$. So the fraction is $\\frac{p(p - 2r)}{2p(p - 2r)} = \\frac{1}{2}$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 40,
+   "text": "In the diagram, O is the centre of the circle, $\\angle QPS = 100^\\circ$, $\\angle PSQ = 60^\\circ$ and $\\angle QSR = 80^\\circ$. Calculate $\\angle SQR$.",
+   "options": {
+    "A": "$20^\\circ$",
+    "B": "$40^\\circ$",
+    "C": "$60^\\circ$",
+    "D": "$80^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "PQRS is a cyclic quadrilateral, so $\\angle QRS = 180^\\circ - \\angle QPS = 80^\\circ$. In triangle QRS: $\\angle SQR = 180^\\circ - 80^\\circ - 80^\\circ = 20^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2016-40.png"
+  },
+  {
+   "number": 41,
+   "text": "A bag contains 5 red and 4 blue identical balls. If two balls are selected at random from the bag, one after the other, with replacement, find the probability that the first is red and the second is blue.",
+   "options": {
+    "A": "$\\frac{2}{9}$",
+    "B": "$\\frac{5}{18}$",
+    "C": "$\\frac{20}{81}$",
+    "D": "$\\frac{5}{9}$"
+   },
+   "answer": "C",
+   "explanation": "With replacement the draws are independent: $P = \\frac{5}{9} \\times \\frac{4}{9} = \\frac{20}{81}$.",
+   "topic": "Probability"
+  },
+  {
+   "number": 42,
+   "text": "The relation $y = x^2 + 2x + k$ passes through the point $(2, 0)$. Find the value of $k$.",
+   "options": {
+    "A": "−8",
+    "B": "−4",
+    "C": "4",
+    "D": "8"
+   },
+   "answer": "A",
+   "explanation": "Put $x = 2$, $y = 0$: $0 = 4 + 4 + k$, so $k = -8$.",
+   "topic": "Coordinate geometry and graphs"
+  },
+  {
+   "number": 43,
+   "text": "Find the next three terms of the sequence: $0, 1, 1, 2, 3, 5, 8, \\dots$",
+   "options": {
+    "A": "13, 19, 23",
+    "B": "9, 11, 13",
+    "C": "11, 15, 19",
+    "D": "13, 21, 34"
+   },
+   "answer": "D",
+   "explanation": "Each term is the sum of the two before it: $5 + 8 = 13$, $8 + 13 = 21$, $13 + 21 = 34$.",
+   "topic": "Sequences and series"
+  },
+  {
+   "number": 44,
+   "text": "Find the lower quartile of the distribution illustrated by the cumulative frequency curve.",
+   "options": {
+    "A": "17.5",
+    "B": "19.0",
+    "C": "27.5",
+    "D": "28.0"
+   },
+   "answer": "B",
+   "explanation": "The total frequency is 600, so the lower quartile is at the $\\frac{1}{4} \\times 600 = 150$th position. Draw across from 150 on the cumulative frequency axis to the curve, then down to the upper class boundary axis. It meets the axis at about 19.0.",
+   "topic": "Statistics",
+   "figure": "/practice/waec/mathematics/2016-44.png"
+  },
+  {
+   "number": 45,
+   "text": "The ratio of the exterior angle to the interior angle of a regular polygon is 1 : 11. How many sides has the polygon?",
+   "options": {
+    "A": "30",
+    "B": "24",
+    "C": "18",
+    "D": "12"
+   },
+   "answer": "B",
+   "explanation": "Exterior + interior $= 180^\\circ$, so the exterior angle is $\\frac{1}{12} \\times 180^\\circ = 15^\\circ$. Number of sides $= \\frac{360}{15} = 24$.",
+   "topic": "Plane geometry"
+  },
+  {
+   "number": 46,
+   "text": "Halima is $n$ years old. Her brother's age is 5 years more than half of her age. How old is her brother?",
+   "options": {
+    "A": "$\\frac{n}{2} + \\frac{5}{2}$",
+    "B": "$\\frac{n}{2} - 5$",
+    "C": "$5 - \\frac{n}{2}$",
+    "D": "$\\frac{n}{2} + 5$"
+   },
+   "answer": "D",
+   "explanation": "Half of her age is $\\frac{n}{2}$. Five more than that is $\\frac{n}{2} + 5$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 47,
+   "text": "In the diagram, MN is a chord of a circle KMN with centre O and radius 10 cm. If $\\angle MON = 140^\\circ$, find, correct to the nearest cm, the length of the chord MN.",
+   "options": {
+    "A": "19 cm",
+    "B": "18 cm",
+    "C": "17 cm",
+    "D": "12 cm"
+   },
+   "answer": "A",
+   "explanation": "The perpendicular from O cuts MN in half and splits the $140^\\circ$ angle into two $70^\\circ$ angles. Half the chord $= 10 \\sin 70^\\circ = 9.397$. So $MN = 18.79 \\approx 19$ cm.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2016-47.png"
+  },
+  {
+   "number": 48,
+   "text": "An object is 6 m away from the base of a mast. If the angle of depression of the object from the top of the mast is $50^\\circ$, find, correct to 2 decimal places, the height of the mast.",
+   "options": {
+    "A": "8.60 m",
+    "B": "7.83 m",
+    "C": "7.51 m",
+    "D": "7.15 m"
+   },
+   "answer": "D",
+   "explanation": "The angle of elevation of the top from the object is also $50^\\circ$. Height $= 6 \\tan 50^\\circ = 6 \\times 1.1918 = 7.15$ m.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 49,
+   "text": "From the diagram, which of the following is true?",
+   "options": {
+    "A": "$m + n + p = 180^\\circ$",
+    "B": "$m + n = 180^\\circ$",
+    "C": "$m = p + n$",
+    "D": "$n = m + p$"
+   },
+   "answer": "D",
+   "explanation": "$p$ is vertically opposite the top angle of the triangle, so it equals that angle. $n$ is an exterior angle of the triangle, and an exterior angle equals the sum of the two opposite interior angles. So $n = m + p$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2016-49.png"
+  }
+ ]
+}

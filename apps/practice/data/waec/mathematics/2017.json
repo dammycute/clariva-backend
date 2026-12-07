@@ -1,0 +1,654 @@
+{
+ "exam": "waec",
+ "subject": "Mathematics",
+ "year": 2017,
+ "source": "WAEC_Mathematics_2010-2025_Past_Questions.pdf",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Express 0.0000407 correct to 2 significant figures.",
+   "options": {
+    "A": "0.0",
+    "B": "0.00004",
+    "C": "0.000041",
+    "D": "0.0000407"
+   },
+   "answer": "C",
+   "explanation": "The first significant figure is 4, the second is 0, and the next figure is 7, so round the 0 up to 1: 0.000041.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 2,
+   "text": "If $x$ varies inversely as $y$ and $y$ varies directly as $z$, what is the relationship between $x$ and $z$?",
+   "options": {
+    "A": "$x \\propto z$",
+    "B": "$x \\propto \\frac{1}{z}$",
+    "C": "$x \\propto z^2$",
+    "D": "$x \\propto \\frac{1}{z^2}$"
+   },
+   "answer": "B",
+   "explanation": "$x = \\frac{k}{y}$ and $y = cz$. So $x = \\frac{k}{cz}$, which means $x \\propto \\frac{1}{z}$.",
+   "topic": "Variation"
+  },
+  {
+   "number": 3,
+   "text": "Evaluate $\\frac{3\\frac{1}{4} \\times 1\\frac{3}{5}}{11\\frac{1}{3} - 5\\frac{1}{3}}$",
+   "options": {
+    "A": "$\\frac{14}{15}$",
+    "B": "$\\frac{13}{15}$",
+    "C": "$\\frac{4}{5}$",
+    "D": "$\\frac{11}{15}$"
+   },
+   "answer": "B",
+   "explanation": "Top: $\\frac{13}{4} \\times \\frac{8}{5} = \\frac{26}{5}$. Bottom: $11\\frac{1}{3} - 5\\frac{1}{3} = 6$. So the value is $\\frac{26}{5} \\div 6 = \\frac{26}{30} = \\frac{13}{15}$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 4,
+   "text": "The ages of Tunde and Ola are in the ratio 1 : 2. If the ratio of Ola's age to Musa's age is 4 : 5, what is the ratio of Tunde's age to Musa's age?",
+   "options": {
+    "A": "1 : 4",
+    "B": "1 : 5",
+    "C": "2 : 5",
+    "D": "5 : 2"
+   },
+   "answer": "C",
+   "explanation": "Make Ola the same in both ratios: Tunde : Ola $= 1 : 2 = 2 : 4$, and Ola : Musa $= 4 : 5$. So Tunde : Musa $= 2 : 5$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 5,
+   "text": "If $M = \\{x : 3 \\le x < 8\\}$ and $N = \\{x : 8 < x \\le 12\\}$, which of the following is true?\n\ni. $8 \\in M \\cap N$\nii. $8 \\in M \\cup N$\niii. $M \\cap N = \\varnothing$",
+   "options": {
+    "A": "iii only",
+    "B": "i and ii",
+    "C": "ii and iii only",
+    "D": "i, ii and iii"
+   },
+   "answer": "A",
+   "explanation": "M stops before 8 and N starts after 8, so 8 is in neither set. That makes i and ii false. The sets have nothing in common, so $M \\cap N = \\varnothing$: only iii is true.",
+   "topic": "Sets"
+  },
+  {
+   "number": 6,
+   "text": "Given that $a = \\log 7$ and $b = \\log 2$, express $\\log 35$ in terms of $a$ and $b$.",
+   "options": {
+    "A": "$a + b + 1$",
+    "B": "$ab - 1$",
+    "C": "$a - b + 1$",
+    "D": "$b - a + 1$"
+   },
+   "answer": "C",
+   "explanation": "$\\log 35 = \\log 7 + \\log 5$, and $\\log 5 = \\log \\frac{10}{2} = 1 - \\log 2$. So $\\log 35 = a + 1 - b = a - b + 1$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 7,
+   "text": "If $x = \\frac{2}{3}$ and $y = -6$, evaluate $xy - \\frac{y}{x}$.",
+   "options": {
+    "A": "0",
+    "B": "5",
+    "C": "8",
+    "D": "9"
+   },
+   "answer": "B",
+   "explanation": "$xy = \\frac{2}{3} \\times (-6) = -4$. $\\frac{y}{x} = -6 \\div \\frac{2}{3} = -9$. So $xy - \\frac{y}{x} = -4 + 9 = 5$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 8,
+   "text": "Solve the equation: $\\frac{1}{5x} + \\frac{1}{x} = 3$",
+   "options": {
+    "A": "$\\frac{1}{5}$",
+    "B": "$\\frac{2}{5}$",
+    "C": "$\\frac{3}{5}$",
+    "D": "$\\frac{4}{5}$"
+   },
+   "answer": "B",
+   "explanation": "$\\frac{1}{5x} + \\frac{5}{5x} = \\frac{6}{5x} = 3$. So $15x = 6$ and $x = \\frac{2}{5}$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 9,
+   "text": "A sum of ₦18,100 was shared among 5 boys and 4 girls, with each boy taking ₦20.00 more than each girl. Find a boy's share.",
+   "options": {
+    "A": "₦1,820.00",
+    "B": "₦2,000.00",
+    "C": "₦2,020.00",
+    "D": "₦2,040.00"
+   },
+   "answer": "C",
+   "explanation": "Let a girl's share be $g$. Then $5(g + 20) + 4g = 18\\,100$, so $9g = 18\\,000$ and $g = 2\\,000$. A boy gets ₦2,020.00.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 10,
+   "text": "One factor of $7x^2 + 33x - 10$ is",
+   "options": {
+    "A": "$7x + 5$",
+    "B": "$x - 2$",
+    "C": "$7x - 2$",
+    "D": "$x - 5$"
+   },
+   "answer": "C",
+   "explanation": "Find two numbers that multiply to $7 \\times (-10) = -70$ and add to 33: 35 and −2. So $7x^2 + 35x - 2x - 10 = 7x(x + 5) - 2(x + 5) = (7x - 2)(x + 5)$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 11,
+   "text": "Solve: $-\\frac{1}{4} < \\frac{3}{4}(3x - 2) < \\frac{1}{2}$",
+   "options": {
+    "A": "$\\frac{5}{9} < x < \\frac{8}{9}$",
+    "B": "$-\\frac{8}{9} < x < \\frac{7}{9}$",
+    "C": "$-\\frac{8}{9} < x < \\frac{5}{9}$",
+    "D": "$-\\frac{7}{9} < x < \\frac{8}{9}$"
+   },
+   "answer": "A",
+   "explanation": "Multiply through by $\\frac{4}{3}$: $-\\frac{1}{3} < 3x - 2 < \\frac{2}{3}$. Add 2: $\\frac{5}{3} < 3x < \\frac{8}{3}$. Divide by 3: $\\frac{5}{9} < x < \\frac{8}{9}$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 12,
+   "text": "Simplify: $3x - (p - x) - (r - p)$",
+   "options": {
+    "A": "$2x - r$",
+    "B": "$2x + r$",
+    "C": "$4x - r$",
+    "D": "$2x - 2p - r$"
+   },
+   "answer": "C",
+   "explanation": "Remove the brackets: $3x - p + x - r + p = 4x - r$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 13,
+   "text": "An arc of a circle of radius 7.5 cm is 7.5 cm long. Find, correct to the nearest degree, the angle which the arc subtends at the centre of the circle. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "$29^\\circ$",
+    "B": "$57^\\circ$",
+    "C": "$65^\\circ$",
+    "D": "$115^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "$\\frac{\\theta}{360} \\times 2 \\times \\frac{22}{7} \\times 7.5 = 7.5$. So $\\theta = \\frac{360 \\times 7}{44} = 57.3^\\circ \\approx 57^\\circ$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 14,
+   "text": "Water flows out of a pipe at a rate of $40\\pi\\text{ cm}^3$ per second into an empty cylindrical container of base radius 4 cm. Find the height of water in the container after 4 seconds.",
+   "options": {
+    "A": "10 cm",
+    "B": "14 cm",
+    "C": "16 cm",
+    "D": "20 cm"
+   },
+   "answer": "A",
+   "explanation": "In 4 seconds the volume is $160\\pi\\text{ cm}^3$. Volume $= \\pi r^2 h = 16\\pi h$. So $16\\pi h = 160\\pi$ and $h = 10$ cm.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 15,
+   "text": "The dimensions of a water tank are 13 cm, 10 cm and 70 cm. If it is half-filled with water, calculate the volume of water in litres.",
+   "options": {
+    "A": "4.55 litres",
+    "B": "7.50 litres",
+    "C": "8.10 litres",
+    "D": "9.55 litres"
+   },
+   "answer": "A",
+   "explanation": "Full volume $= 13 \\times 10 \\times 70 = 9\\,100\\text{ cm}^3$. Half is $4\\,550\\text{ cm}^3$. Since $1000\\text{ cm}^3 = 1$ litre, that is 4.55 litres.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 16,
+   "text": "If the total surface area of a solid hemisphere is equal to its volume, find the radius.",
+   "options": {
+    "A": "3.0 cm",
+    "B": "4.5 cm",
+    "C": "5.0 cm",
+    "D": "9.0 cm"
+   },
+   "answer": "B",
+   "explanation": "Total surface area $=$ curved part $+$ flat circle $= 2\\pi r^2 + \\pi r^2 = 3\\pi r^2$. Volume $= \\frac{2}{3}\\pi r^3$. So $3\\pi r^2 = \\frac{2}{3}\\pi r^3$, giving $r = \\frac{9}{2} = 4.5$ cm.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 17,
+   "text": "Which of the following is true about a parallelogram?",
+   "options": {
+    "A": "opposite angles are supplementary",
+    "B": "opposite angles are complementary",
+    "C": "opposite angles are equal",
+    "D": "opposite angles are reflex angles"
+   },
+   "answer": "C",
+   "explanation": "In a parallelogram, opposite angles are equal. It is the adjacent (neighbouring) angles that are supplementary.",
+   "topic": "Plane geometry"
+  },
+  {
+   "number": 18,
+   "text": "Calculate the gradient (slope) of the line joining the points $(-1, 1)$ and $(2, -2)$.",
+   "options": {
+    "A": "−1",
+    "B": "$-\\frac{1}{2}$",
+    "C": "$\\frac{1}{2}$",
+    "D": "1"
+   },
+   "answer": "A",
+   "explanation": "Gradient $= \\frac{-2 - 1}{2 - (-1)} = \\frac{-3}{3} = -1$.",
+   "topic": "Coordinate geometry and graphs"
+  },
+  {
+   "number": 19,
+   "text": "If $P(2, 3)$ and $Q(2, 5)$ are points on a graph, calculate the length PQ.",
+   "options": {
+    "A": "6 units",
+    "B": "5 units",
+    "C": "4 units",
+    "D": "2 units"
+   },
+   "answer": "D",
+   "explanation": "Both points have $x = 2$, so the line is vertical. The length is $5 - 3 = 2$ units.",
+   "topic": "Coordinate geometry and graphs"
+  },
+  {
+   "number": 20,
+   "text": "A bearing of $320^\\circ$ expressed as a compass bearing is",
+   "options": {
+    "A": "N $50^\\circ$ W",
+    "B": "N $40^\\circ$ W",
+    "C": "N $50^\\circ$ E",
+    "D": "N $40^\\circ$ E"
+   },
+   "answer": "B",
+   "explanation": "$320^\\circ$ is between west ($270^\\circ$) and north ($360^\\circ$). It is $360^\\circ - 320^\\circ = 40^\\circ$ west of north: N $40^\\circ$ W.",
+   "topic": "Bearings and distances"
+  },
+  {
+   "number": 21,
+   "text": "Given that $\\cos 30^\\circ = \\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$ and $\\sin 30^\\circ = \\cos 60^\\circ = \\frac{1}{2}$, evaluate $\\frac{\\tan 60^\\circ - 1}{1 - \\tan 30^\\circ}$.",
+   "options": {
+    "A": "$\\sqrt{3} - 2$",
+    "B": "$2 - \\sqrt{3}$",
+    "C": "$\\sqrt{3}$",
+    "D": "−2"
+   },
+   "answer": "C",
+   "explanation": "$\\tan 60^\\circ = \\frac{\\sin 60^\\circ}{\\cos 60^\\circ} = \\sqrt{3}$ and $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$. So the fraction is $\\frac{\\sqrt{3} - 1}{1 - \\frac{1}{\\sqrt{3}}} = \\frac{\\sqrt{3} - 1}{\\frac{\\sqrt{3} - 1}{\\sqrt{3}}} = \\sqrt{3}$.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 22,
+   "text": "The average age of a group of 25 girls is 10 years. If one girl, aged 12 years and 4 months, joins the group, find the new average age of the group.",
+   "options": {
+    "A": "10.1 years",
+    "B": "9.3 years",
+    "C": "8.7 years",
+    "D": "8.3 years"
+   },
+   "answer": "A",
+   "explanation": "Total age before $= 25 \\times 10 = 250$ years. Add $12\\frac{1}{3}$: $262\\frac{1}{3}$ years for 26 girls. New average $= 262.33 \\div 26 = 10.09 \\approx 10.1$ years.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 23,
+   "text": "In what number base was the addition $1 + nn = 100$, where $n > 0$, done?",
+   "options": {
+    "A": "$n - 1$",
+    "B": "$n + 1$",
+    "C": "$n$",
+    "D": "$n + 2$"
+   },
+   "answer": "B",
+   "explanation": "In base $b$: $1 + (nb + n) = b^2$. Try $b = n + 1$: $1 + n(n + 1) + n = n^2 + 2n + 1 = (n + 1)^2$. It works, so the base is $n + 1$. (Like $1 + 99 = 100$ in base 10.)",
+   "topic": "Number bases"
+  },
+  {
+   "number": 24,
+   "text": "Simplify: $\\sqrt{2}(\\sqrt{6} + 2\\sqrt{2}) - 2\\sqrt{3}$",
+   "options": {
+    "A": "4",
+    "B": "$\\sqrt{3} + 4$",
+    "C": "$4\\sqrt{2}$",
+    "D": "$4\\sqrt{3} + 4$"
+   },
+   "answer": "A",
+   "explanation": "$\\sqrt{2} \\times \\sqrt{6} = \\sqrt{12} = 2\\sqrt{3}$ and $\\sqrt{2} \\times 2\\sqrt{2} = 4$. So the expression is $2\\sqrt{3} + 4 - 2\\sqrt{3} = 4$.",
+   "topic": "Surds"
+  },
+  {
+   "number": 25,
+   "text": "Three exterior angles of a polygon are $30^\\circ$, $40^\\circ$ and $60^\\circ$. If the remaining exterior angles are $46^\\circ$ each, name the polygon.",
+   "options": {
+    "A": "decagon",
+    "B": "nonagon",
+    "C": "octagon",
+    "D": "hexagon"
+   },
+   "answer": "C",
+   "explanation": "Exterior angles add to $360^\\circ$. The rest is $360^\\circ - 130^\\circ = 230^\\circ$, which is $230 \\div 46 = 5$ angles. So there are $3 + 5 = 8$ sides: an octagon.",
+   "topic": "Plane geometry"
+  },
+  {
+   "number": 26,
+   "text": "Simplify the expression $\\frac{a^2b^4 - b^2a^4}{ab(a + b)}$",
+   "options": {
+    "A": "$a^2 - b^2$",
+    "B": "$b^2 - a^2$",
+    "C": "$a^2b - ab^2$",
+    "D": "$ab^2 - a^2b$"
+   },
+   "answer": "D",
+   "explanation": "Top: $a^2b^2(b^2 - a^2) = a^2b^2(b - a)(b + a)$. Divide by $ab(a + b)$: $ab(b - a) = ab^2 - a^2b$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 27,
+   "text": "Find the 6th term of the sequence $\\frac{2}{3}, \\frac{7}{15}, \\frac{4}{15}, \\dots$",
+   "options": {
+    "A": "$-\\frac{1}{3}$",
+    "B": "$-\\frac{1}{5}$",
+    "C": "$-\\frac{1}{15}$",
+    "D": "$\\frac{1}{9}$"
+   },
+   "answer": "A",
+   "explanation": "Write the terms over 15: $\\frac{10}{15}, \\frac{7}{15}, \\frac{4}{15}$. The common difference is $-\\frac{3}{15}$. So $T_6 = \\frac{10}{15} + 5 \\times \\left(-\\frac{3}{15}\\right) = -\\frac{5}{15} = -\\frac{1}{3}$.",
+   "topic": "Sequences and series"
+  },
+  {
+   "number": 28,
+   "text": "The roots of a quadratic equation are $-\\frac{1}{2}$ and $\\frac{2}{3}$. Find the equation.",
+   "options": {
+    "A": "$6x^2 - x + 2 = 0$",
+    "B": "$6x^2 - x - 2 = 0$",
+    "C": "$6x^2 + x - 2 = 0$",
+    "D": "$6x^2 + x + 2 = 0$"
+   },
+   "answer": "B",
+   "explanation": "The factors are $(2x + 1)$ and $(3x - 2)$. Multiply: $6x^2 - 4x + 3x - 2 = 6x^2 - x - 2$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 29,
+   "text": "Make $x$ the subject of the relation $d = \\sqrt{\\frac{6}{x} - \\frac{y}{2}}$",
+   "options": {
+    "A": "$x = \\frac{6 + 12}{d^2 + y}$",
+    "B": "$x = \\frac{12}{d^2 - y}$",
+    "C": "$x = \\frac{12}{y} - 2d^2$",
+    "D": "$x = \\frac{12}{2d^2 + y}$"
+   },
+   "answer": "D",
+   "explanation": "Square both sides: $d^2 = \\frac{6}{x} - \\frac{y}{2}$. So $\\frac{6}{x} = d^2 + \\frac{y}{2} = \\frac{2d^2 + y}{2}$. Flip both sides: $x = \\frac{12}{2d^2 + y}$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 30,
+   "text": "Consider the statements p: it is hot, q: it is raining. Which of the following symbols correctly represents the statement \"It is raining if and only if it is cold\"?",
+   "options": {
+    "A": "$p \\Leftrightarrow \\sim q$",
+    "B": "$p \\Leftrightarrow q$",
+    "C": "$\\sim p \\Leftrightarrow \\sim q$",
+    "D": "$q \\Leftrightarrow \\sim p$"
+   },
+   "answer": "D",
+   "explanation": "\"It is raining\" is $q$. \"It is cold\" means it is not hot, which is $\\sim p$. \"If and only if\" is $\\Leftrightarrow$. So the statement is $q \\Leftrightarrow \\sim p$.",
+   "topic": "Logic"
+  },
+  {
+   "number": 31,
+   "text": "Given that $t = 2^{-x}$, find $2^{x+1}$ in terms of $t$.",
+   "options": {
+    "A": "$\\frac{2}{t}$",
+    "B": "$\\frac{t}{2}$",
+    "C": "$\\frac{1}{2t}$",
+    "D": "$t$"
+   },
+   "answer": "A",
+   "explanation": "$2^x = \\frac{1}{t}$. So $2^{x+1} = 2 \\times 2^x = \\frac{2}{t}$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 32,
+   "text": "Two bottles are drawn with replacement from a crate containing 8 Coke, 12 Fanta and 4 Sprite bottles. What is the probability that the first is Coke and the second is not Coke?",
+   "options": {
+    "A": "$\\frac{1}{12}$",
+    "B": "$\\frac{1}{6}$",
+    "C": "$\\frac{2}{9}$",
+    "D": "$\\frac{3}{8}$"
+   },
+   "answer": "C",
+   "explanation": "There are 24 bottles. $P(\\text{Coke}) = \\frac{8}{24} = \\frac{1}{3}$ and $P(\\text{not Coke}) = \\frac{16}{24} = \\frac{2}{3}$. With replacement: $\\frac{1}{3} \\times \\frac{2}{3} = \\frac{2}{9}$.",
+   "topic": "Probability"
+  },
+  {
+   "number": 33,
+   "text": "If the simple interest on a certain amount of money saved in a bank for 5 years at $2\\frac{1}{2}\\%$ per annum is ₦500.00, calculate the total amount due after 6 years at the same rate.",
+   "options": {
+    "A": "₦2,500.00",
+    "B": "₦2,600.00",
+    "C": "₦4,500.00",
+    "D": "₦4,600.00"
+   },
+   "answer": "D",
+   "explanation": "In 5 years the interest is $5 \\times 2.5\\% = 12.5\\%$ of $P$, so $0.125P = 500$ and $P = 4\\,000$. In 6 years the interest is $15\\%$ of 4,000 = 600. Amount $= 4\\,000 + 600 =$ ₦4,600.00.",
+   "topic": "Commercial arithmetic"
+  },
+  {
+   "number": 34,
+   "text": "Calculate the variance of 2, 3, 3, 4, 5, 5, 5, 7, 7 and 9.",
+   "options": {
+    "A": "2.2",
+    "B": "3.4",
+    "D": "4.2"
+   },
+   "answer": "D",
+   "explanation": "Mean $= \\frac{50}{10} = 5$. Squared differences from 5: 9, 4, 4, 1, 0, 0, 0, 4, 4, 16. Their sum is 42. Variance $= \\frac{42}{10} = 4.2$.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 35,
+   "text": "A circular pond of radius 4 m has a path of width 2.5 m round it. Find, correct to two decimal places, the area of the path. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "$7.83\\text{ m}^2$",
+    "B": "$32.29\\text{ m}^2$",
+    "C": "$50.29\\text{ m}^2$",
+    "D": "$82.50\\text{ m}^2$"
+   },
+   "answer": "D",
+   "explanation": "The outer radius is $4 + 2.5 = 6.5$ m. Path area $= \\pi(6.5^2 - 4^2) = \\frac{22}{7} \\times (42.25 - 16) = \\frac{22}{7} \\times 26.25 = 82.50\\text{ m}^2$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 36,
+   "text": "Fig. 1 and Fig. 2 are the addition and multiplication tables respectively in modulo 5. Use these tables to solve the equation $(n \\oplus 4) \\otimes 3 = 1$.",
+   "options": {
+    "A": "1",
+    "B": "2",
+    "C": "3",
+    "D": "4"
+   },
+   "answer": "C",
+   "explanation": "From Fig. 2, the only number that gives 1 when multiplied by 3 is 2 ($2 \\otimes 3 = 6 = 1$). So $n \\oplus 4 = 2$. From Fig. 1, $3 \\oplus 4 = 7 = 2$, so $n = 3$.",
+   "topic": "Number and numeration",
+   "figure": "/practice/waec/mathematics/2017-36.png",
+   "check": "The equation is cut off in the PDF (\"solve the equation (n ⊕ 4)\"). Rebuilt as (n ⊕ 4) ⊗ 3 = 1, which gives the key answer 3. Confirm against the original paper."
+  },
+  {
+   "number": 37,
+   "text": "The diagram shows a circle with centre O. If $\\angle STR = 29^\\circ$ and $\\angle RST = 46^\\circ$, calculate the value of $\\angle STO$.",
+   "options": {
+    "A": "$12^\\circ$",
+    "B": "$15^\\circ$",
+    "C": "$29^\\circ$",
+    "D": "$34^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "In triangle RST, $\\angle SRT = 180^\\circ - 46^\\circ - 29^\\circ = 105^\\circ$. This is an obtuse angle at the circumference, so the reflex angle SOT is $2 \\times 105^\\circ = 210^\\circ$ and the angle SOT inside triangle SOT is $360^\\circ - 210^\\circ = 150^\\circ$. Triangle SOT is isosceles (OS = OT are radii), so $\\angle STO = \\frac{180^\\circ - 150^\\circ}{2} = 15^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2017-37.png"
+  },
+  {
+   "number": 38,
+   "text": "In the diagram, XY is a straight line, $\\angle POX = \\angle POQ$ and $\\angle ROY = \\angle QOR$. Find the value of $\\angle POQ + \\angle ROY$.",
+   "options": {
+    "A": "$60^\\circ$",
+    "B": "$90^\\circ$",
+    "C": "$100^\\circ$",
+    "D": "$120^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "Let $\\angle POX = \\angle POQ = a$ and $\\angle QOR = \\angle ROY = b$. Angles on a straight line: $2a + 2b = 180^\\circ$, so $a + b = 90^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2017-38.png"
+  },
+  {
+   "number": 39,
+   "text": "The diagram shows a circle with centre O. If $\\angle ZYW = 33^\\circ$, find $\\angle ZWX$.",
+   "options": {
+    "A": "$33^\\circ$",
+    "B": "$57^\\circ$",
+    "C": "$90^\\circ$",
+    "D": "$100^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "$\\angle ZXW = \\angle ZYW = 33^\\circ$ (angles in the same segment). WX is a diameter, so $\\angle WZX = 90^\\circ$. In triangle WZX: $\\angle ZWX = 180^\\circ - 90^\\circ - 33^\\circ = 57^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2017-39.png"
+  },
+  {
+   "number": 40,
+   "text": "In the diagram, PQ and PS are tangents to the circle with centre O. If $\\angle PSQ = m$, $\\angle SPQ = n$ and $\\angle SQR = 33^\\circ$, find the value of $(m + n)$.",
+   "options": {
+    "A": "$103^\\circ$",
+    "B": "$123^\\circ$",
+    "C": "$133^\\circ$",
+    "D": "$143^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "QR is a diameter, so the tangent PQ makes $90^\\circ$ with it: $\\angle PQS = 90^\\circ - 33^\\circ = 57^\\circ$. Tangents from P are equal, so triangle PQS is isosceles and $m = \\angle PSQ = 57^\\circ$. Then $n = 180^\\circ - 57^\\circ - 57^\\circ = 66^\\circ$. So $m + n = 123^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2017-40.png"
+  },
+  {
+   "number": 41,
+   "text": "$\\begin{array}{c|cccccc} \\text{Marks} & 0 & 1 & 2 & 3 & 4 & 5 \\\\ \\hline \\text{Frequency} & 7 & 4 & 18 & 12 & 8 & 11 \\end{array}$\n\nThe table gives the distribution of marks obtained by a number of pupils in a class test. Using this information, find the median of the distribution.",
+   "options": {
+    "A": "4",
+    "B": "3",
+    "C": "1",
+    "D": "2"
+   },
+   "answer": "B",
+   "explanation": "There are $7 + 4 + 18 + 12 + 8 + 11 = 60$ pupils, so the median is between the 30th and 31st. Running totals: 7, 11, 29, 41. Both the 30th and 31st fall in mark 3, so the median is 3.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 42,
+   "text": "$\\begin{array}{c|cccccc} \\text{Marks} & 0 & 1 & 2 & 3 & 4 & 5 \\\\ \\hline \\text{Frequency} & 7 & 4 & 18 & 12 & 8 & 11 \\end{array}$\n\nThe table gives the distribution of marks obtained by a number of pupils in a class test. Using this information, find the first quartile.",
+   "options": {
+    "A": "1.0",
+    "B": "1.5",
+    "C": "2.0",
+    "D": "2.5"
+   },
+   "answer": "C",
+   "explanation": "There are 60 pupils, so the first quartile is about the 15th pupil. Running totals: 7, 11, 29. The 12th to 29th pupils scored 2, so the first quartile is 2.0.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 43,
+   "text": "In a class of 45 students, 28 offer Chemistry and 25 offer Biology. If each student offers at least one of the two subjects, calculate the probability that a student selected at random from the class offers Chemistry only.",
+   "options": {
+    "A": "$\\frac{2}{9}$",
+    "B": "$\\frac{4}{9}$",
+    "C": "$\\frac{5}{9}$",
+    "D": "$\\frac{7}{9}$"
+   },
+   "answer": "B",
+   "explanation": "Students who offer both: $28 + 25 - 45 = 8$. Chemistry only: $28 - 8 = 20$. Probability $= \\frac{20}{45} = \\frac{4}{9}$.",
+   "topic": "Probability"
+  },
+  {
+   "number": 44,
+   "text": "In the diagram, $NQ \\parallel TS$, $\\angle RTS = 50^\\circ$ and $\\angle PRT = 100^\\circ$. Find the value of $\\angle NPR$.",
+   "options": {
+    "A": "$110^\\circ$",
+    "B": "$130^\\circ$",
+    "C": "$140^\\circ$",
+    "D": "$150^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "$\\angle PQR = \\angle RTS = 50^\\circ$ (alternate angles, since $NQ \\parallel TS$). $\\angle PRQ = 180^\\circ - 100^\\circ = 80^\\circ$ (angles on a straight line). In triangle PQR, $\\angle QPR = 180^\\circ - 50^\\circ - 80^\\circ = 50^\\circ$. So $\\angle NPR = 180^\\circ - 50^\\circ = 130^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2017-44.png"
+  },
+  {
+   "number": 45,
+   "text": "A stationary boat is observed from a height of 100 m. If the horizontal distance between the observer and the boat is 80 m, calculate, correct to two decimal places, the angle of depression of the boat from the point of observation.",
+   "options": {
+    "A": "$36.87^\\circ$",
+    "B": "$39.70^\\circ$",
+    "C": "$51.34^\\circ$",
+    "D": "$53.13^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "$\\tan\\theta = \\frac{\\text{height}}{\\text{horizontal distance}} = \\frac{100}{80} = 1.25$. So $\\theta = 51.34^\\circ$.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 46,
+   "text": "The diagonal of a square is 60 cm. Calculate its perimeter.",
+   "options": {
+    "A": "$20\\sqrt{2}$ cm",
+    "B": "$40\\sqrt{2}$ cm",
+    "C": "$90\\sqrt{2}$ cm",
+    "D": "$120\\sqrt{2}$ cm"
+   },
+   "answer": "D",
+   "explanation": "For a square of side $s$, the diagonal is $s\\sqrt{2}$. So $s = \\frac{60}{\\sqrt{2}} = 30\\sqrt{2}$ cm, and the perimeter is $4 \\times 30\\sqrt{2} = 120\\sqrt{2}$ cm.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 47,
+   "text": "Find the value of $m$ in the diagram.",
+   "options": {
+    "A": "$72^\\circ$",
+    "B": "$68^\\circ$",
+    "C": "$44^\\circ$",
+    "D": "$34^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "The exterior angle $2x$ equals the sum of the two opposite interior angles: $2x = 68^\\circ + x$, so $x = 68^\\circ$. Then $m = 180^\\circ - 2x = 180^\\circ - 136^\\circ = 44^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2017-47.png"
+  },
+  {
+   "number": 48,
+   "text": "The graph of $y = ax^2 + bx + c$ is shown in the diagram. Find the minimum value of $y$.",
+   "options": {
+    "A": "−2.0",
+    "B": "−2.1",
+    "C": "−2.3",
+    "D": "−2.5"
+   },
+   "answer": "B",
+   "explanation": "The minimum value is the $y$-value of the lowest point of the curve. The lowest point is at about $x = 0.5$, and reading across to the $y$-axis gives about $-2.1$.",
+   "topic": "Coordinate geometry and graphs",
+   "figure": "/practice/waec/mathematics/2017-48.png"
+  },
+  {
+   "number": 49,
+   "text": "In the diagram, RP is a diameter of the circle RSP, RP is produced to T and TS is a tangent to the circle at S. If $\\angle PRS = 24^\\circ$, calculate the value of $\\angle STR$.",
+   "options": {
+    "A": "$24^\\circ$",
+    "B": "$42^\\circ$",
+    "C": "$48^\\circ$",
+    "D": "$66^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "RP is a diameter, so $\\angle RSP = 90^\\circ$ and $\\angle SPR = 66^\\circ$. By the alternate segment theorem, $\\angle PST = \\angle PRS = 24^\\circ$. $\\angle SPT = 180^\\circ - 66^\\circ = 114^\\circ$. In triangle SPT: $\\angle STR = 180^\\circ - 114^\\circ - 24^\\circ = 42^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2017-49.png"
+  }
+ ]
+}

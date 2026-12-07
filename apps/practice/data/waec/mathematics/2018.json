@@ -1,0 +1,669 @@
+{
+ "exam": "waec",
+ "subject": "Mathematics",
+ "year": 2018,
+ "source": "WAEC_Mathematics_2010-2025_Past_Questions.pdf",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Simplify: $\\sqrt{108} + \\sqrt{125} - \\sqrt{75}$",
+   "options": {
+    "A": "$\\sqrt{3} + 5\\sqrt{5}$",
+    "B": "$6\\sqrt{3} - 5\\sqrt{5}$",
+    "C": "$6\\sqrt{3} + \\sqrt{2}$",
+    "D": "$6\\sqrt{3} - \\sqrt{2}$"
+   },
+   "answer": "A",
+   "explanation": "$\\sqrt{108} = \\sqrt{36 \\times 3} = 6\\sqrt{3}$, $\\sqrt{125} = 5\\sqrt{5}$ and $\\sqrt{75} = 5\\sqrt{3}$. So the sum is $6\\sqrt{3} + 5\\sqrt{5} - 5\\sqrt{3} = \\sqrt{3} + 5\\sqrt{5}$.",
+   "topic": "Surds"
+  },
+  {
+   "number": 2,
+   "text": "Evaluate: $\\left(64^{\\frac{1}{2}} + 125^{\\frac{1}{3}}\\right)^2$",
+   "options": {
+    "A": "121",
+    "B": "144",
+    "C": "169",
+    "D": "196"
+   },
+   "answer": "C",
+   "explanation": "$64^{\\frac{1}{2}} = \\sqrt{64} = 8$ and $125^{\\frac{1}{3}} = \\sqrt[3]{125} = 5$. So $(8 + 5)^2 = 13^2 = 169$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 3,
+   "text": "Given that $y$ varies inversely as the square of $x$. If $x = 3$ when $y = 100$, find the equation connecting $x$ and $y$.",
+   "options": {
+    "A": "$yx^2 = 300$",
+    "B": "$yx^2 = 900$",
+    "C": "$y = \\frac{100x}{9}$",
+    "D": "$y = 900x^2$"
+   },
+   "answer": "B",
+   "explanation": "$y = \\frac{k}{x^2}$, so $k = yx^2 = 100 \\times 9 = 900$. The equation is $yx^2 = 900$.",
+   "topic": "Variation"
+  },
+  {
+   "number": 4,
+   "text": "Find the value of $x$ for which $32_{\\text{four}} = 22_x$.",
+   "options": {
+    "A": "three",
+    "B": "five",
+    "C": "six",
+    "D": "seven"
+   },
+   "answer": "C",
+   "explanation": "$32_4 = 3 \\times 4 + 2 = 14$. $22_x = 2x + 2$. So $2x + 2 = 14$ and $x = 6$.",
+   "topic": "Number bases"
+  },
+  {
+   "number": 5,
+   "text": "Simplify: $2\\frac{1}{4} \\times 3\\frac{1}{2} \\div 4\\frac{3}{8}$",
+   "options": {
+    "A": "$\\frac{5}{9}$",
+    "B": "$1\\frac{1}{5}$",
+    "C": "$1\\frac{1}{4}$",
+    "D": "$1\\frac{4}{5}$"
+   },
+   "answer": "D",
+   "explanation": "$\\frac{9}{4} \\times \\frac{7}{2} = \\frac{63}{8}$. Divide by $\\frac{35}{8}$: $\\frac{63}{8} \\times \\frac{8}{35} = \\frac{63}{35} = \\frac{9}{5} = 1\\frac{4}{5}$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 6,
+   "text": "There are 250 boys and 150 girls in a school. If 60% of the boys and 40% of the girls play football, what percentage of the school play football?",
+   "options": {
+    "A": "40.0%",
+    "B": "42.2%",
+    "C": "50.0%",
+    "D": "52.5%"
+   },
+   "answer": "D",
+   "explanation": "Boys: $60\\% \\times 250 = 150$. Girls: $40\\% \\times 150 = 60$. Total $= 210$ out of 400 pupils, which is $\\frac{210}{400} \\times 100\\% = 52.5\\%$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 7,
+   "text": "If $\\log_{10}(6x - 4) - \\log_{10} 2 = 1$, solve for $x$.",
+   "options": {
+    "A": "2",
+    "B": "3",
+    "C": "4",
+    "D": "5"
+   },
+   "answer": "C",
+   "explanation": "$\\log_{10}\\frac{6x - 4}{2} = 1$, so $\\frac{6x - 4}{2} = 10$. That is $3x - 2 = 10$, so $x = 4$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 8,
+   "text": "If $F = \\frac{9}{5}C + 32$, find $C$ when $F = 98.6$.",
+   "options": {
+    "A": "30",
+    "B": "37",
+    "C": "39",
+    "D": "41"
+   },
+   "answer": "B",
+   "explanation": "$98.6 - 32 = 66.6 = \\frac{9}{5}C$. So $C = 66.6 \\times \\frac{5}{9} = 37$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 9,
+   "text": "If $y + 2x = 4$ and $y - 3x = -1$, find the value of $(x + y)$.",
+   "options": {
+    "A": "3",
+    "B": "2",
+    "C": "1",
+    "D": "−1"
+   },
+   "answer": "A",
+   "explanation": "Subtract the second equation from the first: $5x = 5$, so $x = 1$. Then $y = 4 - 2 = 2$. So $x + y = 3$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 10,
+   "text": "If $x : y : z = 2 : 3 : 4$, evaluate $\\frac{9x + 3y}{6z - 2y}$.",
+   "options": {
+    "A": "$1\\frac{1}{2}$",
+    "B": "2",
+    "C": "$2\\frac{1}{2}$",
+    "D": "3"
+   },
+   "answer": "A",
+   "explanation": "Take $x = 2$, $y = 3$, $z = 4$ (any multiple gives the same answer). $\\frac{18 + 9}{24 - 6} = \\frac{27}{18} = 1\\frac{1}{2}$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 11,
+   "text": "Simplify: $\\frac{2 - 18m^2}{1 + 3m}$",
+   "options": {
+    "A": "$2(1 + 3m)$",
+    "B": "$2(1 + 3m^2)$",
+    "C": "$2(1 - 3m)$",
+    "D": "$2(1 - 3m^2)$"
+   },
+   "answer": "C",
+   "explanation": "$2 - 18m^2 = 2(1 - 9m^2) = 2(1 - 3m)(1 + 3m)$. Cancel $(1 + 3m)$: the answer is $2(1 - 3m)$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 12,
+   "text": "A curve is such that when $y = 0$, $x = -2$ or $x = 3$. Find the equation of the curve.",
+   "options": {
+    "A": "$y = x^2 - 5x - 6$",
+    "B": "$y = x^2 + 5x - 6$",
+    "C": "$y = x^2 + x - 6$",
+    "D": "$y = x^2 - x - 6$"
+   },
+   "answer": "D",
+   "explanation": "The factors are $(x + 2)$ and $(x - 3)$. So $y = (x + 2)(x - 3) = x^2 - x - 6$.",
+   "topic": "Coordinate geometry and graphs"
+  },
+  {
+   "number": 13,
+   "text": "The volume of a cylindrical tank 10 m high is $385\\text{ m}^3$. Find the diameter of the tank. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "14 m",
+    "B": "10 m",
+    "C": "5 m"
+   },
+   "answer": "C",
+   "explanation": "$\\pi r^2 h = 385$, so $\\frac{22}{7} \\times r^2 \\times 10 = 385$. Then $r^2 = \\frac{385 \\times 7}{220} = 12.25$ and $r = 3.5$ m. The diameter is $2r = 7$ m.",
+   "topic": "Mensuration",
+   "check": "The key says C (5 m), but the working gives a diameter of 7 m, and the PDF shows only options A to C. Option D (probably 7 m) seems to be missing."
+  },
+  {
+   "number": 14,
+   "text": "The surface area of a sphere is $\\frac{792}{7}\\text{ cm}^2$. Find, correct to the nearest whole number, its volume. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "$113\\text{ cm}^3$",
+    "B": "$131\\text{ cm}^3$",
+    "C": "$311\\text{ cm}^3$",
+    "D": "$414\\text{ cm}^3$"
+   },
+   "answer": "A",
+   "explanation": "$4\\pi r^2 = \\frac{792}{7}$ gives $\\frac{88}{7}r^2 = \\frac{792}{7}$, so $r^2 = 9$ and $r = 3$. Volume $= \\frac{4}{3} \\times \\frac{22}{7} \\times 27 = 113.1 \\approx 113\\text{ cm}^3$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 15,
+   "text": "The angles of a polygon are $x$, $2x$, $2x$, $(x + 30^\\circ)$, $(x + 20^\\circ)$ and $(x - 10^\\circ)$. Find the value of $x$.",
+   "options": {
+    "A": "$45^\\circ$",
+    "B": "$84^\\circ$",
+    "C": "$85^\\circ$",
+    "D": "$95^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "There are 6 angles, so it is a hexagon and the angles add to $(6 - 2) \\times 180^\\circ = 720^\\circ$. $8x + 40^\\circ = 720^\\circ$, so $x = 85^\\circ$.",
+   "topic": "Plane geometry"
+  },
+  {
+   "number": 16,
+   "text": "If M and N are the points $(-3, 8)$ and $(5, -7)$ respectively, find $|MN|$.",
+   "options": {
+    "A": "8 units",
+    "B": "11 units",
+    "C": "15 units",
+    "D": "17 units"
+   },
+   "answer": "D",
+   "explanation": "$|MN| = \\sqrt{(5 + 3)^2 + (-7 - 8)^2} = \\sqrt{64 + 225} = \\sqrt{289} = 17$ units.",
+   "topic": "Coordinate geometry and graphs"
+  },
+  {
+   "number": 17,
+   "text": "The equation of the line through the points $(4, 2)$ and $(-8, -2)$ is $3y = px + q$, where $p$ and $q$ are constants. Find the value of $p$.",
+   "options": {
+    "A": "1",
+    "B": "2",
+    "C": "3",
+    "D": "9"
+   },
+   "answer": "A",
+   "explanation": "Gradient $= \\frac{-2 - 2}{-8 - 4} = \\frac{1}{3}$. So $y = \\frac{1}{3}x + c$, and multiplying by 3 gives $3y = x + 3c$. So $p = 1$.",
+   "topic": "Coordinate geometry and graphs"
+  },
+  {
+   "number": 18,
+   "text": "The mean of 1, 3, 5, 7 and $x$ is 4. Find the value of $x$.",
+   "options": {
+    "A": "2",
+    "B": "4",
+    "C": "6",
+    "D": "8"
+   },
+   "answer": "B",
+   "explanation": "The five numbers add to $5 \\times 4 = 20$. So $16 + x = 20$ and $x = 4$.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 19,
+   "text": "The table shows the distribution of goals scored by 25 teams in a football competition.\n\n$\\begin{array}{c|ccccccc} \\text{Number of goals} & 1 & 2 & 3 & 4 & 5 & 6 & 7 \\\\ \\hline \\text{Number of teams} & 3 & 1 & 6 & 6 & 4 & 2 & 3 \\end{array}$\n\nCalculate the probability that a team selected at random scored either 4 or 7 goals.",
+   "options": {
+    "A": "$\\frac{9}{25}$",
+    "B": "$\\frac{1}{5}$",
+    "C": "$\\frac{6}{25}$",
+    "D": "$\\frac{2}{5}$"
+   },
+   "answer": "A",
+   "explanation": "6 teams scored 4 goals and 3 teams scored 7 goals. So the probability is $\\frac{6 + 3}{25} = \\frac{9}{25}$.",
+   "topic": "Probability"
+  },
+  {
+   "number": 20,
+   "text": "The table shows the distribution of goals scored by 25 teams in a football competition.\n\n$\\begin{array}{c|ccccccc} \\text{Number of goals} & 1 & 2 & 3 & 4 & 5 & 6 & 7 \\\\ \\hline \\text{Number of teams} & 3 & 1 & 6 & 6 & 4 & 2 & 3 \\end{array}$\n\nCalculate the probability that a team selected at random scored at most 3 goals.",
+   "options": {
+    "A": "$\\frac{3}{25}$",
+    "B": "$\\frac{1}{5}$",
+    "C": "$\\frac{6}{25}$",
+    "D": "$\\frac{2}{5}$"
+   },
+   "answer": "D",
+   "explanation": "\"At most 3\" means 1, 2 or 3 goals: $3 + 1 + 6 = 10$ teams. The probability is $\\frac{10}{25} = \\frac{2}{5}$.",
+   "topic": "Probability"
+  },
+  {
+   "number": 21,
+   "text": "The total surface area of a hemisphere is $75\\pi\\text{ cm}^2$. Find the radius.",
+   "options": {
+    "A": "5.0 cm",
+    "B": "7.0 cm",
+    "C": "8.5 cm",
+    "D": "12.0 cm"
+   },
+   "answer": "A",
+   "explanation": "Total surface area of a solid hemisphere $= 2\\pi r^2 + \\pi r^2 = 3\\pi r^2$. So $3\\pi r^2 = 75\\pi$, $r^2 = 25$ and $r = 5$ cm.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 22,
+   "text": "Find the values of $x$ for which $\\frac{x - 5}{x(x - 1)}$ is undefined.",
+   "options": {
+    "A": "0 or 5",
+    "B": "−5 or 5",
+    "C": "−11 or 5",
+    "D": "0 or 1"
+   },
+   "answer": "D",
+   "explanation": "The fraction is undefined when the denominator is zero: $x(x - 1) = 0$, so $x = 0$ or $x = 1$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 23,
+   "text": "Solve the equation $2x^2 - x - 6 = 0$.",
+   "options": {
+    "A": "$x = -\\frac{3}{2}$ or $2$",
+    "B": "$x = -2$ or $\\frac{3}{2}$",
+    "C": "$x = -3$ or $2$",
+    "D": "$x = 3$ or $-2$"
+   },
+   "answer": "A",
+   "explanation": "$2x^2 - x - 6 = (2x + 3)(x - 2) = 0$. So $x = -\\frac{3}{2}$ or $x = 2$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 24,
+   "text": "Factorise completely the expression $(x + 2)^2 - (2x + 1)^2$.",
+   "options": {
+    "A": "$(3x + 2)(1 - x)$",
+    "B": "$(3x + 2)(2x + 1)$",
+    "C": "$3(x + 2)^2$",
+    "D": "$3(x + 1)(1 - x)$"
+   },
+   "answer": "D",
+   "explanation": "Difference of two squares: $(x + 2 - 2x - 1)(x + 2 + 2x + 1) = (1 - x)(3x + 3) = 3(x + 1)(1 - x)$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 25,
+   "text": "Find the $n$th term of the sequence $2 \\times 3,\\ 4 \\times 6,\\ 8 \\times 9,\\ 16 \\times 12, \\dots$",
+   "options": {
+    "A": "$2^n \\times 3(n + 1)$",
+    "B": "$2^n \\times 3n$",
+    "C": "$2^n \\times 3^n$",
+    "D": "$2^n \\times 3^n - 1$"
+   },
+   "answer": "B",
+   "explanation": "The first factors are $2, 4, 8, 16$, which is $2^n$. The second factors are $3, 6, 9, 12$, which is $3n$. So $T_n = 2^n \\times 3n$.",
+   "topic": "Sequences and series"
+  },
+  {
+   "number": 26,
+   "text": "If $3x \\equiv 4 \\pmod 5$, find the least value of $x$.",
+   "options": {
+    "A": "1",
+    "B": "2",
+    "C": "3",
+    "D": "4"
+   },
+   "answer": "C",
+   "explanation": "Try the values: $3 \\times 1 = 3$, $3 \\times 2 = 6 \\equiv 1$, $3 \\times 3 = 9 \\equiv 4 \\pmod 5$. So the least value is $x = 3$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 27,
+   "text": "Find the inter-quartile range of 1, 3, 4, 5, 8, 9, 10, 11, 12, 14, 16.",
+   "options": {
+    "A": "6",
+    "B": "7",
+    "C": "8",
+    "D": "9"
+   },
+   "answer": "C",
+   "explanation": "There are 11 numbers in order. The lower quartile is the $\\frac{11 + 1}{4} = 3$rd number, 4. The upper quartile is the 9th number, 12. Inter-quartile range $= 12 - 4 = 8$.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 28,
+   "text": "If $x : y = \\frac{1}{4} : \\frac{3}{8}$ and $y : z = \\frac{1}{3} : \\frac{4}{9}$, find $x : z$.",
+   "options": {
+    "A": "2 : 3",
+    "B": "3 : 4",
+    "C": "3 : 8",
+    "D": "1 : 2"
+   },
+   "answer": "D",
+   "explanation": "Multiply out the fractions: $x : y = 2 : 3$ (times 8) and $y : z = 3 : 4$ (times 9). $y$ is 3 in both, so $x : z = 2 : 4 = 1 : 2$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 29,
+   "text": "Express 0.612 in the form $\\frac{x}{y}$, where $x$ and $y$ are integers and $y \\neq 0$.",
+   "options": {
+    "A": "$\\frac{153}{250}$",
+    "B": "$\\frac{68}{111}$",
+    "C": "$\\frac{61}{100}$",
+    "D": "$\\frac{21}{33}$"
+   },
+   "answer": "A",
+   "explanation": "$0.612 = \\frac{612}{1000}$. Divide top and bottom by 4: $\\frac{153}{250}$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 30,
+   "text": "The angle of elevation of the top of a tree from a point 27 m away and on the same horizontal ground as the foot of the tree is $30^\\circ$. Find the height of the tree.",
+   "options": {
+    "A": "27 m",
+    "B": "$13.5\\sqrt{3}$ m",
+    "C": "$13.5\\sqrt{2}$ m",
+    "D": "$9\\sqrt{3}$ m"
+   },
+   "answer": "D",
+   "explanation": "Height $= 27 \\tan 30^\\circ = 27 \\times \\frac{1}{\\sqrt{3}} = \\frac{27\\sqrt{3}}{3} = 9\\sqrt{3}$ m.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 31,
+   "text": "In the diagram, which of the following ratios is equal to $\\frac{|PN|}{|PQ|}$?",
+   "options": {
+    "A": "$\\frac{|PN|}{|PR|}$",
+    "B": "$\\frac{|PM|}{|PQ|}$",
+    "C": "$\\frac{|PM|}{|PR|}$",
+    "D": "$\\frac{|PR|}{|PQ|}$"
+   },
+   "answer": "C",
+   "explanation": "The marked angles show $\\angle PNM = \\angle PQR$ and $\\angle PMN = \\angle PRQ$, so triangles PNM and PQR are similar with N matching Q and M matching R. Matching sides are in the same ratio: $\\frac{|PN|}{|PQ|} = \\frac{|PM|}{|PR|}$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2018-31.png"
+  },
+  {
+   "number": 32,
+   "text": "If $p$ and $q$ are two statements, under what condition would $p \\Rightarrow q$ be false?",
+   "options": {
+    "A": "If p is true and q is true",
+    "B": "If p is true and q is false",
+    "C": "If p is false and q is false",
+    "D": "If p is false and q is true"
+   },
+   "answer": "B",
+   "explanation": "\"If $p$ then $q$\" is broken only when $p$ happens and $q$ does not. So $p \\Rightarrow q$ is false only when $p$ is true and $q$ is false.",
+   "topic": "Logic"
+  },
+  {
+   "number": 33,
+   "text": "Find the median of 2, 1, 0, 3, 1, 1, 4, 0, 1 and 2.",
+   "options": {
+    "A": "0.0",
+    "B": "0.5",
+    "C": "1.0",
+    "D": "1.5"
+   },
+   "answer": "C",
+   "explanation": "In order: 0, 0, 1, 1, 1, 1, 2, 2, 3, 4. There are 10 numbers, so the median is the average of the 5th and 6th: $\\frac{1 + 1}{2} = 1.0$.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 34,
+   "text": "Find the mean deviation of 20, 30, 25, 40, 35, 50, 45, 40, 20 and 45.",
+   "options": {
+    "A": "8",
+    "B": "9",
+    "C": "10",
+    "D": "12"
+   },
+   "answer": "B",
+   "explanation": "Mean $= \\frac{350}{10} = 35$. Distances from 35: 15, 5, 10, 5, 0, 15, 10, 5, 15, 10. They add to 90. Mean deviation $= \\frac{90}{10} = 9$.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 35,
+   "text": "Find the value of $t$ in the diagram.",
+   "options": {
+    "A": "$63^\\circ$",
+    "B": "$117^\\circ$",
+    "C": "$126^\\circ$",
+    "D": "$234^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "$\\angle XYZ = 117^\\circ$ is on a straight line with $\\angle WYX$, so $\\angle WYX = 180^\\circ - 117^\\circ = 63^\\circ$. The angle at the centre is twice the angle at the circumference: $t = 2 \\times 63^\\circ = 126^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2018-35.png"
+  },
+  {
+   "number": 36,
+   "text": "In the diagram, PR is a tangent to the circle at Q, $QT \\parallel RS$, $\\angle SQR = 35^\\circ$ and $\\angle RSQ = 50^\\circ$. Find the value of $\\angle QST$.",
+   "options": {
+    "A": "$40^\\circ$",
+    "B": "$65^\\circ$",
+    "C": "$85^\\circ$",
+    "D": "$95^\\circ$"
+   },
+   "answer": "D",
+   "explanation": "$\\angle TQS = \\angle QSR = 50^\\circ$ (alternate angles, $QT \\parallel RS$). Angles on the straight line PR: $\\angle PQT = 180^\\circ - 50^\\circ - 35^\\circ = 95^\\circ$. By the alternate segment theorem, $\\angle QST = \\angle PQT = 95^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2018-36.png"
+  },
+  {
+   "number": 37,
+   "text": "In the diagram, WXYZ is a rectangle with dimensions 8 cm by 6 cm. P, Q, R and S are the midpoints of the sides of the rectangle as shown. Using this information, what type of quadrilateral is the shaded region?",
+   "options": {
+    "A": "Trapezium",
+    "B": "Prism",
+    "C": "Rectangle",
+    "D": "Rhombus"
+   },
+   "answer": "D",
+   "explanation": "Each side of PQRS is the hypotenuse of a right triangle with legs 4 cm and 3 cm, so every side is 5 cm. Its angles are not right angles, so PQRS is a rhombus.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2018-37.png"
+  },
+  {
+   "number": 38,
+   "text": "In the diagram, PS and RS are tangents to the circle with centre O. $\\angle PSR = 70^\\circ$, $\\angle POR = m$ and $\\angle PQR = n$. Find $(m + n)$.",
+   "options": {
+    "A": "$110^\\circ$",
+    "B": "$135^\\circ$",
+    "C": "$165^\\circ$",
+    "D": "$225^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "A tangent meets a radius at $90^\\circ$, so in quadrilateral OPSR: $m = 360^\\circ - 90^\\circ - 90^\\circ - 70^\\circ = 110^\\circ$. The angle at the circumference is half the angle at the centre: $n = 55^\\circ$. So $m + n = 165^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2018-38.png"
+  },
+  {
+   "number": 39,
+   "text": "In the diagram, WXYZ is a rectangle with dimensions 8 cm by 6 cm. P, Q, R and S are the midpoints of the sides of the rectangle as shown. Using this information, calculate the area of the part of the rectangle that is not shaded.",
+   "options": {
+    "A": "$25\\text{ cm}^2$",
+    "B": "$24\\text{ cm}^2$",
+    "C": "$16\\text{ cm}^2$",
+    "D": "$12\\text{ cm}^2$"
+   },
+   "answer": "B",
+   "explanation": "The rectangle is $8 \\times 6 = 48\\text{ cm}^2$. The four corner triangles are each $\\frac{1}{2} \\times 4 \\times 3 = 6\\text{ cm}^2$, so together they are $24\\text{ cm}^2$. That is the part not shaded (the shaded rhombus is the other $24\\text{ cm}^2$).",
+   "topic": "Mensuration",
+   "figure": "/practice/waec/mathematics/2018-39.png"
+  },
+  {
+   "number": 40,
+   "text": "The solution of $x + 2 \\ge 2x + 1$ is illustrated by which of the number lines?",
+   "options": {
+    "A": "i",
+    "B": "ii",
+    "C": "iii",
+    "D": "iv"
+   },
+   "answer": "A",
+   "explanation": "$x + 2 \\ge 2x + 1$ gives $1 \\ge x$, so $x \\le 1$. The number line must start at 1 (a solid dot, since 1 is included) and point to the left. That is line i.",
+   "topic": "Equations and inequalities",
+   "figure": "/practice/waec/mathematics/2018-40.png"
+  },
+  {
+   "number": 41,
+   "text": "The diagram shows a trapezium inscribed in a semicircle. If O is the midpoint of WZ and $|WX| = |XY| = |YZ|$, calculate the value of $m$.",
+   "options": {
+    "A": "$90^\\circ$",
+    "B": "$60^\\circ$",
+    "C": "$45^\\circ$",
+    "D": "$30^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "Three equal chords split the semicircle into three equal arcs, so each one makes $\\frac{180^\\circ}{3} = 60^\\circ$ at the centre. Triangle OYZ has $OY = OZ$ (radii) and $\\angle YOZ = 60^\\circ$, so it is equilateral and $m = 60^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2018-41.png"
+  },
+  {
+   "number": 42,
+   "text": "In the diagram, $PQ \\parallel RS$. Find $x$ in terms of $y$ and $z$.",
+   "options": {
+    "A": "$x = 240^\\circ - y - z$",
+    "B": "$x = 180^\\circ - y - z$",
+    "C": "$x = 360^\\circ + y - z$",
+    "D": "$x = 360^\\circ - y - z$"
+   },
+   "answer": "D",
+   "explanation": "Draw a line through the crossing point parallel to PQ and RS. It splits $x$ into two parts. Each part is co-interior with $y$ or $z$, so the parts are $180^\\circ - y$ and $180^\\circ - z$. So $x = 360^\\circ - y - z$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2018-42.png",
+   "check": "The diagram is hard to read. The working follows the key (D); a person should confirm which side y and z are measured on."
+  },
+  {
+   "number": 43,
+   "text": "In the diagram, PQ is a straight line, $m + n = 110^\\circ$, $n + r = 130^\\circ$ and $m + r = 120^\\circ$. Find the ratio $m : n : r$.",
+   "options": {
+    "A": "2 : 3 : 4",
+    "B": "3 : 4 : 5",
+    "C": "4 : 5 : 6",
+    "D": "5 : 6 : 7"
+   },
+   "answer": "D",
+   "explanation": "Angles on a straight line: $m + n + r = 180^\\circ$. So $m = 180^\\circ - 130^\\circ = 50^\\circ$, $n = 180^\\circ - 120^\\circ = 60^\\circ$ and $r = 180^\\circ - 110^\\circ = 70^\\circ$. The ratio is $50 : 60 : 70 = 5 : 6 : 7$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2018-43.png"
+  },
+  {
+   "number": 44,
+   "text": "Donations during the launching of a church project were sent in sealed envelopes. The table shows the distribution of the amount of money in the envelopes. How much was the donation?\n\n$\\begin{array}{c|ccccccccc} \\text{No. of envelopes} & 4 & 7 & 20 & 9 & 4 & 5 & 3 & 1 & 2 \\\\ \\hline \\text{Amount (₦)} & 5000 & 2000 & 1000 & 700 & 500 & 100 & 50 & 2 & 10 \\end{array}$",
+   "options": {
+    "A": "₦26,792.00",
+    "B": "₦26,972.00",
+    "C": "₦62,792.00",
+    "D": "₦62,972.00"
+   },
+   "answer": "D",
+   "explanation": "Multiply and add: $20\\,000 + 14\\,000 + 20\\,000 + 6\\,300 + 2\\,000 + 500 + 150 + 2 + 20 = 62\\,972$. The donation was ₦62,972.00.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 45,
+   "text": "A piece of thread of length 21.4 cm is used to form a sector of a circle of radius 4.2 cm on a piece of cloth. Calculate, correct to the nearest degree, the angle of the sector. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "$170^\\circ$",
+    "B": "$177^\\circ$",
+    "C": "$182^\\circ$",
+    "D": "$192^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "The thread makes two radii and the arc, so the arc is $21.4 - 8.4 = 13$ cm. The full circumference is $2 \\times \\frac{22}{7} \\times 4.2 = 26.4$ cm. So the angle is $\\frac{13}{26.4} \\times 360^\\circ = 177.3^\\circ \\approx 177^\\circ$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 46,
+   "text": "If $\\tan x = \\frac{4}{3}$, $0^\\circ < x < 90^\\circ$, find the value of $\\sin x - \\cos x$.",
+   "options": {
+    "A": "$\\frac{1}{10}$",
+    "B": "$\\frac{1}{5}$",
+    "C": "$\\frac{5}{12}$",
+    "D": "$1\\frac{2}{5}$"
+   },
+   "answer": "B",
+   "explanation": "Use a right triangle with opposite 4 and adjacent 3; the hypotenuse is 5. So $\\sin x = \\frac{4}{5}$, $\\cos x = \\frac{3}{5}$, and $\\sin x - \\cos x = \\frac{1}{5}$.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 47,
+   "text": "Given that Y is 20 cm on a bearing of $300^\\circ$ from X, how far south of Y is X?",
+   "options": {
+    "A": "10 cm",
+    "B": "15 cm",
+    "C": "25 cm",
+    "D": "30 cm"
+   },
+   "answer": "A",
+   "explanation": "A bearing of $300^\\circ$ is $60^\\circ$ west of north. The northward part of the 20 cm is $20 \\cos 60^\\circ = 10$ cm. So X is 10 cm south of Y.",
+   "topic": "Bearings and distances"
+  },
+  {
+   "number": 48,
+   "text": "The diagonals of a rhombus WXYZ intersect at M. If $|MW| = 5$ cm and $|MX| = 12$ cm, calculate its perimeter.",
+   "options": {
+    "A": "42 cm",
+    "B": "48 cm",
+    "C": "52 cm",
+    "D": "60 cm"
+   },
+   "answer": "C",
+   "explanation": "The diagonals of a rhombus cross at right angles. So a side is $\\sqrt{5^2 + 12^2} = 13$ cm and the perimeter is $4 \\times 13 = 52$ cm.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 49,
+   "text": "M and N are two subsets of the universal set U. If $n(U) = 48$, $n(M) = 20$, $n(N) = 30$ and $n(M \\cup N) = 40$, find $n(M \\cap N)'$.",
+   "options": {
+    "A": "18",
+    "B": "20",
+    "C": "30",
+    "D": "38"
+   },
+   "answer": "D",
+   "explanation": "$n(M \\cap N) = 20 + 30 - 40 = 10$. The complement has everything else: $48 - 10 = 38$.",
+   "topic": "Sets"
+  },
+  {
+   "number": 50,
+   "text": "The graphs of $y = x^2$ and $y = x$ intersect at which of these points?",
+   "options": {
+    "A": "$(0, 0), (1, 1)$",
+    "B": "$(0, 0), (0, 1)$",
+    "C": "$(1, 0), (0, 0)$",
+    "D": "$(0, 0), (0, 0)$"
+   },
+   "answer": "A",
+   "explanation": "Set $x^2 = x$: $x(x - 1) = 0$, so $x = 0$ or $x = 1$. Then $y = 0$ or $y = 1$. The points are $(0, 0)$ and $(1, 1)$.",
+   "topic": "Coordinate geometry and graphs"
+  }
+ ]
+}
