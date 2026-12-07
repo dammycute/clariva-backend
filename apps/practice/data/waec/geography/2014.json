@@ -1,0 +1,492 @@
+{
+ "exam": "waec",
+ "subject": "Geography",
+ "year": 2014,
+ "source": "myschool.ng WAEC Geography",
+ "questions": [
+  {
+   "number": 1,
+   "text": "The nearest planet to the sun is the",
+   "options": {
+    "A": "pluto",
+    "B": "Earth",
+    "C": "Mars",
+    "D": "Mercury"
+   },
+   "answer": "D",
+   "explanation": "Mercury is the planet nearest the sun.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 2,
+   "text": "The Longitude that joins Longitude 180o at the opposite side of the globe to from a Great Circle is",
+   "options": {
+    "A": "Longitude 0o",
+    "B": "Longitude 30oE",
+    "C": "Longitude 150oW",
+    "D": "Longitude 170oW"
+   },
+   "answer": "A",
+   "explanation": "The Greenwich Meridian (0°) and longitude 180° together form a great circle.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 3,
+   "text": "Which of the following lines of latitudes divides the earth into two bemispheres?",
+   "options": {
+    "A": "Tropic of Cancer",
+    "B": "Tropic of Capricorn",
+    "C": "The Equator",
+    "D": "Antarctic Circle"
+   },
+   "answer": "C",
+   "explanation": "The equator divides the earth into the northern and southern hemispheres.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 4,
+   "text": "The part of the earth's crust that is covered by oceans and seas is called",
+   "options": {
+    "A": "biosphere",
+    "B": "ionosphere",
+    "C": "stratosphere",
+    "D": "hydrosphere"
+   },
+   "answer": "D",
+   "explanation": "The hydrosphere is the water part of the earth: oceans and seas.",
+   "topic": "Oceans and water"
+  },
+  {
+   "number": 5,
+   "text": "The angular distance of a point on the Earth's surface measured in degrees from the centre of the Earth east or west of the Greenwich Meridian is known as",
+   "options": {
+    "A": "axis",
+    "B": "latitude",
+    "C": "orbit",
+    "D": "longitude"
+   },
+   "answer": "D",
+   "explanation": "Longitude is the angular distance east or west of the Greenwich Meridian.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 6,
+   "text": "An example of an organically formed sedimentary rock is",
+   "options": {
+    "A": "rock salt",
+    "B": "granite",
+    "C": "sandstone",
+    "D": "coal"
+   },
+   "answer": "D",
+   "explanation": "Coal is an organically formed sedimentary rock, made from plant remains.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 7,
+   "text": "Sills, dykes and batholiths are examples of",
+   "options": {
+    "A": "intrusive volcanic landforms",
+    "B": "extrusive volcanic landforms",
+    "C": "landforms from earthquakes",
+    "D": "dpositional landforms"
+   },
+   "answer": "A",
+   "explanation": "Sills, dykes and batholiths are intrusive volcanic landforms, formed underground.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 8,
+   "text": "In which part of the atmosphere does rain clouds develop?",
+   "options": {
+    "A": "Troposphere",
+    "B": "stratosphere",
+    "C": "thermosphere",
+    "D": "exosphere"
+   },
+   "answer": "A",
+   "explanation": "Rain clouds form in the troposphere.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 9,
+   "text": "The process of head ward erosion will lead to the formation of",
+   "options": {
+    "A": "alluvial cones",
+    "B": "pot holes",
+    "C": "river capture",
+    "D": "oxbow lakes"
+   },
+   "answer": "C",
+   "explanation": "Headward erosion can cut back into another river's basin and capture it: river capture.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 10,
+   "text": "Which type of rock are quartzite, schist and marble?",
+   "options": {
+    "A": "Metamorphic",
+    "B": "lgneous",
+    "C": "sedimentary",
+    "D": "volcanic"
+   },
+   "answer": "A",
+   "explanation": "Quartzite, schist and marble are metamorphic rocks.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 11,
+   "text": "A plateau that is enclosed by two fold mountains is called",
+   "options": {
+    "A": "an intermont plateau",
+    "B": "a lava plateau",
+    "C": "a volcanic plateau",
+    "D": "a dissected plateau"
+   },
+   "answer": "A",
+   "explanation": "A plateau enclosed by fold mountains is an intermont plateau.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 12,
+   "text": "The nearest part of the ocean basin to the continent is called",
+   "options": {
+    "A": "deep sea plain",
+    "B": "continental slope",
+    "C": "continental shelf",
+    "D": "abyssal plain"
+   },
+   "answer": "C",
+   "explanation": "The continental shelf is the part of the ocean basin nearest the continent.",
+   "topic": "Oceans and water"
+  },
+  {
+   "number": 13,
+   "text": "The feature formed by cooling of molten magma across the bedding plane is",
+   "options": {
+    "A": "sill",
+    "B": "dyke",
+    "C": "batholith",
+    "D": "Laccolith"
+   },
+   "answer": "A",
+   "explanation": "The key gives a sill.",
+   "topic": "Rocks and earth movements",
+   "check": "Magma that cools across (cutting through) bedding planes forms a dyke (B); a sill (A, the key) lies along them."
+  },
+  {
+   "number": 14,
+   "text": "Lines on maps joining places of same temperature above sea level are called",
+   "options": {
+    "A": "isotherms",
+    "B": "isohyets",
+    "C": "isobars",
+    "D": "isohalines"
+   },
+   "answer": "A",
+   "explanation": "Isotherms join places of equal temperature.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 15,
+   "text": "When wet and dry bulb thermometers record the same temperature, it means",
+   "options": {
+    "A": "air is dry",
+    "B": "air is saturated",
+    "C": "humidity is high",
+    "D": "humidity is low"
+   },
+   "answer": "B",
+   "explanation": "When wet and dry bulb readings are the same, no water evaporates: the air is saturated.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 16,
+   "text": "Which of the following best describes the harmattan?It is",
+   "options": {
+    "A": "wet and cold",
+    "B": "dry cold and wet",
+    "C": "dry and dusty",
+    "D": "of high relative humidity"
+   },
+   "answer": "C",
+   "explanation": "The harmattan is dry and dusty.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 17,
+   "text": "A disaster caused by nature or man which poses a serious danger to lives and properties of the people is called environmental",
+   "options": {
+    "A": "intervention",
+    "B": "hazard",
+    "C": "interaction",
+    "D": "change"
+   },
+   "answer": "B",
+   "explanation": "An environmental hazard is a natural or man-made danger to lives and property.",
+   "topic": "Environment and ecosystems"
+  },
+  {
+   "number": 18,
+   "text": "Environmental balance includes all the following except",
+   "options": {
+    "A": "hydrological cycle",
+    "B": "carbon cycle",
+    "C": "food chain and food web",
+    "D": "earthquake cycle"
+   },
+   "answer": "D",
+   "explanation": "Water and carbon cycles and food chains keep the environment balanced. There is no \"earthquake cycle\".",
+   "topic": "Environment and ecosystems"
+  },
+  {
+   "number": 19,
+   "text": "Coal and mineral oil are usually found embedded in",
+   "options": {
+    "A": "crystalline rocks",
+    "B": "igneous rocks",
+    "C": "metamorphic rocks",
+    "D": "sedimentary rocks"
+   },
+   "answer": "D",
+   "explanation": "Coal and oil are found in sedimentary rocks.",
+   "topic": "Minerals and energy"
+  },
+  {
+   "number": 20,
+   "text": "The Alps, Himalayas and Rocky mountains are",
+   "options": {
+    "A": "extinct volcanoes",
+    "B": "fold mountains",
+    "C": "residual mountains",
+    "D": "block mountains"
+   },
+   "answer": "B",
+   "explanation": "The Alps, Himalayas and Rockies are fold mountains.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 21,
+   "text": "Which of the following landforms is associated with wind deposition?",
+   "options": {
+    "A": "Barchan",
+    "B": "Rock pedestal",
+    "C": "Yardang",
+    "D": "Zeugen"
+   },
+   "answer": "C",
+   "explanation": "The key gives yardang.",
+   "topic": "Landforms and processes",
+   "check": "A barchan (A) is a sand dune formed by wind deposition; a yardang (C, the key) is formed by wind erosion."
+  },
+  {
+   "number": 22,
+   "text": "Swallow holes and disappearing streams are usually associated with",
+   "options": {
+    "A": "limestone regions",
+    "B": "humid regions",
+    "C": "upper course of rivers",
+    "D": "desert regions"
+   },
+   "answer": "A",
+   "explanation": "Swallow holes and disappearing streams are found in limestone regions.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 23,
+   "text": "Which of the following is a fossil fuel?",
+   "options": {
+    "A": "Lignite",
+    "B": "Mica",
+    "C": "Granite",
+    "D": "Gneiss"
+   },
+   "answer": "A",
+   "explanation": "Lignite (brown coal) is a fossil fuel.",
+   "topic": "Minerals and energy"
+  },
+  {
+   "number": 24,
+   "text": "The major source of power for most terrestrial ecosystems is",
+   "options": {
+    "A": "geothermal energy",
+    "B": "hydroelectric power",
+    "C": "solar energy",
+    "D": "nuclear power"
+   },
+   "answer": "C",
+   "explanation": "Solar energy powers most land ecosystems.",
+   "topic": "Environment and ecosystems"
+  },
+  {
+   "number": 25,
+   "text": "The problems associated with the world's high population growth rate include all the following except",
+   "options": {
+    "A": "housing problem",
+    "B": "inadequate food",
+    "C": "pressure on social amenities",
+    "D": "adequate medical facilities"
+   },
+   "answer": "D",
+   "explanation": "Fast population growth strains housing, food and amenities. \"Adequate medical facilities\" is not a problem.",
+   "topic": "Population"
+  },
+  {
+   "number": 26,
+   "text": "Which of the following best explains why limestone areas are often dry?",
+   "options": {
+    "A": "Limestone areas are subject to excessive evaporation",
+    "B": "there is little rainfall in limestone areas",
+    "C": "Rain water percolates easily through limestone rocks",
+    "D": "limestone areas have a lot of springs"
+   },
+   "answer": "C",
+   "explanation": "Rain water sinks quickly through limestone, so the surface is dry.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 27,
+   "text": "Which of the following is the smallest from of settlement?",
+   "options": {
+    "A": "Farmstead",
+    "B": "Village",
+    "C": "Metroolis",
+    "D": "Town"
+   },
+   "answer": "A",
+   "explanation": "A farmstead is the smallest settlement.",
+   "topic": "Settlement"
+  },
+  {
+   "number": 28,
+   "text": "An advantage of air transport in the world is its",
+   "options": {
+    "A": "high patronage",
+    "B": "ability to carry bulky goods",
+    "C": "affordability to the masses",
+    "D": "speedy movement of goods and passengers"
+   },
+   "answer": "D",
+   "explanation": "Air transport moves goods and passengers fastest.",
+   "topic": "Transport and communication"
+  },
+  {
+   "number": 29,
+   "text": "Leather works, carving, cloth weaving are examples of",
+   "options": {
+    "A": "chemical industry",
+    "B": "factory industry",
+    "C": "local craft industry",
+    "D": "heavy industry"
+   },
+   "answer": "C",
+   "explanation": "Leather work, carving and weaving are local craft industries.",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 30,
+   "text": "Which of the following metals is used extensively in the electrical industry?",
+   "options": {
+    "A": "Magnesium",
+    "B": "Copper",
+    "C": "Carbon",
+    "D": "Aluminium"
+   },
+   "answer": "B",
+   "explanation": "Copper is used widely in electrical wiring.",
+   "topic": "Minerals and energy"
+  },
+  {
+   "number": 31,
+   "text": "A port that that specializes in receiving and redistributing goods to other nations is",
+   "options": {
+    "A": "a river port",
+    "B": "an airport",
+    "C": "an enttreport",
+    "D": "an inland port"
+   },
+   "answer": "C",
+   "explanation": "An entrepot receives goods and re-exports them to other countries.",
+   "topic": "Trade and tourism"
+  },
+  {
+   "number": 32,
+   "text": "The concentration of industries in urban centres of developing countries is due to all the following except",
+   "options": {
+    "A": "high demand",
+    "B": "availability of labour",
+    "C": "location of raw materials",
+    "D": "presence ofinfrastructural facilities"
+   },
+   "answer": "C",
+   "explanation": "Industries gather in cities for markets, labour and infrastructure, not for raw materials, which are mostly rural.",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 33,
+   "text": "The export trade of most West African countries consists of",
+   "options": {
+    "A": "machineries",
+    "B": "primary products",
+    "C": "processed goods",
+    "D": "dairy products"
+   },
+   "answer": "B",
+   "explanation": "Most West African exports are primary products.",
+   "topic": "Trade and tourism"
+  },
+  {
+   "number": 34,
+   "text": "Which objective of the Economic Community of West African States (ECOWAS) IS performed by WAFU?",
+   "options": {
+    "A": "language integration",
+    "B": "Common currency",
+    "C": "free movement",
+    "D": "cultural integration"
+   },
+   "answer": "C",
+   "explanation": "The key gives free movement.",
+   "topic": "West Africa and ECOWAS",
+   "check": "WAFU is the West African Football Union, which serves sporting and cultural integration (D); the key gives free movement (C)."
+  },
+  {
+   "number": 35,
+   "text": "The measure of population concentration in place is called",
+   "options": {
+    "A": "population pyramid",
+    "B": "population density",
+    "C": "emigration",
+    "D": "net migration"
+   },
+   "answer": "B",
+   "explanation": "Population density measures how concentrated people are in a place.",
+   "topic": "Population"
+  },
+  {
+   "number": 36,
+   "text": "Which of the following factors can be used to differentiate between a village and a town?",
+   "options": {
+    "A": "location",
+    "B": "structure",
+    "C": "pattern",
+    "D": "function"
+   },
+   "answer": "D",
+   "explanation": "Villages and towns are told apart mainly by their functions.",
+   "topic": "Settlement"
+  },
+  {
+   "number": 37,
+   "text": "The financial headquarters of the Econmic Community of West African State (ECOWAS) is located at",
+   "options": {
+    "A": "Lome",
+    "B": "Banjul",
+    "C": "Lagos",
+    "D": "Cotonou"
+   },
+   "answer": "A",
+   "explanation": "The ECOWAS Fund (financial headquarters) was in Lome, Togo.",
+   "topic": "West Africa and ECOWAS"
+  }
+ ]
+}

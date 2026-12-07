@@ -1,0 +1,495 @@
+{
+ "exam": "waec",
+ "subject": "Geography",
+ "year": 2022,
+ "source": "myschool.ng WAEC Geography",
+ "questions": [
+  {
+   "number": 14,
+   "text": "The sharp pillars hanging from the roof of a cavern in limestone regions are called",
+   "options": {
+    "A": "dolines",
+    "B": "stalagmites",
+    "C": "uvalas",
+    "D": "Stalactites"
+   },
+   "answer": "D",
+   "explanation": "Stalactites hang from the cave roof; stalagmites grow up from the floor.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 15,
+   "text": "Two towns, P and Q, are on the International Date Line and in the same hemisphere. If the distance between the two towns is 444knm and town P Is located on latitude 3°N, on what latitude is town Q located?",
+   "options": {
+    "A": "10°N",
+    "B": "7°N",
+    "C": "4°N",
+    "D": "1°N"
+   },
+   "answer": "C",
+   "explanation": "One degree of latitude is about 111 km, so 444 km is 4°. In the same hemisphere, 3°N + 4° = 7°N.",
+   "topic": "The earth and the solar system",
+   "check": "444 km is 4° of latitude, so Q is on 7°N (B); the key gives 4°N (C)."
+  },
+  {
+   "number": 16,
+   "text": "In Koppens's classification of climates, Cs refers to",
+   "options": {
+    "A": "Steppe",
+    "B": "Mediterranean",
+    "C": "Tropical Monsoon",
+    "D": "Tropical Continental"
+   },
+   "answer": "D",
+   "explanation": "In Köppen's scheme, Cs means a warm temperate climate with a dry summer: the Mediterranean type.",
+   "topic": "Weather and climate",
+   "check": "Cs is the Mediterranean climate (B); the key gives tropical continental (D)."
+  },
+  {
+   "number": 17,
+   "text": "Lines drawn on maps joining places With equal amount of cloud cover are called,",
+   "options": {
+    "A": "isohyets",
+    "B": "isobars",
+    "C": "isonephs",
+    "D": "contours"
+   },
+   "answer": "C",
+   "explanation": "Isonephs join places with the same amount of cloud cover.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 18,
+   "text": "Which of the following statements, is accurate?",
+   "options": {
+    "A": "There is a distance of 111km for every 1° of latitudinal difference",
+    "B": "A time difference of 4 minutes exists for every 15° of longitude",
+    "C": "Any two opposite lines of latitudes make a Great Circle",
+    "D": "The sun is overhead at noon at Tropic of\nCancer on December 22"
+   },
+   "answer": "A",
+   "explanation": "Each degree of latitude is about 111 km on the ground. (15° of longitude is 1 hour, not 4 minutes.)",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 19,
+   "text": "Which of the following coastal features is not due to erosion'?",
+   "options": {
+    "A": "Bay",
+    "B": "Cliff",
+    "C": "Beach",
+    "D": "Arch"
+   },
+   "answer": "C",
+   "explanation": "A beach is built by deposition. Bays, cliffs and arches are carved by erosion.",
+   "topic": "Oceans and water"
+  },
+  {
+   "number": 20,
+   "text": "In its old stage, a river would\nI. be interrupted by waterfalls and rapids\nII. flow sluggishly and develop pronounced meanders\nIII. flow fast and have truncated spurs\nIV. develop levees and have a flood plain",
+   "options": {
+    "A": "II and IV only",
+    "B": "Il and lIl only",
+    "C": "I and II only",
+    "D": "Ill and IV only"
+   },
+   "answer": "A",
+   "explanation": "An old river flows slowly in meanders across a flood plain with levees (II and IV).",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 21,
+   "text": "The movement of the earth that causes variation in the length of the day and night is",
+   "options": {
+    "A": "traction",
+    "B": "revolution",
+    "C": "rotation",
+    "D": "coriolis"
+   },
+   "answer": "C",
+   "explanation": "As the earth revolves round the sun on its tilted axis, the length of day and night changes through the year.",
+   "topic": "The earth and the solar system",
+   "check": "Revolution (B), with the tilted axis, changes the length of day and night; the key gives rotation (C), which makes day and night."
+  },
+  {
+   "number": 22,
+   "text": "It is crescentic in shape and it is formed from wind deposition in arid. The statement describes",
+   "options": {
+    "A": "loess",
+    "B": "barchan dune",
+    "C": "alluvial soil",
+    "D": "silty soil"
+   },
+   "answer": "B",
+   "explanation": "A barchan is a crescent-shaped dune made by wind deposition.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 23,
+   "text": "The type of cloud from which thunderstorms and heavy rain are experienced in the Tropics is",
+   "options": {
+    "A": "altostratus",
+    "B": "cirrus",
+    "C": "cumulus",
+    "D": "cumulo-nimbus"
+   },
+   "answer": "D",
+   "explanation": "Cumulonimbus clouds are tall storm clouds that bring thunder and heavy rain.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 24,
+   "text": "Which type of mountain is also called the mountain of denudation?",
+   "options": {
+    "A": "Block mountain",
+    "B": "Volcanic mountain",
+    "C": "Residual mountain",
+    "D": "Fold mountain"
+   },
+   "answer": "C",
+   "explanation": "A residual mountain is left standing after denudation wears down the land around it.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 25,
+   "text": "Which of the following is a process of wind erosion?",
+   "options": {
+    "A": "Deflation",
+    "B": "Saltation",
+    "C": "Solution",
+    "D": "Traction"
+   },
+   "answer": "A",
+   "explanation": "Deflation is wind blowing away loose material: erosion. The others are ways of carrying it.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 26,
+   "text": "The weathering process which is commonly found in limestone regions is",
+   "options": {
+    "A": "hydrolysis",
+    "B": "exfoliation",
+    "C": "oxidation",
+    "D": "solution"
+   },
+   "answer": "D",
+   "explanation": "Rainwater with carbon dioxide dissolves limestone: solution (carbonation).",
+   "topic": "Weathering and soils"
+  },
+  {
+   "number": 27,
+   "text": "Which of the following statements is not accurate about sea and land breeze?",
+   "options": {
+    "A": "Air blows from the sea to the land during the day",
+    "B": "Air blows from the land to the sea during the night",
+    "C": "Land warms up more slowly than the sea during the day",
+    "D": "Sea warms up more slowly than the land during the day"
+   },
+   "answer": "C",
+   "explanation": "Land warms up faster than the sea by day, so statement C is wrong.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 28,
+   "text": "The term pyroclastic best describes",
+   "options": {
+    "A": "sediments accumulated in deep sea",
+    "B": "a wind-blown sand from desert regions",
+    "C": "eroded materials deposited at the mouth of a river",
+    "D": "fragmented materials ejected by volcanoes"
+   },
+   "answer": "D",
+   "explanation": "Pyroclastic material is the ash, cinders and rock fragments thrown out by volcanoes.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 29,
+   "text": "It is composed of layers of ash and cinders alternating with lava. lt has a broad base and steep convex slopes. The above features are associated with a",
+   "options": {
+    "A": "batholith",
+    "B": "laccolith",
+    "C": "shield volcano",
+    "D": "composite cone"
+   },
+   "answer": "D",
+   "explanation": "Layers of ash and lava building a steep cone make a composite cone.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 30,
+   "text": "Which of the following pairs are characteristics of igneous rocks? They\nI. are stratified\nII are metamorphosed rocks\nIII. are crystalline\nIV. originate from molten magma",
+   "options": {
+    "A": "I and II only",
+    "B": "II and III only",
+    "C": "II and IV only",
+    "D": "IIl and IV only"
+   },
+   "answer": "D",
+   "explanation": "Igneous rocks are crystalline and form from molten magma (III and IV).",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 31,
+   "text": "A small difference between the readings of the wet and dry bulb thermometers is an indication of",
+   "options": {
+    "A": "low relative humidity",
+    "B": "condensed air",
+    "C": "saturated air",
+    "D": "high relative humidity"
+   },
+   "answer": "A",
+   "explanation": "When the air is nearly saturated, little water evaporates from the wet bulb, so the two readings are close: high relative humidity.",
+   "topic": "Weather and climate",
+   "check": "A small wet/dry bulb difference means high relative humidity (D); the key gives low (A)."
+  },
+  {
+   "number": 32,
+   "text": "Which of the following climatic features describes the Equatorial climate?",
+   "options": {
+    "A": "Double maxima rainfall regime",
+    "B": "Winter rain, summer drought",
+    "C": "Hot and dry throughout the year",
+    "D": "Single maximum rainfall regime"
+   },
+   "answer": "A",
+   "explanation": "The equatorial climate has two rainfall peaks a year, following the overhead sun.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 33,
+   "text": "The formation of block mountains are best associated with",
+   "options": {
+    "A": "accumulation of materials ejected from within the earth's crust",
+    "B": "solidification of magma within the earth's crust",
+    "C": "uplifting of crustal block within two parallel faults",
+    "D": "vertical movement of sediments into geosynclines"
+   },
+   "answer": "C",
+   "explanation": "A block mountain is a block of crust pushed up between two parallel faults.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 34,
+   "text": "Which of the following landforms is not associated with an advancing shoreline?",
+   "options": {
+    "A": "spit",
+    "B": "stack",
+    "C": "beach",
+    "D": "tombolo"
+   },
+   "answer": "B",
+   "explanation": "A stack is left by erosion of a retreating coast. Spits, beaches and tombolos are built by deposition.",
+   "topic": "Oceans and water"
+  },
+  {
+   "number": 35,
+   "text": "The term relative location of settlement refers to",
+   "options": {
+    "A": "imaginary point of the settlement",
+    "B": "the nature of the buildings within the séttlement",
+    "C": "the position of buildings in relation to other buildings",
+    "D": "the position of settlements in relation to others"
+   },
+   "answer": "D",
+   "explanation": "Relative location is a settlement's position compared with other settlements.",
+   "topic": "Settlement"
+  },
+  {
+   "number": 36,
+   "text": "A major cause of rapid population growth rate in Tropical Africa is",
+   "options": {
+    "A": "improved transport facilities",
+    "B": "much pressure on land",
+    "C": "malnutrition and diseases",
+    "D": "lack of family planning."
+   },
+   "answer": "D",
+   "explanation": "Without family planning, birth rates stay high and the population grows fast.",
+   "topic": "Population"
+  },
+  {
+   "number": 37,
+   "text": "The most significant factor that led to the revolution in the Japanese industrial sector is the",
+   "options": {
+    "A": "presence of huge copper mines",
+    "B": "existence of vast oil and gas fields",
+    "C": "military strength of the countries that aided them",
+    "D": "inputs of committed and skillful industrial workforce"
+   },
+   "answer": "D",
+   "explanation": "Japan has few natural resources; its skilled, committed workforce drove its industry.",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 38,
+   "text": "Which of the following reasons account for the low traffic on rivers in Africa?",
+   "options": {
+    "A": "Presence of rapids and waterfalls",
+    "B": "Only used for fishing",
+    "C": "Wide valleys",
+    "D": "Change of colour during rainy seas"
+   },
+   "answer": "A",
+   "explanation": "Rapids and waterfalls block boats on many African rivers.",
+   "topic": "Transport and communication"
+  },
+  {
+   "number": 39,
+   "text": "The trade liberalization policy of ECOWAS is aimed at",
+   "options": {
+    "A": "fostering unity and peace among member states",
+    "B": "taking a common stand on the World issues",
+    "C": "promoting economic integration",
+    "D": "ensuring cultural cooperation"
+   },
+   "answer": "C",
+   "explanation": "ECOWAS trade liberalisation aims to join member economies together (economic integration).",
+   "topic": "West Africa and ECOWAS"
+  },
+  {
+   "number": 40,
+   "text": "Which of the following is a factor of population growth?",
+   "options": {
+    "A": "Climate",
+    "B": "Relief",
+    "C": "Birth rate",
+    "D": "Soil fertility"
+   },
+   "answer": "C",
+   "explanation": "Population grows through births, so birth rate is a factor of growth.",
+   "topic": "Population"
+  },
+  {
+   "number": 41,
+   "text": "The least important factor in the location of settlements is the availability of",
+   "options": {
+    "A": "surface water",
+    "B": "mineral deposits",
+    "C": "land for building",
+    "D": "fertile soil"
+   },
+   "answer": "A",
+   "explanation": "Water, building land and fertile soil are basic needs. Mineral deposits matter least for most settlements.",
+   "topic": "Settlement",
+   "check": "Mineral deposits (B) matter least; the key gives surface water (A), which is a basic need."
+  },
+  {
+   "number": 42,
+   "text": "If the total population of a country is 75,000,000 and its total land area is 250,000km², what is its population density?",
+   "options": {
+    "A": "30 persons per km²",
+    "B": "300 persons per km²",
+    "C": "350 persons per km²",
+    "D": "500 persons per km²"
+   },
+   "answer": "B",
+   "explanation": "Density = people ÷ area = 75,000,000 ÷ 250,000 = 300 persons per km².",
+   "topic": "Population"
+  },
+  {
+   "number": 43,
+   "text": "A major hindrance to foreign investment in Tropical African countries is",
+   "options": {
+    "A": "low demand for manufactured goods",
+    "B": "inadequate raw materials for industries",
+    "C": "political instability in the countries",
+    "D": "inadequate capital for investment"
+   },
+   "answer": "C",
+   "explanation": "Investors avoid countries where politics are unstable.",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 44,
+   "text": "One of the major problems of manufacturing industries in Tropical Africa is",
+   "options": {
+    "A": "high quality of the industrial labour",
+    "B": "high cost of labour",
+    "C": "inadequate raw materials",
+    "D": "overproduction of manufactured goods"
+   },
+   "answer": "C",
+   "explanation": "Many factories in tropical Africa lack a steady supply of raw materials.",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 45,
+   "text": "The transport system which is most affected by climatic factors is",
+   "options": {
+    "A": "water transport",
+    "B": "rail transport",
+    "C": "road transport",
+    "D": "air transport"
+   },
+   "answer": "D",
+   "explanation": "Fog, storms and poor visibility often stop flights, so air transport is most affected by climate.",
+   "topic": "Transport and communication"
+  },
+  {
+   "number": 46,
+   "text": "The term overpopulation could best be described as a situation where",
+   "options": {
+    "A": "there is high population density",
+    "B": "birth rate is equal to death rate",
+    "C": "the population exceeds the available resources",
+    "D": "there is an increasing birth rate and a decreasing infant mortality rate."
+   },
+   "answer": "C",
+   "explanation": "Overpopulation is when there are more people than the resources can support.",
+   "topic": "Population"
+  },
+  {
+   "number": 47,
+   "text": "The best way of solving transportation problems in a cosmopolitan city is",
+   "options": {
+    "A": "use of air transport system",
+    "B": "construction of feeder roads",
+    "C": "purchase of many speed boats and ships",
+    "D": "integrated transport system involving all modes"
+   },
+   "answer": "D",
+   "explanation": "A big city needs all modes of transport working together.",
+   "topic": "Transport and communication"
+  },
+  {
+   "number": 48,
+   "text": "Transportation helps economic development through all the following except the",
+   "options": {
+    "A": "diffusion of ideas and technology",
+    "B": "promotion of national and international trade",
+    "C": "movement of people and commodities",
+    "D": "distribution of population"
+   },
+   "answer": "D",
+   "explanation": "Transport spreads ideas, trade and movement. Distributing population is not how it builds the economy.",
+   "topic": "Transport and communication"
+  },
+  {
+   "number": 49,
+   "text": "Which of the following is the leading industrial zone in the West African sub-region?",
+   "options": {
+    "A": "Western industrial zone of Nigeria",
+    "B": "Accra-Tema industrial zone of Ghana",
+    "C": "Freetown industrial zone of Sierra Leone",
+    "D": "Banjul industrial Zone of The Gambia"
+   },
+   "answer": "B",
+   "explanation": "The key gives the Accra–Tema zone of Ghana.",
+   "topic": "Manufacturing industry",
+   "check": "The Lagos/western Nigeria zone (A) is usually named the leading industrial zone of West Africa; the key gives Accra–Tema (B)."
+  },
+  {
+   "number": 50,
+   "text": "Which of the following is a light industry?",
+   "options": {
+    "A": "Petroleum industry",
+    "B": "Metallurgical industry",
+    "C": "Textile industry",
+    "D": "Shipbuilding industry"
+   },
+   "answer": "C",
+   "explanation": "Textile making uses light raw materials and machines, so it is a light industry.",
+   "topic": "Manufacturing industry"
+  }
+ ]
+}

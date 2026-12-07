@@ -60,6 +60,17 @@ SYLLABUS = {
                                                               'Constitutional development', 'Military rule']),
         ('Foreign policy and international organisations', ['Foreign policy', 'International organisations']),
     ],
+    # WAEC Geography: practical, physical, human and economic, and regional geography.
+    ('waec', 'Geography'): [
+        ('Practical geography', ['Map reading', 'Statistical maps and diagrams', 'GIS and fieldwork']),
+        ('Physical geography', ['The earth and the solar system', 'Rocks and earth movements',
+                                'Landforms and processes', 'Weathering and soils', 'Oceans and water',
+                                'Weather and climate', 'Vegetation', 'Environment and ecosystems']),
+        ('Human and economic geography', ['Population', 'Settlement', 'Agriculture, forestry and fishing',
+                                          'Minerals and energy', 'Manufacturing industry',
+                                          'Transport and communication', 'Trade and tourism']),
+        ('Regional geography', ['West Africa and ECOWAS', 'World regional geography']),
+    ],
 }
 
 

@@ -1,0 +1,491 @@
+{
+ "exam": "waec",
+ "subject": "Geography",
+ "year": 2010,
+ "source": "myschool.ng WAEC Geography",
+ "questions": [
+  {
+   "number": 1,
+   "text": "A true bearing is the angle which a line makes from the observer's position to an object with the line pointing to",
+   "options": {
+    "A": "magnetic North",
+    "B": "magnetic Variation",
+    "C": "True North",
+    "D": "Southern Hemisphere"
+   },
+   "answer": "C",
+   "explanation": "A true bearing is measured clockwise from True North.",
+   "topic": "Map reading"
+  },
+  {
+   "number": 2,
+   "text": "It is noon at Point X (longitude 0^0),while it is 10.00 pm at Point Y. What is the longitude of Point Y?",
+   "options": {
+    "A": "150^0E",
+    "B": "140^0W",
+    "C": "130^0E",
+    "D": "120^0W"
+   },
+   "answer": "A",
+   "explanation": "Point Y is 10 hours ahead of noon at 0°. Each hour is 15°, so Y is 10 × 15 = 150° east: 150°E.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 3,
+   "text": "The part of the lithosphere which forms the ocean floor is",
+   "options": {
+    "A": "sial",
+    "B": "sima",
+    "C": "nikel",
+    "D": "nife"
+   },
+   "answer": "B",
+   "explanation": "The ocean floor is made of sima, crust rich in silica and magnesium.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 4,
+   "text": "The northern and southern limits of the apparent movement of the sun is marked by the",
+   "options": {
+    "A": "tropic of capricon and equator",
+    "B": "tropics of cancer and capricon",
+    "C": "horse latitudes",
+    "D": "North pole and south pole"
+   },
+   "answer": "B",
+   "explanation": "The overhead sun moves between the Tropic of Cancer and the Tropic of Capricorn.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 5,
+   "text": "Which of the following lines could be described as a Great Circle? The",
+   "options": {
+    "A": "tropic of cancer",
+    "B": "tropic of capricon",
+    "C": "equator",
+    "D": "arctic circle"
+   },
+   "answer": "C",
+   "explanation": "A great circle divides the earth into two equal halves. The equator is the only great circle among the parallels.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 6,
+   "text": "Which of the following is a true characteristic of sedimentary rocks? They",
+   "options": {
+    "A": "are laid down in strata",
+    "B": "are crystalline",
+    "C": "have high resisitance to erosion",
+    "D": "are basaltic in nature"
+   },
+   "answer": "A",
+   "explanation": "Sedimentary rocks are laid down in layers (strata).",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 7,
+   "text": "Which of the following fold mountains is found in Africa?",
+   "options": {
+    "A": "himalayas",
+    "B": "alps",
+    "C": "atlas",
+    "D": "rockies"
+   },
+   "answer": "C",
+   "explanation": "The Atlas Mountains in north-west Africa are fold mountains.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 8,
+   "text": "Resurgent springs usually occur in",
+   "options": {
+    "A": "rift valleys",
+    "B": "u-shaped valleys",
+    "C": "limestone areas",
+    "D": "glaciated areas"
+   },
+   "answer": "C",
+   "explanation": "Resurgent springs occur in limestone areas, where an underground stream comes back to the surface.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 9,
+   "text": "Which of the following landforms is not produced by faulting?",
+   "options": {
+    "A": "fault scrap",
+    "B": "rift valley",
+    "C": "sill",
+    "D": "horst"
+   },
+   "answer": "C",
+   "explanation": "Fault scarps, rift valleys and horsts come from faulting. A sill is formed by intruded magma.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 10,
+   "text": "The process of removing soluble substances such as mineral salt into lower layers of the soil is called",
+   "options": {
+    "A": "translocation",
+    "B": "leaching",
+    "C": "eluvation",
+    "D": "illuviation"
+   },
+   "answer": "B",
+   "explanation": "Leaching washes soluble minerals down into the lower layers of the soil.",
+   "topic": "Weathering and soils"
+  },
+  {
+   "number": 11,
+   "text": "Which of the following is not a process of chemical weathering?",
+   "options": {
+    "A": "oxidation",
+    "B": "attrition",
+    "C": "hydration",
+    "D": "carbonation"
+   },
+   "answer": "B",
+   "explanation": "Attrition is wearing down by rubbing (mechanical). Oxidation, hydration and carbonation are chemical.",
+   "topic": "Weathering and soils"
+  },
+  {
+   "number": 12,
+   "text": "Sea tides are caused mainly by the influence of",
+   "options": {
+    "A": "earth's rotation",
+    "B": "asteroids",
+    "C": "the stars",
+    "D": "the sun"
+   },
+   "answer": "A",
+   "explanation": "The key gives the earth's rotation.",
+   "topic": "Oceans and water",
+   "check": "Tides are caused mainly by the pull of the moon, with the sun's help. The moon is not an option; the sun (D) is the closest. The key gives the earth's rotation (A)."
+  },
+  {
+   "number": 13,
+   "text": "The most important active factor of soil formation is",
+   "options": {
+    "A": "time",
+    "B": "relief",
+    "C": "slope",
+    "D": "climate"
+   },
+   "answer": "D",
+   "explanation": "Climate is the most important active factor in soil formation.",
+   "topic": "Weathering and soils"
+  },
+  {
+   "number": 14,
+   "text": "Which of the following has the highest level of salinity?",
+   "options": {
+    "A": "baltic sea",
+    "B": "antractic ocean",
+    "C": "mediterranean sea",
+    "D": "atlantic ocean"
+   },
+   "answer": "A",
+   "explanation": "The key gives the Baltic Sea.",
+   "topic": "Oceans and water",
+   "check": "The Baltic Sea is one of the least salty seas. Of the options, the Mediterranean (C) is the saltiest. The key gives A."
+  },
+  {
+   "number": 15,
+   "text": "Which of the following is not a form of precipitation?",
+   "options": {
+    "A": "hail",
+    "B": "dust",
+    "C": "dew",
+    "D": "snow"
+   },
+   "answer": "B",
+   "explanation": "Hail, dew and snow are forms of precipitation; dust is not.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 16,
+   "text": "'It has humidity of over 90%, with rainfall in all months'. The statement describes the",
+   "options": {
+    "A": "equatorial climate",
+    "B": "desert climate",
+    "C": "warm temperature climate",
+    "D": "mediterranean climate"
+   },
+   "answer": "A",
+   "explanation": "High humidity and rain in every month describe the equatorial climate.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 17,
+   "text": "'The forest is both dense and luxuriant and contains a great variety of plants with broad leaved trees'. This statement describes the",
+   "options": {
+    "A": "savannah",
+    "B": "tropical rain forest",
+    "C": "mediterranean woodland",
+    "D": "warm temparate forest"
+   },
+   "answer": "B",
+   "explanation": "A dense, luxuriant forest with many broad-leaved trees is tropical rain forest.",
+   "topic": "Vegetation"
+  },
+  {
+   "number": 18,
+   "text": "Which of the following is not a major benefit of savanna vegetation?",
+   "options": {
+    "A": "livestock farming",
+    "B": "arable crop cultivation",
+    "C": "aqua culture",
+    "D": "game reserves"
+   },
+   "answer": "C",
+   "explanation": "Savanna supports livestock, crops and game reserves, but not aquaculture (fish farming).",
+   "topic": "Vegetation"
+  },
+  {
+   "number": 19,
+   "text": "The study of the continuous interaction between living things and their environments is known as",
+   "options": {
+    "A": "ecology",
+    "B": "energy cycle",
+    "C": "biology",
+    "D": "geology"
+   },
+   "answer": "A",
+   "explanation": "Ecology is the study of how living things interact with their environment.",
+   "topic": "Environment and ecosystems"
+  },
+  {
+   "number": 20,
+   "text": "Which of the following has very dense population?",
+   "options": {
+    "A": "the equtorial lowland of south America",
+    "B": "the northern region of Canada",
+    "C": "the north eastern seaboard of U.S.A",
+    "D": "the western region of Austrelia"
+   },
+   "answer": "C",
+   "explanation": "The north-eastern seaboard of the USA is very densely populated.",
+   "topic": "Population"
+  },
+  {
+   "number": 21,
+   "text": "Which of the following represents an increasing order in the size of settlement?",
+   "options": {
+    "A": "isolated farmstead-hamlet-village-town",
+    "B": "town-village-hamlet-isolated farmstead",
+    "C": "isolated farmstead-village-hamlet-town",
+    "D": "hamlet-village-town-isolated farmstead"
+   },
+   "answer": "A",
+   "explanation": "Settlements increase in size from isolated farmstead to hamlet, village and town.",
+   "topic": "Settlement"
+  },
+  {
+   "number": 22,
+   "text": "'It is an area of great industrial and agricultural activities and hence supports great concentration of people'. This statement best describes",
+   "options": {
+    "A": "the amazon basin",
+    "B": "the north east of U.S.A",
+    "C": "the Niger valley",
+    "D": "North Africa"
+   },
+   "answer": "B",
+   "explanation": "The north-east of the USA has great industry and farming, so it supports many people.",
+   "topic": "World regional geography"
+  },
+  {
+   "number": 23,
+   "text": "'It is the slowest and cheapest means of transport and is used for transporting bulky goods over long distances among nations'. This statement best describes",
+   "options": {
+    "A": "road transport",
+    "B": "rail transport",
+    "C": "air transport",
+    "D": "sea transport"
+   },
+   "answer": "D",
+   "explanation": "Sea transport is slow and cheap and carries bulky goods over long distances.",
+   "topic": "Transport and communication"
+  },
+  {
+   "number": 24,
+   "text": "The role of transport in economic development of any nation include all except",
+   "options": {
+    "A": "national disintegration",
+    "B": "movement of goods and services",
+    "C": "opening up new lands and areas",
+    "D": "provision of employment"
+   },
+   "answer": "A",
+   "explanation": "Transport helps unite a nation; it does not cause national disintegration.",
+   "topic": "Transport and communication"
+  },
+  {
+   "number": 25,
+   "text": "All the following are benefits of irrigation farming except",
+   "options": {
+    "A": "provision of employment",
+    "B": "making early planting possible",
+    "C": "making farmers depend solely on rainfall",
+    "D": "bumper harvest"
+   },
+   "answer": "C",
+   "explanation": "Irrigation frees farmers from depending only on rainfall.",
+   "topic": "Agriculture, forestry and fishing"
+  },
+  {
+   "number": 26,
+   "text": "It is possible to harness solar energy in all the following countries except",
+   "options": {
+    "A": "Angola",
+    "B": "Australia",
+    "C": "Greenland",
+    "D": "Thailand"
+   },
+   "answer": "C",
+   "explanation": "Greenland, in the far north with long dark winters, gets too little sun for solar energy.",
+   "topic": "Minerals and energy"
+  },
+  {
+   "number": 27,
+   "text": "The most important trading partner of Anglophone West African Countries is",
+   "options": {
+    "A": "Canada",
+    "B": "Korea",
+    "C": "France",
+    "D": "United Kingdom"
+   },
+   "answer": "D",
+   "explanation": "English-speaking West African countries trade most with the United Kingdom.",
+   "topic": "Trade and tourism"
+  },
+  {
+   "number": 28,
+   "text": "The smallest ocean in the world is the",
+   "options": {
+    "A": "Indian ocean",
+    "B": "Pacific ocean",
+    "C": "Arctic ocean",
+    "D": "Atlantic ocean"
+   },
+   "answer": "C",
+   "explanation": "The Arctic Ocean is the smallest ocean.",
+   "topic": "Oceans and water"
+  },
+  {
+   "number": 29,
+   "text": "One of the major problems of manufacturing industries in Tropical Africa is",
+   "options": {
+    "A": "high demand for manufactured products",
+    "B": "inadequate raw materials",
+    "C": "high quality of industrial labour",
+    "D": "high cost of labour"
+   },
+   "answer": "B",
+   "explanation": "Many industries in tropical Africa lack enough raw materials.",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 30,
+   "text": "Man made distribution of water to farmlands in areas which suffer from inadequate rainfall is called",
+   "options": {
+    "A": "water resource management",
+    "B": "irrigation",
+    "C": "mulching",
+    "D": "arable farming"
+   },
+   "answer": "B",
+   "explanation": "Irrigation is the man-made supply of water to farmland.",
+   "topic": "Agriculture, forestry and fishing"
+  },
+  {
+   "number": 31,
+   "text": "In which of the following vegetation belts is lumbering an important economic activity?",
+   "options": {
+    "A": "sahel savanna",
+    "B": "tundra",
+    "C": "sudan savanna",
+    "D": "tropical rainforest"
+   },
+   "answer": "D",
+   "explanation": "Lumbering is important in the tropical rain forest.",
+   "topic": "Agriculture, forestry and fishing"
+  },
+  {
+   "number": 32,
+   "text": "Lumbering is a very important activity in",
+   "options": {
+    "A": "Libya",
+    "B": "Namibia",
+    "C": "Liberia",
+    "D": "Algeria"
+   },
+   "answer": "C",
+   "explanation": "Liberia, with rain forest, has an important lumbering industry.",
+   "topic": "Agriculture, forestry and fishing"
+  },
+  {
+   "number": 33,
+   "text": "All the following countries lie on the Equator except",
+   "options": {
+    "A": "Kenya",
+    "B": "Ghana",
+    "C": "Somalia",
+    "D": "Gabon"
+   },
+   "answer": "B",
+   "explanation": "The equator passes through Kenya, Somalia and Gabon, but not Ghana.",
+   "topic": "West Africa and ECOWAS"
+  },
+  {
+   "number": 34,
+   "text": "Nature mostly intervenes in the state of balance in land ecosystem through",
+   "options": {
+    "A": "Earth's revolution",
+    "B": "climatic change",
+    "C": "Earth equilibrium",
+    "D": "Earth rotation"
+   },
+   "answer": "B",
+   "explanation": "Nature upsets the balance of land ecosystems mainly through climatic change.",
+   "topic": "Environment and ecosystems"
+  },
+  {
+   "number": 35,
+   "text": "Which of the following best explains the influx of refuges from Liberia to Ghana?",
+   "options": {
+    "A": "wages are higher in Ghana than in Liberia",
+    "B": "loss of markets in Liberia for products",
+    "C": "food shortage in Liberia caused by over population",
+    "D": "great suffering in Liberia from ethnic tension and civil war"
+   },
+   "answer": "D",
+   "explanation": "Liberian refugees fled to Ghana from the suffering of the civil war.",
+   "topic": "Population"
+  },
+  {
+   "number": 36,
+   "text": "One outstanding benefit of lumbering to an economy is that it",
+   "options": {
+    "A": "leads to depletion of forest",
+    "B": "earns foreign exchange",
+    "C": "leads to soil erosion",
+    "D": "causes flooding"
+   },
+   "answer": "B",
+   "explanation": "Timber exports earn foreign exchange.",
+   "topic": "Agriculture, forestry and fishing"
+  },
+  {
+   "number": 37,
+   "text": "Which of the following is not a member of ECOWAS?",
+   "options": {
+    "A": "Nigeria",
+    "B": "Ghana",
+    "C": "Cameroun",
+    "D": "Liberia"
+   },
+   "answer": "C",
+   "explanation": "Cameroon is in Central Africa and is not a member of ECOWAS.",
+   "topic": "West Africa and ECOWAS"
+  }
+ ]
+}

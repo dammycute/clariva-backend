@@ -1,0 +1,620 @@
+{
+ "exam": "waec",
+ "subject": "Geography",
+ "year": 2020,
+ "source": "myschool.ng WAEC Geography",
+ "questions": [
+  {
+   "number": 1,
+   "text": "The scale of the map is",
+   "options": {
+    "A": "1cm to +km",
+    "B": "1cm to 1km",
+    "C": "1cm to 2km",
+    "D": "2cm to 3km"
+   },
+   "answer": "B",
+   "explanation": "Use the map of Kush District. On the linear scale, each centimetre covers 1 km.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2020-1.png"
+  },
+  {
+   "number": 2,
+   "text": "The height at point P is about",
+   "options": {
+    "A": "275m",
+    "B": "300m",
+    "C": "375m",
+    "D": "450m"
+   },
+   "answer": "C",
+   "explanation": "Use the map of Kush District. P lies between two contours, so estimate its height between them: about 375 m.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2020-2.png"
+  },
+  {
+   "number": 3,
+   "text": "The countour interval on the map is",
+   "options": {
+    "A": "50m",
+    "B": "150m",
+    "C": "200m",
+    "D": "250m"
+   },
+   "answer": "A",
+   "explanation": "Use the map of Kush District. Neighbouring contour values differ by 50 m.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2020-3.png"
+  },
+  {
+   "number": 4,
+   "text": "What is the approximate distance from Obasa to Oju as the crowflies?",
+   "options": {
+    "A": "10km",
+    "B": "18km",
+    "C": "20km",
+    "D": "25km"
+   },
+   "answer": "A",
+   "explanation": "Use the map of Kush District. Measure the straight line from Obasa to Oju and convert with the scale: about 10 km.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2020-4.png"
+  },
+  {
+   "number": 5,
+   "text": "The bearing of Danki from Oju is",
+   "options": {
+    "A": "90°",
+    "B": "150°",
+    "C": "285°",
+    "D": "355°"
+   },
+   "answer": "C",
+   "explanation": "Use the map of Kush District. Danki lies to the west-north-west of Oju. Measured clockwise from north, its bearing is about 285°.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2020-5.png"
+  },
+  {
+   "number": 6,
+   "text": "The feature in the south-west of Musa is",
+   "options": {
+    "A": "a cliff",
+    "B": "an island",
+    "C": "a cave",
+    "D": "an inselberg"
+   },
+   "answer": "A",
+   "explanation": "Use the map of Kush District. The key gives a cliff: the land drops steeply to the sea there.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2020-6.png"
+  },
+  {
+   "number": 7,
+   "text": "The lower section of R. Kam is showing signs of old stage because of the presence of",
+   "options": {
+    "A": "spur",
+    "B": "levee",
+    "C": "pothole",
+    "D": "meander"
+   },
+   "answer": "D",
+   "explanation": "Use the map of Kush District. Near its mouth R. Kam winds in loops (meanders), a sign of the old stage.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2020-7.png"
+  },
+  {
+   "number": 8,
+   "text": "Musa settlement is likely to be",
+   "options": {
+    "A": "an airpot",
+    "B": "a fishing village",
+    "C": "a confluence town",
+    "D": "a nodal town"
+   },
+   "answer": "B",
+   "explanation": "Use the map of Kush District. Musa is on the coast, so its people are likely to fish.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2020-8.png"
+  },
+  {
+   "number": 9,
+   "text": "A seaport can be sited in all the following settlements except",
+   "options": {
+    "A": "Kalu",
+    "B": "Musa",
+    "C": "Obasa",
+    "D": "Bama"
+   },
+   "answer": "D",
+   "explanation": "Use the map of Kush District. Kalu, Musa and Obasa are on the coast; Bama is inland, so it cannot be a seaport.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2020-9.png"
+  },
+  {
+   "number": 10,
+   "text": "All the following settlements are intervisible from KUSH except",
+   "options": {
+    "A": "Oju",
+    "B": "Danki",
+    "C": "Musa",
+    "D": "Kalu"
+   },
+   "answer": "C",
+   "explanation": "Use the map of Kush District. High ground lies between Kush and Musa, so Musa cannot be seen from Kush.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2020-10.png"
+  },
+  {
+   "number": 15,
+   "text": "The type C of Koppen's climate is the",
+   "options": {
+    "A": "warm temperate",
+    "B": "Tropical continental",
+    "C": "humid continental",
+    "D": "hot desert"
+   },
+   "answer": "A",
+   "explanation": "Köppen's C group is the warm temperate climates.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 16,
+   "text": "A fall in sea level can lead to the formation of",
+   "options": {
+    "A": "mud flat",
+    "B": "raised beach",
+    "C": "tombolo",
+    "D": "glup"
+   },
+   "answer": "B",
+   "explanation": "When the sea level falls, old beaches are left above the new shoreline: raised beaches.",
+   "topic": "Oceans and water"
+  },
+  {
+   "number": 17,
+   "text": "Which of the following is a process of river transportation?",
+   "options": {
+    "A": "Attrition",
+    "B": "deflation",
+    "C": "Abrasion",
+    "D": "Suspension"
+   },
+   "answer": "D",
+   "explanation": "Suspension (carrying fine material in the water) is a way a river transports its load. Attrition and abrasion are erosion.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 18,
+   "text": "Which of the following are process of physical weathering? I. Frost action II. Hydrolysis III. Oxidation IV. Temperature Changes",
+   "options": {
+    "A": "I and III only",
+    "B": "I and IV only",
+    "C": "III and IV only",
+    "D": "II and III only"
+   },
+   "answer": "B",
+   "explanation": "Frost action and temperature changes break rocks physically. Hydrolysis and oxidation are chemical.",
+   "topic": "Weathering and soils"
+  },
+  {
+   "number": 19,
+   "text": "Town A is located on longitude 15°E, while town B is located on longitude 45°E. If the local time in town A is 6.00am, what will be the local time in town B?",
+   "options": {
+    "A": "4.00pm",
+    "B": "4.00am",
+    "C": "8.00pm",
+    "D": "8.00am"
+   },
+   "answer": "D",
+   "explanation": "Town B is 30° east of town A, which is 2 hours ahead: 6.00 am + 2 h = 8.00 am.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 20,
+   "text": "The predominant process of weathering in desert regions is",
+   "options": {
+    "A": "biological",
+    "B": "chemical",
+    "C": "erosional",
+    "D": "physical"
+   },
+   "answer": "D",
+   "explanation": "Deserts are dry with big daily temperature changes, so physical weathering dominates.",
+   "topic": "Weathering and soils"
+  },
+  {
+   "number": 21,
+   "text": "Which of the following factors affect temperature? I. Latitude II. Time III, Wind direction IV. Ocean current",
+   "options": {
+    "A": "I and II only",
+    "B": "II and III only",
+    "C": "II and IV only",
+    "D": "I and IV only"
+   },
+   "answer": "D",
+   "explanation": "Latitude and ocean currents both affect temperature (I and IV).",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 22,
+   "text": "Which climate is characterized by winner rain and summer drought?",
+   "options": {
+    "A": "Equatorial",
+    "B": "Mediterranean",
+    "C": "Tropical continental",
+    "D": "Tropical hinterland"
+   },
+   "answer": "B",
+   "explanation": "The Mediterranean climate has wet winters and dry summers.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 23,
+   "text": "Temperature decreases with height in the",
+   "options": {
+    "A": "stratosphere",
+    "B": "troposphere",
+    "C": "ionosphere",
+    "D": "exosphere"
+   },
+   "answer": "B",
+   "explanation": "Temperature falls with height in the troposphere, the lowest layer.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 24,
+   "text": "A temporary salt lake found in arid and semi-arid area is also called",
+   "options": {
+    "A": "playa",
+    "B": "wadi",
+    "C": "bajada",
+    "D": "messa"
+   },
+   "answer": "D",
+   "explanation": "A playa is a shallow, temporary salt lake in a desert basin.",
+   "topic": "Landforms and processes",
+   "check": "A temporary desert salt lake is a playa (A); the key gives messa (D)."
+  },
+  {
+   "number": 25,
+   "text": "Hamada is another name for",
+   "options": {
+    "A": "sandy desert",
+    "B": "stony desert",
+    "C": "rocky desert",
+    "D": "cold desert"
+   },
+   "answer": "C",
+   "explanation": "Hamada is a bare rocky desert.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 26,
+   "text": "Petroleum is usually found in",
+   "options": {
+    "A": "resistant rocks",
+    "B": "metamorphic rocks",
+    "C": "igneous rocks",
+    "D": "sedimentary rocks"
+   },
+   "answer": "D",
+   "explanation": "Petroleum forms from buried sea life and collects in sedimentary rocks.",
+   "topic": "Minerals and energy"
+  },
+  {
+   "number": 27,
+   "text": "One of the following features is an example of faulting",
+   "options": {
+    "A": "Plateau",
+    "B": "Caldera",
+    "C": "Rift valley",
+    "D": "Fold mountain"
+   },
+   "answer": "C",
+   "explanation": "A rift valley forms when land sinks between faults.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 28,
+   "text": "How many Standard Time Zones will a country with a longitudinal extent of 155° have?",
+   "options": {
+    "A": "9",
+    "B": "11",
+    "C": "15",
+    "D": "16"
+   },
+   "answer": "B",
+   "explanation": "Each zone covers 15°: 155 ÷ 15 = 10.3, so the country needs 11 zones.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 29,
+   "text": "The day in which the length of day and night are equal everywhere on Earth is",
+   "options": {
+    "A": "21st June",
+    "B": "30th August",
+    "C": "21st March",
+    "D": "22nd December"
+   },
+   "answer": "C",
+   "explanation": "On 21 March (equinox) the sun is overhead at the equator and day equals night everywhere.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 30,
+   "text": "A rock in which water cannot easily pass through is termed",
+   "options": {
+    "A": "permeable",
+    "B": "porous",
+    "C": "impermeable",
+    "D": "aquifer"
+   },
+   "answer": "C",
+   "explanation": "Impermeable rock does not let water pass through.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 31,
+   "text": "A great circle route is used to",
+   "options": {
+    "A": "avoid long flights over deserts",
+    "B": "save time and fuel",
+    "C": "avoid flying near the north pole",
+    "D": "avoiding over long distance barriers"
+   },
+   "answer": "B",
+   "explanation": "A great circle is the shortest route between two places, so it saves time and fuel.",
+   "topic": "Transport and communication"
+  },
+  {
+   "number": 32,
+   "text": "The difference between the hottest and coldest months of a place is the",
+   "options": {
+    "A": "length of the hot season",
+    "B": "mean annual temperature",
+    "C": "annual range temperature",
+    "D": "total monthly temperature"
+   },
+   "answer": "C",
+   "explanation": "The annual range of temperature is the hottest month minus the coldest month.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 33,
+   "text": "Which of the following is not a proof of the spherical shape of the Earth?",
+   "options": {
+    "A": "Ship's visibility",
+    "B": "Circular horizon",
+    "C": "Lunar eclipse",
+    "D": "Coastal submergence"
+   },
+   "answer": "D",
+   "explanation": "A ship's hull vanishing first, a circular horizon and the round shadow in a lunar eclipse all prove the earth is round. Coastal submergence does not.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 34,
+   "text": "A plateau highly eroded by rivers and broken by deep narrow valleys is",
+   "options": {
+    "A": "intermont plateau",
+    "B": "volcanic plateau",
+    "C": "dissected plateau",
+    "D": "lava plateau"
+   },
+   "answer": "C",
+   "explanation": "A dissected plateau has been cut up by rivers into deep, narrow valleys.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 35,
+   "text": "Calculate the distance between town Y which is on latitude 40° N and town Z which is on latitude 10°S",
+   "options": {
+    "A": "1110km",
+    "B": "3330km",
+    "C": "4440km",
+    "D": "5550km"
+   },
+   "answer": "D",
+   "explanation": "The towns are 40 + 10 = 50° apart. 50 × 111 km = 5,550 km.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 36,
+   "text": "Which of the following problems hinder international trade? I. Political instability II. Low tariffs III. Inadequate foreign exchange IV. Strained relations",
+   "options": {
+    "A": "I, II and IV only",
+    "B": "II, Ill and IV only",
+    "C": "I, II and III only",
+    "D": "I, III and IV only"
+   },
+   "answer": "D",
+   "explanation": "Political instability, lack of foreign exchange and strained relations hinder trade. Low tariffs help it.",
+   "topic": "Trade and tourism"
+  },
+  {
+   "number": 37,
+   "text": "The hinterland of a port is",
+   "options": {
+    "A": "deepest part of a port",
+    "B": "container section of a port",
+    "C": "walled area of a port",
+    "D": "area served by a port"
+   },
+   "answer": "D",
+   "explanation": "A port's hinterland is the inland area it serves.",
+   "topic": "Transport and communication"
+  },
+  {
+   "number": 38,
+   "text": "Which of the following are the benefits of transportation to a country? I. Diffusion of ideas II. Acculturation III. Unemployment IV. Enhanced trade",
+   "options": {
+    "A": "II, Ill and IV only",
+    "B": "I, II and IV only",
+    "C": "I, II and III only",
+    "D": "I, III and IV only"
+   },
+   "answer": "D",
+   "explanation": "Transport spreads ideas, mixes cultures and boosts trade (I, II and IV). Unemployment is not a benefit.",
+   "topic": "Transport and communication",
+   "check": "The benefits are I, II and IV (B); the key, D, includes unemployment."
+  },
+  {
+   "number": 39,
+   "text": "Which of the following are characteristics of manufacturing induitries in Tropical Africa? I. Export-oriented II. Labour intensive III. Consumer-oriented IV. Diversified production",
+   "options": {
+    "A": "I and II only",
+    "B": "II and III only",
+    "C": "I and IV only",
+    "D": "I and III only"
+   },
+   "answer": "B",
+   "explanation": "Industries in tropical Africa mostly use much labour and make consumer goods (II and III).",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 40,
+   "text": "Which factor for location of industries explains the establishment of cement industries near areas of limestone deposits?",
+   "options": {
+    "A": "Market orientation",
+    "B": "Income source",
+    "C": "Source of raw material",
+    "D": "Availability of capital"
+   },
+   "answer": "C",
+   "explanation": "Limestone is heavy and bulky, so cement works are sited near the raw material.",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 41,
+   "text": "The major problem facing the railway transportation compared to road transportation is",
+   "options": {
+    "A": "low patronage",
+    "B": "excessive speed",
+    "C": "inadequate manpower",
+    "D": "lack of flexibility"
+   },
+   "answer": "D",
+   "explanation": "Trains run only on fixed lines; roads reach far more places. Rail lacks flexibility.",
+   "topic": "Transport and communication"
+  },
+  {
+   "number": 42,
+   "text": "Which of the following is not-a sea route?",
+   "options": {
+    "A": "London -> Moscow -> Baghdad",
+    "B": "London -> Cape Town --> Melbourne",
+    "C": "New York -> London -> Rotterdam",
+    "D": "Sydney -> Suez -> London"
+   },
+   "answer": "A",
+   "explanation": "Moscow and Baghdad are inland cities, so London → Moscow → Baghdad is not a sea route.",
+   "topic": "Transport and communication"
+  },
+  {
+   "number": 43,
+   "text": "One characteristic feature of intensive farming is that, it is practised in urban centres where",
+   "options": {
+    "A": "water supply is inadequate",
+    "B": "human population is high",
+    "C": "human population is low",
+    "D": "demand for produce is low"
+   },
+   "answer": "B",
+   "explanation": "Intensive farming near towns feeds a large urban population.",
+   "topic": "Agriculture, forestry and fishing"
+  },
+  {
+   "number": 44,
+   "text": "Which of the following features promote the development of nucleated settlement?",
+   "options": {
+    "A": "Narrow valleys and rugged highlands",
+    "B": "Dissected plains and nodal centres",
+    "C": "Nodal centres and natural harbours",
+    "D": "Fertile soils and steep valleys"
+   },
+   "answer": "D",
+   "explanation": "Nodal centres and natural harbours draw people together into nucleated settlements.",
+   "topic": "Settlement",
+   "check": "Nodal centres and natural harbours (C) promote nucleated settlement; the key gives fertile soils and steep valleys (D)."
+  },
+  {
+   "number": 45,
+   "text": "In an economy where the major problem to industrial development is the fear of failure, the most important policy to revitalize the industrial sector of such an economy is",
+   "options": {
+    "A": "large capital in form of loan",
+    "B": "large pool of labour",
+    "C": "development of innovative entrepreneurs",
+    "D": "creation of industrial estates"
+   },
+   "answer": "C",
+   "explanation": "Where people fear to fail, the need is innovative entrepreneurs who will take risks.",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 46,
+   "text": "Which of the following economic activities makes use of land and sea breeze?",
+   "options": {
+    "A": "Lumbering",
+    "B": "Hunting",
+    "C": "Fishing",
+    "D": "Mining"
+   },
+   "answer": "A",
+   "explanation": "Fishermen use the land breeze to sail out at night and the sea breeze to return by day.",
+   "topic": "Agriculture, forestry and fishing",
+   "check": "Fishing (C) uses land and sea breezes; the key gives lumbering (A)."
+  },
+  {
+   "number": 47,
+   "text": "An example of local craft industry is",
+   "options": {
+    "A": "pottery",
+    "B": "ship building",
+    "C": "fish preservation",
+    "D": "sand winning"
+   },
+   "answer": "A",
+   "explanation": "Pottery is a traditional local craft.",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 48,
+   "text": "A dominant factor that explains the establishment of industries in some rural areas of Tropical Africa is",
+   "options": {
+    "A": "development of rural areas",
+    "B": "encouragement of rural-urban areas",
+    "C": "reduction of crime in rural areas",
+    "D": "traffic congestion in rural areas"
+   },
+   "answer": "A",
+   "explanation": "Governments put industries in rural areas to develop them and slow migration to towns.",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 49,
+   "text": "The main difference between town and village is that",
+   "options": {
+    "A": "village has more food storage facility",
+    "B": "village has more occupations",
+    "C": "town performs more tertiary function",
+    "D": "town has more unqualified workers"
+   },
+   "answer": "C",
+   "explanation": "Towns provide many more services (tertiary functions) than villages.",
+   "topic": "Settlement"
+  },
+  {
+   "number": 50,
+   "text": "The mode of transportation which is best used to convey perishable good is",
+   "options": {
+    "A": "air",
+    "B": "rail",
+    "C": "road",
+    "D": "pipeline"
+   },
+   "answer": "A",
+   "explanation": "Air is the fastest mode, so it is best for perishable goods.",
+   "topic": "Transport and communication"
+  }
+ ]
+}

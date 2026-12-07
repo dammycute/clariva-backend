@@ -1,0 +1,663 @@
+{
+ "exam": "waec",
+ "subject": "Geography",
+ "year": 2016,
+ "source": "myschool.ng WAEC Geography",
+ "questions": [
+  {
+   "number": 1,
+   "text": "The scale of the map in statement form is",
+   "options": {
+    "A": "1 centimetres on the map represents 1 kilometre on the ground",
+    "B": "2 centimetres on the map represent 1 kilometre on the ground",
+    "C": "3 centimetres on the map represent 1 kilometre on the ground",
+    "D": "4 centimetres on the map represent 1 kilometre on the ground"
+   },
+   "answer": "A",
+   "explanation": "Use the map of Adagole District. The scale line shows that 1 cm on the map stands for 1 km on the ground.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2016-1.png"
+  },
+  {
+   "number": 2,
+   "text": "Farming is common in",
+   "options": {
+    "A": "North Western part of the map",
+    "B": "North Eastern part of the map",
+    "C": "South Western part of the map",
+    "D": "South Eastern part of the map"
+   },
+   "answer": "D",
+   "explanation": "Use the map of Adagole District. The cultivation symbols are mostly in the south-east, so farming is common there.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2016-2.png"
+  },
+  {
+   "number": 3,
+   "text": "The western part of R. Gembeh flows through",
+   "options": {
+    "A": "A delta",
+    "B": "A gorge",
+    "C": "A levee",
+    "D": "An undulating plain"
+   },
+   "answer": "B",
+   "explanation": "Use the map of Adagole District. In the west, R. Gembeh runs between closely packed contours, which shows a gorge.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2016-3.png"
+  },
+  {
+   "number": 4,
+   "text": "The point where R.Isbo meets R.Gembeh is called",
+   "options": {
+    "A": "An entrepot",
+    "B": "A watershed",
+    "C": "A lagoon",
+    "D": "A confluence"
+   },
+   "answer": "D",
+   "explanation": "Use the map of Adagole District. The point where two rivers meet is a confluence.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2016-4.png"
+  },
+  {
+   "number": 5,
+   "text": "The contour interval on the map is",
+   "options": {
+    "A": "50 metres",
+    "B": "100 metres",
+    "C": "150 metres",
+    "D": "200 metres"
+   },
+   "answer": "A",
+   "explanation": "Use the map of Adagole District. The contours go 1,250, 1,300, 1,350 and so on: a contour interval of 50 metres.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2016-5.png"
+  },
+  {
+   "number": 6,
+   "text": "The lowest point in the map is in the",
+   "options": {
+    "A": "South-east",
+    "B": "North-east",
+    "C": "South-west",
+    "D": "North-west"
+   },
+   "answer": "B",
+   "explanation": "Use the map of Adagole District. The lowest contour (1,250 m) is in the north-east, where R. Gembeh leaves the map.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2016-6.png"
+  },
+  {
+   "number": 7,
+   "text": "The distance as the crow flies from Bebe to Bodel is",
+   "options": {
+    "A": "12.75km",
+    "B": "10.00km",
+    "C": "7.25km",
+    "D": "5.25km"
+   },
+   "answer": "B",
+   "explanation": "Use the map of Adagole District. Measure the straight line from Bebe to Bodel and convert it with the scale: about 10 km.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2016-7.png"
+  },
+  {
+   "number": 8,
+   "text": "The bearing of Bodel from Bebe is",
+   "options": {
+    "A": "25.0",
+    "B": "255.0",
+    "C": "115.0",
+    "D": "150.0"
+   },
+   "answer": "B",
+   "explanation": "Use the map of Adagole District. Bodel lies to the west-south-west of Bebe. Measured clockwise from north, its bearing is about 255°.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2016-8.png"
+  },
+  {
+   "number": 9,
+   "text": "Which of the following statements is true about the drainage of the mapped area?",
+   "options": {
+    "A": "The watershed from which the rivers take their sources is in the North West",
+    "B": "R.Isbo and R.Gembeh are the rivers that drain the distrint",
+    "C": "R.Gembeh has many distributaries",
+    "D": "An oxbow lake has been formed at the point of intersection of R.Isbo and R.Gembeh"
+   },
+   "answer": "B",
+   "explanation": "Use the map of Adagole District. The area is drained by two rivers, R. Isbo and R. Gembeh.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2016-9.png"
+  },
+  {
+   "number": 10,
+   "text": "The common modes of transportation in the mapped area are",
+   "options": {
+    "A": "Railway and water",
+    "B": "Pipeline and railway",
+    "C": "Road and water",
+    "D": "Air and water"
+   },
+   "answer": "C",
+   "explanation": "Use the map of Adagole District. The map shows roads and rivers, so road and water transport are common.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2016-10.png"
+  },
+  {
+   "number": 11,
+   "text": "The diagram above represents the export of rice in Kilogrammes from Country X between 2007 and 2010.\nWhat is the name of the diagram above?",
+   "options": {
+    "A": "Line graph",
+    "B": "Bar graph",
+    "C": "Pie Chart",
+    "D": "Star graph"
+   },
+   "answer": "B",
+   "explanation": "Use the bar graph of rice exports from Country X. Each year is shown by a separate bar, so it is a bar graph.",
+   "topic": "Statistical maps and diagrams",
+   "figure": "/practice/waec/geography/2016-11.png"
+  },
+  {
+   "number": 12,
+   "text": "The diagram above represents the export of rice in Kilogrammes from Country X between 2007 and 2010.\nHow much rice was produced in 2010 by Country X?",
+   "options": {
+    "A": "10,000 Kilogrammes",
+    "B": "20,000 Kilogrammes",
+    "C": "50,000 Kilogrammes",
+    "D": "60,000 Kilogrammes"
+   },
+   "answer": "C",
+   "explanation": "Use the bar graph of rice exports from Country X. The bar for 2010 reaches 50,000 kg.",
+   "topic": "Statistical maps and diagrams",
+   "figure": "/practice/waec/geography/2016-12.png"
+  },
+  {
+   "number": 13,
+   "text": "The diagram above represents the export of rice in Kilogrammes from Country X between 2007 and 2010.\nThe total production of rice in Kilogrammes by Country X from 2007 - 2010 was?",
+   "options": {
+    "A": "60,000",
+    "B": "105,000",
+    "C": "200,000",
+    "D": "260,000"
+   },
+   "answer": "B",
+   "explanation": "Use the bar graph of rice exports from Country X. Add the bars: about 5,000 + 30,000 + 20,000 + 50,000 = 105,000 kg.",
+   "topic": "Statistical maps and diagrams",
+   "figure": "/practice/waec/geography/2016-13.png"
+  },
+  {
+   "number": 14,
+   "text": "The diagram above represents the export of rice in Kilogrammes from Country X between 2007 and 2010.\nIn which year did Country X have the highest production of rice?",
+   "options": {
+    "A": "2007",
+    "B": "2008",
+    "C": "2009",
+    "D": "2010"
+   },
+   "answer": "D",
+   "explanation": "Use the bar graph of rice exports from Country X. The tallest bar is 2010.",
+   "topic": "Statistical maps and diagrams",
+   "figure": "/practice/waec/geography/2016-14.png"
+  },
+  {
+   "number": 15,
+   "text": "The planet which revolves around the sun in a clockwise direction is",
+   "options": {
+    "A": "Jupiter",
+    "B": "Mars",
+    "C": "Saturn",
+    "D": "Uranus"
+   },
+   "answer": "D",
+   "explanation": "All planets orbit the sun in the same direction, but Uranus (and Venus) spin the opposite way. The key gives Uranus.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 16,
+   "text": "In the southern hemisphere, the summer solstice falls on",
+   "options": {
+    "A": "21st March",
+    "B": "22nd December",
+    "C": "23rd September",
+    "D": "23rd June"
+   },
+   "answer": "B",
+   "explanation": "The southern hemisphere's summer solstice is about 22 December, when the sun is overhead at the Tropic of Capricorn.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 17,
+   "text": "The planet with the shortest orbit around the sun is",
+   "options": {
+    "A": "Jupiter",
+    "B": "Mars",
+    "C": "Mercury",
+    "D": "Pluto"
+   },
+   "answer": "C",
+   "explanation": "Mercury, nearest the sun, has the shortest orbit.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 18,
+   "text": "What will be the time in Sao Luis, Brazil (Longitude 45^o w) when it is noon in London (Longitude 0)?",
+   "options": {
+    "A": "10.00pm",
+    "B": "10.00am",
+    "C": "9.00am",
+    "D": "7.20am"
+   },
+   "answer": "C",
+   "explanation": "45°W is 45 ÷ 15 = 3 hours behind London: noon - 3 hours = 9.00 am.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 19,
+   "text": "Isothern is a line joining places of equal_______?",
+   "options": {
+    "A": "Cloud cover",
+    "B": "Pressure",
+    "C": "Rainfall",
+    "D": "Temperature"
+   },
+   "answer": "D",
+   "explanation": "An isotherm joins places of equal temperature.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 20,
+   "text": "The ozone layer is found in the",
+   "options": {
+    "A": "Exosphere",
+    "B": "Ionosphere",
+    "C": "Stratosphere",
+    "D": "Troposphere"
+   },
+   "answer": "C",
+   "explanation": "The ozone layer is in the stratosphere.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 21,
+   "text": "Calculate the distance between the equator (latitude 0) and a city Z in Egypt (latitude 30N).",
+   "options": {
+    "A": "2,300 km",
+    "B": "3,000 km",
+    "C": "3,330 km",
+    "D": "4,430 km"
+   },
+   "answer": "C",
+   "explanation": "Each degree of latitude is about 111 km: 30 × 111 = 3,330 km.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 22,
+   "text": "Which of the following gases is found in very little qantity in the atmosphere?",
+   "options": {
+    "A": "Argon",
+    "B": "Carbon dioxide",
+    "C": "Nitrogen",
+    "D": "Oxygen"
+   },
+   "answer": "A",
+   "explanation": "The key gives argon.",
+   "topic": "Weather and climate",
+   "check": "Carbon dioxide (B, about 0.04%) is far scarcer in the atmosphere than argon (A, the key, about 0.9%)."
+  },
+  {
+   "number": 23,
+   "text": "Which of the following climatic belts has the highest durnal temperature range?",
+   "options": {
+    "A": "Desert",
+    "B": "Mediterranean",
+    "C": "Tropical Continental",
+    "D": "Tropical Hinterland"
+   },
+   "answer": "A",
+   "explanation": "Deserts have the biggest daily (diurnal) temperature range.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 24,
+   "text": "Temperature inversion occurs when",
+   "options": {
+    "A": "Warm air rises over cold air in the tropics",
+    "B": "Temperature remains the same with height",
+    "C": "Temperature increases with horizontal distance",
+    "D": "Temperature increases with height"
+   },
+   "answer": "D",
+   "explanation": "A temperature inversion is when temperature increases with height.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 25,
+   "text": "Circular depression formed in the bed of an upper course river is known as",
+   "options": {
+    "A": "Interlocking spurs",
+    "B": "Plunge pools",
+    "C": "Rapids",
+    "D": "Potholes"
+   },
+   "answer": "B",
+   "explanation": "The key gives plunge pools.",
+   "topic": "Landforms and processes",
+   "check": "Circular hollows drilled into a riverbed by pebbles are potholes (D); the key gives plunge pools (B)."
+  },
+  {
+   "number": 26,
+   "text": "The most satisfactory explanation for the formation of fold mountain is",
+   "options": {
+    "A": "Faulting",
+    "B": "Vulcanicity",
+    "C": "Compressional forces",
+    "D": "Tensional forces"
+   },
+   "answer": "C",
+   "explanation": "Fold mountains are formed by compressional forces.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 27,
+   "text": "The cooling and solidification of magma within the earth's crust results in the formation of a",
+   "options": {
+    "A": "Cinda cone",
+    "B": "Composite cone",
+    "C": "Laccolith",
+    "D": "Lava plateau"
+   },
+   "answer": "C",
+   "explanation": "A laccolith forms when magma cools inside the crust and domes up the rocks above.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 29,
+   "text": "In an oasis, water is derived from",
+   "options": {
+    "A": "Bajada",
+    "B": "Underground",
+    "C": "Syncline",
+    "D": "Sill"
+   },
+   "answer": "B",
+   "explanation": "An oasis gets its water from underground.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 30,
+   "text": "The unfolded portion of a fold mountain is called",
+   "options": {
+    "A": "Sial",
+    "B": "Anticline",
+    "C": "Syncline",
+    "D": "Sill"
+   },
+   "answer": "C",
+   "explanation": "The downfolded part of a fold is a syncline.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 31,
+   "text": "Which of the following features is produced as a result of river capture?",
+   "options": {
+    "A": "Wind gap",
+    "B": "River terrace",
+    "C": "Gorge",
+    "D": "Incised meander"
+   },
+   "answer": "A",
+   "explanation": "River capture leaves a dry valley called a wind gap.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 32,
+   "text": "Tilting of tree trunks, poles and piling of soil behind a wall are effects of",
+   "options": {
+    "A": "Mud flow",
+    "B": "Soil creep",
+    "C": "Rock slide",
+    "D": "Land slide"
+   },
+   "answer": "B",
+   "explanation": "Tilted tree trunks and poles, and soil piled behind walls, are signs of soil creep.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 33,
+   "text": "Exfoliation of rock is a result of",
+   "options": {
+    "A": "Weathering by oxidation",
+    "B": "Weathering by means of solution",
+    "C": "Mechanical weathering",
+    "D": "Biological weathering"
+   },
+   "answer": "C",
+   "explanation": "Exfoliation, peeling of rock layers by heating and cooling, is mechanical weathering.",
+   "topic": "Weathering and soils"
+  },
+  {
+   "number": 34,
+   "text": "Spits are formed by",
+   "options": {
+    "A": "Ocean currents and trade winds",
+    "B": "Wave erosion",
+    "C": "Long share drift and wave depositions",
+    "D": "Westerly winds"
+   },
+   "answer": "C",
+   "explanation": "Spits are built by longshore drift and wave deposition.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 35,
+   "text": "A water table can be described as",
+   "options": {
+    "A": "A pool of underground water",
+    "B": "A line connecting underground spring of equal height",
+    "C": "A line indicating the depth of all artesian wells in an area",
+    "D": "The general level of underground water in an area"
+   },
+   "answer": "D",
+   "explanation": "The water table is the general level of underground water.",
+   "topic": "Oceans and water"
+  },
+  {
+   "number": 36,
+   "text": "Leaching is the",
+   "options": {
+    "A": "Accumulation of soil mineral in one layer of soil",
+    "B": "Washing down of soil nutrients",
+    "C": "Erosion of soil from steep slopes",
+    "D": "Loss of soil moisture"
+   },
+   "answer": "B",
+   "explanation": "Leaching is the washing down of soil nutrients.",
+   "topic": "Weathering and soils"
+  },
+  {
+   "number": 37,
+   "text": "When the roof of a natural arch collapses, the resulting rock pillar left standing in the sea is called_____?",
+   "options": {
+    "A": "Headland",
+    "B": "Stack",
+    "C": "Tombolo",
+    "D": "Wave-cut platform"
+   },
+   "answer": "B",
+   "explanation": "When an arch collapses, the pillar left in the sea is a stack.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 38,
+   "text": "The high temperature in the interior of the earth may result in the formation of",
+   "options": {
+    "A": "Fold moutain",
+    "B": "Horst",
+    "C": "Geyser",
+    "D": "Rift valley"
+   },
+   "answer": "C",
+   "explanation": "Heat inside the earth heats underground water, producing geysers.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 39,
+   "text": "Africa is described as the most tropical continent because",
+   "options": {
+    "A": "Most parts of Africa lies within the tropics",
+    "B": "It lies astride the greenwich meridian",
+    "C": "Free Movement of people in the sub-region",
+    "D": "It nears the poles"
+   },
+   "answer": "A",
+   "explanation": "Most of Africa lies between the tropics.",
+   "topic": "World regional geography"
+  },
+  {
+   "number": 40,
+   "text": "The introduction of ECOWAS passport among member countries is to promote",
+   "options": {
+    "A": "Economic co-operation",
+    "B": "Trade amongst member states",
+    "C": "Free movement of people in the sub-region",
+    "D": "Cultural co-operation"
+   },
+   "answer": "C",
+   "explanation": "The ECOWAS passport promotes free movement of people.",
+   "topic": "West Africa and ECOWAS"
+  },
+  {
+   "number": 41,
+   "text": "Elements such as wind, water vapour, sunlight and gases which are of benefit to man, animals and plants are called",
+   "options": {
+    "A": "Human resources",
+    "B": "Atmospheric resources",
+    "C": "Vegetation resources",
+    "D": "Water resources"
+   },
+   "answer": "B",
+   "explanation": "Wind, water vapour, sunlight and gases are atmospheric resources.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 42,
+   "text": "Which of the following is not a timber producing country?",
+   "options": {
+    "A": "Garbon",
+    "B": "Nigeria",
+    "C": "Cote D'Ivoire",
+    "D": "Senegal"
+   },
+   "answer": "D",
+   "explanation": "Senegal, mostly savanna and semi-desert, is not a timber producer.",
+   "topic": "Agriculture, forestry and fishing"
+  },
+  {
+   "number": 43,
+   "text": "What is the name of the trade between one country and another?",
+   "options": {
+    "A": "Domestic trade",
+    "B": "Internal trade",
+    "C": "International trade",
+    "D": "Inter-state trade"
+   },
+   "answer": "C",
+   "explanation": "Trade between countries is international trade.",
+   "topic": "Trade and tourism"
+  },
+  {
+   "number": 44,
+   "text": "Which of the following cities is both a harbour and a capital?",
+   "options": {
+    "A": "Accra",
+    "B": "Abidjan",
+    "C": "Banjul",
+    "D": "Abuja"
+   },
+   "answer": "B",
+   "explanation": "The key gives Abidjan.",
+   "topic": "Settlement",
+   "check": "Banjul (C) is both the capital and the harbour of The Gambia. Abidjan (B, the key) is a port but no longer the capital."
+  },
+  {
+   "number": 45,
+   "text": "Which of the following settlements is famous for its ecclesiastical function?",
+   "options": {
+    "A": "Freetown",
+    "B": "London",
+    "C": "Lago",
+    "D": "Rome"
+   },
+   "answer": "D",
+   "explanation": "Rome, home of the Vatican, is famous for its religious (ecclesiastical) function.",
+   "topic": "Settlement"
+  },
+  {
+   "number": 46,
+   "text": "Irrigation projects are commonly found in area of",
+   "options": {
+    "A": "Low and unreliable rainfall",
+    "B": "High surface fluctuations",
+    "C": "Low rate of evaporation",
+    "D": "High volume of rainfall"
+   },
+   "answer": "A",
+   "explanation": "Irrigation is common where rainfall is low and unreliable.",
+   "topic": "Agriculture, forestry and fishing"
+  },
+  {
+   "number": 47,
+   "text": "All the following lead to the depletion of the ozone layer except",
+   "options": {
+    "A": "Volcanic eruptions",
+    "B": "Bush burning",
+    "C": "Combustion of coal and oil",
+    "D": "Evapotranspiration"
+   },
+   "answer": "D",
+   "explanation": "Evapotranspiration is natural and harmless to the ozone layer.",
+   "topic": "Environment and ecosystems"
+  },
+  {
+   "number": 48,
+   "text": "More hydro-electric power (H.E.P) projects should be constructed in developing countries because",
+   "options": {
+    "A": "There is abundant rainfall",
+    "B": "There is ever increasing demand for power",
+    "C": "Skilled labour is abundant",
+    "D": "There are many waterfalls on their rivers"
+   },
+   "answer": "A",
+   "explanation": "The key gives abundant rainfall.",
+   "topic": "Minerals and energy",
+   "check": "The reason to build more HEP is the ever-increasing demand for power (B); the key gives abundant rainfall (A)."
+  },
+  {
+   "number": 49,
+   "text": "It is light in weight, a good conductor of electricity and used extensively in the manufacture of aircraft. This is a valid description of",
+   "options": {
+    "A": "Aluminum",
+    "B": "Iron",
+    "C": "Uranium",
+    "D": "Silver"
+   },
+   "answer": "A",
+   "explanation": "Aluminium is light, conducts electricity and is used in aircraft.",
+   "topic": "Minerals and energy"
+  },
+  {
+   "number": 50,
+   "text": "A village is characterized by",
+   "options": {
+    "A": "The presence of several refineries",
+    "B": "Availability of tertiary health care facilities",
+    "C": "Developed infrastructural facilities",
+    "D": "Agriculture and other primary economic activities"
+   },
+   "answer": "D",
+   "explanation": "Villages depend on agriculture and other primary activities.",
+   "topic": "Settlement"
+  }
+ ]
+}

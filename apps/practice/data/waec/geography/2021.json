@@ -1,0 +1,528 @@
+{
+ "exam": "waec",
+ "subject": "Geography",
+ "year": 2021,
+ "source": "myschool.ng WAEC Geography",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Use the climate data of the station to answer the question below.\n$\\begin{array}{l|l|l|l|l|l|l|l|l|l|l|l|l} \\text{Month} & \\text{Jan} & \\text{Feb} & \\text{Mar} & \\text{Apr} & \\text{May} & \\text{Jun} & \\text{Jul} & \\text{Aug} & \\text{Sep} & \\text{Oct} & \\text{Nov} & \\text{Dec} \\\\ \\hline \\text{Temperature (ºC)} & \\text{16} & \\text{20} & \\text{22} & \\text{23} & \\text{25} & \\text{28} & \\text{28} & \\text{30} & \\text{27} & \\text{26} & \\text{23} & \\text{21} \\\\ \\hline \\text{Rainfall (mm)} & \\text{62} & \\text{50} & \\text{56} & \\text{89} & \\text{180} & \\text{189} & \\text{140} & \\text{163} & \\text{228} & \\text{230} & \\text{83} & \\text{41} \\end{array}$\nWhich month in the station has the highest rainfall?",
+   "options": {
+    "A": "January",
+    "B": "October",
+    "C": "July",
+    "D": "September"
+   },
+   "answer": "B",
+   "explanation": "Use the climate table of station X. The biggest rainfall figure is 230 mm, in October.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 2,
+   "text": "Use the climate data of the station to answer the question below.\n$\\begin{array}{l|l|l|l|l|l|l|l|l|l|l|l|l} \\text{Month} & \\text{Jan} & \\text{Feb} & \\text{Mar} & \\text{Apr} & \\text{May} & \\text{Jun} & \\text{Jul} & \\text{Aug} & \\text{Sep} & \\text{Oct} & \\text{Nov} & \\text{Dec} \\\\ \\hline \\text{Temperature (ºC)} & \\text{16} & \\text{20} & \\text{22} & \\text{23} & \\text{25} & \\text{28} & \\text{28} & \\text{30} & \\text{27} & \\text{26} & \\text{23} & \\text{21} \\\\ \\hline \\text{Rainfall (mm)} & \\text{62} & \\text{50} & \\text{56} & \\text{89} & \\text{180} & \\text{189} & \\text{140} & \\text{163} & \\text{228} & \\text{230} & \\text{83} & \\text{41} \\end{array}$\nWhat is the annual rainfall for station X?",
+   "options": {
+    "A": "1511 mm",
+    "B": "1504 mm",
+    "C": "1254 mm",
+    "D": "1160"
+   },
+   "answer": "A",
+   "explanation": "Use the climate table of station X. Add the twelve monthly figures: 62 + 50 + 56 + 89 + 180 + 189 + 140 + 163 + 228 + 230 + 83 + 41 = 1,511 mm.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 3,
+   "text": "Use the climate data of the station to answer the question below.\n$\\begin{array}{l|l|l|l|l|l|l|l|l|l|l|l|l} \\text{Month} & \\text{Jan} & \\text{Feb} & \\text{Mar} & \\text{Apr} & \\text{May} & \\text{Jun} & \\text{Jul} & \\text{Aug} & \\text{Sep} & \\text{Oct} & \\text{Nov} & \\text{Dec} \\\\ \\hline \\text{Temperature (ºC)} & \\text{16} & \\text{20} & \\text{22} & \\text{23} & \\text{25} & \\text{28} & \\text{28} & \\text{30} & \\text{27} & \\text{26} & \\text{23} & \\text{21} \\\\ \\hline \\text{Rainfall (mm)} & \\text{62} & \\text{50} & \\text{56} & \\text{89} & \\text{180} & \\text{189} & \\text{140} & \\text{163} & \\text{228} & \\text{230} & \\text{83} & \\text{41} \\end{array}$\nCalculate the range of temperature for the station",
+   "options": {
+    "A": "2ºC",
+    "B": "5ºC",
+    "C": "12ºC",
+    "D": "14ºC"
+   },
+   "answer": "D",
+   "explanation": "Use the climate table of station X. Range = hottest − coldest month = 30 − 16 = 14 °C.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 4,
+   "text": "Use the climate data of the station to answer the question below.\n$\\begin{array}{l|l|l|l|l|l|l|l|l|l|l|l|l} \\text{Month} & \\text{Jan} & \\text{Feb} & \\text{Mar} & \\text{Apr} & \\text{May} & \\text{Jun} & \\text{Jul} & \\text{Aug} & \\text{Sep} & \\text{Oct} & \\text{Nov} & \\text{Dec} \\\\ \\hline \\text{Temperature (ºC)} & \\text{16} & \\text{20} & \\text{22} & \\text{23} & \\text{25} & \\text{28} & \\text{28} & \\text{30} & \\text{27} & \\text{26} & \\text{23} & \\text{21} \\\\ \\hline \\text{Rainfall (mm)} & \\text{62} & \\text{50} & \\text{56} & \\text{89} & \\text{180} & \\text{189} & \\text{140} & \\text{163} & \\text{228} & \\text{230} & \\text{83} & \\text{41} \\end{array}$\nWhich of the following statements is true about rainfall in station X?",
+   "options": {
+    "A": "the rainfall duration is six months",
+    "B": "the station has a double maximum rainfall",
+    "C": "rainfall mainly falls in winter",
+    "D": "the rainfall in the station is uniformly distributed over the months"
+   },
+   "answer": "B",
+   "explanation": "Use the climate table of station X. Rain rises to a peak in June, dips in July, then rises to a second peak in September–October: a double maximum.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 5,
+   "text": "The rock which has the capacity to retain underground water is?",
+   "options": {
+    "A": "impermeable",
+    "B": "crystalline",
+    "C": "compact",
+    "D": "permeable"
+   },
+   "answer": "D",
+   "explanation": "Permeable rock lets water soak in and holds it underground.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 6,
+   "text": "The temperature reading at the peak of a volcano is 6ºC. What will be the temperature at the foot of the volcano which is 3000 metres from the surrounding low land?",
+   "options": {
+    "A": "5.5ºC",
+    "B": "13.5ºC",
+    "C": "13.5ºC",
+    "D": "25.5ºC"
+   },
+   "answer": "D",
+   "explanation": "Temperature rises about 6.5 °C for every 1,000 m down. 3 × 6.5 = 19.5, so the foot is 6 + 19.5 = 25.5 °C.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 7,
+   "text": "The sun is overhead at the tropic of Capricorn on",
+   "options": {
+    "A": "march 21",
+    "B": "December 22",
+    "C": "September 23",
+    "D": "June 21"
+   },
+   "answer": "B",
+   "explanation": "The sun is overhead at the Tropic of Capricorn on 22 December.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 18,
+   "text": "Which of the following is a dispositional feature of an arid region?",
+   "options": {
+    "A": "barchan",
+    "B": "rock pedestal",
+    "D": "yardang"
+   },
+   "answer": "A",
+   "explanation": "A barchan is a sand dune built by wind deposition. Rock pedestals and yardangs are carved by wind erosion.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 19,
+   "text": "Which drainage pattern is best established in the areas of alternate hard and soft rocks",
+   "options": {
+    "A": "trellis",
+    "B": "centripetal",
+    "C": "radial",
+    "D": "annular"
+   },
+   "answer": "A",
+   "explanation": "Where hard and soft rocks alternate, tributaries follow the soft bands and meet the main river at right angles: a trellis pattern.",
+   "topic": "Oceans and water"
+  },
+  {
+   "number": 20,
+   "text": "The time at the Greenwich Meridian is 10:00 am. What would the time at 30ºE be?",
+   "options": {
+    "A": "8:00 am",
+    "B": "12:00 am",
+    "D": "12:00 pm"
+   },
+   "answer": "D",
+   "explanation": "30° east is 2 hours ahead of Greenwich: 10.00 am + 2 h = 12.00 pm (noon).",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 21,
+   "text": "Which of the following pairs of landforms are of desert origin",
+   "options": {
+    "A": "yardangs and batholiths",
+    "B": "sandbars and tombolos",
+    "C": "zeugens and inselbergs",
+    "D": "barchans and tombolos"
+   },
+   "answer": "C",
+   "explanation": "Zeugens and inselbergs are both desert landforms.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 22,
+   "text": "On March 21 each year, all towns in the southern hemisphere experience?",
+   "options": {
+    "A": "complete daylight for 14hours",
+    "B": "partial darkness",
+    "C": "equal length of day and night",
+    "D": "longer period of twilight"
+   },
+   "answer": "C",
+   "explanation": "On 21 March (equinox) day and night are equal everywhere.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 23,
+   "text": "Which of the following wave actions is a process of erosion",
+   "options": {
+    "A": "traction",
+    "B": "hydraulic",
+    "C": "saltation",
+    "D": "suspension"
+   },
+   "answer": "B",
+   "explanation": "Hydraulic action, the force of water striking rock, is a way waves erode. The others are ways of carrying material.",
+   "topic": "Oceans and water"
+  },
+  {
+   "number": 24,
+   "text": "A feature produced by water in desert areas is-------",
+   "options": {
+    "A": "barchans",
+    "B": "zeugens",
+    "C": "yardangs",
+    "D": "wadis"
+   },
+   "answer": "D",
+   "explanation": "Wadis are cut by rare floods of running water. Barchans, zeugens and yardangs are wind features.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 25,
+   "text": "The longitude which almost bisects Africa into two equal halves, east and west, is longitude-----------",
+   "options": {
+    "A": "20ºE",
+    "B": "20ºW",
+    "C": "40ºE",
+    "D": "40ºW"
+   },
+   "answer": "A",
+   "explanation": "Longitude 20°E runs roughly through the middle of Africa.",
+   "topic": "West Africa and ECOWAS"
+  },
+  {
+   "number": 26,
+   "text": "Which of the following elements of weather is matched with the wrong measuring instrument?",
+   "options": {
+    "A": "humidity and barometer",
+    "B": "rainfall and rain guage",
+    "C": "sunshine and sundial",
+    "D": "windspeed and anemometer"
+   },
+   "answer": "A",
+   "explanation": "Humidity is measured with a hygrometer. A barometer measures air pressure.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 27,
+   "text": "Marble is a metamorphosed -------",
+   "options": {
+    "A": "basalt",
+    "B": "granite",
+    "C": "gabbro",
+    "D": "limestone"
+   },
+   "answer": "D",
+   "explanation": "Limestone changes into marble under heat and pressure.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 28,
+   "text": "Which of the following pairs of minerals form the bulk of the inner core of the earth",
+   "options": {
+    "A": "aluminum and iron",
+    "B": "iron and nickel",
+    "C": "tin and columbite",
+    "D": "silicon and copper"
+   },
+   "answer": "B",
+   "explanation": "The core is made mainly of iron and nickel (nife).",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 29,
+   "text": "Which of the following pairs of rock examples are sedimentary rocks?",
+   "options": {
+    "A": "graphite and sandstone",
+    "B": "gabbro and schist",
+    "C": "limestone and chalk",
+    "D": "gneiss and granite"
+   },
+   "answer": "B",
+   "explanation": "Limestone and chalk are both sedimentary rocks.",
+   "topic": "Rocks and earth movements",
+   "check": "Limestone and chalk (C) are sedimentary; the key gives gabbro and schist (B)."
+  },
+  {
+   "number": 30,
+   "text": "In the northern hemisphere, the summer solstice is experienced on?",
+   "options": {
+    "A": "September 22/23",
+    "B": "June 21",
+    "C": "December 22",
+    "D": "March 21"
+   },
+   "answer": "B",
+   "explanation": "The northern summer solstice is 21 June, when the sun is overhead at the Tropic of Cancer.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 31,
+   "text": "What is the time at Accra at longitude Oº when the local time at longitude 450W is 12 noon",
+   "options": {
+    "A": "3 p.m",
+    "B": "5 p.m",
+    "C": "7 p.m",
+    "D": "9 p.m"
+   },
+   "answer": "A",
+   "explanation": "Accra (0°) is 45° east of 45°W, which is 3 hours ahead: 12 noon + 3 h = 3.00 pm.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 32,
+   "text": "Which of the following are the possible causes of soil erosion?\nI. bush burning\nII. over grazing\nIII. reafforestation\nIV. excavation",
+   "options": {
+    "A": "I and II only",
+    "B": "I, II, and IV only",
+    "C": "I, II, and III only",
+    "D": "II, III, and IV only"
+   },
+   "answer": "B",
+   "explanation": "Bush burning, overgrazing and excavation expose the soil to erosion (I, II and IV). Reafforestation protects it.",
+   "topic": "Weathering and soils"
+  },
+  {
+   "number": 33,
+   "text": "In Koppen's classification of climates, Af refers to?",
+   "options": {
+    "A": "monsoon",
+    "B": "equitorial",
+    "C": "mediterranean",
+    "D": "desert"
+   },
+   "answer": "B",
+   "explanation": "In Köppen's scheme, Af is the tropical rainforest (equatorial) climate, wet all year.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 34,
+   "text": "Which mountain type is described as the lighthouse of mediterranean?",
+   "options": {
+    "A": "block",
+    "B": "flow",
+    "C": "residual",
+    "D": "volcanic"
+   },
+   "answer": "D",
+   "explanation": "Stromboli, a volcano that erupts often, is called the lighthouse of the Mediterranean.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 35,
+   "text": "Which of the following are achievements of ECOWAS\nI. common market\nII. free movement of people\nIII. military cooperation\nIV. trade restriction",
+   "options": {
+    "A": "I, II and III only",
+    "B": "I, II, and IV only",
+    "C": "II, III, and IV only",
+    "D": "I, III, and IV only"
+   },
+   "answer": "A",
+   "explanation": "ECOWAS has worked towards a common market, free movement of people and military cooperation (ECOMOG).",
+   "topic": "West Africa and ECOWAS"
+  },
+  {
+   "number": 36,
+   "text": "The farming technique which can be adopted as a method of soil conservation is?",
+   "options": {
+    "A": "bush fallowing",
+    "B": "monoculture",
+    "C": "shifting cultivation",
+    "D": "cover cropping"
+   },
+   "answer": "A",
+   "explanation": "Cover crops shield the soil from rain and wind, so they conserve it.",
+   "topic": "Weathering and soils",
+   "check": "Cover cropping (D) conserves soil; the key gives bush fallowing (A)."
+  },
+  {
+   "number": 37,
+   "text": "Which of the following factors does not influence population distribution?",
+   "options": {
+    "A": "climate",
+    "B": "soil",
+    "C": "sex ratio",
+    "D": "relief"
+   },
+   "answer": "C",
+   "explanation": "Climate, soil and relief affect where people live. Sex ratio does not.",
+   "topic": "Population"
+  },
+  {
+   "number": 38,
+   "text": "Low population densities of the middle belt of West African countries can best be described as",
+   "options": {
+    "A": "trans-Saharan slave trade",
+    "B": "rich fertile soil",
+    "C": "concentration of industries",
+    "D": "presence of mineral resources"
+   },
+   "answer": "A",
+   "explanation": "The trans-Saharan and Atlantic slave raids emptied much of the middle belt.",
+   "topic": "Population"
+  },
+  {
+   "number": 39,
+   "text": "Which of the following towns has the best natural harbour in West Africa?",
+   "options": {
+    "A": "port-harcourt",
+    "B": "takoradi",
+    "C": "freetown",
+    "D": "monrovia"
+   },
+   "answer": "C",
+   "explanation": "Freetown has a deep, sheltered natural harbour, the best in West Africa.",
+   "topic": "West Africa and ECOWAS"
+  },
+  {
+   "number": 40,
+   "text": "An effect of rural-urban migration on the source region is",
+   "options": {
+    "A": "rural depopulation",
+    "B": "urban depopulation",
+    "C": "rural employment",
+    "D": "rural unemployment"
+   },
+   "answer": "A",
+   "explanation": "Young people leave the villages, so the rural areas lose population.",
+   "topic": "Population"
+  },
+  {
+   "number": 41,
+   "text": "Which of the following best describes the characteristics of a rural settlement",
+   "options": {
+    "A": "primary activities",
+    "B": "secondary activities",
+    "C": "tertiary activities",
+    "D": "large area coverage"
+   },
+   "answer": "A",
+   "explanation": "Rural people mainly do primary activities such as farming and fishing.",
+   "topic": "Settlement"
+  },
+  {
+   "number": 42,
+   "text": "The most significant factor which accounts for the rapid growth in the population of the capital cities of West Africa is",
+   "options": {
+    "A": "political rallies",
+    "B": "sport events",
+    "C": "rural-urban migration",
+    "D": "religious tourism"
+   },
+   "answer": "C",
+   "explanation": "Capital cities grow fast mostly because people move there from rural areas.",
+   "topic": "Population"
+  },
+  {
+   "number": 43,
+   "text": "An example fossil fuel is",
+   "options": {
+    "A": "granite",
+    "B": "coal",
+    "C": "clay",
+    "D": "standtone"
+   },
+   "answer": "B",
+   "explanation": "Coal formed from ancient plants, so it is a fossil fuel.",
+   "topic": "Minerals and energy"
+  },
+  {
+   "number": 44,
+   "text": "Which of the following are characteristics of most large cities? They\nI. have large populations\nII. are administrative centers\nIII. are religious centers\nIV. are commercial centers",
+   "options": {
+    "A": "I and III only",
+    "B": "I and IV only",
+    "C": "II and III only",
+    "D": "II and IV only"
+   },
+   "answer": "B",
+   "explanation": "Large cities have big populations and are commercial centres (I and IV).",
+   "topic": "Settlement"
+  },
+  {
+   "number": 45,
+   "text": "The industrial belt of Japan produces",
+   "options": {
+    "A": "ships, electronics and motor vehicles",
+    "B": "warships, ammunitions, and building materials",
+    "C": "fertilizers, pesticides, and combined harvesters",
+    "D": "leather, goods, plastic, and pharmaceutical products"
+   },
+   "answer": "A",
+   "explanation": "Japan's industrial belt is known for ships, electronics and motor vehicles.",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 46,
+   "text": "Cities of high population densities develop on plains because\nI. act as climate barriers\nII. have fertile soils\nIII. lack heavy rainfall\nIV. have terrain with ease oof communication",
+   "options": {
+    "A": "I and II only",
+    "B": "I and III only",
+    "C": "I and IV only",
+    "D": "II and IV only"
+   },
+   "answer": "D",
+   "explanation": "Plains have fertile soils and flat land that makes communication easy (II and IV).",
+   "topic": "Settlement"
+  },
+  {
+   "number": 47,
+   "text": "A notable problem of air transportation in tropical Africa is",
+   "options": {
+    "A": "slow speed",
+    "B": "low freight charges",
+    "C": "adequate space",
+    "D": "low patronage"
+   },
+   "answer": "D",
+   "explanation": "Air fares are high, so few people use air transport in tropical Africa.",
+   "topic": "Transport and communication"
+  },
+  {
+   "number": 48,
+   "text": "Wich of the following is most affected by drought and flood",
+   "options": {
+    "A": "ocean transport",
+    "B": "road transport",
+    "C": "air transport",
+    "D": "river transport"
+   },
+   "answer": "D",
+   "explanation": "Drought makes rivers too shallow and floods make them dangerous, so river transport suffers most.",
+   "topic": "Transport and communication"
+  },
+  {
+   "number": 49,
+   "text": "The reasons for siting industries in urban areas include;\nI. employment\nII. revenue generation\nIII. religious tolerance\nIV. unemployment provision",
+   "options": {
+    "A": "I and II only",
+    "B": "II and IV only",
+    "C": "III and IV only",
+    "D": "I and IV only"
+   },
+   "answer": "A",
+   "explanation": "Industries in towns provide jobs and bring in revenue (I and II).",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 50,
+   "text": "Which of the following factors explains the need for international trade\nI. variation in technology\nII. uniformity in taste of goods\nIII. language barrier\nIV. difference in natural resources",
+   "options": {
+    "A": "I and II only",
+    "B": "II and III only",
+    "C": "II and IV only",
+    "D": "I and IV only"
+   },
+   "answer": "D",
+   "explanation": "Countries trade because their technology and natural resources differ (I and IV).",
+   "topic": "Trade and tourism"
+  }
+ ]
+}

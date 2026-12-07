@@ -1,0 +1,439 @@
+{
+ "exam": "waec",
+ "subject": "Geography",
+ "year": 2011,
+ "source": "myschool.ng WAEC Geography",
+ "questions": [
+  {
+   "number": 1,
+   "text": "The solar system comprises",
+   "options": {
+    "A": "the sun,earth and pluto",
+    "B": "the sun,earth and moon",
+    "C": "the sun and its nine planets",
+    "D": "the sun and the earth"
+   },
+   "answer": "C",
+   "explanation": "The solar system is the sun and the planets that go round it (nine were counted when this was set; Pluto is now a dwarf planet).",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 2,
+   "text": "The angle of difference formed between the true North and magnetic North is known as",
+   "options": {
+    "A": "magnetic declination",
+    "B": "magnetic diferentiation",
+    "C": "magnetic valuation",
+    "D": "magnetic devaluation"
+   },
+   "answer": "A",
+   "explanation": "The angle between True North and Magnetic North is the magnetic declination (variation).",
+   "topic": "Map reading"
+  },
+  {
+   "number": 3,
+   "text": "If the time in town X on longitude 15^0E is 1.00pm on Saturday. What will be the time in town Y on longitude 75^0W?",
+   "options": {
+    "A": "11.00 am on saturday",
+    "B": "9.00 pm on saturday",
+    "C": "6.00 pm on saturday",
+    "D": "7.00 am on saturday"
+   },
+   "answer": "D",
+   "explanation": "X and Y are 15 + 75 = 90° apart, which is 90 ÷ 15 = 6 hours. Y is west, so it is behind: 1.00 pm - 6 hours = 7.00 am on Saturday.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 4,
+   "text": "The mineral contents of the upper part of the earth's crust are collectively called the sial because it is composed mainly of",
+   "options": {
+    "A": "silica and olivine",
+    "B": "alumina and olivine",
+    "C": "silica and alumina",
+    "D": "alumina and phosphate"
+   },
+   "answer": "C",
+   "explanation": "Sial is named after silica (Si) and alumina (Al).",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 5,
+   "text": "The lowest layer of the atmosphere is the",
+   "options": {
+    "A": "startosphere",
+    "B": "troposphere",
+    "C": "thermosphere",
+    "D": "exosphere"
+   },
+   "answer": "B",
+   "explanation": "The troposphere is the lowest layer of the atmosphere.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 6,
+   "text": "Which of the following is the most abundant in total volume within the atmosphere?",
+   "options": {
+    "A": "hydrogen",
+    "B": "argon",
+    "C": "nitrogen",
+    "D": "carbondioxide"
+   },
+   "answer": "C",
+   "explanation": "Nitrogen makes up about 78% of the atmosphere.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 7,
+   "text": "A rock through which water cannot easily pass is termed",
+   "options": {
+    "A": "permeable",
+    "B": "porous",
+    "C": "sedimentary",
+    "D": "impermeable"
+   },
+   "answer": "D",
+   "explanation": "A rock that water cannot easily pass through is impermeable.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 8,
+   "text": "Which of the following is the most effective agent of coastal erosion?",
+   "options": {
+    "A": "sea current",
+    "B": "sea waves",
+    "C": "underground water",
+    "D": "sea tides"
+   },
+   "answer": "B",
+   "explanation": "Waves are the main agent of coastal erosion.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 9,
+   "text": "Which of the following towns is in koppen's Aw climate?",
+   "options": {
+    "A": "lagos",
+    "B": "tamale",
+    "C": "algiers",
+    "D": "lome"
+   },
+   "answer": "D",
+   "explanation": "The key gives Lome.",
+   "topic": "Weather and climate",
+   "check": "Both Tamale (B) and Lome (D) have a tropical savanna (Aw) climate; Tamale is the textbook example. Check the original key."
+  },
+  {
+   "number": 10,
+   "text": "In areas where folding has occurred, oil and natural gas usually collect in",
+   "options": {
+    "A": "synclines",
+    "B": "horst",
+    "C": "cuestas",
+    "D": "nappes"
+   },
+   "answer": "A",
+   "explanation": "Oil and gas usually collect in the upfolds (anticlines) of folded rock. The key gives synclines.",
+   "topic": "Rocks and earth movements",
+   "check": "Oil and gas usually collect in anticlines (upfolds), which are not an option. The key gives synclines (A)."
+  },
+  {
+   "number": 11,
+   "text": "Which of the following does not encourage the formation of rainfall?",
+   "options": {
+    "A": "converging wind",
+    "B": "ascending wind",
+    "C": "descending wind",
+    "D": "warm wind"
+   },
+   "answer": "C",
+   "explanation": "Descending air warms and dries, so it does not produce rain.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 13,
+   "text": "The most permanent physical properly of the soil is its",
+   "options": {
+    "A": "depth",
+    "B": "texture",
+    "C": "colour",
+    "D": "organic matter"
+   },
+   "answer": "B",
+   "explanation": "Texture is the most permanent property of a soil.",
+   "topic": "Weathering and soils"
+  },
+  {
+   "number": 14,
+   "text": "Desert areas experience high daily range of temperature because",
+   "options": {
+    "A": "they are generally low-lying",
+    "B": "the sky is cloudless",
+    "C": "they experience very high atmospheric pressure",
+    "D": "the winds blow off-shore at night"
+   },
+   "answer": "B",
+   "explanation": "Clear skies let deserts heat fast by day and lose heat fast at night.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 15,
+   "text": "Which of the following is a warm ocean current?",
+   "options": {
+    "A": "the mozambique current",
+    "B": "the californian current",
+    "C": "the benguela current",
+    "D": "the west wind drift"
+   },
+   "answer": "A",
+   "explanation": "The Mozambique current is warm. The California and Benguela currents are cold.",
+   "topic": "Oceans and water"
+  },
+  {
+   "number": 16,
+   "text": "Air pollution is caused by all the following except",
+   "options": {
+    "A": "evapo-transpiration",
+    "B": "fumes motor vehicles",
+    "C": "discharge of gasses from factories",
+    "D": "volcanic cruptions"
+   },
+   "answer": "A",
+   "explanation": "Evapo-transpiration is a natural water process, not air pollution.",
+   "topic": "Environment and ecosystems"
+  },
+  {
+   "number": 17,
+   "text": "The acacia tree is commonly found in the",
+   "options": {
+    "A": "coniferous forest",
+    "B": "mediterranean lands",
+    "C": "savannah lands",
+    "D": "mangroove forest"
+   },
+   "answer": "C",
+   "explanation": "The acacia tree is common in the savanna.",
+   "topic": "Vegetation"
+  },
+  {
+   "number": 18,
+   "text": "Which of the following in the lower atmosphere is of little use to man,plants and animals?",
+   "options": {
+    "A": "carbon dioxide",
+    "B": "nitrogen",
+    "C": "oxygen",
+    "D": "argon"
+   },
+   "answer": "D",
+   "explanation": "Argon is an inert gas of little use to living things.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 19,
+   "text": "The dynamic and interdependent complex interaction of soil,climate and vegetation with its animal population is called",
+   "options": {
+    "A": "food chain",
+    "B": "ecosystem",
+    "C": "carbon cycle",
+    "D": "hydrological cycle"
+   },
+   "answer": "B",
+   "explanation": "An ecosystem is the interaction of soil, climate, plants and animals.",
+   "topic": "Environment and ecosystems"
+  },
+  {
+   "number": 20,
+   "text": "A build-up area consisting of a number of towns or cities merged together yet maintaining their individual identities is termed a/an",
+   "options": {
+    "A": "municipal town",
+    "B": "twin city",
+    "C": "city centre",
+    "D": "conurbation"
+   },
+   "answer": "D",
+   "explanation": "A conurbation is a group of towns that have merged but keep their identities.",
+   "topic": "Settlement"
+  },
+  {
+   "number": 21,
+   "text": "Which of the following are true of most large cities? I. They have large plantations II. They are capital cities III. They are religious centres IV. They are commercial centres",
+   "options": {
+    "A": "II and IV",
+    "B": "I and III",
+    "C": "II and III",
+    "D": "I and IV"
+   },
+   "answer": "A",
+   "explanation": "Most large cities are capitals and commercial centres.",
+   "topic": "Settlement"
+  },
+  {
+   "number": 22,
+   "text": "Which of the following is not a plantation crop in West Africa?",
+   "options": {
+    "A": "rubber",
+    "B": "wheat",
+    "C": "sugar cane",
+    "D": "coffee"
+   },
+   "answer": "B",
+   "explanation": "Wheat is not a plantation crop in West Africa.",
+   "topic": "Agriculture, forestry and fishing"
+  },
+  {
+   "number": 23,
+   "text": "The roles of transportation in economic development in West Africa include all the following except",
+   "options": {
+    "A": "national disintegration",
+    "B": "movement of goods and services",
+    "C": "opening u[ of new lands",
+    "D": "provision of employment"
+   },
+   "answer": "A",
+   "explanation": "Transport aids development and unity, not national disintegration.",
+   "topic": "Transport and communication"
+  },
+  {
+   "number": 24,
+   "text": "Aluminum is used largely in the",
+   "options": {
+    "A": "aviation industry",
+    "B": "ship building industry",
+    "C": "chemical industry",
+    "D": "ceramics industry"
+   },
+   "answer": "A",
+   "explanation": "Light, strong aluminium is used largely in aircraft building.",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 25,
+   "text": "Light industries predominate in West Africa because of",
+   "options": {
+    "A": "inadequate capital",
+    "B": "sparse population",
+    "C": "adequate technology",
+    "D": "adequate power supply"
+   },
+   "answer": "A",
+   "explanation": "Light industries dominate in West Africa because capital is scarce.",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 26,
+   "text": "Possible solution to the problem of soil erosion in the highlands of West Africa include all the following except",
+   "options": {
+    "A": "indiscriminate felling of trees",
+    "B": "rotational grazing",
+    "C": "strip cultivation",
+    "D": "planting of shelter belts"
+   },
+   "answer": "A",
+   "explanation": "Rotational grazing, strip cultivation and shelter belts reduce erosion. Cutting trees causes it.",
+   "topic": "Environment and ecosystems"
+  },
+  {
+   "number": 27,
+   "text": "Which of the following is not a common farming system in West Africa?",
+   "options": {
+    "A": "crop rotation",
+    "B": "rotational bush fallowing",
+    "C": "terracing",
+    "D": "subsisitence"
+   },
+   "answer": "C",
+   "explanation": "Terracing is not a common farming system in West Africa.",
+   "topic": "Agriculture, forestry and fishing"
+  },
+  {
+   "number": 28,
+   "text": "The busiest and most important ocean trade route is",
+   "options": {
+    "A": "indian ocean route",
+    "B": "cape route",
+    "C": "north atlantic route",
+    "D": "suez canal route"
+   },
+   "answer": "C",
+   "explanation": "The North Atlantic route is the busiest ocean trade route.",
+   "topic": "Transport and communication"
+  },
+  {
+   "number": 29,
+   "text": "The dry winds that blow out of the Sahara desert towards the southern parts of West Africa is known as",
+   "options": {
+    "A": "fohn",
+    "B": "sirroco",
+    "C": "mistral",
+    "D": "harnattan"
+   },
+   "answer": "D",
+   "explanation": "The harmattan is the dry wind from the Sahara.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 30,
+   "text": "In which of the following periods is the harmattan dominant in West Africa?",
+   "options": {
+    "A": "august to october",
+    "B": "may to july",
+    "C": "novermber to january",
+    "D": "february to april"
+   },
+   "answer": "C",
+   "explanation": "The harmattan blows mainly from November to January (into February).",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 31,
+   "text": "Which of the following types of weathering is common in humid tropical areas?",
+   "options": {
+    "A": "exfoliation",
+    "B": "granular disintegration",
+    "C": "hydrolysis",
+    "D": "freeze-thaw"
+   },
+   "answer": "C",
+   "explanation": "Hydrolysis, a chemical process, is common in hot humid areas.",
+   "topic": "Weathering and soils"
+  },
+  {
+   "number": 32,
+   "text": "Which of the following countries records the highest rainfall?",
+   "options": {
+    "A": "Liberia",
+    "B": "Algeria",
+    "C": "Mali",
+    "D": "Egypt"
+   },
+   "answer": "A",
+   "explanation": "Liberia has the highest rainfall of these countries.",
+   "topic": "West Africa and ECOWAS"
+  },
+  {
+   "number": 33,
+   "text": "When was the treaty which formally established ECOWAS signed?",
+   "options": {
+    "A": "July 17th 1970",
+    "B": "May 18th 1973",
+    "C": "April 18th 1974",
+    "D": "May 28th 1975"
+   },
+   "answer": "D",
+   "explanation": "The ECOWAS treaty was signed on 28 May 1975 in Lagos.",
+   "topic": "West Africa and ECOWAS"
+  },
+  {
+   "number": 34,
+   "text": "In which of the following countries is tourism the leading industry?",
+   "options": {
+    "A": "Ghana",
+    "B": "Gambia",
+    "C": "Liberia",
+    "D": "Nigeria"
+   },
+   "answer": "B",
+   "explanation": "Tourism is a leading industry in The Gambia.",
+   "topic": "Trade and tourism"
+  }
+ ]
+}

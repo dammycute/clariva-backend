@@ -1,0 +1,463 @@
+{
+ "exam": "waec",
+ "subject": "Geography",
+ "year": 2012,
+ "source": "myschool.ng WAEC Geography",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Which of the following is a satellite of the earth?",
+   "options": {
+    "A": "moon",
+    "B": "sun",
+    "C": "jupiter",
+    "D": "mecury"
+   },
+   "answer": "A",
+   "explanation": "The moon is the earth's natural satellite.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 2,
+   "text": "Mid latitude regions are found between",
+   "options": {
+    "A": "latitude 30^0 and 45^0 north only",
+    "B": "latitude 30^0 and 45^0 north south",
+    "C": "latitude 0^0 and 23^0 north and south",
+    "D": "latitude 30^0 and 45^0 south only"
+   },
+   "answer": "B",
+   "explanation": "Mid-latitudes lie roughly between 30° and 45° (and beyond) north and south of the equator.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 3,
+   "text": "The outer layer of the solid earth is called the",
+   "options": {
+    "A": "core",
+    "B": "atmosphere",
+    "C": "crust",
+    "D": "hydrosphere"
+   },
+   "answer": "C",
+   "explanation": "The crust is the outer layer of the solid earth.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 4,
+   "text": "Which of the following is an igneous rock?",
+   "options": {
+    "A": "sandstone",
+    "B": "granite",
+    "C": "chalk",
+    "D": "limestone"
+   },
+   "answer": "B",
+   "explanation": "Granite is an igneous rock. Sandstone, chalk and limestone are sedimentary.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 5,
+   "text": "Bedding plane is a characteristic of",
+   "options": {
+    "A": "sedimentary rocks",
+    "B": "igneous rocks",
+    "C": "metamorphic rocks",
+    "D": "volcanic rocks"
+   },
+   "answer": "A",
+   "explanation": "Bedding planes, the joins between layers, are a feature of sedimentary rocks.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 6,
+   "text": "Which of the following landforms may occur when large scale horizontal earth movements and stresses are set up in the earth's crust?",
+   "options": {
+    "A": "block mountains",
+    "B": "fold mountains",
+    "C": "volcanic mountains",
+    "D": "residual mountains"
+   },
+   "answer": "B",
+   "explanation": "Horizontal compression of the crust folds rock layers into fold mountains.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 7,
+   "text": "Mechanical weathering due to changes in temperature occurs mainly in",
+   "options": {
+    "A": "coastal areas",
+    "B": "desert regions",
+    "C": "wet equatorial regions",
+    "D": "polar regions"
+   },
+   "answer": "B",
+   "explanation": "Big daily temperature changes in deserts cause mechanical weathering.",
+   "topic": "Weathering and soils"
+  },
+  {
+   "number": 8,
+   "text": "The process by which rocks are broken down and not transported is termed",
+   "options": {
+    "A": "denudation",
+    "B": "earth movement",
+    "C": "weathering",
+    "D": "erosion"
+   },
+   "answer": "C",
+   "explanation": "Weathering breaks rocks down in place, without transporting them.",
+   "topic": "Weathering and soils"
+  },
+  {
+   "number": 9,
+   "text": "The wearing away of the sides and bottom of a river channel is called",
+   "options": {
+    "A": "corrosion",
+    "B": "suspension",
+    "C": "corrasion",
+    "D": "solution"
+   },
+   "answer": "C",
+   "explanation": "Corrasion (abrasion) is the wearing of a river's bed and banks by the load it carries.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 10,
+   "text": "Wind erosion is most common in",
+   "options": {
+    "A": "arid areas",
+    "B": "humid areas",
+    "C": "riverine areas",
+    "D": "rocky areas"
+   },
+   "answer": "A",
+   "explanation": "Wind erosion is most common in arid (dry) areas.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 11,
+   "text": "A piece of land almost surrounded by water is called",
+   "options": {
+    "A": "isthmus",
+    "B": "peninsula",
+    "C": "headland",
+    "D": "island"
+   },
+   "answer": "B",
+   "explanation": "A peninsula is land almost surrounded by water.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 12,
+   "text": "Which of the following pairs are associated with the upper course of a river? I. Deltas II. Gorges III. Meanders IV. Rapids",
+   "options": {
+    "A": "I and II",
+    "B": "I and III",
+    "C": "II and III",
+    "D": "II and IV"
+   },
+   "answer": "D",
+   "explanation": "Gorges and rapids are features of a river's upper course. Deltas and meanders come lower down.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 13,
+   "text": "Steep sides and often dry valleys in the desert are called",
+   "options": {
+    "A": "wadis",
+    "B": "hamada",
+    "C": "mesa",
+    "D": "reg"
+   },
+   "answer": "A",
+   "explanation": "A wadi is a steep-sided, usually dry valley in a desert.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 14,
+   "text": "To obtain the climate of a place, the average atmospheric weather conditions should be considered for about",
+   "options": {
+    "A": "45 years",
+    "B": "35 years",
+    "C": "24 years",
+    "D": "20 years"
+   },
+   "answer": "B",
+   "explanation": "Climate is the average weather over a long period, about 35 years in this key (30 years is the usual standard).",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 15,
+   "text": "Isotherms are lines drawn on maps joining places having equal",
+   "options": {
+    "A": "rainfall",
+    "B": "cloudliness",
+    "C": "pressure",
+    "D": "temperature"
+   },
+   "answer": "D",
+   "explanation": "Isotherms join places of equal temperature.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 16,
+   "text": "The difference between the temperatures of the hottest and coldest months of a place is the",
+   "options": {
+    "A": "length of the rainy season",
+    "B": "mean annual temperature",
+    "C": "annual range of temperature",
+    "D": "total monthly temperature"
+   },
+   "answer": "C",
+   "explanation": "The annual range of temperature is the hottest month minus the coldest month.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 17,
+   "text": "Precipitation includes all the following except",
+   "options": {
+    "A": "dust",
+    "B": "dew",
+    "C": "snow",
+    "D": "fog"
+   },
+   "answer": "A",
+   "explanation": "Dust is not a form of precipitation.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 18,
+   "text": "Convectional rains are typical",
+   "options": {
+    "A": "polar areas",
+    "B": "mediterranean areas",
+    "C": "monsoon areas",
+    "D": "equatorial areas"
+   },
+   "answer": "D",
+   "explanation": "Convectional rain is typical of equatorial areas, where strong heating makes air rise every afternoon.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 20,
+   "text": "The environmental lapse rate is a decrease of temperature by",
+   "options": {
+    "A": "6.5^0c for every 1,000 metres of ascent",
+    "B": "6.5^0F for every 1,000 metres of ascent",
+    "C": "6.5^0F for every 1,000 metres of descent",
+    "D": "6.5^0c for every 1,000 metres of descent"
+   },
+   "answer": "A",
+   "explanation": "Temperature falls about 6.5°C for every 1,000 m of ascent.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 21,
+   "text": "Which of the following statements is true of winds?",
+   "options": {
+    "A": "off-shore winds are usually wet",
+    "B": "they blow strongly only in forest",
+    "C": "they blow from areas of high pressure to areas of low pressure",
+    "D": "they blo from areas of low pressure to areas of high pressure"
+   },
+   "answer": "C",
+   "explanation": "Winds blow from high pressure to low pressure.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 22,
+   "text": "A vertical section of soil through all its horizons is called",
+   "options": {
+    "A": "soil texture",
+    "B": "A- horizon section",
+    "C": "B - horizon section",
+    "D": "soil profile"
+   },
+   "answer": "D",
+   "explanation": "A soil profile is a vertical section through all the soil horizons.",
+   "topic": "Weathering and soils"
+  },
+  {
+   "number": 23,
+   "text": "Leaching of soil means",
+   "options": {
+    "A": "water logging of the soil",
+    "B": "formation of hardpan in the soil",
+    "C": "washing of nutrients down from the upper layers of the soil",
+    "D": "removal of parent materials from the soil"
+   },
+   "answer": "C",
+   "explanation": "Leaching is the washing of nutrients down from the upper soil layers.",
+   "topic": "Weathering and soils"
+  },
+  {
+   "number": 24,
+   "text": "Which of these methods will best help to check wind erosion?",
+   "options": {
+    "A": "re-afforestation and planting of tress on wind break",
+    "B": "inter-cropping and contour ploughing",
+    "C": "strip cripping and crop rotation",
+    "D": "contour ploughing and manuring"
+   },
+   "answer": "A",
+   "explanation": "Planting trees and windbreaks best checks wind erosion.",
+   "topic": "Environment and ecosystems"
+  },
+  {
+   "number": 25,
+   "text": "Which of the following are the most valuable products of equatorial forest?",
+   "options": {
+    "A": "tea,banana,oranges",
+    "B": "cocoa,rubber,oil palm",
+    "C": "cassava,plantain,rice",
+    "D": "ginger,coffee,sisal"
+   },
+   "answer": "B",
+   "explanation": "Cocoa, rubber and oil palm are the most valuable products of the equatorial forest belt.",
+   "topic": "Vegetation"
+  },
+  {
+   "number": 26,
+   "text": "Which of the following is not a characteristic of the rainforest?",
+   "options": {
+    "A": "it has tall trees with buttress roots and evergreen broad leaves",
+    "B": "it has deciduous trees and aerial roots",
+    "C": "the trees in it have heights and layers of canopies",
+    "D": "some of its trees are climbers,creepers and epiphytes"
+   },
+   "answer": "B",
+   "explanation": "Rain forest trees are evergreen, not deciduous.",
+   "topic": "Vegetation"
+  },
+  {
+   "number": 27,
+   "text": "Trees are deciduous when they",
+   "options": {
+    "A": "have throny barks and fleshy leaves",
+    "B": "are in pure stands having just one type of species",
+    "C": "generally shed their leaves during one season of the year",
+    "D": "do not shed their leaves at any season of the year"
+   },
+   "answer": "C",
+   "explanation": "Deciduous trees shed their leaves in one season of the year.",
+   "topic": "Vegetation"
+  },
+  {
+   "number": 28,
+   "text": "The Mediterranean vegetation is described as xerophytic vegetation because it is",
+   "options": {
+    "A": "heat resisitant",
+    "B": "fire resisitant",
+    "C": "wind resisitant",
+    "D": "drought resisitant"
+   },
+   "answer": "D",
+   "explanation": "Xerophytic means drought-resistant.",
+   "topic": "Vegetation"
+  },
+  {
+   "number": 29,
+   "text": "The major difference between a nucleated settlement and a dispersed settlement is that a nucleated settlement",
+   "options": {
+    "A": "contains more buildings and people",
+    "B": "has buildings clustered together",
+    "C": "often occurs in regions of intensive farming",
+    "D": "is usually at the meeting point of many roads"
+   },
+   "answer": "B",
+   "explanation": "In a nucleated settlement the buildings are clustered together.",
+   "topic": "Settlement"
+  },
+  {
+   "number": 30,
+   "text": "Which of the following best describes high population growth?",
+   "options": {
+    "A": "the number of deaths is equal to the number of births",
+    "B": "the birth rate is the same as the death rate",
+    "C": "the people moving out of an area are more than the people moving into it",
+    "D": "the birth rate is higher than the death rate"
+   },
+   "answer": "D",
+   "explanation": "Population grows fast when the birth rate is well above the death rate.",
+   "topic": "Population"
+  },
+  {
+   "number": 31,
+   "text": "The low population density in the middle belt of West Africa resulted from all the following except",
+   "options": {
+    "A": "unfavourable climate",
+    "B": "the absence of heavy industries in the area",
+    "C": "inadequate infrastructure",
+    "D": "inadequacy of food in the area"
+   },
+   "answer": "D",
+   "explanation": "The Middle Belt is thinly populated because of climate, lack of industry and poor infrastructure. It is not short of food.",
+   "topic": "Population"
+  },
+  {
+   "number": 32,
+   "text": "The busiest ocean trade route is the",
+   "options": {
+    "A": "mozambique channel",
+    "B": "suez canal route",
+    "C": "north atlantic route",
+    "D": "cape route"
+   },
+   "answer": "C",
+   "explanation": "The North Atlantic route is the busiest ocean trade route.",
+   "topic": "Transport and communication"
+  },
+  {
+   "number": 33,
+   "text": "Which of the following industries is best located near the source of raw material?",
+   "options": {
+    "A": "drug manufacturing",
+    "B": "paint manufacturing",
+    "C": "sugar refining",
+    "D": "watch making"
+   },
+   "answer": "C",
+   "explanation": "Sugar cane is bulky and spoils fast, so sugar refining is located near the raw material.",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 34,
+   "text": "A ginnery is a place where cotton is",
+   "options": {
+    "A": "planted",
+    "B": "woven into clothes",
+    "C": "processed to take out the seed",
+    "D": "stored for distribution"
+   },
+   "answer": "C",
+   "explanation": "A ginnery removes the seeds from cotton.",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 35,
+   "text": "One major advantages of plantation agriculture in East Africa is that it",
+   "options": {
+    "A": "involves high capital investment",
+    "B": "causes soil erosion",
+    "C": "provides regular supply of raw materials",
+    "D": "creates unwmployment"
+   },
+   "answer": "C",
+   "explanation": "Plantations give a regular supply of raw materials.",
+   "topic": "Agriculture, forestry and fishing"
+  },
+  {
+   "number": 36,
+   "text": "Which of the following is not associated with human intervention?",
+   "options": {
+    "A": "mining",
+    "B": "construction",
+    "C": "rainfall",
+    "D": "urbanization"
+   },
+   "answer": "C",
+   "explanation": "Rainfall is natural; mining, construction and urbanisation are human interventions.",
+   "topic": "Environment and ecosystems"
+  }
+ ]
+}

@@ -1,0 +1,656 @@
+{
+ "exam": "waec",
+ "subject": "Geography",
+ "year": 2023,
+ "source": "myschool.ng WAEC Geography",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Which of the following criteria is used to classify settlements into rural or urban?",
+   "options": {
+    "A": "Site",
+    "B": "Age",
+    "C": "Function",
+    "D": "Location"
+   },
+   "answer": "C",
+   "explanation": "Settlements are called rural or urban mainly by what they do (their functions).",
+   "topic": "Settlement"
+  },
+  {
+   "number": 2,
+   "text": "Industries are broadly classified into",
+   "options": {
+    "A": "primary, secondary and tertiary",
+    "B": "mining, furniture making and cocoa processing",
+    "C": "fishing, mining and food processing",
+    "D": "primary, secondary and manufacturing"
+   },
+   "answer": "A",
+   "explanation": "Industries are grouped as primary, secondary and tertiary.",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 3,
+   "text": "Under the Greek system of climate classification, the world is divided into",
+   "options": {
+    "A": "temperate, frigid and hot zones",
+    "B": "torrid, equatorial and tropical zones",
+    "C": "torrid, temperate and frigid zones",
+    "D": "hot, temperate and dry zones"
+   },
+   "answer": "C",
+   "explanation": "The Greeks split the world into the torrid, temperate and frigid zones.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 4,
+   "text": "The scale of the map in Representative Fraction(RF) is",
+   "options": {
+    "A": "1:25,000",
+    "B": "1:100,000",
+    "C": "1:200,000",
+    "D": "1:50,000"
+   },
+   "answer": "B",
+   "explanation": "Use the map of Abada District. Compare the linear scale with the map and write it as a ratio. The key gives 1 : 100,000.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2023-4.png"
+  },
+  {
+   "number": 5,
+   "text": "What is the highest contour line in the mapped area?",
+   "options": {
+    "A": "400 metres",
+    "B": "600 metres",
+    "C": "500 metres",
+    "D": "300 metres"
+   },
+   "answer": "C",
+   "explanation": "Use the map of Abada District. Follow the contours up the hill in the south. The highest is 500 m.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2023-5.png"
+  },
+  {
+   "number": 6,
+   "text": "Stone crushing is an economic activity at",
+   "options": {
+    "A": "Noyo",
+    "B": "Ameka",
+    "C": "Umughara",
+    "D": "Agub"
+   },
+   "answer": "C",
+   "explanation": "Use the map of Abada District. The quarry symbol is beside Umughara, so stones are crushed there.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2023-6.png"
+  },
+  {
+   "number": 7,
+   "text": "Which of the following towns is not intervisible from Agubia?",
+   "options": {
+    "A": "ABADA",
+    "B": "Nsuba",
+    "C": "Ameka",
+    "D": "Ndifu Achara"
+   },
+   "answer": "B",
+   "explanation": "Use the map of Abada District. High ground lies between Agubia and Nsuba, so Nsuba cannot be seen.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2023-7.png"
+  },
+  {
+   "number": 8,
+   "text": "The feature marked P in the mapped area can best be described as a",
+   "options": {
+    "A": "knoll",
+    "B": "valley",
+    "C": "mountain",
+    "D": "ridge"
+   },
+   "answer": "D",
+   "explanation": "Use the map of Abada District. P is long, narrow high ground: a ridge.",
+   "topic": "Map reading"
+  },
+  {
+   "number": 9,
+   "text": "The distance between Umughara and Ndifu Achara as the crow flies is approximately",
+   "options": {
+    "A": "8 km",
+    "B": "18 km",
+    "C": "11 km",
+    "D": "23 km"
+   },
+   "answer": "B",
+   "explanation": "Use the map of Abada District. Measure the straight line from Umughara to Ndifu Achara and convert with the scale: about 18 km.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2023-9.png"
+  },
+  {
+   "number": 10,
+   "text": "The bearing of Ameka from Aba Omege road junction is approximately",
+   "options": {
+    "A": "40o",
+    "B": "22o",
+    "C": "90o",
+    "D": "220o"
+   },
+   "answer": "B",
+   "explanation": "Use the map of Abada District. Ameka lies a little east of north from the junction: a bearing of about 22°.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2023-10.png"
+  },
+  {
+   "number": 11,
+   "text": "The likely occupation of the people of Ndifu Achara settlement is",
+   "options": {
+    "A": "trading",
+    "B": "gold mining",
+    "C": "rice farming",
+    "D": "lumbering"
+   },
+   "answer": "C",
+   "explanation": "Use the map of Abada District. The rice farm symbols are around Ndifu Achara, so its people grow rice.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2023-11.png"
+  },
+  {
+   "number": 12,
+   "text": "At what stage is River Aboye?",
+   "options": {
+    "A": "Middle stage",
+    "B": "Youthful stage",
+    "C": "Initial stage",
+    "D": "Mature stage"
+   },
+   "answer": "B",
+   "explanation": "Use the map of Abada District. The key gives the youthful stage: the river flows from high ground in a narrow valley.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2023-12.png"
+  },
+  {
+   "number": 13,
+   "text": "The area covered by the map is approximately",
+   "options": {
+    "A": "1400 Km2",
+    "B": "900 Km2",
+    "C": "1950 Km2",
+    "D": "1010 Km2"
+   },
+   "answer": "D",
+   "explanation": "Use the map of Abada District. Multiply the length and width of the map in kilometres. The key gives about 1,010 km².",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2023-13.png"
+  },
+  {
+   "number": 14,
+   "text": "The table shows the temperature and rainfall of station Z. What is the annual range of temperature?",
+   "options": {
+    "A": "32 oC",
+    "B": "10 oC",
+    "C": "22 oC",
+    "D": "54 oC"
+   },
+   "answer": "B",
+   "explanation": "Use the table of temperature and rainfall for station Z. Annual range = hottest − coldest month = 32 − 22 = 10 °C.",
+   "topic": "Weather and climate",
+   "figure": "/practice/waec/geography/2023-14.png"
+  },
+  {
+   "number": 15,
+   "text": "The table shows the temperature and rainfall of station Z. Which month of the year has the highest temperature?",
+   "options": {
+    "A": "May",
+    "B": "april",
+    "C": "june",
+    "D": "august"
+   },
+   "answer": "B",
+   "explanation": "Use the table of temperature and rainfall for station Z. The highest temperature, 32 °C, is in April.",
+   "topic": "Weather and climate",
+   "figure": "/practice/waec/geography/2023-15.png"
+  },
+  {
+   "number": 16,
+   "text": "The table shows the temperature and rainfall of station Z. The wettest month of the year is",
+   "options": {
+    "A": "July",
+    "B": "September",
+    "C": "May",
+    "D": "August"
+   },
+   "answer": "D",
+   "explanation": "Use the table of temperature and rainfall for station Z. The most rain, 307 mm, falls in August.",
+   "topic": "Weather and climate",
+   "figure": "/practice/waec/geography/2023-16.png"
+  },
+  {
+   "number": 17,
+   "text": "Which of the following is not a problem facing transportation development in Tropical Africa?",
+   "options": {
+    "A": "Climatic variation",
+    "B": "Inadequate capital",
+    "C": "Difficult terrain",
+    "D": "Poor planning"
+   },
+   "answer": "A",
+   "explanation": "The key gives climatic variation as not a problem. Capital, terrain and planning are the main problems.",
+   "topic": "Transport and communication"
+  },
+  {
+   "number": 18,
+   "text": "The main reason for which most manufacturing industries in West Africa are concentrated in cities and towns along the coast is that they have",
+   "options": {
+    "A": "a large pool of unskilled labour",
+    "B": "large urban market",
+    "C": "numerous banks",
+    "D": "a large number of warehouses"
+   },
+   "answer": "B",
+   "explanation": "Coastal cities have many people to buy the goods: a large urban market.",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 19,
+   "text": "Town C is located on latitude 15oE while Town D is located on latitude 60oE. If the local time in Town C is 7.00am., what will be the local time in Town D?",
+   "options": {
+    "A": "4.00 p.m",
+    "B": "4.00 a.m",
+    "C": "10.00 a.m",
+    "D": "10.00 p.m"
+   },
+   "answer": "C",
+   "explanation": "Town D is 45° east of Town C, which is 3 hours ahead: 7.00 am + 3 h = 10.00 am.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 20,
+   "text": "A smaller range of temperature is recorded along the coast than the continental interior on the same latitudes because of the",
+   "options": {
+    "A": "moderating influence of the sea",
+    "B": "moderating influence of the sea",
+    "C": "higher insolation inland",
+    "D": "higher evaporation inland"
+   },
+   "answer": "A",
+   "explanation": "The sea warms and cools slowly, so it keeps coastal temperatures even.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 21,
+   "text": "The most common form of migration experienced in countries of Tropical Africa is",
+   "options": {
+    "A": "urban-urban migration",
+    "B": "rural-rural migration",
+    "C": "urban-rural migration",
+    "D": "rural-urban migration"
+   },
+   "answer": "D",
+   "explanation": "Most migrants in tropical Africa move from villages to towns.",
+   "topic": "Population"
+  },
+  {
+   "number": 22,
+   "text": "Which of the following is not a process of chemical weathering?",
+   "options": {
+    "A": "Frost action",
+    "B": "Carbonation",
+    "C": "Hydrolysis",
+    "D": "Oxidation"
+   },
+   "answer": "A",
+   "explanation": "Frost action is physical weathering. The others are chemical.",
+   "topic": "Weathering and soils"
+  },
+  {
+   "number": 23,
+   "text": "Which of the following factors is a major boost to tourism?",
+   "options": {
+    "A": "Adequate publicity about natural scenery",
+    "B": "Variation in mode of transportation",
+    "C": "Higher dependency ratio of the population",
+    "D": "Specialization in labour force"
+   },
+   "answer": "A",
+   "explanation": "Good publicity about natural scenery draws tourists.",
+   "topic": "Trade and tourism"
+  },
+  {
+   "number": 24,
+   "text": "Which of the following is not a plantation crop?",
+   "options": {
+    "A": "Cocoa",
+    "B": "Oil palm",
+    "C": "Rubber",
+    "D": "Rye"
+   },
+   "answer": "D",
+   "explanation": "Rye is a temperate cereal grown on ordinary farms. Cocoa, oil palm and rubber are plantation crops.",
+   "topic": "Agriculture, forestry and fishing"
+  },
+  {
+   "number": 25,
+   "text": "More Hydroelectric Power projects should be constructed in Tropical Africa because",
+   "options": {
+    "A": "there is scanty rainfall",
+    "B": "there are absence of waterfalls on rivers",
+    "C": "skilled labour is scarce",
+    "D": "there is an increasing demand for power"
+   },
+   "answer": "D",
+   "explanation": "Demand for electricity keeps rising, so more HEP is needed.",
+   "topic": "Minerals and energy"
+  },
+  {
+   "number": 26,
+   "text": "Which of the following features is associated with the upper course of a river?",
+   "options": {
+    "A": "Levee",
+    "B": "Meander",
+    "C": "Delta",
+    "D": "Waterfall"
+   },
+   "answer": "D",
+   "explanation": "Waterfalls form in the upper course. Levees, meanders and deltas form lower down.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 27,
+   "text": "Which of the following is an important line of longitude?",
+   "options": {
+    "A": "Antarctic Circle",
+    "B": "Arctic Circle",
+    "C": "Prime Meridian",
+    "D": "Tropic of Cancer"
+   },
+   "answer": "C",
+   "explanation": "The Prime Meridian (0°) is the main line of longitude. The others are lines of latitude.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 28,
+   "text": "Which of the following distinguishes rotation from revolution?",
+   "options": {
+    "A": "Revolution causes day and night while rotation while rotation causes season",
+    "B": "The earth rotates on its axis while it revolves round the sun on an elliptical orbit",
+    "C": "Rotation causes variation in the lengths of day and night while revolution causes rising and falling of tides"
+   },
+   "answer": "B",
+   "explanation": "Rotation is the earth spinning on its axis; revolution is its journey round the sun.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 29,
+   "text": "Which of the following is a wind deposited landforms?",
+   "options": {
+    "A": "Rock pedestal",
+    "B": "Yardang",
+    "C": "Deflation hollow",
+    "D": "Loess"
+   },
+   "answer": "D",
+   "explanation": "Loess is fine dust carried and laid down by wind.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 30,
+   "text": "Which of the following landforms is associated with parallel faulting?",
+   "options": {
+    "A": "Inselberg",
+    "B": "Dyke",
+    "C": "Gorge",
+    "D": "Rift valley"
+   },
+   "answer": "D",
+   "explanation": "A rift valley forms when land sinks between parallel faults.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 31,
+   "text": "What is the population density of a country with a total population of 140,000,000 and a total land area of 500,000 km2?",
+   "options": {
+    "A": "280 persons per km2",
+    "B": "200 persons per km2",
+    "C": "350 persons per km2",
+    "D": "500 persons per km2"
+   },
+   "answer": "A",
+   "explanation": "Density = 140,000,000 ÷ 500,000 = 280 persons per km².",
+   "topic": "Population"
+  },
+  {
+   "number": 32,
+   "text": "What is the temperature around an aeroplane flying at an altitude of 4000 metres if the temperature on the earth surface is 40 oC?",
+   "options": {
+    "A": "26 oC",
+    "B": "66 oC",
+    "C": "14 oC",
+    "D": "12 oC"
+   },
+   "answer": "C",
+   "explanation": "Temperature falls about 6.5 °C per 1,000 m: 4 × 6.5 = 26, so 40 − 26 = 14 °C.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 33,
+   "text": "A block mountain is formed as a result of",
+   "options": {
+    "A": "differential erosion",
+    "B": "vulcanicity",
+    "C": "faulting"
+   },
+   "answer": "C",
+   "explanation": "A block mountain is raised between faults.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 34,
+   "text": "Great Britain and Germany are trading partners of West African countries from",
+   "options": {
+    "A": "North America",
+    "B": "West Europe",
+    "C": "South America",
+    "D": "The Far East"
+   },
+   "answer": "B",
+   "explanation": "Great Britain and Germany are in Western Europe.",
+   "topic": "Trade and tourism"
+  },
+  {
+   "number": 35,
+   "text": "The part of the earth crust covered by water bodies is known as the",
+   "options": {
+    "A": "sial",
+    "B": "stratosphere",
+    "C": "atmosphere",
+    "D": "hydrosphere"
+   },
+   "answer": "D",
+   "explanation": "The hydrosphere is all the water on the earth's surface.",
+   "topic": "Oceans and water"
+  },
+  {
+   "number": 36,
+   "text": "The sun is vertically overhead at the tropic of Capricorn on",
+   "options": {
+    "A": "June 21st",
+    "B": "September 23rd",
+    "C": "March 21st",
+    "D": "December 22nd"
+   },
+   "answer": "D",
+   "explanation": "The sun is overhead at the Tropic of Capricorn on 22 December.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 37,
+   "text": "Buying and selling of goods and services within a country is termed as",
+   "options": {
+    "A": "foreign trade",
+    "B": "international trade",
+    "C": "barter trade",
+    "D": "internal trade"
+   },
+   "answer": "D",
+   "explanation": "Trade within one country is internal (home) trade.",
+   "topic": "Trade and tourism"
+  },
+  {
+   "number": 38,
+   "text": "An isotherm is a line drawn on a map joining places of equal",
+   "options": {
+    "A": "pressure",
+    "B": "cloud cover",
+    "C": "temperature",
+    "D": "rainfall"
+   },
+   "answer": "C",
+   "explanation": "Isotherms join places with the same temperature.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 39,
+   "text": "Which of the following rocks is produced by the solidification of magma within the earth crust?",
+   "options": {
+    "A": "Plutonic rock",
+    "B": "Metamorphic rock",
+    "C": "Sedimentary rock",
+    "D": "Extrusive rock"
+   },
+   "answer": "A",
+   "explanation": "Magma that cools deep inside the crust forms plutonic rock, such as granite.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 40,
+   "text": "Barchan dunes move",
+   "options": {
+    "A": "at right angle to the prevailing wind",
+    "B": "in a circular direction",
+    "C": "against the prevailing wind",
+    "D": "in the same direction as the prevailing winds"
+   },
+   "answer": "A",
+   "explanation": "A barchan moves forward in the direction the prevailing wind blows.",
+   "topic": "Landforms and processes",
+   "check": "Barchans move in the same direction as the prevailing wind (D); the key gives at right angles (A)."
+  },
+  {
+   "number": 41,
+   "text": "Which of the following pairs of landforms can be found in the desert areas?",
+   "options": {
+    "A": "Barchans and tombolos",
+    "B": "Yardangs and batholiths",
+    "C": "Sandbars and tombolos",
+    "D": "Zeugens and rock pedestals"
+   },
+   "answer": "D",
+   "explanation": "Zeugens and rock pedestals are both carved by wind in deserts.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 42,
+   "text": "A major function performed by rural settlement is",
+   "options": {
+    "A": "agricultural",
+    "B": "industrial",
+    "C": "administrative",
+    "D": "commercial"
+   },
+   "answer": "A",
+   "explanation": "Most rural settlements exist for farming.",
+   "topic": "Settlement"
+  },
+  {
+   "number": 43,
+   "text": "The sparse population in the middle belt of West Africa can be traced to all the following except",
+   "options": {
+    "A": "concentration of industries",
+    "B": "inter-ethnic war",
+    "C": "tsetse fly infestation",
+    "D": "Arab slave trade in the north"
+   },
+   "answer": "A",
+   "explanation": "War, tsetse fly and slave raids left the middle belt thinly peopled. It has few industries.",
+   "topic": "Population"
+  },
+  {
+   "number": 44,
+   "text": "The type of energy that is most environmentally friendly is",
+   "options": {
+    "A": "solar",
+    "B": "thermal",
+    "C": "hydroelectric",
+    "D": "nuclear"
+   },
+   "answer": "A",
+   "explanation": "Solar energy gives no smoke or waste, so it is the most environmentally friendly.",
+   "topic": "Minerals and energy"
+  },
+  {
+   "number": 45,
+   "text": "Which of the following represents the correct sequence in which denudation occurs?",
+   "options": {
+    "A": "Weathering →Deposition → Erosion",
+    "B": "Weathering → Erosion → Deposition",
+    "C": "Deposition → Weathering → Erosion",
+    "D": "Erosion → Weathering → Deposition"
+   },
+   "answer": "B",
+   "explanation": "Rock is first weathered, then eroded and carried away, then deposited.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 46,
+   "text": "When weathering occurs on hillslopes, rock debris usually pile up at the bottom of the hill slope to form",
+   "options": {
+    "A": "creep",
+    "B": "pebbles",
+    "C": "levee",
+    "D": "screes"
+   },
+   "answer": "D",
+   "explanation": "Rock pieces that fall and pile up at the foot of a slope form scree.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 47,
+   "text": "Which of the following is a feature of heavy industries?",
+   "options": {
+    "A": "Small scale plants",
+    "B": "Low turn-over",
+    "C": "Consumer goods production",
+    "D": "Capital intensive"
+   },
+   "answer": "D",
+   "explanation": "Heavy industries need large, costly plants: they are capital intensive.",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 48,
+   "text": "The instrument used to measure relative humidity is called",
+   "options": {
+    "A": "hygrometer",
+    "B": "anemometer",
+    "C": "thermometer",
+    "D": "barometer"
+   },
+   "answer": "A",
+   "explanation": "A hygrometer measures relative humidity.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 49,
+   "text": "Volcanoes that have not erupted for a very long time but may erupt at future time are termed as",
+   "options": {
+    "A": "extrusive",
+    "B": "dormant",
+    "C": "intrusive",
+    "D": "active"
+   },
+   "answer": "B",
+   "explanation": "A dormant volcano has not erupted for a long time but may erupt again.",
+   "topic": "Rocks and earth movements"
+  }
+ ]
+}

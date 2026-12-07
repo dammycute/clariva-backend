@@ -1,0 +1,665 @@
+{
+ "exam": "waec",
+ "subject": "Geography",
+ "year": 2018,
+ "source": "myschool.ng WAEC Geography",
+ "questions": [
+  {
+   "number": 1,
+   "text": "What is the scale of the map given above?",
+   "options": {
+    "A": "1:50,000",
+    "B": "1 : 100,000",
+    "C": "1 : 150,000",
+    "D": "1 : 200,000"
+   },
+   "answer": "D",
+   "explanation": "Use the map of Alade District. Compare the linear scale with the map and write it as a ratio. The key gives 1 : 200,000.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2018-1.png"
+  },
+  {
+   "number": 2,
+   "text": "On the map above, the highest contour is",
+   "options": {
+    "A": "800m",
+    "B": "750m",
+    "C": "730m",
+    "D": "700m"
+   },
+   "answer": "B",
+   "explanation": "Use the map of Alade District. Follow the contours up to the top of the hills. The highest one is 750 m.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2018-2.png"
+  },
+  {
+   "number": 3,
+   "text": "Which area on the map given above can the trigonometrical station be found?",
+   "options": {
+    "A": "North-east",
+    "B": "South-east",
+    "C": "North-west",
+    "D": "South-west"
+   },
+   "answer": "B",
+   "explanation": "Use the map of Alade District. The triangle marking the trigonometrical station (730) is in the bottom right corner: the south-east.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2018-3.png"
+  },
+  {
+   "number": 4,
+   "text": "What is the approximate length of the railway line on the map above?",
+   "options": {
+    "A": "29km",
+    "B": "37km",
+    "C": "40km",
+    "D": "45km"
+   },
+   "answer": "B",
+   "explanation": "Use the map of Alade District. Follow the railway across the map with a string and convert with the scale: about 37 km.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2018-4.png"
+  },
+  {
+   "number": 5,
+   "text": "On the map above, R. Kafue takes its source from a",
+   "options": {
+    "A": "plateau",
+    "B": "ridge",
+    "C": "knoll",
+    "D": "conical hill"
+   },
+   "answer": "B",
+   "explanation": "Use the map of Alade District. R. Kafue rises on the long, narrow high ground on the map: a ridge.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2018-5.png"
+  },
+  {
+   "number": 6,
+   "text": "The feature marked P on the map above is a",
+   "options": {
+    "A": "mountain",
+    "B": "spur",
+    "C": "knoll",
+    "D": "valley"
+   },
+   "answer": "C",
+   "explanation": "Use the map of Alade District. P is a small, low, rounded hill shown by one closed contour: a knoll.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2018-6.png"
+  },
+  {
+   "number": 7,
+   "text": "The northern part of the map above is suitable for",
+   "options": {
+    "A": "mining",
+    "B": "trading",
+    "C": "lumbering",
+    "D": "farming"
+   },
+   "answer": "C",
+   "explanation": "Use the map of Alade District. The north has many forest symbols, so it suits lumbering.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2018-7.png"
+  },
+  {
+   "number": 8,
+   "text": "What type of settlement is ALADE from the map?",
+   "options": {
+    "A": "Nodal",
+    "B": "Coastal",
+    "C": "Dry Valley",
+    "D": "Linear"
+   },
+   "answer": "A",
+   "explanation": "Use the map of Alade District. Roads, the railway and the river meet at Alade, so it is a nodal settlement.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2018-8.png"
+  },
+  {
+   "number": 9,
+   "text": "What is the bearing of the trigonometrical station from Ilo on the map above?",
+   "options": {
+    "A": "168°",
+    "B": "178°",
+    "C": "190°",
+    "D": "200°"
+   },
+   "answer": "B",
+   "explanation": "Use the map of Alade District. The station lies almost due south of Ilo. Measured clockwise from north, the bearing is about 178°.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2018-9.png"
+  },
+  {
+   "number": 10,
+   "text": "The most important settlement in the area is",
+   "options": {
+    "A": "Ilo",
+    "B": "Ilapo",
+    "C": "Aso",
+    "D": "Alade"
+   },
+   "answer": "D",
+   "explanation": "Use the map of Alade District. Alade is the largest settlement and the meeting point of roads and the railway.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2018-10.png"
+  },
+  {
+   "number": 11,
+   "text": "Use the climatic data to answer the question below\n$\\begin{array}{l|l|l|l|l|l|l|l|l|l|l|l|l} \\text{Month} & \\text{Jan} & \\text{Feb} & \\text{Mar} & \\text{Apr} & \\text{May} & \\text{June} & \\text{July} & \\text{Aug} & \\text{Sept} & \\text{Oct} & \\text{Nov} & \\text{Dec.} \\\\ \\hline \\text{Temperature(°C)} & \\text{26} & \\text{26} & \\text{26} & \\text{26} & \\text{26} & \\text{27} & \\text{27} & \\text{28} & \\text{28} & \\text{28} & \\text{27} & \\text{27} \\\\ \\hline \\text{Rainfall(mm)} & \\text{35} & \\text{50} & \\text{104} & \\text{139} & \\text{195} & \\text{228} & \\text{248} & \\text{243} & \\text{245} & \\text{250} & \\text{91} & \\text{55} \\end{array}$\nThe annual range of temperature for the station is",
+   "options": {
+    "A": "1°C",
+    "B": "2°C",
+    "C": "22°C",
+    "D": "28°C"
+   },
+   "answer": "B",
+   "explanation": "Use the climate table. Annual range = highest − lowest monthly temperature = 28 − 26 = 2 °C.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 12,
+   "text": "Use the climatic data to answer the question below\n$\\begin{array}{l|l|l|l|l|l|l|l|l|l|l|l|l} \\text{Month} & \\text{Jan} & \\text{Feb} & \\text{Mar} & \\text{Apr} & \\text{May} & \\text{June} & \\text{July} & \\text{Aug} & \\text{Sept} & \\text{Oct} & \\text{Nov} & \\text{Dec.} \\\\ \\hline \\text{Temperature(°C)} & \\text{26} & \\text{26} & \\text{26} & \\text{26} & \\text{26} & \\text{27} & \\text{27} & \\text{28} & \\text{28} & \\text{28} & \\text{27} & \\text{27} \\\\ \\hline \\text{Rainfall(mm)} & \\text{35} & \\text{50} & \\text{104} & \\text{139} & \\text{195} & \\text{228} & \\text{248} & \\text{243} & \\text{245} & \\text{250} & \\text{91} & \\text{55} \\end{array}$\nFrom which climatic region were the data taken?",
+   "options": {
+    "A": "Desert",
+    "B": "Mediterranean",
+    "C": "Equatorial",
+    "D": "Tropical Monsoon"
+   },
+   "answer": "D",
+   "explanation": "Use the climate table. It is hot all year with heavy rain in the middle of the year and a short dry season. The key gives tropical monsoon.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 13,
+   "text": "Use the climatic data to answer the question below\n$\\begin{array}{l|l|l|l|l|l|l|l|l|l|l|l|l} \\text{Month} & \\text{Jan} & \\text{Feb} & \\text{Mar} & \\text{Apr} & \\text{May} & \\text{June} & \\text{July} & \\text{Aug} & \\text{Sept} & \\text{Oct} & \\text{Nov} & \\text{Dec.} \\\\ \\hline \\text{Temperature(°C)} & \\text{26} & \\text{26} & \\text{26} & \\text{26} & \\text{26} & \\text{27} & \\text{27} & \\text{28} & \\text{28} & \\text{28} & \\text{27} & \\text{27} \\\\ \\hline \\text{Rainfall(mm)} & \\text{35} & \\text{50} & \\text{104} & \\text{139} & \\text{195} & \\text{228} & \\text{248} & \\text{243} & \\text{245} & \\text{250} & \\text{91} & \\text{55} \\end{array}$\nWhich of the following towns experience the type of climate represented in the table above?",
+   "options": {
+    "A": "Gao (Mali)",
+    "B": "Cairo (Egypt)",
+    "C": "Warri (Nigeria)",
+    "D": "London (England)"
+   },
+   "answer": "C",
+   "explanation": "Use the climate table. Of the towns given, only Warri has a hot, wet tropical climate.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 14,
+   "text": "Use the climatic data to answer the question below\n$\\begin{array}{l|l|l|l|l|l|l|l|l|l|l|l|l} \\text{Month} & \\text{Jan} & \\text{Feb} & \\text{Mar} & \\text{Apr} & \\text{May} & \\text{June} & \\text{July} & \\text{Aug} & \\text{Sept} & \\text{Oct} & \\text{Nov} & \\text{Dec.} \\\\ \\hline \\text{Temperature(°C)} & \\text{26} & \\text{26} & \\text{26} & \\text{26} & \\text{26} & \\text{27} & \\text{27} & \\text{28} & \\text{28} & \\text{28} & \\text{27} & \\text{27} \\\\ \\hline \\text{Rainfall(mm)} & \\text{35} & \\text{50} & \\text{104} & \\text{139} & \\text{195} & \\text{228} & \\text{248} & \\text{243} & \\text{245} & \\text{250} & \\text{91} & \\text{55} \\end{array}$\nWhat is the mean temperature from July to December?",
+   "options": {
+    "A": "16.5°C",
+    "B": "17.2°C",
+    "C": "27.5°C",
+    "D": "28°C"
+   },
+   "answer": "C",
+   "explanation": "Use the climate table. July to December: (27 + 28 + 28 + 28 + 27 + 27) ÷ 6 = 165 ÷ 6 = 27.5 °C.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 15,
+   "text": "In Koppen's classification of climates, Cs, refers to",
+   "options": {
+    "A": "Steppe",
+    "B": "Mediterranean",
+    "C": "Tropical Monsoon",
+    "D": "Tropical Continental"
+   },
+   "answer": "B",
+   "explanation": "In Köppen's scheme, Cs means warm temperate climate with a dry summer: the Mediterranean type.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 16,
+   "text": "Which of the following features is associated with river capture?",
+   "options": {
+    "A": "Delta",
+    "B": "Wind gap",
+    "C": "Meander",
+    "D": "Levee"
+   },
+   "answer": "B",
+   "explanation": "When a river is captured, its old valley above the elbow is left dry: a wind gap.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 17,
+   "text": "Volcanoes that have erupted before and still show signs of possible eruption again are said to be",
+   "options": {
+    "A": "weak",
+    "B": "ongoing",
+    "C": "dormant",
+    "D": "extinct"
+   },
+   "answer": "D",
+   "explanation": "A dormant volcano has erupted before and may erupt again. An extinct one will not.",
+   "topic": "Rocks and earth movements",
+   "check": "A volcano that may erupt again is dormant (C); the key gives extinct (D)."
+  },
+  {
+   "number": 18,
+   "text": "In th northern hemisphere, summer solstice is experienced on",
+   "options": {
+    "A": "September 22",
+    "B": "June 21",
+    "C": "December 22",
+    "D": "March 21"
+   },
+   "answer": "B",
+   "explanation": "The sun is overhead at the Tropic of Cancer on 21 June, the northern summer solstice.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 19,
+   "text": "A community of plants and animals living in harmony within the same physical environment is referred to as",
+   "options": {
+    "A": "environmental interaction",
+    "B": "terrestrial biocycle",
+    "C": "ecosystem",
+    "D": "biosphere"
+   },
+   "answer": "C",
+   "explanation": "An ecosystem is a community of plants and animals living together with their physical environment.",
+   "topic": "Environment and ecosystems"
+  },
+  {
+   "number": 20,
+   "text": "Sea breeze is most effective at",
+   "options": {
+    "A": "winter",
+    "B": "day time",
+    "C": "summer",
+    "D": "night time"
+   },
+   "answer": "C",
+   "explanation": "Land heats faster than the sea by day, so air flows from sea to land: the sea breeze blows in the day.",
+   "topic": "Weather and climate",
+   "check": "The sea breeze blows by day (B); the key gives summer (C)."
+  },
+  {
+   "number": 21,
+   "text": "The nearest planet to the sun is",
+   "options": {
+    "A": "Jupiter",
+    "B": "Saturn",
+    "C": "Mercury",
+    "D": "Earth"
+   },
+   "answer": "C",
+   "explanation": "Mercury is the planet closest to the sun.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 22,
+   "text": "The type of rain mostly experienced within the tropics is",
+   "options": {
+    "A": "fog",
+    "B": "relief",
+    "C": "frontal",
+    "D": "convectional"
+   },
+   "answer": "D",
+   "explanation": "Strong heating in the tropics makes moist air rise every day, giving convectional rain.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 23,
+   "text": "A feature commonly found in the youthful stage of a river is",
+   "options": {
+    "A": "Levee",
+    "B": "Meander",
+    "C": "Ox-bow lake",
+    "D": "Interlocking spurs"
+   },
+   "answer": "D",
+   "explanation": "In its youthful stage a river cuts a narrow V-shaped valley and winds between interlocking spurs.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 24,
+   "text": "Which of the following is not a characteristic of Wadis?",
+   "options": {
+    "A": "They are river channels",
+    "B": "They occur in tropical areas",
+    "C": "They hold permanent streams",
+    "D": "They have steep craggy walls"
+   },
+   "answer": "C",
+   "explanation": "Wadis are desert valleys that are dry most of the time; they do not hold permanent streams.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 25,
+   "text": "Stalactites and Stalagmites are associated with which type of the following rocks?",
+   "options": {
+    "A": "Granite",
+    "B": "Sandstone",
+    "C": "Limestone",
+    "D": "Basalt"
+   },
+   "answer": "C",
+   "explanation": "Stalactites and stalagmites form in limestone caves from dripping water rich in calcium carbonate.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 26,
+   "text": "What is the time in Accra at longitude 0° when the local time at longitude 45°W is 12noon?",
+   "options": {
+    "A": "3.00pm",
+    "B": "5.00pm",
+    "C": "7.00pm",
+    "D": "9.00pm"
+   },
+   "answer": "D",
+   "explanation": "Accra is 45° east of 45°W. 45° = 3 hours ahead, so 12 noon + 3 h = 3.00 pm.",
+   "topic": "The earth and the solar system",
+   "check": "Accra at 0° is 3 hours ahead of 45°W, so it is 3.00 pm (A); the key gives 9.00 pm (D)."
+  },
+  {
+   "number": 27,
+   "text": "What is the distance between two places on the surface of the earth which are located 8°N and 10°S on the same longitude?",
+   "options": {
+    "A": "1,011km",
+    "B": "1,998km",
+    "C": "10,101km",
+    "D": "17,770km"
+   },
+   "answer": "B",
+   "explanation": "The places are 8 + 10 = 18° apart. One degree of latitude is about 111 km: 18 × 111 = 1,998 km.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 28,
+   "text": "Coastal deposition results in the formation of",
+   "options": {
+    "A": "stack",
+    "B": "arch",
+    "C": "pillar",
+    "D": "beach"
+   },
+   "answer": "D",
+   "explanation": "A beach is built by waves depositing sand and pebbles. Stacks, arches and pillars are erosion features.",
+   "topic": "Oceans and water"
+  },
+  {
+   "number": 29,
+   "text": "Which of the following pairs of elements are found in the core of the Earth?",
+   "options": {
+    "A": "Iron and Silicon",
+    "B": "Iron and Nickel",
+    "C": "Iron and Calcium",
+    "D": "Iron and Magnesium"
+   },
+   "answer": "B",
+   "explanation": "The core is made mainly of iron and nickel (nife).",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 30,
+   "text": "In which of the following layers in the atmosphere does temperature increase with altitude?",
+   "options": {
+    "A": "Troposphere",
+    "B": "Ionosphere",
+    "C": "Stratosphere",
+    "D": "Exosphere"
+   },
+   "answer": "B",
+   "explanation": "Temperature rises with height in the stratosphere because its ozone absorbs the sun's ultraviolet rays.",
+   "topic": "Weather and climate",
+   "check": "Temperature rises with height in the stratosphere (C); the key gives ionosphere (B)."
+  },
+  {
+   "number": 31,
+   "text": "Relief rainfall is mostly associated with",
+   "options": {
+    "A": "lowlands",
+    "B": "peneplains",
+    "C": "highlands",
+    "D": "deserts"
+   },
+   "answer": "C",
+   "explanation": "Relief rain falls when moist air is forced to rise over highlands.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 32,
+   "text": "The extent of coastal erosion depends on the",
+   "options": {
+    "A": "amount of fresh water supplied by tributaries",
+    "B": "depth of ocean water",
+    "C": "salinity of the ocean",
+    "D": "nature of the waves"
+   },
+   "answer": "A",
+   "explanation": "How much a coast is eroded depends mainly on the waves: their size, strength and direction.",
+   "topic": "Oceans and water",
+   "check": "Coastal erosion depends on the nature of the waves (D); the key gives fresh water from tributaries (A)."
+  },
+  {
+   "number": 33,
+   "text": "The envelope of gases surrounding the earth's crust is called",
+   "options": {
+    "A": "hydrosphere",
+    "B": "barysphere",
+    "C": "atmosphere",
+    "D": "lithosphere"
+   },
+   "answer": "C",
+   "explanation": "The atmosphere is the layer of gases around the earth.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 34,
+   "text": "Carbonaceous type of sedimentary rocks are made from",
+   "options": {
+    "A": "remains of dead animals",
+    "B": "vegetative matter",
+    "C": "molten magma",
+    "D": "living plants and animals"
+   },
+   "answer": "B",
+   "explanation": "Carbonaceous rocks such as coal and lignite form from plant (vegetative) matter.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 35,
+   "text": "Autotrophs, heterotrophs and decomposers are associated with",
+   "options": {
+    "A": "Vegetation",
+    "B": "Climate",
+    "C": "Ecosystem",
+    "D": "Geology"
+   },
+   "answer": "C",
+   "explanation": "Producers (autotrophs), consumers (heterotrophs) and decomposers are the living parts of an ecosystem.",
+   "topic": "Environment and ecosystems"
+  },
+  {
+   "number": 36,
+   "text": "Which of the following pairs of rocks is not correctly shown?",
+   "options": {
+    "A": "clay → slate",
+    "B": "limestone → marble",
+    "C": "sandstone → quartzite",
+    "D": "shale → graphite"
+   },
+   "answer": "D",
+   "explanation": "Shale changes to slate, and coal to graphite. Shale → graphite is wrong.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 37,
+   "text": "Cold currents can also cause",
+   "options": {
+    "A": "rise in tide",
+    "B": "rise in temperature of the area",
+    "C": "sea level to rise",
+    "D": "fogs instead of actual rain"
+   },
+   "answer": "B",
+   "explanation": "Cold currents cool the air above them, so moisture forms fog and mist rather than rain.",
+   "topic": "Oceans and water",
+   "check": "Cold currents cause fog instead of rain (D); the key gives a rise in temperature (B)."
+  },
+  {
+   "number": 38,
+   "text": "The most predominant occupation of most of the population of West African countries is",
+   "options": {
+    "A": "farming",
+    "B": "fishing",
+    "C": "mining",
+    "D": "teaching"
+   },
+   "answer": "A",
+   "explanation": "Most people in West Africa are farmers.",
+   "topic": "Agriculture, forestry and fishing"
+  },
+  {
+   "number": 39,
+   "text": "Which of the following is not a characteristic of subsistence farming?",
+   "options": {
+    "A": "The produce is mainly for home consumption",
+    "B": "It is a capital intensive",
+    "C": "Simple farming tools are used",
+    "D": "It is labour intensive"
+   },
+   "answer": "B",
+   "explanation": "Subsistence farming uses little capital: simple tools and family labour.",
+   "topic": "Agriculture, forestry and fishing"
+  },
+  {
+   "number": 40,
+   "text": "Trans-continental highways link up",
+   "options": {
+    "A": "mining cities",
+    "B": "countries in a continent",
+    "C": "state headquarters",
+    "D": "local settlements"
+   },
+   "answer": "B",
+   "explanation": "Trans-continental highways link countries across a continent, like the Trans-African highways.",
+   "topic": "Transport and communication"
+  },
+  {
+   "number": 42,
+   "text": "Which of the following is likely to make petroleum drilling unimportant?",
+   "options": {
+    "A": "Depletion of reserves",
+    "B": "Adequate capital",
+    "C": "Adequate skilled labour",
+    "D": "Good management"
+   },
+   "answer": "A",
+   "explanation": "Once the oil reserves run out, drilling is no longer worthwhile.",
+   "topic": "Minerals and energy"
+  },
+  {
+   "number": 43,
+   "text": "Which of the following statements most apply for solar energy production in Tropical Africa?",
+   "options": {
+    "A": "Generated without cost",
+    "B": "Imported from Europe",
+    "C": "Produced in higher latitudes",
+    "D": "Cheap and readily accessible"
+   },
+   "answer": "A",
+   "explanation": "Sunshine is plentiful all year in tropical Africa, so solar power is cheap and readily available.",
+   "topic": "Minerals and energy",
+   "check": "Solar power in tropical Africa is cheap and readily accessible (D); the key gives generated without cost (A)."
+  },
+  {
+   "number": 44,
+   "text": "They are headquarters of governments and are usually capital cities. This best describes",
+   "options": {
+    "A": "market towns",
+    "B": "administrative towns",
+    "C": "educational towns",
+    "D": "mining towns"
+   },
+   "answer": "B",
+   "explanation": "Administrative towns are seats of government, such as capital cities.",
+   "topic": "Settlement"
+  },
+  {
+   "number": 45,
+   "text": "One of the usefulness of import tariff on imported goods is the",
+   "options": {
+    "A": "encouragement of importation",
+    "B": "multiplication of foreign goods",
+    "C": "protection of infant industries",
+    "D": "saving of money"
+   },
+   "answer": "C",
+   "explanation": "Import tariffs make foreign goods dearer, which protects young local industries.",
+   "topic": "Trade and tourism"
+  },
+  {
+   "number": 46,
+   "text": "Textile industries are located",
+   "options": {
+    "A": "near the market",
+    "B": "where water resource is scarce",
+    "C": "in wide plains",
+    "D": "near sources of raw materials"
+   },
+   "answer": "A",
+   "explanation": "The key gives near the market. Textile mills also locate near cotton supplies.",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 47,
+   "text": "Which of the following factors is unique for the development of the aircraft industry in California?",
+   "options": {
+    "A": "Availability of cheap labour",
+    "B": "The peaceful political atmosphere",
+    "C": "The government limited support",
+    "D": "Clear sky which favours testing of aircrafts"
+   },
+   "answer": "A",
+   "explanation": "California's clear, dry skies favour flight testing all year round.",
+   "topic": "Manufacturing industry",
+   "check": "Clear skies for testing aircraft (D) explain California's aircraft industry; the key gives cheap labour (A)."
+  },
+  {
+   "number": 48,
+   "text": "The ranking of settlements into rural and urban is mostly based on",
+   "options": {
+    "A": "location",
+    "B": "size",
+    "C": "pattern",
+    "D": "population"
+   },
+   "answer": "A",
+   "explanation": "Settlements are usually called rural or urban by the number of people living in them.",
+   "topic": "Settlement",
+   "check": "Rural and urban are ranked mainly by population (D); the key gives location (A)."
+  },
+  {
+   "number": 49,
+   "text": "ALL the following agricultural practices are intensive farming techniques except",
+   "options": {
+    "A": "land rotation",
+    "B": "crop rotation",
+    "C": "mixed farming",
+    "D": "market gardening"
+   },
+   "answer": "C",
+   "explanation": "Land rotation (bush fallow) uses land extensively, not intensively.",
+   "topic": "Agriculture, forestry and fishing",
+   "check": "Land rotation (A) is extensive, not intensive; the key gives mixed farming (C)."
+  },
+  {
+   "number": 50,
+   "text": "Natural increase in population means excess of",
+   "options": {
+    "A": "emigration over immigration",
+    "B": "immigration over emigration",
+    "C": "deaths over births",
+    "D": "births over deaths"
+   },
+   "answer": "D",
+   "explanation": "Natural increase = births minus deaths, so it is an excess of births over deaths.",
+   "topic": "Population"
+  }
+ ]
+}

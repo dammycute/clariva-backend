@@ -1,0 +1,669 @@
+{
+ "exam": "waec",
+ "subject": "Geography",
+ "year": 2015,
+ "source": "myschool.ng WAEC Geography",
+ "questions": [
+  {
+   "number": 1,
+   "text": "What is the scale of the map in statement form?",
+   "options": {
+    "A": "One centimeter on the map represents half a kilometer on the ground",
+    "B": "One centimeter on the map represents one and half kilometers on the ground",
+    "C": "One centimeter on the ground represents two kilometers on the ground",
+    "D": "One centimeter on the map represents four kilometers on the ground"
+   },
+   "answer": "A",
+   "explanation": "Use the map of Buto District. The scale line shows that 1 cm on the map stands for half a kilometre (500 m) on the ground.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2015-1.png"
+  },
+  {
+   "number": 2,
+   "text": "What is the approximate distance as the crow flies from Mami to Esho?",
+   "options": {
+    "A": "312.0 km",
+    "B": "9.0 km",
+    "C": "3.0 km",
+    "D": "1.5 km"
+   },
+   "answer": "C",
+   "explanation": "Use the map of Buto District. Measure the straight line from Mami to Esho and convert it with the scale: about 3 km.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2015-2.png"
+  },
+  {
+   "number": 3,
+   "text": "Which of the following settlements performs administrative function?",
+   "options": {
+    "A": "Jaba",
+    "B": "Ede",
+    "C": "Buto",
+    "D": "Ititi"
+   },
+   "answer": "C",
+   "explanation": "Use the map of Buto District. Buto has the court and other public buildings, so it performs administrative functions.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2015-3.png"
+  },
+  {
+   "number": 4,
+   "text": "In which part of the mapped area is lumbering a likely economic activity?",
+   "options": {
+    "A": "Northeast",
+    "B": "Southeast",
+    "C": "Southwest",
+    "D": "Northwest"
+   },
+   "answer": "D",
+   "explanation": "Use the map of Buto District. The north-west has forest, where lumbering is likely.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2015-4.png"
+  },
+  {
+   "number": 5,
+   "text": "What is the direction of flow of River Afikpo?",
+   "options": {
+    "A": "Southwest",
+    "B": "Northeast",
+    "C": "Northwest",
+    "D": "Southeast"
+   },
+   "answer": "C",
+   "explanation": "Use the map of Buto District. Rivers flow from high to low ground; River Afikpo runs towards the north-west.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2015-5.png"
+  },
+  {
+   "number": 6,
+   "text": "What is the settlement of Ede?",
+   "options": {
+    "A": "Isolated",
+    "B": "Dispersed",
+    "C": "Annular",
+    "D": "Linear"
+   },
+   "answer": "D",
+   "explanation": "Use the map of Buto District. Ede stretches along the road, so it is a linear settlement.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2015-6.png"
+  },
+  {
+   "number": 7,
+   "text": "What is the contour interval of the map?",
+   "options": {
+    "A": "25 metres",
+    "B": "50 metres",
+    "C": "100 metres",
+    "D": "150 metres"
+   },
+   "answer": "C",
+   "explanation": "Use the map of Buto District. The contour values rise by 100 m each time, so the contour interval is 100 metres.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2015-7.png"
+  },
+  {
+   "number": 8,
+   "text": "Which economic activity could be practiced in the south-eastern part of mapped area?",
+   "options": {
+    "A": "Animal rearing",
+    "B": "Lumbering",
+    "C": "Trading",
+    "D": "Mining"
+   },
+   "answer": "A",
+   "explanation": "Use the map of Buto District. The south-east is savanna grassland, suited to animal rearing.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2015-8.png"
+  },
+  {
+   "number": 9,
+   "text": "Which of the following modes of transport is commonly used in the mapped area?",
+   "options": {
+    "A": "River",
+    "B": "Road",
+    "C": "Rail",
+    "D": "Air"
+   },
+   "answer": "B",
+   "explanation": "Use the map of Buto District. Roads link the settlements, so road transport is the common mode.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2015-9.png"
+  },
+  {
+   "number": 10,
+   "text": "The distance by road from Mami to Buto is approximately_____?",
+   "options": {
+    "A": "9.0 km",
+    "B": "14.0 km",
+    "C": "23.0 km",
+    "D": "25.0 km"
+   },
+   "answer": "A",
+   "explanation": "Use the map of Buto District. Follow the road from Mami to Buto with a string or paper edge and convert with the scale: about 9 km.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2015-10.png"
+  },
+  {
+   "number": 11,
+   "text": "The hotter planet is____?",
+   "options": {
+    "A": "Venus",
+    "B": "Pluto",
+    "C": "Mercury",
+    "D": "Jupiter"
+   },
+   "answer": "C",
+   "explanation": "The key gives Mercury.",
+   "topic": "The earth and the solar system",
+   "check": "Venus (A) is the hottest planet because of its thick carbon dioxide atmosphere; the key gives Mercury (C), the nearest to the sun."
+  },
+  {
+   "number": 12,
+   "text": "When does eclipse of the moon occur?",
+   "options": {
+    "A": "When the earth comes between the sun and the moon",
+    "B": "Whenever the earth rotates through 360^o",
+    "C": "When the sun comes between the moon and the earth",
+    "D": "When the earth completes a revolution"
+   },
+   "answer": "A",
+   "explanation": "A lunar eclipse happens when the earth comes between the sun and the moon.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 13,
+   "text": "The upfolded portion of a fold mountain is called_____?",
+   "options": {
+    "A": "Sial",
+    "B": "Anticline",
+    "C": "Syncline",
+    "D": "Sill"
+   },
+   "answer": "B",
+   "explanation": "An anticline is the upfolded part of a fold.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 14,
+   "text": "The part of the earth's crust which is made up of silica and alumina is the_____?",
+   "options": {
+    "A": "Sima",
+    "B": "Mantle",
+    "C": "Barysphere",
+    "D": "Sial"
+   },
+   "answer": "D",
+   "explanation": "Sial is the crust made of silica and alumina.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 15,
+   "text": "During equinox_____?",
+   "options": {
+    "A": "The tropic of cancer experiences longer day than tropic of capricon",
+    "B": "All places across the globe experience equal lengths of day and night",
+    "C": "The length of day at the equator is shorter than at the tropic of Cancer",
+    "D": "The moon is star shaped all through the night all over the world"
+   },
+   "answer": "B",
+   "explanation": "At the equinoxes the sun is overhead at the equator, so all places have equal day and night.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 16,
+   "text": "Whenever volcanic eruption occurs______?",
+   "options": {
+    "A": "A new flat surface emerges",
+    "B": "Residual mountains are formed",
+    "C": "Overthrust fold is formed",
+    "D": "Gases and molten magma are ejected"
+   },
+   "answer": "D",
+   "explanation": "A volcanic eruption ejects gases and molten magma (lava).",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 17,
+   "text": "The extent of a coastal erosion depends on the______?",
+   "options": {
+    "A": "Amount of fresh water supplied by tributaries",
+    "B": "Depth of ocean water",
+    "C": "Salinity of the ocean",
+    "D": "Nature of the waves"
+   },
+   "answer": "D",
+   "explanation": "Coastal erosion depends mostly on the nature and strength of the waves.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 18,
+   "text": "Which of the following is a characteristic of igneous rock?",
+   "options": {
+    "A": "Loose in composition",
+    "B": "Arranged in layers",
+    "C": "Crystalline in nature",
+    "D": "Porous in granular structure"
+   },
+   "answer": "C",
+   "explanation": "Igneous rocks are crystalline, formed from cooled magma.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 19,
+   "text": "The temperature at the foot of a mountain is 20^oC. if the mountain is 6000 meters above sea level, what will be the temperature at the top of the mountain?",
+   "options": {
+    "A": "-19.0^oC",
+    "B": "-16.0^oC",
+    "C": "14.0^oC",
+    "D": "19.0^oC"
+   },
+   "answer": "A",
+   "explanation": "Temperature falls about 6.5°C per 1,000 m. Over 6,000 m: 6 × 6.5 = 39°C. So 20 - 39 = -19°C.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 20,
+   "text": "Wind erosion is common in arid areas because______?",
+   "options": {
+    "A": "Rains are widespread and long lasting",
+    "B": "Wind speed is high and there are few wind breaks",
+    "C": "Pressure falls below normal in desert areas",
+    "D": "The rocks are resistant to heat"
+   },
+   "answer": "B",
+   "explanation": "In arid areas winds are strong and there is little vegetation to break them.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 21,
+   "text": "Which of the following features could be found in the upper course of rivers?",
+   "options": {
+    "A": "Ox-bow lakes",
+    "B": "Waterfall",
+    "C": "Deltas",
+    "D": "Levees"
+   },
+   "answer": "B",
+   "explanation": "Waterfalls are found in the upper course; ox-bow lakes, deltas and levees are lower down.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 22,
+   "text": "Ash and cinder cones are associated with",
+   "options": {
+    "A": "Ozone depletion",
+    "B": "Hurricanes activities",
+    "C": "Earthquakes",
+    "D": "Volcanic eruption"
+   },
+   "answer": "D",
+   "explanation": "Ash and cinder cones are built by volcanic eruptions.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 23,
+   "text": "Deposition of fine grained sand carried over long distance by wind is known as",
+   "options": {
+    "A": "Chernozem",
+    "B": "Laterite",
+    "C": "Loess",
+    "D": "Podzols"
+   },
+   "answer": "C",
+   "explanation": "Loess is fine wind-blown material deposited far from its source.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 24,
+   "text": "The core of the earth is also called______?",
+   "options": {
+    "A": "Mesosphere",
+    "B": "Lithosphere",
+    "C": "Hydrosphere",
+    "D": "Barysphere"
+   },
+   "answer": "D",
+   "explanation": "The earth's core is also called the barysphere.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 25,
+   "text": "Which of the following environmental resources is non-renewable?",
+   "options": {
+    "A": "Rain",
+    "B": "Minerals",
+    "C": "Water",
+    "D": "Oxygen"
+   },
+   "answer": "B",
+   "explanation": "Minerals are non-renewable: once mined they are gone.",
+   "topic": "Minerals and energy"
+  },
+  {
+   "number": 26,
+   "text": "Relief rainfall is common around the",
+   "options": {
+    "A": "Lowland areas",
+    "B": "Peneplains",
+    "C": "Highland areas",
+    "D": "Sahara desert"
+   },
+   "answer": "C",
+   "explanation": "Relief rainfall happens when moist air is forced up over highlands.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 27,
+   "text": "Which of the following features is of volcanic origin?",
+   "options": {
+    "A": "Sill",
+    "B": "Zeugen",
+    "C": "Loess",
+    "D": "Gorge"
+   },
+   "answer": "A",
+   "explanation": "A sill is formed by magma intruding between rock layers.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 28,
+   "text": "The instrument used for measuring atmospheric pressure is",
+   "options": {
+    "A": "Hygrometer",
+    "B": "Barometer",
+    "C": "Thermometer",
+    "D": "Anemometer"
+   },
+   "answer": "B",
+   "explanation": "A barometer measures atmospheric pressure.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 29,
+   "text": "The gradual breakdown of rocks in situ by either physical or chemical process is called",
+   "options": {
+    "A": "Erosion",
+    "B": "Denudation",
+    "C": "Weathering",
+    "D": "Deposition"
+   },
+   "answer": "C",
+   "explanation": "Weathering is the breakdown of rocks in place.",
+   "topic": "Weathering and soils"
+  },
+  {
+   "number": 30,
+   "text": "The Fourth planet from the sun in the solar system is",
+   "options": {
+    "A": "Mercury",
+    "B": "Uranus",
+    "C": "Neptune",
+    "D": "Mars"
+   },
+   "answer": "D",
+   "explanation": "Mars is the fourth planet from the sun.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 31,
+   "text": "Which rock type involves stratification?",
+   "options": {
+    "A": "Metamorphic",
+    "B": "Sedimentary",
+    "C": "Volcanic",
+    "D": "Igneous"
+   },
+   "answer": "B",
+   "explanation": "Sedimentary rocks are stratified (in layers).",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 32,
+   "text": "Which type of rainfall occurs when two air masses of different temperatures and other physical properties meet?",
+   "options": {
+    "A": "Orographic rainfall",
+    "B": "Relief rainfall",
+    "C": "Cyclonic rainfall",
+    "D": "Convectional rainfall"
+   },
+   "answer": "C",
+   "explanation": "Cyclonic (frontal) rain forms where two different air masses meet.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 33,
+   "text": "In which regions can stalactites, swallow holes and caverns be found?",
+   "options": {
+    "A": "Plateau regions",
+    "B": "Coastal regions",
+    "C": "Mountainous regions",
+    "D": "Limestone regions"
+   },
+   "answer": "D",
+   "explanation": "Stalactites, swallow holes and caverns are limestone features.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 34,
+   "text": "The remains of eroded highland in desert and semi-desert environments are commonly called",
+   "options": {
+    "A": "Seif dunes",
+    "B": "Barchains",
+    "C": "Inselbergs",
+    "D": "Volcanic plug"
+   },
+   "answer": "C",
+   "explanation": "Inselbergs are the remains of eroded highland in dry areas.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 35,
+   "text": "The time in town X on longitude 15^oE is 4.00 pm. What will be the time in town Y on longitude 15^oW?",
+   "options": {
+    "A": "2.00 am",
+    "B": "2.00 pm",
+    "C": "6.00 pm",
+    "D": "6.00 am"
+   },
+   "answer": "B",
+   "explanation": "15°E and 15°W are 30° apart, which is 2 hours. Y is west, so behind: 4.00 pm - 2 hours = 2.00 pm.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 36,
+   "text": "Which of the following is an advantage of solar energy over other sources of energy?",
+   "options": {
+    "A": "It is easily renewable",
+    "B": "It requires physical gradient difference",
+    "C": "The demand for it comes from specialized agencies",
+    "D": "Its waste is different"
+   },
+   "answer": "A",
+   "explanation": "Solar energy is renewable: it does not run out.",
+   "topic": "Minerals and energy"
+  },
+  {
+   "number": 37,
+   "text": "One relative advantage of water transport over road transport is its",
+   "options": {
+    "A": "A great speed over long distances",
+    "B": "Capacity for carrying bulky goods",
+    "C": "Ability to link all parts of a country",
+    "D": "Ability to withstand bad weather"
+   },
+   "answer": "B",
+   "explanation": "Water transport can carry bulky goods.",
+   "topic": "Transport and communication"
+  },
+  {
+   "number": 38,
+   "text": "The number of people living in a unit area of land is termed its",
+   "options": {
+    "A": "Birth rate",
+    "B": "Death rate",
+    "C": "Dependency ratio",
+    "D": "Population density"
+   },
+   "answer": "D",
+   "explanation": "Population density is the number of people per unit area.",
+   "topic": "Population"
+  },
+  {
+   "number": 39,
+   "text": "An effect of rural-urban migration on the source region is",
+   "options": {
+    "A": "Rural depopulation",
+    "B": "Urban depopulation",
+    "C": "Rural employment",
+    "D": "Rural unemployment"
+   },
+   "answer": "A",
+   "explanation": "Rural-urban migration depopulates rural areas.",
+   "topic": "Population"
+  },
+  {
+   "number": 40,
+   "text": "Which of the following best explains the high rate of population growth in West Africa?",
+   "options": {
+    "A": "Birth control polices",
+    "B": "High birth rate and low death rate",
+    "C": "Low birth rate and high death rate",
+    "D": "High rate of immigration"
+   },
+   "answer": "B",
+   "explanation": "West Africa's population grows fast because birth rates are high and death rates have fallen.",
+   "topic": "Population"
+  },
+  {
+   "number": 41,
+   "text": "Which of the following features distinguishes heavy industries from light industries?",
+   "options": {
+    "A": "Complexities of processing techniques",
+    "B": "Amount of waste products generated",
+    "C": "Ownership structure of the firm",
+    "D": "Source of raw materials"
+   },
+   "answer": "A",
+   "explanation": "Heavy industries use more complex processing than light industries.",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 42,
+   "text": "The cheapest mode of transport for the conveyance of bulky goods across countries is",
+   "options": {
+    "A": "Air",
+    "B": "Land",
+    "C": "Pipeline",
+    "D": "Water"
+   },
+   "answer": "D",
+   "explanation": "Water transport is cheapest for bulky goods across countries.",
+   "topic": "Transport and communication"
+  },
+  {
+   "number": 43,
+   "text": "The major trading partners of the Anglophone West African countries are",
+   "options": {
+    "A": "Britain, USA, Germany and Japan",
+    "B": "Germany, China, South Africa and Norway",
+    "C": "Belgium, India, Columbia and Chile",
+    "D": "Chile, Pakistan, Japan and Britain"
+   },
+   "answer": "A",
+   "explanation": "Britain, the USA, Germany and Japan are the main trading partners of English-speaking West Africa.",
+   "topic": "Trade and tourism"
+  },
+  {
+   "number": 44,
+   "text": "Which of the following is true of inter community relationship?",
+   "options": {
+    "A": "Females migrates to rural areas to give birth",
+    "B": "Youth migrate to urban areas in search of jobs",
+    "C": "Immigrants settle in the city's central Business District",
+    "D": "City dwellers seek schools for their children in rural areas"
+   },
+   "answer": "B",
+   "explanation": "Young people move to towns in search of jobs.",
+   "topic": "Population"
+  },
+  {
+   "number": 45,
+   "text": "If a country has a population of 20,000,000 and its size is 1,000,000 km^2 then its population density is",
+   "options": {
+    "A": "5 persons/km^2",
+    "B": "15 persons/km^2",
+    "C": "20 persons/km^2",
+    "D": "30 persons/km^2"
+   },
+   "answer": "C",
+   "explanation": "Density = 20,000,000 ÷ 1,000,000 = 20 persons per km².",
+   "topic": "Population"
+  },
+  {
+   "number": 46,
+   "text": "Which of the following criteria is not important in distinguishing between a village and a town?",
+   "options": {
+    "A": "Geographical situation",
+    "B": "Population size",
+    "C": "Range of functions",
+    "D": "Variety activities"
+   },
+   "answer": "A",
+   "explanation": "Villages and towns differ in size, functions and activities, not in geographical situation.",
+   "topic": "Settlement"
+  },
+  {
+   "number": 47,
+   "text": "One of the problems limiting the achievement of the objectives of the Economic Community of West African states is",
+   "options": {
+    "A": "Use of common currency",
+    "B": "Strong colonial ties",
+    "C": "Climatic differences",
+    "D": "Similarity in languages"
+   },
+   "answer": "B",
+   "explanation": "Strong ties to different colonial powers hold back ECOWAS.",
+   "topic": "West Africa and ECOWAS"
+  },
+  {
+   "number": 48,
+   "text": "One on the usefulness of import tariff on Imported goods is the _______?",
+   "options": {
+    "A": "Encouragement of importation from abroad",
+    "B": "Multiplication of foreign goods in local markets",
+    "C": "Protection of infant industries",
+    "D": "Saving of money in foreign accounts"
+   },
+   "answer": "C",
+   "explanation": "Import tariffs protect infant (young) local industries.",
+   "topic": "Trade and tourism"
+  },
+  {
+   "number": 49,
+   "text": "Cattle ranching is not common in the forest region of West Africa because of the _______?",
+   "options": {
+    "A": "Scarcity of grass for fodder",
+    "B": "Presence of tsetse flies",
+    "C": "Absence of Fulani herdsmen",
+    "D": "Presence of wild life"
+   },
+   "answer": "B",
+   "explanation": "Tsetse flies, which spread sleeping sickness, make cattle rearing hard in the forest zone.",
+   "topic": "Agriculture, forestry and fishing"
+  },
+  {
+   "number": 50,
+   "text": "The location of market gardening near large cities is best explained by",
+   "options": {
+    "A": "Availability of power",
+    "B": "Fertile soil",
+    "C": "Perishability of products",
+    "D": "Efficient transportation"
+   },
+   "answer": "C",
+   "explanation": "Vegetables are perishable, so they are grown near the city markets.",
+   "topic": "Agriculture, forestry and fishing"
+  }
+ ]
+}

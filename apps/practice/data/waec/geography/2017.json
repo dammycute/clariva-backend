@@ -1,0 +1,672 @@
+{
+ "exam": "waec",
+ "subject": "Geography",
+ "year": 2017,
+ "source": "myschool.ng WAEC Geography",
+ "questions": [
+  {
+   "number": 1,
+   "text": "The scale of the map above in representative fraction (RF) is",
+   "options": {
+    "A": "1 : 25,000",
+    "B": "1 : 50,000",
+    "C": "1 : 150,000",
+    "D": "1 : 250,000"
+   },
+   "answer": "B",
+   "explanation": "Use the map of Irewa District. Read the linear scale under the map and write it as a ratio of map distance to ground distance. The key gives 1 : 50,000.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2017-1.png"
+  },
+  {
+   "number": 2,
+   "text": "The crowfly distance from Doba to Sasi is approximately",
+   "options": {
+    "A": "7.5km",
+    "B": "6.0km",
+    "C": "5.5km",
+    "D": "4.5km"
+   },
+   "answer": "C",
+   "explanation": "Use the map of Irewa District. Measure the straight line from Doba to Sasi and convert it with the scale: about 5.5 km.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2017-2.png"
+  },
+  {
+   "number": 3,
+   "text": "What is the direction of IREWA and Oki?",
+   "options": {
+    "A": "North-east",
+    "B": "North",
+    "C": "South",
+    "D": "South-East"
+   },
+   "answer": "D",
+   "explanation": "Use the map of Irewa District. Oki lies to the north-west of Irewa, so Irewa is to the south-east of Oki.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2017-3.png"
+  },
+  {
+   "number": 4,
+   "text": "The symbol A950 to the north-east of IREWA is",
+   "options": {
+    "A": "bench mark",
+    "B": "spot height",
+    "C": "beacon",
+    "D": "trigonometrical station"
+   },
+   "answer": "D",
+   "explanation": "Use the map of Irewa District. A triangle with a height beside it marks a trigonometrical station, a survey point.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2017-4.png"
+  },
+  {
+   "number": 5,
+   "text": "The feature marked H on the map can best be described as a",
+   "options": {
+    "A": "plateau",
+    "B": "conical hill",
+    "C": "scarp",
+    "D": "ridge"
+   },
+   "answer": "B",
+   "explanation": "Use the map of Irewa District. H is a single high point ringed by closed contours that rise to a peak: a conical hill.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2017-5.png"
+  },
+  {
+   "number": 6,
+   "text": "Which of the following settlements is located at the highest altitude?",
+   "options": {
+    "A": "Doba",
+    "B": "Duba",
+    "C": "Sasi",
+    "D": "Oki"
+   },
+   "answer": "D",
+   "explanation": "Use the map of Irewa District. Compare the contours around each settlement. Oki sits on the highest ground.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2017-6.png"
+  },
+  {
+   "number": 7,
+   "text": "The most likely occupation of the people of Oki is",
+   "options": {
+    "A": "fishing",
+    "B": "mining",
+    "C": "farming",
+    "D": "lumbering"
+   },
+   "answer": "C",
+   "explanation": "Use the map of Irewa District. The land around Oki has scattered cultivation symbols, so the people mostly farm.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2017-7.png"
+  },
+  {
+   "number": 8,
+   "text": "Which of the following best explains the growth of IREWA?",
+   "options": {
+    "A": "Nodal town",
+    "B": "Centre of plantation agriculture",
+    "C": "Good climate",
+    "D": "Industrial town"
+   },
+   "answer": "A",
+   "explanation": "Use the map of Irewa District. Several roads and footpaths meet at Irewa, so it grew as a nodal town.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2017-8.png"
+  },
+  {
+   "number": 9,
+   "text": "The most probable reason for the construction of the road from IREWA through Sasi to the plantation is",
+   "options": {
+    "A": "because a large percentage of the population lives in Sasi",
+    "B": "to provide a means of transporting fish from Sasi to IREWA",
+    "C": "to carry the farmers from Sasi to IREWA",
+    "D": "to evacuate farm products from the plantation to the market at IREWA"
+   },
+   "answer": "D",
+   "explanation": "Use the map of Irewa District. The road links the plantation to Irewa, so farm produce can be carried to the market there.",
+   "topic": "Map reading"
+  },
+  {
+   "number": 10,
+   "text": "Which of the following towns may not be visible from the feature marked H?",
+   "options": {
+    "A": "Sasi",
+    "B": "Doba",
+    "C": "Duba",
+    "D": "Oki"
+   },
+   "answer": "D",
+   "explanation": "Use the map of Irewa District. A hill lies between H and Oki, so Oki is hidden from H.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2017-10.png"
+  },
+  {
+   "number": 11,
+   "text": "Which of the following methods of representing statistical data would be most suitable for showing annual production of rice on a month-to-month basis?",
+   "options": {
+    "A": "Line graph",
+    "B": "Pie chart",
+    "C": "Bar graph",
+    "D": "Flow chart"
+   },
+   "answer": "C",
+   "explanation": "Monthly totals are best compared with a simple bar graph, one bar per month.",
+   "topic": "Statistical maps and diagrams"
+  },
+  {
+   "number": 12,
+   "text": "Which of the following types of bar graphs shows increases and decreases compared with a given average?",
+   "options": {
+    "A": "Divided bar graph",
+    "B": "Group bar graph",
+    "C": "Divergent bar graph",
+    "D": "Percentage bar graph"
+   },
+   "answer": "A",
+   "explanation": "A divergent bar graph draws bars above and below a line for the average, showing rises and falls.",
+   "topic": "Statistical maps and diagrams",
+   "check": "A divergent bar graph (C) shows rises and falls against an average; the key gives a divided bar graph (A)."
+  },
+  {
+   "number": 13,
+   "text": "Simple bar graphs can most suitably be used to represent all the following except",
+   "options": {
+    "A": "Value of a country's leading exports and imports",
+    "B": "distribution of population in a country",
+    "C": "month by month rainfall records of towns",
+    "D": "values of various foodstuffs produced in a country"
+   },
+   "answer": "A",
+   "explanation": "Exports and imports are two sets of values for each item, so they need a group (compound) bar graph, not a simple one.",
+   "topic": "Statistical maps and diagrams"
+  },
+  {
+   "number": 14,
+   "text": "The temperature of the environment changes with",
+   "options": {
+    "A": "erosion",
+    "B": "altitude",
+    "C": "mass wasting",
+    "D": "longitude"
+   },
+   "answer": "B",
+   "explanation": "Temperature falls as altitude rises, about 6.5 °C for every 1,000 m.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 15,
+   "text": "The degree of longitude through which the Earth spins within 3hours is",
+   "options": {
+    "A": "15°",
+    "B": "30°",
+    "C": "45°",
+    "D": "60°"
+   },
+   "answer": "C",
+   "explanation": "The earth turns 15° every hour. In 3 hours it turns 3 × 15° = 45°.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 16,
+   "text": "An example of physical weathering process is",
+   "options": {
+    "A": "carbonation",
+    "B": "exfoliation",
+    "C": "hydration",
+    "D": "hydrolysis"
+   },
+   "answer": "B",
+   "explanation": "Exfoliation is the peeling of rock layers by heating and cooling, a physical process. The others are chemical.",
+   "topic": "Weathering and soils"
+  },
+  {
+   "number": 17,
+   "text": "Which of the following rocks is sedimentary?",
+   "options": {
+    "A": "Coal",
+    "B": "Gneiss",
+    "C": "Granite",
+    "D": "Marble"
+   },
+   "answer": "A",
+   "explanation": "Coal forms from layers of plant remains pressed together, so it is a sedimentary rock.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 18,
+   "text": "Granitic rocks contain",
+   "options": {
+    "A": "silica and aluminium",
+    "B": "silica and iron",
+    "C": "magnesium and copper",
+    "D": "copper and bauxite"
+   },
+   "answer": "B",
+   "explanation": "Granite is a light acid rock of the sial layer, made mainly of silica and aluminium.",
+   "topic": "Rocks and earth movements",
+   "check": "Granite is made mainly of silica and aluminium (A); the key gives silica and iron (B)."
+  },
+  {
+   "number": 19,
+   "text": "Chemical weathering can take place most effectively when the conditions are",
+   "options": {
+    "A": "cold and dry",
+    "B": "hot and wet",
+    "C": "cold and wet",
+    "D": "hot and dry"
+   },
+   "answer": "C",
+   "explanation": "Chemical reactions run fastest where it is hot and wet, as in the tropical rainforest.",
+   "topic": "Weathering and soils",
+   "check": "Chemical weathering is fastest when hot and wet (B); the key gives cold and wet (C)."
+  },
+  {
+   "number": 20,
+   "text": "The temperature at the foot of a mountain is 20°C. If the mountain is 6,000 metres above sea level, what will be the approximate temperature at the top of the mountain?",
+   "options": {
+    "A": "- 19.0°C",
+    "B": "-16.0°C",
+    "C": "14.0°C",
+    "D": "19.0°C"
+   },
+   "answer": "A",
+   "explanation": "Temperature falls about 6.5 °C per 1,000 m. 6 × 6.5 = 39 °C, so 20 − 39 = −19 °C.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 21,
+   "text": "The planet which revolves round the sun in a clockwise direction is",
+   "options": {
+    "A": "jupiter",
+    "B": "mars",
+    "C": "saturn",
+    "D": "uranus"
+   },
+   "answer": "D",
+   "explanation": "Uranus (and Venus) spin the opposite way to the other planets. The key gives Uranus.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 22,
+   "text": "Under the Greek system of climatic classification, the world is divided into",
+   "options": {
+    "A": "hot, temperate and dry zones",
+    "B": "torrid, equatorial and dry zones",
+    "C": "temperate, frigid and hot zones",
+    "D": "torrid, temperate and frigid zones"
+   },
+   "answer": "D",
+   "explanation": "The Greeks split the world into the torrid (hot), temperate and frigid (cold) zones.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 23,
+   "text": "\"It is a pinnacle of calcium that grows from the floor of limestone cave.\" This is a description of",
+   "options": {
+    "A": "clint",
+    "B": "stalagmite",
+    "C": "stalactite",
+    "D": "stump"
+   },
+   "answer": "B",
+   "explanation": "A stalagmite grows up from the cave floor; a stalactite hangs from the roof.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 24,
+   "text": "What is the shape of the Earth?",
+   "options": {
+    "A": "Geoid",
+    "B": "Eclipse",
+    "C": "Round",
+    "D": "Cuboid"
+   },
+   "answer": "A",
+   "explanation": "The earth is a geoid: a sphere slightly flattened at the poles and bulging at the equator.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 25,
+   "text": "Which of the following processes is associated with the ejection of magma and other related materials from deep below the Earth onto the Earth's surface?",
+   "options": {
+    "A": "Sedimentation",
+    "B": "Folding",
+    "C": "Metamorphism",
+    "D": "Vulcanicity"
+   },
+   "answer": "D",
+   "explanation": "Vulcanicity is the movement of magma and gases from inside the earth onto its surface.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 26,
+   "text": "The steep-sided flat-floored valley in hot deserts through which occasional flash floods flow is known as",
+   "options": {
+    "A": "bajada",
+    "B": "headland",
+    "C": "playa",
+    "D": "wadi"
+   },
+   "answer": "C",
+   "explanation": "A wadi is a steep-sided, flat-floored desert valley that floods only after rare storms.",
+   "topic": "Landforms and processes",
+   "check": "A steep-sided, flat-floored desert valley is a wadi (D); the key gives playa (C)."
+  },
+  {
+   "number": 27,
+   "text": "Which of the following features is of volcanic origin?",
+   "options": {
+    "A": "Sill",
+    "B": "Zeugen",
+    "C": "Loess",
+    "D": "Gorge"
+   },
+   "answer": "A",
+   "explanation": "A sill is magma that cooled in a flat sheet between rock layers, so it is volcanic.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 28,
+   "text": "Rocks in the inner core of the Earth are rich in",
+   "options": {
+    "A": "iron and nickel",
+    "B": "nickel and magnesium",
+    "C": "lead and iron",
+    "D": "nickel and lead"
+   },
+   "answer": "B",
+   "explanation": "The core is made mainly of nickel and iron (nife).",
+   "topic": "The earth and the solar system",
+   "check": "The inner core is rich in iron and nickel (A); the key gives nickel and magnesium (B)."
+  },
+  {
+   "number": 29,
+   "text": "Which of the following conditions occur during equinox?",
+   "options": {
+    "A": "The tropic of Cancer experiences longer day than the tropic of Capricon",
+    "B": "All places across the globe experience equal lengths of day and nights",
+    "C": "The length of day at the Equator is shorter than the tropic of Cancer",
+    "D": "The moon is star-shaped all through the night all over the world"
+   },
+   "answer": "B",
+   "explanation": "At the equinox the sun is overhead at the equator, so day and night are equal everywhere.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 30,
+   "text": "The sea water thrown up the beaches by the breaking waves is called",
+   "options": {
+    "A": "shore",
+    "B": "undertow",
+    "C": "swash"
+   },
+   "answer": "A",
+   "explanation": "The rush of water up the beach after a wave breaks is the swash; the water flowing back is the backwash.",
+   "topic": "Oceans and water",
+   "check": "Water thrown up the beach by a breaking wave is the swash (C); the key gives shore (A)."
+  },
+  {
+   "number": 31,
+   "text": "Which type of rainfall occurs when two air masses of different temperature and other physical properties meet?",
+   "options": {
+    "A": "Orographic",
+    "B": "Relief",
+    "C": "Cyclonic",
+    "D": "Convectional"
+   },
+   "answer": "C",
+   "explanation": "Cyclonic (frontal) rain forms where warm and cold air masses meet and the warm air is forced up.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 32,
+   "text": "Two towns X and Y are situated on the Equator. If town X is on the Greenwich Meridienand town Y is on longitude 45°E, what will be the town Y, if the time at town X is 4.00pm?",
+   "options": {
+    "A": "3.00pm",
+    "B": "5.00pm",
+    "C": "6.00pm",
+    "D": "7.00pm"
+   },
+   "answer": "D",
+   "explanation": "Each 15° east adds 1 hour. 45° is 3 hours, so 4.00 pm + 3 h = 7.00 pm.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 33,
+   "text": "Mountain of denudation is another term for",
+   "options": {
+    "A": "volcanic mountain",
+    "B": "fold mountain",
+    "C": "block mountain",
+    "D": "residual mountain"
+   },
+   "answer": "D",
+   "explanation": "A residual mountain is what is left after erosion wears down the land around it.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 34,
+   "text": "When the moon comes in between the Earth and the sun in a perfect line, which of the following eclipse occurs?",
+   "options": {
+    "A": "Partial",
+    "B": "Full",
+    "C": "Solar",
+    "D": "Lunar"
+   },
+   "answer": "C",
+   "explanation": "When the moon passes between the sun and the earth it blocks the sun: a solar eclipse.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 35,
+   "text": "Which of the following desert landforms is associated with wind deposition?",
+   "options": {
+    "A": "Butte",
+    "B": "Yardang",
+    "C": "Wadi",
+    "D": "Barchan"
+   },
+   "answer": "D",
+   "explanation": "A barchan is a crescent-shaped sand dune built by wind deposition.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 36,
+   "text": "Factors which influence the practice of irrigation include all except",
+   "options": {
+    "A": "unreliable rainfall",
+    "B": "high rainfall",
+    "C": "need for more food",
+    "D": "presence of fertile soil"
+   },
+   "answer": "B",
+   "explanation": "Irrigation is needed where rain is low or unreliable, not where it is high.",
+   "topic": "Agriculture, forestry and fishing"
+  },
+  {
+   "number": 37,
+   "text": "Which of the following is a service industry?",
+   "options": {
+    "A": "Banking industry",
+    "B": "Food processing plant",
+    "C": "Cement factory",
+    "D": "Pharmaceutical industry"
+   },
+   "answer": "A",
+   "explanation": "Banking provides a service, not a physical product.",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 38,
+   "text": "A negative effect of mineral exploitation is",
+   "options": {
+    "A": "afforestation",
+    "B": "hydration",
+    "C": "pollution",
+    "D": "oxidation"
+   },
+   "answer": "C",
+   "explanation": "Mining and processing minerals pollute land, water and air.",
+   "topic": "Minerals and energy"
+  },
+  {
+   "number": 39,
+   "text": "The system of agriculture which combines the growing of crops and rearing of animals is known as",
+   "options": {
+    "A": "dairy farming",
+    "B": "mixed cropping",
+    "C": "mixed farming",
+    "D": "shifting cultivation"
+   },
+   "answer": "C",
+   "explanation": "Mixed farming means growing crops and keeping animals on the same farm.",
+   "topic": "Agriculture, forestry and fishing"
+  },
+  {
+   "number": 40,
+   "text": "Which of the following statements is true of transhumance?",
+   "options": {
+    "A": "It is the seasonal migration of animal rearers in mountainous areas",
+    "B": "It is practised by the Europeans",
+    "C": "It involves the growing of specialised crops",
+    "D": "It is another name for mixed farming"
+   },
+   "answer": "A",
+   "explanation": "Transhumance is the seasonal movement of herders and their animals, for example up and down mountains.",
+   "topic": "Agriculture, forestry and fishing"
+  },
+  {
+   "number": 41,
+   "text": "Most rural settlements in developing countries of Africa",
+   "options": {
+    "A": "are nucleated",
+    "B": "are dispersed",
+    "C": "have dense transport systems",
+    "D": "have satellite towns"
+   },
+   "answer": "B",
+   "explanation": "Most rural homesteads in Africa are spread out near the farmland: dispersed settlement.",
+   "topic": "Settlement"
+  },
+  {
+   "number": 42,
+   "text": "Which of the following environmental resources is non-renewable?",
+   "options": {
+    "A": "Rain",
+    "B": "Mineral",
+    "C": "Water",
+    "D": "Oxygen"
+   },
+   "answer": "B",
+   "explanation": "Minerals take millions of years to form, so once mined they cannot be replaced.",
+   "topic": "Environment and ecosystems"
+  },
+  {
+   "number": 43,
+   "text": "A town which is situated at the meeting point of roads is termed",
+   "options": {
+    "A": "nodal",
+    "B": "port",
+    "C": "confluence",
+    "D": "gap"
+   },
+   "answer": "A",
+   "explanation": "A nodal town grows where several routes meet.",
+   "topic": "Settlement"
+  },
+  {
+   "number": 44,
+   "text": "A major problem of air transportation in developing countries is",
+   "options": {
+    "A": "inadequate passengers",
+    "B": "slow speed",
+    "C": "inadequate capital",
+    "D": "inadequate space for cargo"
+   },
+   "answer": "C",
+   "explanation": "Airports and aircraft are very costly, and many developing countries lack the capital.",
+   "topic": "Transport and communication"
+  },
+  {
+   "number": 45,
+   "text": "All these factors determine what a country can produce except",
+   "options": {
+    "A": "size of the country",
+    "B": "technology",
+    "C": "climate",
+    "D": "natural endowment"
+   },
+   "answer": "A",
+   "explanation": "Technology, climate and natural resources decide what a country can produce; its size does not.",
+   "topic": "Trade and tourism"
+  },
+  {
+   "number": 46,
+   "text": "Which of the following best explains the rapid urban population growth in developing countries in Africa?",
+   "options": {
+    "A": "Urban areas have more medical facilities",
+    "B": "Many people migrate to urban areas in search of jobs",
+    "C": "Urban areas have more living spaces",
+    "D": "There is greater security in urban areas"
+   },
+   "answer": "B",
+   "explanation": "Most people move to towns looking for jobs, which drives fast urban growth.",
+   "topic": "Population"
+  },
+  {
+   "number": 47,
+   "text": "Which of the following environmental hazards is prevalent in the coastal areas?",
+   "options": {
+    "A": "Drought",
+    "B": "Deforestation",
+    "C": "Pollution",
+    "D": "Flooding"
+   },
+   "answer": "D",
+   "explanation": "Low coastal land is easily flooded by the sea and by rivers.",
+   "topic": "Environment and ecosystems"
+  },
+  {
+   "number": 48,
+   "text": "Commodities which are used in world trade exclude",
+   "options": {
+    "A": "agricultural goods",
+    "B": "manufactured goods",
+    "C": "mineral resources",
+    "D": "human trafficking"
+   },
+   "answer": "D",
+   "explanation": "Human trafficking is a crime, not a lawful commodity of world trade.",
+   "topic": "Trade and tourism"
+  },
+  {
+   "number": 49,
+   "text": "The Ruhr industrial area in Germany is noted for the production of",
+   "options": {
+    "A": "iron and steel",
+    "B": "vehicles",
+    "C": "petroleum products",
+    "D": "copper and aluminium"
+   },
+   "answer": "A",
+   "explanation": "The Ruhr grew on coal and iron ore and is famous for iron and steel.",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 50,
+   "text": "Which of the following criteria is not important in distinguishing between a village and a town?",
+   "options": {
+    "A": "Geographical situation",
+    "B": "Population size",
+    "C": "Range of functions",
+    "D": "Variety of activities"
+   },
+   "answer": "A",
+   "explanation": "Villages and towns differ by population, functions and activities, not by their geographical setting.",
+   "topic": "Settlement"
+  }
+ ]
+}

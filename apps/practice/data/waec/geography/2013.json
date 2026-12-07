@@ -1,0 +1,497 @@
+{
+ "exam": "waec",
+ "subject": "Geography",
+ "year": 2013,
+ "source": "myschool.ng WAEC Geography",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Which of the following planets is the farthest from the sun in the solar system?",
+   "options": {
+    "A": "Mars",
+    "B": "Mercury",
+    "C": "Neptune",
+    "D": "Pluto"
+   },
+   "answer": "D",
+   "explanation": "The key gives Pluto, which was counted as a planet when this was set.",
+   "topic": "The earth and the solar system",
+   "check": "Pluto (D) was reclassified as a dwarf planet in 2006; the farthest planet is now Neptune (C)."
+  },
+  {
+   "number": 2,
+   "text": "What will be the local time in Nigeria 15^oE when the time is 7.00 p.m. in town Y 30^oW?",
+   "options": {
+    "A": "9.00 a.m",
+    "B": "10.00 p.m",
+    "C": "10.36 a.m",
+    "D": "10.36p.m"
+   },
+   "answer": "B",
+   "explanation": "15°E and 30°W are 45° apart, which is 45 ÷ 15 = 3 hours. Nigeria is east, so ahead: 7.00 pm + 3 hours = 10.00 pm.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 3,
+   "text": "What is the approximate distance between two places if one is located on 11^oN and the other on 5^oS on the same longitude?",
+   "options": {
+    "A": "211 km",
+    "B": "1,110 km",
+    "C": "1,776 km",
+    "D": "1,976 km"
+   },
+   "answer": "C",
+   "explanation": "The places are 11 + 5 = 16° of latitude apart. One degree is about 111 km: 16 × 111 = 1,776 km.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 4,
+   "text": "The horizontal displacement of blocks of the earth's crust along a fault plane is called",
+   "options": {
+    "A": "tear faulting",
+    "B": "reverse faulting",
+    "C": "normal faulting",
+    "D": "isostatic adjustment"
+   },
+   "answer": "C",
+   "explanation": "The key gives normal faulting.",
+   "topic": "Rocks and earth movements",
+   "check": "Horizontal movement along a fault is tear (strike-slip) faulting (A); the key gives normal faulting (C)."
+  },
+  {
+   "number": 5,
+   "text": "The section of the external structure of the earth's that supports life is the",
+   "options": {
+    "A": "biosphere",
+    "B": "atmosphere",
+    "C": "lithosphere",
+    "D": "barysphere"
+   },
+   "answer": "A",
+   "explanation": "The biosphere is the zone of the earth that supports life.",
+   "topic": "Environment and ecosystems"
+  },
+  {
+   "number": 6,
+   "text": "Which of the following are examples of metamorphic rocks?",
+   "options": {
+    "A": "Basalt and gabbro",
+    "B": "Gneiss and quartzite",
+    "C": "Granite and gabbro",
+    "D": "Gneiss and basalt"
+   },
+   "answer": "B",
+   "explanation": "Gneiss and quartzite are metamorphic. Basalt, gabbro and granite are igneous.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 7,
+   "text": "The name of the volcanic rock which often forms the root of fold mountains is called",
+   "options": {
+    "A": "Batholith",
+    "B": "Dyke",
+    "C": "Sill",
+    "D": "Lopolith"
+   },
+   "answer": "A",
+   "explanation": "A batholith is a huge mass of intruded igneous rock that often forms the root of fold mountains.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 8,
+   "text": "Which of the following is the most important weathering process in Karst regions?",
+   "options": {
+    "A": "Hydrolysis",
+    "B": "Oxidation",
+    "C": "Hydration",
+    "D": "Carbonation"
+   },
+   "answer": "D",
+   "explanation": "In karst (limestone) areas, carbonation, rain water dissolving limestone, is the main weathering.",
+   "topic": "Weathering and soils"
+  },
+  {
+   "number": 9,
+   "text": "Which of the following mass wasting process results in curved tree trunks and leaning telegraphy poles?",
+   "options": {
+    "A": "Rock fall",
+    "B": "Earth flow",
+    "C": "Soil creep",
+    "D": "Mud flow"
+   },
+   "answer": "A",
+   "explanation": "The key gives rock fall.",
+   "topic": "Landforms and processes",
+   "check": "Curved tree trunks and leaning poles are signs of soil creep (C); the key gives rock fall (A)."
+  },
+  {
+   "number": 10,
+   "text": "Which of the following are circular depressions formed on the bed of a river in its upper course by pebbles carried by the river?",
+   "options": {
+    "A": "Potholes",
+    "B": "Plunge pools",
+    "C": "Gorges",
+    "D": "Rapids"
+   },
+   "answer": "C",
+   "explanation": "The key gives gorges.",
+   "topic": "Landforms and processes",
+   "check": "Circular hollows drilled in a riverbed by pebbles are potholes (A); the key gives gorges (C)."
+  },
+  {
+   "number": 11,
+   "text": "Through what process are rift valleys formed?",
+   "options": {
+    "A": "Folding",
+    "B": "Erosion",
+    "C": "Faulting",
+    "D": "Weathering"
+   },
+   "answer": "C",
+   "explanation": "Rift valleys are formed by faulting.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 12,
+   "text": "The process by which rocks are disintegrated by physical and chemical means in situ is known as",
+   "options": {
+    "A": "depositions.",
+    "B": "erosion",
+    "C": "transportation",
+    "D": "weathering"
+   },
+   "answer": "D",
+   "explanation": "Weathering breaks rocks down in place (in situ).",
+   "topic": "Weathering and soils"
+  },
+  {
+   "number": 13,
+   "text": "Which of the following is a feature commonly found in the youthful stage of a river?",
+   "options": {
+    "A": "Levee",
+    "B": "Delta",
+    "C": "Oxbow lake",
+    "D": "Interlocking spur"
+   },
+   "answer": "D",
+   "explanation": "Interlocking spurs are found in a river's youthful (upper) stage.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 14,
+   "text": "The shallow part of the sea adjoining the coast is called",
+   "options": {
+    "A": "continental shelf",
+    "B": "continental slope",
+    "C": "oceanic island",
+    "D": "oceanic plateau"
+   },
+   "answer": "B",
+   "explanation": "The key gives the continental slope.",
+   "topic": "Oceans and water",
+   "check": "The shallow sea next to the coast is the continental shelf (A); the key gives the continental slope (B)."
+  },
+  {
+   "number": 15,
+   "text": "Most warm ocean currents flow",
+   "options": {
+    "A": "in tropical seas",
+    "B": "from the Equator",
+    "C": "to the Equator",
+    "D": "in high latitudes"
+   },
+   "answer": "B",
+   "explanation": "Warm ocean currents flow away from the equator.",
+   "topic": "Oceans and water"
+  },
+  {
+   "number": 16,
+   "text": "Hail, fog, dew and frost are all forms of",
+   "options": {
+    "A": "rainfall",
+    "B": "cloud",
+    "C": "water vapour",
+    "D": "precipitation"
+   },
+   "answer": "D",
+   "explanation": "Hail, fog, dew and frost are forms of precipitation (condensation).",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 17,
+   "text": "Which of the following elements of weather and climate is matched with the wrong measuring instrument?",
+   "options": {
+    "A": "Wind direction and wind vane",
+    "B": "Temperature and thermometer",
+    "C": "Humidity and barometer",
+    "D": "Rainfall and raingauge"
+   },
+   "answer": "C",
+   "explanation": "Humidity is measured with a hygrometer; a barometer measures pressure.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 18,
+   "text": "Through which of the following processes does solar energy warm the earth;s surface?",
+   "options": {
+    "A": "Refraction",
+    "B": "Convection",
+    "C": "Conduction",
+    "D": "Radiation"
+   },
+   "answer": "D",
+   "explanation": "Solar energy reaches and warms the earth by radiation.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 19,
+   "text": "The release of harmful substances into the environment is called",
+   "options": {
+    "A": "floodig",
+    "B": "drought",
+    "C": "harmattan",
+    "D": "pollution"
+   },
+   "answer": "D",
+   "explanation": "Pollution is the release of harmful substances into the environment.",
+   "topic": "Environment and ecosystems"
+  },
+  {
+   "number": 20,
+   "text": "Which of the following is the most important agent of erosion in humid regions?",
+   "options": {
+    "A": "fog",
+    "B": "wind",
+    "C": "lce",
+    "D": "Running water"
+   },
+   "answer": "C",
+   "explanation": "The key gives ice.",
+   "topic": "Landforms and processes",
+   "check": "Running water (D) is the main agent of erosion in humid regions; the key gives ice (C)."
+  },
+  {
+   "number": 21,
+   "text": "What pollution is caused by all the following except",
+   "options": {
+    "A": "treated sewage",
+    "B": "industrial waste",
+    "C": "oil spillage",
+    "D": "fishing with chemicals"
+   },
+   "answer": "A",
+   "explanation": "Treated sewage is cleaned before release, so it does not pollute like the others.",
+   "topic": "Environment and ecosystems"
+  },
+  {
+   "number": 22,
+   "text": "'' The climate is constantly warm, rainfall is relatively abundant with double maxima, there is no month without rain'' These are the characteristics of the",
+   "options": {
+    "A": "Monsoon climate",
+    "B": "Warm temperate climate",
+    "C": "Equatorial climate",
+    "D": "Mediterranean climate"
+   },
+   "answer": "C",
+   "explanation": "Constant warmth, two rain peaks and no dry month describe the equatorial climate.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 23,
+   "text": "Which of the following climatic types has the smallest annual range of temperature?",
+   "options": {
+    "A": "Cool temperate",
+    "B": "Warm temperate",
+    "C": "Tropical desert",
+    "D": "Equatorial"
+   },
+   "answer": "A",
+   "explanation": "The key gives the cool temperate climate.",
+   "topic": "Weather and climate",
+   "check": "The equatorial climate (D) has the smallest annual range of temperature; the key gives cool temperate (A)."
+  },
+  {
+   "number": 24,
+   "text": "Which of the is the first stage in the process of lumbering?",
+   "options": {
+    "A": "Trees are cut into logs",
+    "B": "Suitable species are identified",
+    "C": "Trees are felled with power saw",
+    "D": "Platforms are built for buttress trees"
+   },
+   "answer": "B",
+   "explanation": "Lumbering begins by identifying suitable tree species.",
+   "topic": "Agriculture, forestry and fishing"
+  },
+  {
+   "number": 25,
+   "text": "Which of the criteria is not important in distinguishing between a village and a town?",
+   "options": {
+    "A": "Geographical situation",
+    "B": "Population size",
+    "C": "Social amenities",
+    "D": "Variety of activities"
+   },
+   "answer": "A",
+   "explanation": "Villages and towns differ in size, amenities and functions, not in geographical situation.",
+   "topic": "Settlement"
+  },
+  {
+   "number": 26,
+   "text": "The number of persons per square kilometer of land is called",
+   "options": {
+    "A": "total population",
+    "B": "high population",
+    "C": "population density",
+    "D": "optimum population"
+   },
+   "answer": "C",
+   "explanation": "Population density is the number of people per square kilometre.",
+   "topic": "Population"
+  },
+  {
+   "number": 27,
+   "text": "Which of the following is a disadvantage of high population density?",
+   "options": {
+    "A": "Unemployment",
+    "B": "Low cirme rate",
+    "C": "Low pressure on social amenties",
+    "D": "Regular flow of traffic"
+   },
+   "answer": "A",
+   "explanation": "Unemployment is a disadvantage of high population density.",
+   "topic": "Population"
+  },
+  {
+   "number": 28,
+   "text": "Which factor of industrial location explains the establishment of cement industries near areas of limestone deposit? Proximity to",
+   "options": {
+    "A": "power",
+    "B": "source of raw materials",
+    "C": "market",
+    "D": "income sources"
+   },
+   "answer": "B",
+   "explanation": "Cement factories are sited near limestone, their bulky raw material.",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 29,
+   "text": "Which of the following modes of transportation provides door-to-door services?",
+   "options": {
+    "A": "road transport",
+    "B": "rail transport",
+    "C": "ocean transport",
+    "D": "air transport"
+   },
+   "answer": "A",
+   "explanation": "Road transport gives door-to-door service.",
+   "topic": "Transport and communication"
+  },
+  {
+   "number": 30,
+   "text": "African rivers exhibit the following characteristics except",
+   "options": {
+    "A": "that they have their sources in the interior highlands",
+    "B": "the presence of rapids and waterfalls on their courses",
+    "C": "that they exhibit seasonal variations in water volume",
+    "D": "that they have great depths"
+   },
+   "answer": "D",
+   "explanation": "African rivers rise in interior highlands, have rapids and change with the seasons. They are not noted for great depth.",
+   "topic": "World regional geography"
+  },
+  {
+   "number": 31,
+   "text": "What method of mining is used for extracting petroleum in Africa?",
+   "options": {
+    "A": "Crushing",
+    "B": "Drilling",
+    "C": "Adit",
+    "D": "Open cast"
+   },
+   "answer": "B",
+   "explanation": "Petroleum is extracted by drilling.",
+   "topic": "Minerals and energy"
+  },
+  {
+   "number": 32,
+   "text": "What factor accounts for the slow rate of industrial development in Tropical Africa?",
+   "options": {
+    "A": "Inadequate capital",
+    "B": "Availability of essential social services",
+    "C": "Adequate skilled labour",
+    "D": "Modern technology"
+   },
+   "answer": "A",
+   "explanation": "Lack of capital slows industry in tropical Africa.",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 33,
+   "text": "What is the name of the local wind that blows in West Africa between November and February?",
+   "options": {
+    "A": "Harmattan",
+    "B": "Chinook",
+    "C": "Monsoon wind",
+    "D": "Land breeze"
+   },
+   "answer": "A",
+   "explanation": "The harmattan blows from November to February.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 34,
+   "text": "Which of the following vegetation belts in Africa is the most extensive?",
+   "options": {
+    "A": "Mediterranean forest",
+    "B": "Temperate grassland",
+    "C": "Savannnah",
+    "D": "Temperate forest"
+   },
+   "answer": "C",
+   "explanation": "The savanna is the most extensive vegetation belt in Africa.",
+   "topic": "Vegetation"
+  },
+  {
+   "number": 35,
+   "text": "Through which of the following sea routes is crude oil from West Africa transported to European markets?",
+   "options": {
+    "A": "the panama canal route",
+    "B": "the cape route",
+    "C": "the suez canal route",
+    "D": "the North Atlantic route"
+   },
+   "answer": "D",
+   "explanation": "West African crude oil goes to Europe by the North Atlantic route.",
+   "topic": "Trade and tourism"
+  },
+  {
+   "number": 36,
+   "text": "Which of the following towns has winter rainfall and summer drought?",
+   "options": {
+    "A": "Banjul",
+    "B": "Cape Town",
+    "C": "Lagos",
+    "D": "Accra"
+   },
+   "answer": "D",
+   "explanation": "The key gives Accra.",
+   "topic": "Weather and climate",
+   "check": "Winter rain and summer drought is the Mediterranean climate of Cape Town (B); the key gives Accra (D)."
+  },
+  {
+   "number": 37,
+   "text": "Favourable factors for lumbering in Africa include all the following except",
+   "options": {
+    "A": "high demand for tropical timber",
+    "B": "presence of many economic trees",
+    "C": "high demand for fuel wood",
+    "D": "inaccessible equatorial forest"
+   },
+   "answer": "D",
+   "explanation": "Inaccessible forest hinders lumbering; it is not a favourable factor.",
+   "topic": "Agriculture, forestry and fishing"
+  }
+ ]
+}

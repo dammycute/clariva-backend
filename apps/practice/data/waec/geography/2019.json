@@ -1,0 +1,675 @@
+{
+ "exam": "waec",
+ "subject": "Geography",
+ "year": 2019,
+ "source": "myschool.ng WAEC Geography",
+ "questions": [
+  {
+   "number": 1,
+   "text": "What is the contour interval of the map?",
+   "options": {
+    "A": "50 m",
+    "B": "100 m",
+    "C": "150 m",
+    "D": "400 m"
+   },
+   "answer": "B",
+   "explanation": "Use the map of Nity District. Read two neighbouring contour values: they differ by 100 m.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2019-1.png"
+  },
+  {
+   "number": 2,
+   "text": "What is the scale of the map in statement form?",
+   "options": {
+    "A": "one centimeter on the map represents half kilometer on the ground",
+    "B": "One centimeter on the map represents one kilometer on the ground.",
+    "C": "One centimeter on the map represents five kilometers on the ground",
+    "D": "One centimeter on the map represents fifteen kilometers on the ground."
+   },
+   "answer": "A",
+   "explanation": "Use the map of Nity District. The scale is 1:50,000, so 1 cm stands for 50,000 cm = 0.5 km.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2019-2.png"
+  },
+  {
+   "number": 3,
+   "text": "The approximate length of R. Ofon is",
+   "options": {
+    "A": "18.3 km",
+    "B": "16.5 km",
+    "C": "6.6 km",
+    "D": "3.0 km"
+   },
+   "answer": "A",
+   "explanation": "Use the map of Nity District. Follow the river with a string and convert with the scale. The key gives about 18.3 km.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2019-3.png"
+  },
+  {
+   "number": 4,
+   "text": "Which of the following settlements is nodal?",
+   "options": {
+    "A": "Beace",
+    "B": "Hop",
+    "C": "Proga",
+    "D": "NITY"
+   },
+   "answer": "D",
+   "explanation": "Use the map of Nity District. Several roads meet at Nity, so it is the nodal settlement.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2019-4.png"
+  },
+  {
+   "number": 5,
+   "text": "The highest elevation in the mapped area is approximately",
+   "options": {
+    "A": "800 m",
+    "B": "900 m",
+    "C": "1250 m",
+    "D": "1400 m"
+   },
+   "answer": "C",
+   "explanation": "Use the map of Nity District. The highest closed contours are on the hill in the west, about 1,250 m.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2019-5.png"
+  },
+  {
+   "number": 6,
+   "text": "What is the relief feature marked X?",
+   "options": {
+    "A": "Ridge",
+    "B": "Plateau",
+    "C": "Knoll",
+    "D": "Gorge"
+   },
+   "answer": "C",
+   "explanation": "Use the map of Nity District. X is a small, low, rounded hill shown by closed contours: a knoll.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2019-6.png"
+  },
+  {
+   "number": 7,
+   "text": "If the map of NITY DISTRICT is reduced to half, what will be the scale of the new map in Representative Fraction (RF)?",
+   "options": {
+    "A": "1: 25,000",
+    "B": "1 : 50,000",
+    "C": "1 : 100,000",
+    "D": "1 : 150,000"
+   },
+   "answer": "C",
+   "explanation": "Use the map of Nity District. Halving the map doubles the ground distance per centimetre: 1:50,000 becomes 1:100,000.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2019-7.png"
+  },
+  {
+   "number": 8,
+   "text": "The relief feature on the west of NITY which extends to the north-western corner of the map is a",
+   "options": {
+    "A": "gorge",
+    "B": "plain",
+    "C": "plateau",
+    "D": "ridge"
+   },
+   "answer": "D",
+   "explanation": "Use the map of Nity District. The long, narrow high ground running from west of Nity to the north-west is a ridge.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2019-8.png"
+  },
+  {
+   "number": 9,
+   "text": "In which settlement is mining practised in the mapped area?",
+   "options": {
+    "A": "NITY",
+    "B": "Hop",
+    "C": "Coura",
+    "D": "Proga"
+   },
+   "answer": "C",
+   "explanation": "Use the map of Nity District. The mineral workings symbol is beside Coura.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2019-9.png"
+  },
+  {
+   "number": 10,
+   "text": "Where can civil conflicts be resolved in the District?",
+   "options": {
+    "A": "Proga",
+    "B": "Coura",
+    "C": "Hop",
+    "D": "NITY"
+   },
+   "answer": "D",
+   "explanation": "Use the map of Nity District. The court symbol is in Nity.",
+   "topic": "Map reading",
+   "figure": "/practice/waec/geography/2019-10.png"
+  },
+  {
+   "number": 11,
+   "text": "The image below shows the volume and direction of passenger traffic between IZABU town and its surrounding towns in the year 2001.\nScale: 1 line represents 1,500 persons\nWhich of the following statistical methods is represented above?",
+   "options": {
+    "A": "Dot map",
+    "B": "Isohaline map",
+    "C": "Flow chart",
+    "D": "Bar chart"
+   },
+   "answer": "C",
+   "explanation": "Use the flow map: each line stands for 1,500 people. Lines whose thickness shows volume and direction of movement make a flow chart (flow map).",
+   "topic": "Statistical maps and diagrams",
+   "figure": "/practice/waec/geography/2019-11.png"
+  },
+  {
+   "number": 12,
+   "text": "The image below shows the volume and direction of passenger traffic between IZABU town and its surrounding towns in the year 2001.\nScale: 1 line represents 1,500 persons\nHow many passengers travelled between IZABU and Ashama?",
+   "options": {
+    "A": "6,000",
+    "B": "8,000",
+    "C": "10,000",
+    "D": "12,000"
+   },
+   "answer": "D",
+   "explanation": "Use the flow map: each line stands for 1,500 people. There are 8 lines to Ashama: 8 × 1,500 = 12,000 passengers.",
+   "topic": "Statistical maps and diagrams",
+   "figure": "/practice/waec/geography/2019-12.png"
+  },
+  {
+   "number": 13,
+   "text": "The image below shows the volume and direction of passenger traffic between IZABU town and its surrounding towns in the year 2001.\nScale: 1 line represents 1,500 persons\nBy how much is the traffic between IZABU and Anikpu more than the traffic between IZABU and Ugba?",
+   "options": {
+    "A": "1,200",
+    "B": "1,500",
+    "C": "1,700",
+    "D": "1,800"
+   },
+   "answer": "B",
+   "explanation": "Use the flow map: each line stands for 1,500 people. Anikpu has one line more than Ugba, so the difference is 1,500.",
+   "topic": "Statistical maps and diagrams",
+   "figure": "/practice/waec/geography/2019-13.png"
+  },
+  {
+   "number": 14,
+   "text": "The image below shows the volume and direction of passenger traffic between IZABU town and its surrounding towns in the year 2001.\nScale: 1 line represents 1,500 persons\nOne major advantage of the figure is that, it",
+   "options": {
+    "A": "is easy to construct",
+    "B": "shows quantity and direction together",
+    "C": "is easy to interpret",
+    "D": "involves mathematical calculation"
+   },
+   "answer": "B",
+   "explanation": "Use the flow map: each line stands for 1,500 people. A flow map shows how many moved and in which direction on the same figure.",
+   "topic": "Statistical maps and diagrams",
+   "figure": "/practice/waec/geography/2019-14.png"
+  },
+  {
+   "number": 15,
+   "text": "The density of the earth's crust varies from",
+   "options": {
+    "A": "17.0 g/cm3 to 19.5 g/cm3",
+    "B": "8.0 g/cm3 to 10.9 g/cm3",
+    "C": "4.5 g/cm3 to 7.0 g/cm3",
+    "D": "2.5 g/cm3 to 3.3 g/cm3"
+   },
+   "answer": "D",
+   "explanation": "Crust rocks are light: about 2.5 to 3.3 g/cm³.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 16,
+   "text": "Which of the following features is found in the upper course of a river?",
+   "options": {
+    "A": "Levee",
+    "B": "Gorge",
+    "C": "Ox-bow lake",
+    "D": "Delta"
+   },
+   "answer": "B",
+   "explanation": "In its upper course a river cuts down fast and forms gorges, waterfalls and V-shaped valleys.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 17,
+   "text": "Which of the following elements of climate is used in the Greek System of climate classification?",
+   "options": {
+    "A": "Rainfall",
+    "B": "Pressure",
+    "C": "Humidity",
+    "D": "Temperature"
+   },
+   "answer": "D",
+   "explanation": "The Greeks divided the world by temperature into torrid, temperate and frigid zones.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 18,
+   "text": "Two opposite longitudes form",
+   "options": {
+    "A": "a Great Circle",
+    "B": "the Equator",
+    "C": "the International Dateline",
+    "D": "the arctic Circle"
+   },
+   "answer": "A",
+   "explanation": "A meridian and the one opposite it make a full circle through both poles: a great circle.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 19,
+   "text": "What is the local time in Town X at 45° E, when it is noon at 0°?",
+   "options": {
+    "A": "6.00 pm",
+    "B": "6.00 am",
+    "C": "3.00 pm",
+    "D": "3.00 am"
+   },
+   "answer": "C",
+   "explanation": "45° east is 3 hours ahead of 0°, so noon + 3 h = 3.00 pm.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 20,
+   "text": "Which of the following examples of igneous rock is extrusive?",
+   "options": {
+    "A": "Granite",
+    "B": "Basalt",
+    "C": "Gabbro",
+    "D": "Diorite"
+   },
+   "answer": "B",
+   "explanation": "Basalt forms when lava cools quickly on the surface, so it is extrusive.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 21,
+   "text": "Rift valleys are formed through which of the following processes?",
+   "options": {
+    "A": "Erosion",
+    "B": "Folding",
+    "C": "Weathering",
+    "D": "Faulting"
+   },
+   "answer": "D",
+   "explanation": "A rift valley forms when land sinks between two parallel faults.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 22,
+   "text": "Caverns, dry valleys and underground drainage are associated with which of the following areas?",
+   "options": {
+    "A": "Coastal",
+    "B": "Desert",
+    "C": "Limestone",
+    "D": "Mountainous"
+   },
+   "answer": "C",
+   "explanation": "Limestone dissolves in rainwater, giving caverns, dry valleys and underground streams.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 23,
+   "text": "Which of the following processes of wind action is erosion?",
+   "options": {
+    "A": "Saltation",
+    "B": "Deflation",
+    "C": "Suspension",
+    "D": "Traction"
+   },
+   "answer": "B",
+   "explanation": "Deflation is the wind blowing away loose sand and dust: erosion. The others are ways of carrying material.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 24,
+   "text": "From what are carbonaceous types of sedimentary rocks made of?",
+   "options": {
+    "A": "Tropical heat",
+    "B": "Molten Magma",
+    "C": "Vegetable matter",
+    "D": "Coral remains"
+   },
+   "answer": "C",
+   "explanation": "Carbonaceous rocks such as coal form from plant (vegetable) matter.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 25,
+   "text": "Which of the following is a drainage pattern?",
+   "options": {
+    "A": "Delta",
+    "B": "Mouth",
+    "C": "Source",
+    "D": "Trellis"
+   },
+   "answer": "D",
+   "explanation": "Trellis is a drainage pattern, with tributaries joining the main river at right angles.",
+   "topic": "Oceans and water"
+  },
+  {
+   "number": 26,
+   "text": "The predominant process of weathering in the desert region is",
+   "options": {
+    "A": "biological",
+    "B": "chemical",
+    "C": "physical",
+    "D": "solution"
+   },
+   "answer": "C",
+   "explanation": "Deserts are dry with big daily temperature changes, so physical (mechanical) weathering dominates.",
+   "topic": "Weathering and soils"
+  },
+  {
+   "number": 27,
+   "text": "The instrument, barometer, is used for measuring",
+   "options": {
+    "A": "temperature",
+    "B": "wind speed",
+    "C": "relative humidity",
+    "D": "air pressure"
+   },
+   "answer": "D",
+   "explanation": "A barometer measures air pressure.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 28,
+   "text": "Which climatic type has winter rain",
+   "options": {
+    "A": "Equatorial",
+    "B": "Meditaerranean",
+    "C": "Tropical continental",
+    "D": "Tropical monsoon"
+   },
+   "answer": "B",
+   "explanation": "The Mediterranean climate has hot, dry summers and mild, wet winters.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 29,
+   "text": "Which of the following igneous intrusions is horizontally inclined?",
+   "options": {
+    "A": "Sill",
+    "B": "Dyke",
+    "C": "Laccolith",
+    "D": "Batholith"
+   },
+   "answer": "A",
+   "explanation": "A sill is a sheet of igneous rock lying flat between rock layers.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 30,
+   "text": "Which of the following rocks is not metamorphic",
+   "options": {
+    "A": "Shale",
+    "B": "Schist",
+    "C": "Quartzite",
+    "D": "Slate"
+   },
+   "answer": "A",
+   "explanation": "Shale is a sedimentary rock. Schist, quartzite and slate are metamorphic.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 31,
+   "text": "If the temperature reading at an observatory located on top of a dormant volcano is 6°C what will be the temperature at the bottom of the volcano if the observatory is 3,000 meters from the surrounding lowland?",
+   "options": {
+    "A": "5.5 °C",
+    "B": "13.5 °C",
+    "C": "25.5°C",
+    "D": "35.5 °C"
+   },
+   "answer": "C",
+   "explanation": "Temperature falls about 6.5 °C per 1,000 m. 3 × 6.5 = 19.5, so the bottom is 6 + 19.5 = 25.5 °C.",
+   "topic": "Weather and climate"
+  },
+  {
+   "number": 32,
+   "text": "A crescentic depositional feature found in desert mice is",
+   "options": {
+    "A": "rock pedestal",
+    "B": "zeugen",
+    "C": "Yangdang",
+    "D": "Barchan dune"
+   },
+   "answer": "D",
+   "explanation": "A barchan is a crescent-shaped dune built by wind deposition.",
+   "topic": "Landforms and processes"
+  },
+  {
+   "number": 33,
+   "text": "Which of the following is not a volcanic feature?",
+   "options": {
+    "A": "Caldera",
+    "B": "Geyser",
+    "C": "Dyke",
+    "D": "Ventifact"
+   },
+   "answer": "D",
+   "explanation": "A ventifact is a stone shaped by wind-blown sand, not a volcanic feature.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 34,
+   "text": "Earth's surface is warmed by solar energy through",
+   "options": {
+    "A": "Refraction",
+    "B": "convection",
+    "C": "conduction",
+    "D": "Radiation"
+   },
+   "answer": "C",
+   "explanation": "The sun's energy reaches the earth by radiation.",
+   "topic": "Weather and climate",
+   "check": "The sun warms the earth by radiation (D); the key gives conduction (C)."
+  },
+  {
+   "number": 35,
+   "text": "Vosges and black forest mountains are examples of",
+   "options": {
+    "A": "residual",
+    "B": "block",
+    "C": "fold",
+    "D": "volcanic"
+   },
+   "answer": "B",
+   "explanation": "The Vosges and Black Forest are block mountains on either side of the Rhine rift valley.",
+   "topic": "Rocks and earth movements"
+  },
+  {
+   "number": 36,
+   "text": "How many standard time zones will a country with a longitudinal extent of 150° have?",
+   "options": {
+    "A": "10",
+    "B": "11",
+    "C": "15",
+    "D": "16"
+   },
+   "answer": "A",
+   "explanation": "Each time zone covers 15° of longitude: 150 ÷ 15 = 10 zones.",
+   "topic": "The earth and the solar system"
+  },
+  {
+   "number": 37,
+   "text": "One important consequence of the location of Nigeria between latitudes 41 and 14\" North of the equator is that",
+   "options": {
+    "A": "the northern part of the country enjoys land and sea breezes",
+    "B": "all parts of the country receive rainfall throughout the year",
+    "C": "all parts of the country have luxuriant vegetation",
+    "D": "Some parts Of the country enjoy a hot, wet tropical climate throughout the year"
+   },
+   "answer": "D",
+   "explanation": "Nigeria lies in the tropics, so the south is hot and wet all year.",
+   "topic": "West Africa and ECOWAS"
+  },
+  {
+   "number": 38,
+   "text": "Subsistence farming is practiced when people",
+   "options": {
+    "A": "grow crops for consumption",
+    "B": "grow only one crop",
+    "C": "export only one crop",
+    "D": "grow many crops for export"
+   },
+   "answer": "A",
+   "explanation": "Subsistence farmers grow crops mainly to feed themselves and their families.",
+   "topic": "Agriculture, forestry and fishing"
+  },
+  {
+   "number": 39,
+   "text": "Which of the following factors hinder the development of tourism? I. Spread of diseases II. Escalation of crime Ill. Adequate publicity IV. Inadequate appreciation of leisure",
+   "options": {
+    "A": "I and II only",
+    "B": "II And III only",
+    "C": "I and IV only",
+    "D": "III and IV only"
+   },
+   "answer": "C",
+   "explanation": "Disease and a poor appreciation of leisure hold tourism back (I and IV).",
+   "topic": "Trade and tourism"
+  },
+  {
+   "number": 40,
+   "text": "The busiest ocean trade route is the",
+   "options": {
+    "A": "Mozambique channel",
+    "B": "Suez canal route",
+    "C": "North Atlantic route",
+    "D": "Cape route"
+   },
+   "answer": "C",
+   "explanation": "The North Atlantic route, between Europe and North America, carries the most trade.",
+   "topic": "Transport and communication"
+  },
+  {
+   "number": 41,
+   "text": "A settlement type in which buildings are aligned along a road or river is said to be",
+   "options": {
+    "A": "dispersed",
+    "B": "nucleated",
+    "C": "linear",
+    "D": "clustered"
+   },
+   "answer": "C",
+   "explanation": "Buildings strung out along a road or river make a linear settlement.",
+   "topic": "Settlement"
+  },
+  {
+   "number": 42,
+   "text": "The major causes of change in population size are",
+   "options": {
+    "A": "births, marriage and deaths",
+    "B": "births, accidents and deaths",
+    "C": "births, deaths and migration",
+    "D": "migration, fertility and marriage"
+   },
+   "answer": "A",
+   "explanation": "Population changes through births, deaths and migration.",
+   "topic": "Population",
+   "check": "Population size changes through births, deaths and migration (C); the key gives births, marriage and deaths (A)."
+  },
+  {
+   "number": 43,
+   "text": "Banking, insurance, and teaching are examples of which industry?",
+   "options": {
+    "A": "Consumer",
+    "B": "Tertiary",
+    "C": "Secondary",
+    "D": "Primary"
+   },
+   "answer": "B",
+   "explanation": "Banking, insurance and teaching give services: the tertiary sector.",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 44,
+   "text": "A rapid population growth can result from",
+   "options": {
+    "A": "high death and low birth rate",
+    "B": "the use of family planning methods",
+    "C": "absence of natural hazards",
+    "D": "improved medical care"
+   },
+   "answer": "D",
+   "explanation": "Better medical care cuts deaths, so the population grows fast.",
+   "topic": "Population"
+  },
+  {
+   "number": 45,
+   "text": "The term relative location of a settlement refers to",
+   "options": {
+    "A": "the nature of the land on which the settlement is located",
+    "B": "the position of a settlement in relation to others",
+    "C": "a settlement inhabited by relatives",
+    "D": "an imaginary point on a settlement"
+   },
+   "answer": "B",
+   "explanation": "Relative location is where a settlement is compared with other places.",
+   "topic": "Settlement"
+  },
+  {
+   "number": 46,
+   "text": "Transportation helps economic development through all the following except",
+   "options": {
+    "A": "movement of people and commodities",
+    "B": "promotion of national and international trade",
+    "C": "diffusion of ideas and technology",
+    "D": "distribution of human population"
+   },
+   "answer": "D",
+   "explanation": "Transport moves people and goods, spreads trade and ideas. Population distribution is not how it builds the economy.",
+   "topic": "Transport and communication"
+  },
+  {
+   "number": 47,
+   "text": "Most industries in the West African sub-region are",
+   "options": {
+    "A": "large-scale",
+    "B": "small-scale",
+    "C": "medium-scale",
+    "D": "capital intensive"
+   },
+   "answer": "B",
+   "explanation": "Most West African industries are small-scale.",
+   "topic": "Manufacturing industry"
+  },
+  {
+   "number": 48,
+   "text": "Which of the following areas in Tropical Africa is densely populated?",
+   "options": {
+    "A": "South-western Nigeria",
+    "B": "The middle belt of West Africa",
+    "C": "The Sahel region of West Africa",
+    "D": "The Niger Delta"
+   },
+   "answer": "A",
+   "explanation": "South-western Nigeria is one of the most crowded areas of tropical Africa.",
+   "topic": "Population"
+  },
+  {
+   "number": 49,
+   "text": "What is the sum total of human resources available in a country called?",
+   "options": {
+    "A": "Cluster",
+    "B": "Inhabitant",
+    "C": "Population",
+    "D": "Primary"
+   },
+   "answer": "C",
+   "explanation": "Population is all the people, the human resources, of a country.",
+   "topic": "Population"
+  },
+  {
+   "number": 50,
+   "text": "The predominance of consumer-oriented industries in developing countries is accounted for by",
+   "options": {
+    "A": "limited demand",
+    "B": "adequate capital",
+    "C": "limited skilled manpower",
+    "D": "high level of technology"
+   },
+   "answer": "B",
+   "explanation": "Developing countries lack skilled workers and advanced technology, so they mostly make simple consumer goods.",
+   "topic": "Manufacturing industry",
+   "check": "Consumer industries dominate because of limited skilled manpower (C); the key gives adequate capital (B)."
+  }
+ ]
+}
