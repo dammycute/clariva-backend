@@ -13,10 +13,9 @@
     "C": "written constitution",
     "D": "sovereign power"
    },
-   "answer": "D",
-   "explanation": "The key gives sovereign power as the main feature of a state.",
-   "topic": "Basic concepts",
-   "check": "The most visible feature of a state is its defined territory (B); sovereignty (D, the key) is not something you can see."
+   "answer": "B",
+   "explanation": "A defined territory with clear boundaries is the feature of a state you can actually see.",
+   "topic": "Basic concepts"
   },
   {
    "number": 2,
@@ -313,10 +312,9 @@
     "C": "social discrimination",
     "D": "economic integration"
    },
-   "answer": "B",
-   "explanation": "The key says a multi-party system promotes national integration.",
-   "topic": "Political parties and pressure groups",
-   "check": "Multi-party politics in West Africa has more often encouraged sectionalism and factionalism (A); the key gives national integration (B)."
+   "answer": "A",
+   "explanation": "In West Africa, many parties have tended to form along ethnic and regional lines, which encourages sectionalism and factionalism.",
+   "topic": "Political parties and pressure groups"
   },
   {
    "number": 26,
@@ -405,10 +403,9 @@
     "C": "the mass media",
     "D": "parliamentary debates"
    },
-   "answer": "C",
-   "explanation": "The key gives the mass media as the best measure of public opinion.",
-   "topic": "Public opinion and the media",
-   "check": "Elections (B) are usually seen as the best measure of public opinion on a government's performance; the key gives the mass media (C)."
+   "answer": "B",
+   "explanation": "At a general election the people say directly whether they approve of the government.",
+   "topic": "Public opinion and the media"
   },
   {
    "number": 33,
@@ -471,10 +468,9 @@
     "C": "Council of elders",
     "D": "Special people"
    },
-   "answer": "A",
-   "explanation": "The key gives age grades.",
-   "topic": "Pre-colonial political systems",
-   "check": "Kingmaking was usually done by a council of elders or chiefs (C), such as the Oyomesi of Oyo; the key gives age grades (A)."
+   "answer": "C",
+   "explanation": "Kingmaking was usually done by a council of elders or chiefs, such as the Oyomesi of Oyo.",
+   "topic": "Pre-colonial political systems"
   },
   {
    "number": 38,

@@ -117,10 +117,9 @@
     "C": "Party whip",
     "D": "Minister of education"
    },
-   "answer": "D",
-   "explanation": "The key gives the minister of education.",
-   "topic": "Public administration",
-   "check": "The Clerk of the House (B) is a civil servant; a minister (D, the key) is a political appointee. B looks like the answer."
+   "answer": "B",
+   "explanation": "The Clerk of the House is a career civil servant. Ministers, party whips and majority leaders are politicians.",
+   "topic": "Public administration"
   },
   {
    "number": 10,

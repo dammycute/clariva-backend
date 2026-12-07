@@ -109,34 +109,6 @@
    "topic": "Landforms and processes"
   },
   {
-   "number": 9,
-   "text": "Which of the following towns is in koppen's Aw climate?",
-   "options": {
-    "A": "lagos",
-    "B": "tamale",
-    "C": "algiers",
-    "D": "lome"
-   },
-   "answer": "D",
-   "explanation": "The key gives Lome.",
-   "topic": "Weather and climate",
-   "check": "Both Tamale (B) and Lome (D) have a tropical savanna (Aw) climate; Tamale is the textbook example. Check the original key."
-  },
-  {
-   "number": 10,
-   "text": "In areas where folding has occurred, oil and natural gas usually collect in",
-   "options": {
-    "A": "synclines",
-    "B": "horst",
-    "C": "cuestas",
-    "D": "nappes"
-   },
-   "answer": "A",
-   "explanation": "Oil and gas usually collect in the upfolds (anticlines) of folded rock. The key gives synclines.",
-   "topic": "Rocks and earth movements",
-   "check": "Oil and gas usually collect in anticlines (upfolds), which are not an option. The key gives synclines (A)."
-  },
-  {
    "number": 11,
    "text": "Which of the following does not encourage the formation of rainfall?",
    "options": {

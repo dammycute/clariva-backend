@@ -165,10 +165,9 @@
     "C": "Divergent bar graph",
     "D": "Percentage bar graph"
    },
-   "answer": "A",
+   "answer": "C",
    "explanation": "A divergent bar graph draws bars above and below a line for the average, showing rises and falls.",
-   "topic": "Statistical maps and diagrams",
-   "check": "A divergent bar graph (C) shows rises and falls against an average; the key gives a divided bar graph (A)."
+   "topic": "Statistical maps and diagrams"
   },
   {
    "number": 13,
@@ -244,10 +243,9 @@
     "C": "magnesium and copper",
     "D": "copper and bauxite"
    },
-   "answer": "B",
+   "answer": "A",
    "explanation": "Granite is a light acid rock of the sial layer, made mainly of silica and aluminium.",
-   "topic": "Rocks and earth movements",
-   "check": "Granite is made mainly of silica and aluminium (A); the key gives silica and iron (B)."
+   "topic": "Rocks and earth movements"
   },
   {
    "number": 19,
@@ -258,10 +256,9 @@
     "C": "cold and wet",
     "D": "hot and dry"
    },
-   "answer": "C",
+   "answer": "B",
    "explanation": "Chemical reactions run fastest where it is hot and wet, as in the tropical rainforest.",
-   "topic": "Weathering and soils",
-   "check": "Chemical weathering is fastest when hot and wet (B); the key gives cold and wet (C)."
+   "topic": "Weathering and soils"
   },
   {
    "number": 20,
@@ -350,10 +347,9 @@
     "C": "playa",
     "D": "wadi"
    },
-   "answer": "C",
+   "answer": "D",
    "explanation": "A wadi is a steep-sided, flat-floored desert valley that floods only after rare storms.",
-   "topic": "Landforms and processes",
-   "check": "A steep-sided, flat-floored desert valley is a wadi (D); the key gives playa (C)."
+   "topic": "Landforms and processes"
   },
   {
    "number": 27,
@@ -377,10 +373,9 @@
     "C": "lead and iron",
     "D": "nickel and lead"
    },
-   "answer": "B",
+   "answer": "A",
    "explanation": "The core is made mainly of nickel and iron (nife).",
-   "topic": "The earth and the solar system",
-   "check": "The inner core is rich in iron and nickel (A); the key gives nickel and magnesium (B)."
+   "topic": "The earth and the solar system"
   },
   {
    "number": 29,
@@ -403,10 +398,9 @@
     "B": "undertow",
     "C": "swash"
    },
-   "answer": "A",
+   "answer": "C",
    "explanation": "The rush of water up the beach after a wave breaks is the swash; the water flowing back is the backwash.",
-   "topic": "Oceans and water",
-   "check": "Water thrown up the beach by a breaking wave is the swash (C); the key gives shore (A)."
+   "topic": "Oceans and water"
   },
   {
    "number": 31,

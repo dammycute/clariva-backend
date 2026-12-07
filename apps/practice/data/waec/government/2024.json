@@ -260,10 +260,9 @@
     "C": "unavailability of land",
     "D": "weak institution"
    },
-   "answer": "A",
-   "explanation": "The key gives employment retention.",
-   "topic": "Local government",
-   "check": "A weak institution (D) is the usual problem named for local government; the key gives \"employment retention\" (A)."
+   "answer": "D",
+   "explanation": "Local governments are weak institutions, short of money, power and staff.",
+   "topic": "Local government"
   },
   {
    "number": 21,
@@ -390,10 +389,9 @@
     "C": "peace and security",
     "D": "social development"
    },
-   "answer": "B",
-   "explanation": "The key gives governance and democracy as not an AU aim.",
-   "topic": "International organisations",
-   "check": "Governance and democracy are AU aims; equal distribution of wealth (A) is not. The key gives B."
+   "answer": "A",
+   "explanation": "The AU works for peace, good governance and social development. Equal distribution of wealth is not one of its aims.",
+   "topic": "International organisations"
   },
   {
    "number": 31,

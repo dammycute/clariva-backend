@@ -530,10 +530,9 @@
     "C": "against the prevailing wind",
     "D": "in the same direction as the prevailing winds"
    },
-   "answer": "A",
+   "answer": "D",
    "explanation": "A barchan moves forward in the direction the prevailing wind blows.",
-   "topic": "Landforms and processes",
-   "check": "Barchans move in the same direction as the prevailing wind (D); the key gives at right angles (A)."
+   "topic": "Landforms and processes"
   },
   {
    "number": 41,

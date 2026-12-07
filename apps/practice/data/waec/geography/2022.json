@@ -26,10 +26,9 @@
     "C": "4°N",
     "D": "1°N"
    },
-   "answer": "C",
+   "answer": "B",
    "explanation": "One degree of latitude is about 111 km, so 444 km is 4°. In the same hemisphere, 3°N + 4° = 7°N.",
-   "topic": "The earth and the solar system",
-   "check": "444 km is 4° of latitude, so Q is on 7°N (B); the key gives 4°N (C)."
+   "topic": "The earth and the solar system"
   },
   {
    "number": 16,
@@ -40,10 +39,9 @@
     "C": "Tropical Monsoon",
     "D": "Tropical Continental"
    },
-   "answer": "D",
+   "answer": "B",
    "explanation": "In Köppen's scheme, Cs means a warm temperate climate with a dry summer: the Mediterranean type.",
-   "topic": "Weather and climate",
-   "check": "Cs is the Mediterranean climate (B); the key gives tropical continental (D)."
+   "topic": "Weather and climate"
   },
   {
    "number": 17,
@@ -106,10 +104,9 @@
     "C": "rotation",
     "D": "coriolis"
    },
-   "answer": "C",
+   "answer": "B",
    "explanation": "As the earth revolves round the sun on its tilted axis, the length of day and night changes through the year.",
-   "topic": "The earth and the solar system",
-   "check": "Revolution (B), with the tilted axis, changes the length of day and night; the key gives rotation (C), which makes day and night."
+   "topic": "The earth and the solar system"
   },
   {
    "number": 22,
@@ -237,10 +234,9 @@
     "C": "saturated air",
     "D": "high relative humidity"
    },
-   "answer": "A",
+   "answer": "D",
    "explanation": "When the air is nearly saturated, little water evaporates from the wet bulb, so the two readings are close: high relative humidity.",
-   "topic": "Weather and climate",
-   "check": "A small wet/dry bulb difference means high relative humidity (D); the key gives low (A)."
+   "topic": "Weather and climate"
   },
   {
    "number": 32,
@@ -368,10 +364,9 @@
     "C": "land for building",
     "D": "fertile soil"
    },
-   "answer": "A",
+   "answer": "B",
    "explanation": "Water, building land and fertile soil are basic needs. Mineral deposits matter least for most settlements.",
-   "topic": "Settlement",
-   "check": "Mineral deposits (B) matter least; the key gives surface water (A), which is a basic need."
+   "topic": "Settlement"
   },
   {
    "number": 42,
@@ -473,10 +468,9 @@
     "C": "Freetown industrial zone of Sierra Leone",
     "D": "Banjul industrial Zone of The Gambia"
    },
-   "answer": "B",
-   "explanation": "The key gives the Accra–Tema zone of Ghana.",
-   "topic": "Manufacturing industry",
-   "check": "The Lagos/western Nigeria zone (A) is usually named the leading industrial zone of West Africa; the key gives Accra–Tema (B)."
+   "answer": "A",
+   "explanation": "The Lagos and western Nigeria zone has the most factories in West Africa.",
+   "topic": "Manufacturing industry"
   },
   {
    "number": 50,

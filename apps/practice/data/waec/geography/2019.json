@@ -456,10 +456,9 @@
     "C": "conduction",
     "D": "Radiation"
    },
-   "answer": "C",
+   "answer": "D",
    "explanation": "The sun's energy reaches the earth by radiation.",
-   "topic": "Weather and climate",
-   "check": "The sun warms the earth by radiation (D); the key gives conduction (C)."
+   "topic": "Weather and climate"
   },
   {
    "number": 35,
@@ -561,10 +560,9 @@
     "C": "births, deaths and migration",
     "D": "migration, fertility and marriage"
    },
-   "answer": "A",
+   "answer": "C",
    "explanation": "Population changes through births, deaths and migration.",
-   "topic": "Population",
-   "check": "Population size changes through births, deaths and migration (C); the key gives births, marriage and deaths (A)."
+   "topic": "Population"
   },
   {
    "number": 43,
@@ -666,10 +664,9 @@
     "C": "limited skilled manpower",
     "D": "high level of technology"
    },
-   "answer": "B",
+   "answer": "C",
    "explanation": "Developing countries lack skilled workers and advanced technology, so they mostly make simple consumer goods.",
-   "topic": "Manufacturing industry",
-   "check": "Consumer industries dominate because of limited skilled manpower (C); the key gives adequate capital (B)."
+   "topic": "Manufacturing industry"
   }
  ]
 }

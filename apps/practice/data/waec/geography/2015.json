@@ -153,10 +153,9 @@
     "C": "Mercury",
     "D": "Jupiter"
    },
-   "answer": "C",
-   "explanation": "The key gives Mercury.",
-   "topic": "The earth and the solar system",
-   "check": "Venus (A) is the hottest planet because of its thick carbon dioxide atmosphere; the key gives Mercury (C), the nearest to the sun."
+   "answer": "A",
+   "explanation": "Venus is the hottest planet because its thick carbon dioxide atmosphere traps heat.",
+   "topic": "The earth and the solar system"
   },
   {
    "number": 12,

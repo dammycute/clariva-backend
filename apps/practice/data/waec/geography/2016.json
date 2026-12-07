@@ -300,10 +300,9 @@
     "C": "Nitrogen",
     "D": "Oxygen"
    },
-   "answer": "A",
-   "explanation": "The key gives argon.",
-   "topic": "Weather and climate",
-   "check": "Carbon dioxide (B, about 0.04%) is far scarcer in the atmosphere than argon (A, the key, about 0.9%)."
+   "answer": "B",
+   "explanation": "Carbon dioxide is only about 0.04% of the air, much less than argon (about 0.9%), oxygen or nitrogen.",
+   "topic": "Weather and climate"
   },
   {
    "number": 23,
@@ -340,10 +339,9 @@
     "C": "Rapids",
     "D": "Potholes"
    },
-   "answer": "B",
-   "explanation": "The key gives plunge pools.",
-   "topic": "Landforms and processes",
-   "check": "Circular hollows drilled into a riverbed by pebbles are potholes (D); the key gives plunge pools (B)."
+   "answer": "D",
+   "explanation": "Pebbles swirled by the water drill round holes in the riverbed: potholes.",
+   "topic": "Landforms and processes"
   },
   {
    "number": 26,
@@ -575,10 +573,9 @@
     "C": "Banjul",
     "D": "Abuja"
    },
-   "answer": "B",
-   "explanation": "The key gives Abidjan.",
-   "topic": "Settlement",
-   "check": "Banjul (C) is both the capital and the harbour of The Gambia. Abidjan (B, the key) is a port but no longer the capital."
+   "answer": "C",
+   "explanation": "Banjul is both the capital and the main harbour of The Gambia.",
+   "topic": "Settlement"
   },
   {
    "number": 45,
@@ -628,10 +625,9 @@
     "C": "Skilled labour is abundant",
     "D": "There are many waterfalls on their rivers"
    },
-   "answer": "A",
-   "explanation": "The key gives abundant rainfall.",
-   "topic": "Minerals and energy",
-   "check": "The reason to build more HEP is the ever-increasing demand for power (B); the key gives abundant rainfall (A)."
+   "answer": "B",
+   "explanation": "Demand for electricity keeps rising, so more HEP stations are needed.",
+   "topic": "Minerals and energy"
   },
   {
    "number": 49,

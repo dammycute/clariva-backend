@@ -195,10 +195,9 @@
     "C": "granting of pardons",
     "D": "appointments of civil servants"
    },
-   "answer": "D",
-   "explanation": "The key gives the appointment of civil servants.",
-   "topic": "Systems of government",
-   "check": "Granting pardons (C) is the classic power a president uses without legislative approval; the key gives appointing civil servants (D), which is also true."
+   "answer": "C",
+   "explanation": "A president can grant pardons without the legislature. Judges and treaties need its approval.",
+   "topic": "Systems of government"
   },
   {
    "number": 16,
@@ -469,10 +468,9 @@
     "C": "documentary",
     "D": "editorial commentary"
    },
-   "answer": "C",
-   "explanation": "The key gives documentaries.",
-   "topic": "Public opinion and the media",
-   "check": "The media make their views known mainly through editorial commentary (D); the key gives documentaries (C)."
+   "answer": "D",
+   "explanation": "Newspapers and broadcasters state their own views in editorial comments.",
+   "topic": "Public opinion and the media"
   },
   {
    "number": 37,
@@ -639,10 +637,9 @@
     "C": "establishment of the native courts",
     "D": "exclusion of the educated elites"
    },
-   "answer": "C",
-   "explanation": "The key gives native courts.",
-   "topic": "Nationalism and independence",
-   "check": "Options A and C are the same (native courts). The usual answer is the exclusion of the educated elite (D), which angered them and fed nationalism."
+   "answer": "D",
+   "explanation": "Indirect rule shut the educated elite out of power and favoured chiefs, and their anger fed nationalism.",
+   "topic": "Nationalism and independence"
   },
   {
    "number": 50,
@@ -653,10 +650,9 @@
     "C": "Movement of Educated Elites in West Africa (MEEWA)",
     "D": "West Africa Frontier Forces(WAFF)"
    },
-   "answer": "A",
-   "explanation": "The key gives the Aborigines' Rights Protection Society.",
-   "topic": "Nationalism and independence",
-   "check": "The ARPS (1897) was a Gold Coast body; the first inter-territorial body formed by educated elites was the NCBWA (B), founded in the Gold Coast in 1920. The key gives A."
+   "answer": "B",
+   "explanation": "The National Congress of British West Africa, founded in the Gold Coast in 1920, was the first body to cover several territories.",
+   "topic": "Nationalism and independence"
   }
  ]
 }

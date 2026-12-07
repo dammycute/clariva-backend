@@ -169,10 +169,9 @@
     "C": "batholith",
     "D": "Laccolith"
    },
-   "answer": "A",
-   "explanation": "The key gives a sill.",
-   "topic": "Rocks and earth movements",
-   "check": "Magma that cools across (cutting through) bedding planes forms a dyke (B); a sill (A, the key) lies along them."
+   "answer": "B",
+   "explanation": "A dyke is magma that cooled in a wall cutting across the bedding planes. A sill lies along them.",
+   "topic": "Rocks and earth movements"
   },
   {
    "number": 14,
@@ -274,10 +273,9 @@
     "C": "Yardang",
     "D": "Zeugen"
    },
-   "answer": "C",
-   "explanation": "The key gives yardang.",
-   "topic": "Landforms and processes",
-   "check": "A barchan (A) is a sand dune formed by wind deposition; a yardang (C, the key) is formed by wind erosion."
+   "answer": "A",
+   "explanation": "A barchan is a sand dune built by wind deposition. Yardangs, zeugens and rock pedestals are carved by wind erosion.",
+   "topic": "Landforms and processes"
   },
   {
    "number": 22,
@@ -444,10 +442,9 @@
     "C": "free movement",
     "D": "cultural integration"
    },
-   "answer": "C",
-   "explanation": "The key gives free movement.",
-   "topic": "West Africa and ECOWAS",
-   "check": "WAFU is the West African Football Union, which serves sporting and cultural integration (D); the key gives free movement (C)."
+   "answer": "D",
+   "explanation": "WAFU, the West African Football Union, brings the region together through sport: cultural integration.",
+   "topic": "West Africa and ECOWAS"
   },
   {
    "number": 35,

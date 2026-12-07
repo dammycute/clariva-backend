@@ -39,10 +39,9 @@
     "C": "minority",
     "D": "rule of law"
    },
-   "answer": "B",
-   "explanation": "The key gives the majority.",
-   "topic": "Systems of government",
-   "check": "Devolution is usually meant to cater for the interests of minorities (C); the key gives the majority (B)."
+   "answer": "C",
+   "explanation": "Devolution passes power to regions so that minorities can manage their own affairs.",
+   "topic": "Systems of government"
   },
   {
    "number": 4,
@@ -66,10 +65,9 @@
     "C": "large number of ministers",
     "D": "supremacy of the executive"
    },
-   "answer": "A",
-   "explanation": "The key gives abuse of power.",
-   "topic": "Systems of government",
-   "check": "The cabinet system is usually criticised for unstable government (B), as 2023 Q50 also says; the key gives abuse of power (A)."
+   "answer": "B",
+   "explanation": "A cabinet government falls when it loses a vote of no confidence, so governments can change often.",
+   "topic": "Systems of government"
   },
   {
    "number": 6,
@@ -119,10 +117,9 @@
     "C": "lack of support for the ruling governemnt",
     "D": "non availability of spiritual centres"
    },
-   "answer": "C",
-   "explanation": "The key gives lack of support for the ruling government.",
-   "topic": "Local government",
-   "check": "People resist local governments that impose a top-down approach (A); the key gives lack of support for the ruling government (C)."
+   "answer": "A",
+   "explanation": "When plans are imposed from the top, local people feel left out and do not cooperate.",
+   "topic": "Local government"
   },
   {
    "number": 10,
@@ -289,10 +286,9 @@
     "C": "western education",
     "D": "social amenities and political participation"
    },
-   "answer": "B",
-   "explanation": "The key gives reforms and respect for African religion.",
-   "topic": "Nationalism and independence",
-   "check": "Proto-nationalists asked for reforms such as social amenities and political participation (D), not an end to colonialism; the key gives B."
+   "answer": "D",
+   "explanation": "Early (proto-) nationalists did not ask for an end to colonial rule. They asked for reforms such as social amenities and a share in government.",
+   "topic": "Nationalism and independence"
   },
   {
    "number": 23,
@@ -497,10 +493,9 @@
     "B": "cast the vote in a sealed box",
     "C": "is searched before casting the vote"
    },
-   "answer": "B",
-   "explanation": "The key gives casting the vote in a sealed box.",
-   "topic": "Elections and electoral systems",
-   "check": "A secret ballot means the voter marks the ballot screened off from others (A); the key gives B. One option is missing."
+   "answer": "A",
+   "explanation": "In a secret ballot the voter marks the ballot behind a screen, so no one sees the choice.",
+   "topic": "Elections and electoral systems"
   },
   {
    "number": 39,
@@ -614,10 +609,9 @@
     "C": "change of the socio-political systems of living",
     "D": "development of political institutions"
    },
-   "answer": "B",
-   "explanation": "The key gives the creation of large political units.",
-   "topic": "Colonial administration",
-   "check": "Creating large political units (B) is usually seen as a positive effect; changing the socio-political way of life (C) is the negative one."
+   "answer": "C",
+   "explanation": "Colonialism broke down the traditional social and political systems of the people.",
+   "topic": "Colonial administration"
   },
   {
    "number": 48,
@@ -641,10 +635,9 @@
     "C": "public scrutiny and accountability",
     "D": "direct foreign investment"
    },
-   "answer": "C",
-   "explanation": "The key gives public scrutiny and accountability.",
-   "topic": "Public administration",
-   "check": "Public corporations struggle because of heavy social and political costs (A); public scrutiny (C, the key) would help them."
+   "answer": "A",
+   "explanation": "Public corporations carry heavy social and political costs, such as political appointments and cheap services, so they struggle.",
+   "topic": "Public administration"
   },
   {
    "number": 50,

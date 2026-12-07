@@ -47,21 +47,6 @@
    "figure": "/practice/waec/geography/2024-4.png"
   },
   {
-   "number": 5,
-   "text": "Study the map of Joja district and use it to answer this question\nThe highest point of the mapped area is approximately",
-   "options": {
-    "A": "325 meters",
-    "B": "375 meters",
-    "C": "390 meters",
-    "D": "395 meters"
-   },
-   "answer": "A",
-   "explanation": "Use the map of Joja District. The key gives about 325 m for the highest point.",
-   "topic": "Map reading",
-   "figure": "/practice/waec/geography/2024-5.png",
-   "check": "The contours on the map only reach about 150 m, so none of the heights given (325–395 m) can be confirmed; the key gives 325 m."
-  },
-  {
    "number": 6,
    "text": "Study the map of Joja district and use it to answer this question\nWhich part of the mapped area can coastal fishing be practiced?",
    "options": {
@@ -216,10 +201,9 @@
     "C": "rainfall and vegetation",
     "D": "humidity"
    },
-   "answer": "B",
+   "answer": "A",
    "explanation": "The Greek system divided the world into torrid, temperate and frigid zones by temperature.",
-   "topic": "Weather and climate",
-   "check": "The Greek system was based on temperature only (A); the key gives rainfall and temperature (B)."
+   "topic": "Weather and climate"
   },
   {
    "number": 18,

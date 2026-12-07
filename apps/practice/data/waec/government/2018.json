@@ -429,10 +429,9 @@
     "C": "wealth",
     "D": "status"
    },
-   "answer": "D",
-   "explanation": "The key gives status.",
-   "topic": "Elections and electoral systems",
-   "check": "Religion (A) is the usual accepted ground for abstaining from voting (some faiths forbid it); the key gives status (D)."
+   "answer": "A",
+   "explanation": "Some religions forbid their members to vote, so religion is an accepted ground for not voting.",
+   "topic": "Elections and electoral systems"
   },
   {
    "number": 34,
@@ -638,10 +637,9 @@
     "C": "larger market",
     "D": "colonial heritage"
    },
-   "answer": "A",
-   "explanation": "The key gives financial security.",
-   "topic": "International organisations",
-   "check": "A larger market (C) is a benefit of ECOWAS, not a problem; the key gives financial security (A). C looks like the answer."
+   "answer": "C",
+   "explanation": "A larger market is a benefit of ECOWAS, not a problem. Instability, money troubles and colonial ties are problems.",
+   "topic": "International organisations"
   },
   {
    "number": 50,

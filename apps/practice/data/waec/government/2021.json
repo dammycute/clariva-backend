@@ -395,20 +395,6 @@
    "topic": "Military rule"
   },
   {
-   "number": 31,
-   "text": "How beneficial is delegated legislation to the democratic process? It",
-   "options": {
-    "A": "aids lawmakers to become experts in legislation",
-    "B": "cannot be applied during period of crises",
-    "C": "helps to discipline personnel in the civil service",
-    "D": "permits handling of certain aspect of legislation by non-technocrats"
-   },
-   "answer": "D",
-   "explanation": "Delegated legislation lets bodies outside parliament handle detailed aspects of law-making. The key's wording says \"non-technocrats\".",
-   "topic": "Organs of government",
-   "check": "Option D says delegated legislation lets \"non-technocrats\" handle legislation; the usual point is that it lets experts (technocrats) handle technical details. Check the original wording."
-  },
-  {
    "number": 32,
    "text": "Local government performs a number of functions on behalf of the central government in the form of",
    "options": {
@@ -443,10 +429,9 @@
     "C": "military conscription",
     "D": "presiding over native courts"
    },
-   "answer": "D",
-   "explanation": "The key gives presiding over native courts.",
-   "topic": "Colonial administration",
-   "check": "Among unpopular tasks chiefs carried out, military conscription (C) and forced labour are the usual examples; the key gives presiding over native courts (D)."
+   "answer": "C",
+   "explanation": "Chiefs under indirect rule were made to carry out unpopular tasks such as recruiting men for the army and collecting taxes.",
+   "topic": "Colonial administration"
   },
   {
    "number": 35,
@@ -538,20 +523,6 @@
    "answer": "A",
    "explanation": "A multi-party system gives voters a wide range of choice.",
    "topic": "Political parties and pressure groups"
-  },
-  {
-   "number": 42,
-   "text": "The following factors motivated the formation and growth of political parties in British West African territories except",
-   "options": {
-    "A": "external socio-political factors",
-    "B": "improvement in communication network",
-    "C": "membership of legislative council",
-    "D": "the role of newspapers"
-   },
-   "answer": "B",
-   "explanation": "The key gives improved communication as not a factor.",
-   "topic": "Nationalism and independence",
-   "check": "Better communication networks did help parties grow, so B (the key) is doubtful. Check the original question."
   },
   {
    "number": 43,

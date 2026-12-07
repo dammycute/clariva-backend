@@ -546,10 +546,9 @@
     "C": "scholarships to needy students",
     "D": "language barrier and race"
    },
-   "answer": "B",
-   "explanation": "The key gives French citizenship.",
-   "topic": "Colonial administration",
-   "check": "Giving French citizenship (B) was part of assimilation. Association instead respected local institutions, raising the position of chiefs (A)."
+   "answer": "A",
+   "explanation": "Association respected local institutions and used chiefs, raising their position. Giving citizenship belonged to assimilation.",
+   "topic": "Colonial administration"
   },
   {
    "number": 43,
@@ -560,10 +559,9 @@
     "C": "Differences in Culture",
     "D": "Language barrier and race"
    },
-   "answer": "D",
-   "explanation": "The key gives language and race.",
-   "topic": "International organisations",
-   "check": "The AU's inability to resolve conflicts is usually blamed on lack of money (A) or of a standing force (B), not language and race (D, the key)."
+   "answer": "A",
+   "explanation": "The AU often lacks the money to act, so it struggles to settle conflicts.",
+   "topic": "International organisations"
   },
   {
    "number": 44,
@@ -616,20 +614,6 @@
    "answer": "B",
    "explanation": "A coup is usually followed by suspension of the constitution.",
    "topic": "Military rule"
-  },
-  {
-   "number": 48,
-   "text": "Which of the following countries is a unitary state?",
-   "options": {
-    "A": "Nigeria",
-    "B": "Egypt",
-    "C": "Ghana",
-    "D": "Canada"
-   },
-   "answer": "B",
-   "explanation": "The key gives Egypt as a unitary state.",
-   "topic": "Systems of government",
-   "check": "Both Egypt (B, the key) and Ghana (C) are unitary states. Check the original options."
   },
   {
    "number": 49,

@@ -377,10 +377,9 @@
     "C": "Inadquate funds",
     "D": "Registration of voters"
    },
-   "answer": "B",
-   "explanation": "The key gives inadequate personnel.",
-   "topic": "Elections and electoral systems",
-   "check": "Registering voters (D) is a duty of an electoral commission, not a problem; inadequate personnel (B, the key) is a real problem. D looks like the answer."
+   "answer": "D",
+   "explanation": "Registering voters is one of the commission's duties, not a problem it faces. Malpractice, too few staff and too little money are problems.",
+   "topic": "Elections and electoral systems"
   },
   {
    "number": 31,

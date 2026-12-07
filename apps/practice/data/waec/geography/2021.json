@@ -245,10 +245,9 @@
     "C": "limestone and chalk",
     "D": "gneiss and granite"
    },
-   "answer": "B",
+   "answer": "C",
    "explanation": "Limestone and chalk are both sedimentary rocks.",
-   "topic": "Rocks and earth movements",
-   "check": "Limestone and chalk (C) are sedimentary; the key gives gabbro and schist (B)."
+   "topic": "Rocks and earth movements"
   },
   {
    "number": 30,
@@ -337,10 +336,9 @@
     "C": "shifting cultivation",
     "D": "cover cropping"
    },
-   "answer": "A",
+   "answer": "D",
    "explanation": "Cover crops shield the soil from rain and wind, so they conserve it.",
-   "topic": "Weathering and soils",
-   "check": "Cover cropping (D) conserves soil; the key gives bush fallowing (A)."
+   "topic": "Weathering and soils"
   },
   {
    "number": 37,

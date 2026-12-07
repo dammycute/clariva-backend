@@ -270,10 +270,9 @@
     "C": "bajada",
     "D": "messa"
    },
-   "answer": "D",
+   "answer": "A",
    "explanation": "A playa is a shallow, temporary salt lake in a desert basin.",
-   "topic": "Landforms and processes",
-   "check": "A temporary desert salt lake is a playa (A); the key gives messa (D)."
+   "topic": "Landforms and processes"
   },
   {
    "number": 25,
@@ -453,10 +452,9 @@
     "C": "I, II and III only",
     "D": "I, III and IV only"
    },
-   "answer": "D",
+   "answer": "B",
    "explanation": "Transport spreads ideas, mixes cultures and boosts trade (I, II and IV). Unemployment is not a benefit.",
-   "topic": "Transport and communication",
-   "check": "The benefits are I, II and IV (B); the key, D, includes unemployment."
+   "topic": "Transport and communication"
   },
   {
    "number": 39,
@@ -532,10 +530,9 @@
     "C": "Nodal centres and natural harbours",
     "D": "Fertile soils and steep valleys"
    },
-   "answer": "D",
+   "answer": "C",
    "explanation": "Nodal centres and natural harbours draw people together into nucleated settlements.",
-   "topic": "Settlement",
-   "check": "Nodal centres and natural harbours (C) promote nucleated settlement; the key gives fertile soils and steep valleys (D)."
+   "topic": "Settlement"
   },
   {
    "number": 45,
@@ -559,10 +556,9 @@
     "C": "Fishing",
     "D": "Mining"
    },
-   "answer": "A",
+   "answer": "C",
    "explanation": "Fishermen use the land breeze to sail out at night and the sea breeze to return by day.",
-   "topic": "Agriculture, forestry and fishing",
-   "check": "Fishing (C) uses land and sea breezes; the key gives lumbering (A)."
+   "topic": "Agriculture, forestry and fishing"
   },
   {
    "number": 47,

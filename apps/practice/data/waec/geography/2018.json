@@ -231,10 +231,9 @@
     "C": "dormant",
     "D": "extinct"
    },
-   "answer": "D",
+   "answer": "C",
    "explanation": "A dormant volcano has erupted before and may erupt again. An extinct one will not.",
-   "topic": "Rocks and earth movements",
-   "check": "A volcano that may erupt again is dormant (C); the key gives extinct (D)."
+   "topic": "Rocks and earth movements"
   },
   {
    "number": 18,
@@ -271,10 +270,9 @@
     "C": "summer",
     "D": "night time"
    },
-   "answer": "C",
+   "answer": "B",
    "explanation": "Land heats faster than the sea by day, so air flows from sea to land: the sea breeze blows in the day.",
-   "topic": "Weather and climate",
-   "check": "The sea breeze blows by day (B); the key gives summer (C)."
+   "topic": "Weather and climate"
   },
   {
    "number": 21,
@@ -350,10 +348,9 @@
     "C": "7.00pm",
     "D": "9.00pm"
    },
-   "answer": "D",
+   "answer": "A",
    "explanation": "Accra is 45° east of 45°W. 45° = 3 hours ahead, so 12 noon + 3 h = 3.00 pm.",
-   "topic": "The earth and the solar system",
-   "check": "Accra at 0° is 3 hours ahead of 45°W, so it is 3.00 pm (A); the key gives 9.00 pm (D)."
+   "topic": "The earth and the solar system"
   },
   {
    "number": 27,
@@ -403,10 +400,9 @@
     "C": "Stratosphere",
     "D": "Exosphere"
    },
-   "answer": "B",
+   "answer": "C",
    "explanation": "Temperature rises with height in the stratosphere because its ozone absorbs the sun's ultraviolet rays.",
-   "topic": "Weather and climate",
-   "check": "Temperature rises with height in the stratosphere (C); the key gives ionosphere (B)."
+   "topic": "Weather and climate"
   },
   {
    "number": 31,
@@ -430,10 +426,9 @@
     "C": "salinity of the ocean",
     "D": "nature of the waves"
    },
-   "answer": "A",
+   "answer": "D",
    "explanation": "How much a coast is eroded depends mainly on the waves: their size, strength and direction.",
-   "topic": "Oceans and water",
-   "check": "Coastal erosion depends on the nature of the waves (D); the key gives fresh water from tributaries (A)."
+   "topic": "Oceans and water"
   },
   {
    "number": 33,
@@ -496,10 +491,9 @@
     "C": "sea level to rise",
     "D": "fogs instead of actual rain"
    },
-   "answer": "B",
+   "answer": "D",
    "explanation": "Cold currents cool the air above them, so moisture forms fog and mist rather than rain.",
-   "topic": "Oceans and water",
-   "check": "Cold currents cause fog instead of rain (D); the key gives a rise in temperature (B)."
+   "topic": "Oceans and water"
   },
   {
    "number": 38,
@@ -562,10 +556,9 @@
     "C": "Produced in higher latitudes",
     "D": "Cheap and readily accessible"
    },
-   "answer": "A",
+   "answer": "D",
    "explanation": "Sunshine is plentiful all year in tropical Africa, so solar power is cheap and readily available.",
-   "topic": "Minerals and energy",
-   "check": "Solar power in tropical Africa is cheap and readily accessible (D); the key gives generated without cost (A)."
+   "topic": "Minerals and energy"
   },
   {
    "number": 44,
@@ -615,10 +608,9 @@
     "C": "The government limited support",
     "D": "Clear sky which favours testing of aircrafts"
    },
-   "answer": "A",
+   "answer": "D",
    "explanation": "California's clear, dry skies favour flight testing all year round.",
-   "topic": "Manufacturing industry",
-   "check": "Clear skies for testing aircraft (D) explain California's aircraft industry; the key gives cheap labour (A)."
+   "topic": "Manufacturing industry"
   },
   {
    "number": 48,
@@ -629,10 +621,9 @@
     "C": "pattern",
     "D": "population"
    },
-   "answer": "A",
+   "answer": "D",
    "explanation": "Settlements are usually called rural or urban by the number of people living in them.",
-   "topic": "Settlement",
-   "check": "Rural and urban are ranked mainly by population (D); the key gives location (A)."
+   "topic": "Settlement"
   },
   {
    "number": 49,
@@ -643,10 +634,9 @@
     "C": "mixed farming",
     "D": "market gardening"
    },
-   "answer": "C",
+   "answer": "A",
    "explanation": "Land rotation (bush fallow) uses land extensively, not intensively.",
-   "topic": "Agriculture, forestry and fishing",
-   "check": "Land rotation (A) is extensive, not intensive; the key gives mixed farming (C)."
+   "topic": "Agriculture, forestry and fishing"
   },
   {
    "number": 50,

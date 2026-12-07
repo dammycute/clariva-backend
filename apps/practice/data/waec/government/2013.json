@@ -356,20 +356,6 @@
    "topic": "Political parties and pressure groups"
   },
   {
-   "number": 28,
-   "text": "Which of the following is not a function of a political party?",
-   "options": {
-    "A": "Educating the government",
-    "B": "Interest articulation",
-    "C": "Aggregation of opinions",
-    "D": "Selection of persons for gobvernment"
-   },
-   "answer": "C",
-   "explanation": "The key gives \"aggregation of opinions\" as not a function of parties.",
-   "topic": "Political parties and pressure groups",
-   "check": "Aggregating opinions is a classic function of political parties; interest articulation is usually linked with pressure groups. The key (C) may be wrong."
-  },
-  {
    "number": 29,
    "text": "Franchise means the right of all qualified citizens to",
    "options": {

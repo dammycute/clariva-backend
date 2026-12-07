@@ -13,10 +13,9 @@
     "C": "Neptune",
     "D": "Pluto"
    },
-   "answer": "D",
-   "explanation": "The key gives Pluto, which was counted as a planet when this was set.",
-   "topic": "The earth and the solar system",
-   "check": "Pluto (D) was reclassified as a dwarf planet in 2006; the farthest planet is now Neptune (C)."
+   "answer": "C",
+   "explanation": "Since Pluto was made a dwarf planet in 2006, Neptune is the farthest planet from the sun.",
+   "topic": "The earth and the solar system"
   },
   {
    "number": 2,
@@ -53,10 +52,9 @@
     "C": "normal faulting",
     "D": "isostatic adjustment"
    },
-   "answer": "C",
-   "explanation": "The key gives normal faulting.",
-   "topic": "Rocks and earth movements",
-   "check": "Horizontal movement along a fault is tear (strike-slip) faulting (A); the key gives normal faulting (C)."
+   "answer": "A",
+   "explanation": "When blocks slide past each other sideways along a fault, it is tear (strike-slip) faulting.",
+   "topic": "Rocks and earth movements"
   },
   {
    "number": 5,
@@ -119,10 +117,9 @@
     "C": "Soil creep",
     "D": "Mud flow"
    },
-   "answer": "A",
-   "explanation": "The key gives rock fall.",
-   "topic": "Landforms and processes",
-   "check": "Curved tree trunks and leaning poles are signs of soil creep (C); the key gives rock fall (A)."
+   "answer": "C",
+   "explanation": "Soil creep is a slow downhill movement of soil that bends tree trunks and tilts poles.",
+   "topic": "Landforms and processes"
   },
   {
    "number": 10,
@@ -133,10 +130,9 @@
     "C": "Gorges",
     "D": "Rapids"
    },
-   "answer": "C",
-   "explanation": "The key gives gorges.",
-   "topic": "Landforms and processes",
-   "check": "Circular hollows drilled in a riverbed by pebbles are potholes (A); the key gives gorges (C)."
+   "answer": "A",
+   "explanation": "Pebbles swirled by the water drill round holes in the riverbed: potholes.",
+   "topic": "Landforms and processes"
   },
   {
    "number": 11,
@@ -186,10 +182,9 @@
     "C": "oceanic island",
     "D": "oceanic plateau"
    },
-   "answer": "B",
-   "explanation": "The key gives the continental slope.",
-   "topic": "Oceans and water",
-   "check": "The shallow sea next to the coast is the continental shelf (A); the key gives the continental slope (B)."
+   "answer": "A",
+   "explanation": "The continental shelf is the shallow, gently sloping sea floor next to the coast.",
+   "topic": "Oceans and water"
   },
   {
    "number": 15,
@@ -265,10 +260,9 @@
     "C": "lce",
     "D": "Running water"
    },
-   "answer": "C",
-   "explanation": "The key gives ice.",
-   "topic": "Landforms and processes",
-   "check": "Running water (D) is the main agent of erosion in humid regions; the key gives ice (C)."
+   "answer": "D",
+   "explanation": "In humid regions, running water is the main agent of erosion.",
+   "topic": "Landforms and processes"
   },
   {
    "number": 21,
@@ -305,10 +299,9 @@
     "C": "Tropical desert",
     "D": "Equatorial"
    },
-   "answer": "A",
-   "explanation": "The key gives the cool temperate climate.",
-   "topic": "Weather and climate",
-   "check": "The equatorial climate (D) has the smallest annual range of temperature; the key gives cool temperate (A)."
+   "answer": "D",
+   "explanation": "The equatorial climate is hot all year, so its annual range of temperature is the smallest.",
+   "topic": "Weather and climate"
   },
   {
    "number": 24,
@@ -475,10 +468,9 @@
     "C": "Lagos",
     "D": "Accra"
    },
-   "answer": "D",
-   "explanation": "The key gives Accra.",
-   "topic": "Weather and climate",
-   "check": "Winter rain and summer drought is the Mediterranean climate of Cape Town (B); the key gives Accra (D)."
+   "answer": "B",
+   "explanation": "Cape Town has a Mediterranean climate: wet winters and dry summers.",
+   "topic": "Weather and climate"
   },
   {
    "number": 37,

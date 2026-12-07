@@ -156,10 +156,9 @@
     "C": "the stars",
     "D": "the sun"
    },
-   "answer": "A",
-   "explanation": "The key gives the earth's rotation.",
-   "topic": "Oceans and water",
-   "check": "Tides are caused mainly by the pull of the moon, with the sun's help. The moon is not an option; the sun (D) is the closest. The key gives the earth's rotation (A)."
+   "answer": "D",
+   "explanation": "Tides are caused by the pull of the moon, helped by the sun. Of the options given, only the sun is right.",
+   "topic": "Oceans and water"
   },
   {
    "number": 13,
@@ -183,10 +182,9 @@
     "C": "mediterranean sea",
     "D": "atlantic ocean"
    },
-   "answer": "A",
-   "explanation": "The key gives the Baltic Sea.",
-   "topic": "Oceans and water",
-   "check": "The Baltic Sea is one of the least salty seas. Of the options, the Mediterranean (C) is the saltiest. The key gives A."
+   "answer": "C",
+   "explanation": "The Mediterranean is warm and nearly enclosed, so much water evaporates and it is very salty. The Baltic is one of the least salty seas.",
+   "topic": "Oceans and water"
   },
   {
    "number": 15,
