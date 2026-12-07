@@ -91,9 +91,8 @@
     "D": "-27.50"
    },
    "answer": "C",
-   "explanation": "Qd = -0.5P + 20 = -0.5(15) + 20 = -7.5 + 20 = 12.5.",
-   "topic": "Demand",
-   "check": "Option B is missing in the source; \"7.50\" was added as a filler. Check the original options."
+   "explanation": "Qd = -0.5 × 15 + 20 = -7.5 + 20 = 12.50.",
+   "topic": "Demand"
   },
   {
    "number": 8,
@@ -130,10 +129,9 @@
     "C": "an increase in equilibrium price and a fall in quantity",
     "D": "both equilibrium price and quantity will remain unchanged"
    },
-   "answer": "D",
-   "explanation": "The key gives D.",
-   "topic": "Price determination",
-   "check": "Fish and meat are substitutes. More fish lowers demand for meat, so meat's price and quantity both fall (A). The source key says D. Check the original key."
+   "answer": "A",
+   "explanation": "Fish and meat are substitutes. More fish lowers the demand for meat, so meat's equilibrium price and quantity both fall.",
+   "topic": "Price determination"
   },
   {
    "number": 11,
@@ -170,10 +168,9 @@
     "C": "increase in the quantity of X leads to a decrease in Y",
     "D": "X and Y cannot be produced in the same process"
    },
-   "answer": "B",
-   "explanation": "The key gives B.",
-   "topic": "Supply",
-   "check": "Joint supply means one product comes with the other, as a by-product (A). The source key says B. Check the original key."
+   "answer": "A",
+   "explanation": "Goods are in joint supply when producing one also produces the other, as a by-product.",
+   "topic": "Supply"
   },
   {
    "number": 14,
@@ -366,10 +363,9 @@
     "C": "more infrastructural facilities are provided in rural areas",
     "D": "labour intensive method of agriculture is encouraged"
    },
-   "answer": "D",
-   "explanation": "The key gives D.",
-   "topic": "Agriculture",
-   "check": "Labour-intensive methods (D, the source key) do not usually raise productivity; rural infrastructure (C) does. Check the original key."
+   "answer": "C",
+   "explanation": "Rural infrastructure such as roads, storage and water helps farmers produce more.",
+   "topic": "Agriculture"
   },
   {
    "number": 29,
@@ -419,10 +415,9 @@
     "C": "Practice of specialization of labour",
     "D": "Increase in value of services not paid for"
    },
-   "answer": "D",
-   "explanation": "The key gives D.",
-   "topic": "National income",
-   "check": "Unpaid services (D, the source key) do make national income understated. Specialisation (C) does not. Check the original key."
+   "answer": "C",
+   "explanation": "Specialisation does not hide output from the national income figures. Falling prices, subsistence production and unpaid services do.",
+   "topic": "National income"
   },
   {
    "number": 33,
@@ -485,10 +480,9 @@
     "C": "economy",
     "D": "certainty"
    },
-   "answer": "C",
-   "explanation": "The key gives C, economy.",
-   "topic": "Public finance",
-   "check": "The canon of certainty (D) protects taxpayers from arbitrary taxes. The source key says C (economy). Check the original key."
+   "answer": "D",
+   "explanation": "The canon of certainty says the taxpayer must know how much to pay, when and how, which protects him from arbitrary taxes.",
+   "topic": "Public finance"
   },
   {
    "number": 38,
@@ -538,10 +532,9 @@
     "C": "lack of educational institutions in those countries",
     "D": "urban-rural migration of citizens"
    },
-   "answer": "B",
-   "explanation": "The key gives B.",
-   "topic": "Development and planning",
-   "check": "Exporting primary products (B, the source key) is not why plans fail; poor coordination (A) is. Check the original key."
+   "answer": "A",
+   "explanation": "Development plans often fail because local and national governments do not work together.",
+   "topic": "Development and planning"
   },
   {
    "number": 42,
@@ -552,10 +545,9 @@
     "C": "balanced budget",
     "D": "surplus budget"
    },
-   "answer": "C",
-   "explanation": "The key gives C, balanced budget.",
-   "topic": "Public finance",
-   "check": "With unemployment and falling prices, government should run a budget deficit to raise demand (B). The source key says C. Check the original key."
+   "answer": "B",
+   "explanation": "With unemployment and falling prices, the government should spend more than it collects (a deficit budget) to raise demand.",
+   "topic": "Public finance"
   },
   {
    "number": 43,
@@ -566,10 +558,9 @@
     "C": "goods and services",
     "D": "goods and capital"
    },
-   "answer": "C",
-   "explanation": "The key gives C.",
-   "topic": "International trade",
-   "check": "The balance of trade covers goods only (A). The source key says goods and services (C). Check the original key."
+   "answer": "A",
+   "explanation": "The balance of trade covers visible trade, that is goods only.",
+   "topic": "International trade"
   },
   {
    "number": 44,
@@ -585,20 +576,6 @@
    "topic": "International trade"
   },
   {
-   "number": 45,
-   "text": "An improvement in a country's terms of trade means that the",
-   "options": {
-    "A": "nation can export more services",
-    "B": "nation's receipts on export are equal to payments on imports",
-    "C": "value of her imports is lower than her exports",
-    "D": "visible exports is less than visible imports"
-   },
-   "answer": "C",
-   "explanation": "The key gives C.",
-   "topic": "International trade",
-   "check": "An improvement in terms of trade means export prices rise relative to import prices. None of the options says this exactly; the source key is C. Check the original options."
-  },
-  {
    "number": 46,
    "text": "Which of the following institutions is Concerned with expanding developing countries' commodity trade",
    "options": {
@@ -607,10 +584,9 @@
     "C": "Economic Commission for Africa (ECA)",
     "D": "African Development Bank (AfDB)"
    },
-   "answer": "D",
-   "explanation": "The key gives D.",
-   "topic": "International organisations",
-   "check": "UNCTAD (B) works to expand developing countries' commodity trade. The source key says D (AfDB). Check the original key."
+   "answer": "B",
+   "explanation": "UNCTAD works to expand the trade of developing countries, especially in commodities.",
+   "topic": "International organisations"
   },
   {
    "number": 47,
@@ -647,10 +623,9 @@
     "C": "they are neglected",
     "D": "the supply is fixed in the long-run"
    },
-   "answer": "C",
-   "explanation": "The key gives C.",
-   "topic": "Natural resources",
-   "check": "Forest exploitation becomes a problem when trees are not replaced (B). The source key says C. Check the original key."
+   "answer": "B",
+   "explanation": "Forest exploitation is a problem when the trees cut down are not replaced.",
+   "topic": "Natural resources"
   },
   {
    "number": 50,

@@ -170,10 +170,9 @@
     "C": "quantity supplied only.",
     "D": "supply only."
    },
-   "answer": "B",
-   "explanation": "The key gives B.",
-   "topic": "Factors of production",
-   "check": "In the short run the supply of land is fixed, so more demand raises only the price (A). The source key says B. Check the original key."
+   "answer": "A",
+   "explanation": "The supply of land is fixed in the short run, so higher demand raises only its price.",
+   "topic": "Factors of production"
   },
   {
    "number": 14,
@@ -275,10 +274,9 @@
     "C": "marginal revenue is greater than marginal cost at all levels.",
     "D": "profits are not enough to repay traders' loans."
    },
-   "answer": "A",
-   "explanation": "The key gives A.",
-   "topic": "Market structures",
-   "check": "Firms break even in the long run because new firms can enter when there are profits (B). The source key says A, which describes a monopoly. Check the original key."
+   "answer": "B",
+   "explanation": "In perfect competition new firms enter when there are profits, pushing prices down until firms only break even.",
+   "topic": "Market structures"
   },
   {
    "number": 22,
@@ -406,10 +404,9 @@
     "C": "enjoy internal economics of scale.",
     "D": "attract huge discounts on inputs."
    },
-   "answer": "C",
-   "explanation": "The key gives C.",
-   "topic": "Business organisations",
-   "check": "A small firm's advantage is that it can better satisfy individual tastes (B). Economies of scale (C, the source key) favour large firms. Check the original key."
+   "answer": "B",
+   "explanation": "A small firm can give personal attention and satisfy individual tastes better.",
+   "topic": "Business organisations"
   },
   {
    "number": 32,
@@ -615,10 +612,9 @@
     "C": "visible account.",
     "D": "national income account."
    },
-   "answer": "C",
-   "explanation": "The key gives C.",
-   "topic": "International trade",
-   "check": "A current account deficit is usually financed through the capital account (B). The source key says C. Check the original key."
+   "answer": "B",
+   "explanation": "A current account deficit is financed through the capital account, by borrowing or investment from abroad.",
+   "topic": "International trade"
   },
   {
    "number": 48,
@@ -629,10 +625,9 @@
     "C": "a customs union.",
     "D": "a common market."
    },
-   "answer": "A",
-   "explanation": "The key gives A.",
-   "topic": "Economic integration",
-   "check": "Harmonised monetary and fiscal policies are a feature of an economic union (B). The source key says A. Check the original key."
+   "answer": "B",
+   "explanation": "Harmonised monetary and fiscal policies are a feature of an economic union.",
+   "topic": "Economic integration"
   },
   {
    "number": 49,
@@ -656,10 +651,9 @@
     "C": "the diversification of the economy.",
     "D": "the provision of energy."
    },
-   "answer": "B",
-   "explanation": "The key gives B.",
-   "topic": "Natural resources",
-   "check": "Mining helps stabilise revenue by diversifying the economy (C). The source key says B. Check the original key."
+   "answer": "C",
+   "explanation": "Mining adds a new source of income, which diversifies the economy and so stabilises revenue.",
+   "topic": "Natural resources"
   }
  ]
 }

@@ -182,10 +182,9 @@
     "C": "woeful",
     "D": "routine"
    },
-   "answer": "B",
-   "explanation": "The key takes \"stellar\" (outstanding) as the opposite of \"mundane\", ordinary.",
-   "topic": "Antonyms",
-   "check": "\"Stellar\" means outstanding; the clear opposite is \"woeful\" (C). The key gives \"mundane\" (B)."
+   "answer": "C",
+   "explanation": "Stellar (outstanding) is the opposite of woeful, very poor.",
+   "topic": "Antonyms"
   },
   {
    "number": 14,
@@ -813,10 +812,9 @@
     "C": "erase",
     "D": "vision"
    },
-   "answer": "D",
-   "explanation": "The key gives \"vision\".",
-   "topic": "Consonant sounds",
-   "check": "The \"ss\" in fissure is /ʃ/, as in \"unsure\" (A). The key gives \"vision\" (D), which has /ʒ/. The 2025 copy of this question also gives \"unsure\"."
+   "answer": "A",
+   "explanation": "The \"ss\" in fissure is /ʃ/, as the \"s\" in unsure. Vision has /ʒ/.",
+   "topic": "Consonant sounds"
   },
   {
    "number": 59,
@@ -1066,10 +1064,9 @@
     "C": "whom",
     "D": "who"
    },
-   "answer": "C",
-   "explanation": "The key gives \"whom\".",
-   "topic": "Sentence completion",
-   "check": "\"This is the man who I said told me...\" needs \"who\" (D), the subject of \"told\". The key gives \"whom\" (C)."
+   "answer": "D",
+   "explanation": "\"Who\" is the subject of \"told\": \"the man who (I said) told me\". \"I said\" is an inserted clause.",
+   "topic": "Sentence completion"
   },
   {
    "number": 77,
@@ -1305,10 +1302,9 @@
     "C": "on",
     "D": "at"
    },
-   "answer": "C",
-   "explanation": "The key gives \"on\".",
-   "topic": "Sentence completion",
-   "check": "The idiom is \"at the instance of\" (D). The key gives \"on\" (C)."
+   "answer": "D",
+   "explanation": "The idiom is \"at the instance of\", meaning at the request of.",
+   "topic": "Sentence completion"
   },
   {
    "number": 94,
@@ -1362,10 +1358,9 @@
     "C": "young brilliant Nigerian",
     "D": "young Nigerian brilliant"
    },
-   "answer": "C",
-   "explanation": "The key gives \"young brilliant Nigerian\".",
-   "topic": "Sentence completion",
-   "check": "Opinion comes before age: \"brilliant young Nigerian\" (A). The key gives C; the 2025 copy of this question gives \"brilliant young Nigerian\"."
+   "answer": "A",
+   "explanation": "Opinion, then age, then origin: \"brilliant young Nigerian scientist\".",
+   "topic": "Sentence completion"
   },
   {
    "number": 98,
@@ -1825,10 +1820,9 @@
     "C": "haste",
     "D": "value"
    },
-   "answer": "B",
-   "explanation": "The key gives \"flew\".",
-   "topic": "Consonant sounds",
-   "check": "/j/ is heard in \"value\" (/ˈvæljuː/), option D. \"Flew\" (B, the key) has no /j/."
+   "answer": "D",
+   "explanation": "/j/ is heard in \"value\" (/ˈvæljuː/). Flew has no /j/.",
+   "topic": "Consonant sounds"
   },
   {
    "number": 131,

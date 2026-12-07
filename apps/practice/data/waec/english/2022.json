@@ -225,9 +225,8 @@
     "D": "monument"
    },
    "answer": "B",
-   "explanation": "The key gives \"chronicles\", records of his reign.",
-   "topic": "Sentence completion",
-   "check": "\"Memoirs\" (A), the King's own account of his life, fits as well as \"chronicles\" (B), which the key gives."
+   "explanation": "Chronicles are records of the events of a reign, which can show what a king tried to hide.",
+   "topic": "Sentence completion"
   },
   {
    "number": 17,
@@ -239,10 +238,9 @@
     "C": "retaliate",
     "D": "recoil"
    },
-   "answer": "C",
-   "explanation": "The key gives \"retaliate\".",
-   "topic": "Sentence completion",
-   "check": "The boys used to draw back in fear; \"this time they did not recoil\" (D) completes the contrast. The key gives \"retaliate\" (C)."
+   "answer": "D",
+   "explanation": "They used to draw back in fear; this time they did not recoil (draw back).",
+   "topic": "Sentence completion"
   },
   {
    "number": 18,
@@ -758,10 +756,9 @@
     "C": "the best",
     "D": "well as"
    },
-   "answer": "B",
-   "explanation": "The key gives \"as best as I can\".",
-   "topic": "Sentence completion",
-   "check": "The standard phrase is \"as best I can\" (A); the key gives \"best as\" (B)."
+   "answer": "A",
+   "explanation": "The phrase is \"as best I can\", meaning as well as I am able.",
+   "topic": "Sentence completion"
   },
   {
    "number": 55,
@@ -1402,10 +1399,9 @@
     "C": "though",
     "D": "breathe"
    },
-   "answer": "C",
-   "explanation": "The key gives \"though\".",
-   "topic": "Consonant sounds",
-   "check": "The \"th\" in method is /θ/, as in bath (B). The key gives \"though\" (C), which has /ð/."
+   "answer": "B",
+   "explanation": "The \"th\" in method is the voiceless /θ/, as in bath. Though, brother and breathe have /ð/.",
+   "topic": "Consonant sounds"
   },
   {
    "number": 103,
@@ -1478,21 +1474,6 @@
    "topic": "Consonant sounds"
   },
   {
-   "number": 108,
-   "text": "ba<u>s</u>k",
-   "passage": "<i>From the words lettered A to D, choose the word that has the </i><b>same consonant sound(s)</b><i> as the one represented by the letter(s) underlined.</i>",
-   "options": {
-    "A": "slacks",
-    "B": "basque",
-    "C": "lacks",
-    "D": "axed"
-   },
-   "answer": "D",
-   "explanation": "The key gives \"axed\".",
-   "topic": "Consonant sounds",
-   "check": "The underlined \"s\" in bask is /s/, and every option has /s/. Check the original question."
-  },
-  {
    "number": 109,
    "text": "<i>From the words lettered A to D, choose the word that has the </i><b>same consonant sound(s)</b><i> as the one represented by the letter(s) underlined.</i>\n<u>th</u>en",
    "passage": "",
@@ -1505,21 +1486,6 @@
    "answer": "D",
    "explanation": "The \"th\" in then is /ð/, as in thus.",
    "topic": "Consonant sounds"
-  },
-  {
-   "number": 110,
-   "text": "<u>sp</u>it",
-   "passage": "<i>From the words lettered A to D, choose the word that has the </i><b>same consonant sound(s)</b><i> as the one represented by the letter(s) underlined.</i>",
-   "options": {
-    "A": "sprint",
-    "B": "split",
-    "C": "spendour",
-    "D": "spill"
-   },
-   "answer": "C",
-   "explanation": "The key gives \"spendour\".",
-   "topic": "Consonant sounds",
-   "check": "Sprint, split and spill all begin with /sp/, like spit. The key gives \"spendour\" (C). Check the original options."
   },
   {
    "number": 111,

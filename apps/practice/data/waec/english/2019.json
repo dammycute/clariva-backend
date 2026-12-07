@@ -1036,10 +1036,9 @@
     "C": "offside",
     "D": "throw-in"
    },
-   "answer": "B",
-   "explanation": "The key gives \"kick-off\".",
-   "topic": "Gap-filling passages",
-   "check": "The captains come forward for the toss, which the home team \"won\"; that is option A. The key gives \"kick-off\" (B)."
+   "answer": "A",
+   "explanation": "Before kick-off the captains meet for the toss of a coin, which one team wins.",
+   "topic": "Gap-filling passages"
   },
   {
    "number": 75,
@@ -1079,10 +1078,9 @@
     "C": "diverted",
     "D": "dropped"
    },
-   "answer": "B",
-   "explanation": "The key gives \"lost\".",
-   "topic": "Gap-filling passages",
-   "check": "\"Squandered a lot of chances\" (A) fits better than \"lost\"; the key gives B."
+   "answer": "A",
+   "explanation": "To squander chances is to waste them.",
+   "topic": "Gap-filling passages"
   },
   {
    "number": 78,

@@ -137,20 +137,6 @@
    "topic": "Demand"
   },
   {
-   "number": 11,
-   "text": "Price elasticity of demand or supply measures how responsive",
-   "options": {
-    "A": "consumers are to a change in price",
-    "B": "sellers are to a change in price",
-    "C": "sellers are to a change in price",
-    "D": "buyers are to a change in income"
-   },
-   "answer": "C",
-   "explanation": "The key gives C.",
-   "topic": "Demand",
-   "check": "Options B and C are the same in the source, and the question covers both demand and supply. Check the original options."
-  },
-  {
    "number": 12,
    "text": "The tendency for workers to value their leisure hours more than hours of work as wage rate increases gives rise to",
    "options": {
@@ -159,10 +145,9 @@
     "C": "backward bending supply curve",
     "D": "perfectly inelastic"
    },
-   "answer": "A",
-   "explanation": "The key gives A.",
-   "topic": "Labour market",
-   "check": "Workers valuing leisure more as wages rise gives a backward-bending supply curve of labour (C). The source key says A. Check the original key."
+   "answer": "C",
+   "explanation": "As wages rise, workers may choose more leisure and work fewer hours, so the labour supply curve bends backwards.",
+   "topic": "Labour market"
   },
   {
    "number": 13,
@@ -264,10 +249,9 @@
     "C": "monopolistic competition",
     "D": "monopoly market"
    },
-   "answer": "A",
-   "explanation": "The key gives A, perfect competition.",
-   "topic": "Market structures",
-   "check": "Charging different prices for the same good (price discrimination) is a feature of monopoly (D). The source key says A. Check the original key."
+   "answer": "D",
+   "explanation": "Charging different prices for the same good (price discrimination) is possible only for a monopoly.",
+   "topic": "Market structures"
   },
   {
    "number": 21,
@@ -460,10 +444,9 @@
     "C": "remain constant",
     "D": "fall"
    },
-   "answer": "D",
-   "explanation": "The key gives D, fall.",
-   "topic": "Money and inflation",
-   "check": "Interest rates usually rise during inflation (A). The source key says D (fall). Check the original key."
+   "answer": "A",
+   "explanation": "During inflation lenders want higher interest to make up for money losing value, so interest rates rise.",
+   "topic": "Money and inflation"
   },
   {
    "number": 37,
@@ -487,10 +470,9 @@
     "C": "stock exchange",
     "D": "Agricultural bank"
    },
-   "answer": "D",
-   "explanation": "The key gives D, agricultural bank.",
-   "topic": "Financial institutions",
-   "check": "Commercial banks (A) mainly work in the money market, so A is the usual answer. The source key says D. Check the original key."
+   "answer": "A",
+   "explanation": "Commercial banks deal mainly in short-term funds on the money market, not the capital market.",
+   "topic": "Financial institutions"
   },
   {
    "number": 39,
@@ -605,10 +587,9 @@
     "C": "net exports tend to decrease",
     "D": "export tend to be stable"
    },
-   "answer": "A",
-   "explanation": "The key gives A.",
-   "topic": "International trade",
-   "check": "When a currency rises in value, exports get dearer and imports cheaper, so net exports fall (C). The source key says A. Check the original key."
+   "answer": "C",
+   "explanation": "A stronger currency makes exports dearer and imports cheaper, so net exports fall.",
+   "topic": "International trade"
   },
   {
    "number": 48,

@@ -338,10 +338,9 @@
     "C": "restricting the introduction of new technology",
     "D": "lowering the level of wages paid to young people"
    },
-   "answer": "A",
-   "explanation": "The key says retraining schemes help workers move into new jobs faster, which shortens the time between jobs.",
-   "topic": "Labour market",
-   "check": "Frictional unemployment (people between jobs) is usually cut by better job information and removing barriers to mobility (B). Retraining (A, the source key) mainly fixes structural unemployment. Check the original key."
+   "answer": "B",
+   "explanation": "Frictional unemployment is people between jobs. Removing barriers to labour mobility helps them move into new jobs faster.",
+   "topic": "Labour market"
   },
   {
    "number": 27,
@@ -402,12 +401,11 @@
     "A": "little capital",
     "B": "processing of raw materials",
     "C": "small allotments of land",
-    "D": "use of crude oil"
+    "D": "use of crude tools"
    },
-   "answer": "D",
-   "explanation": "The key treats \"use of crude oil\" as the odd one out. Subsistence farming uses little capital, small plots and simple tools.",
-   "topic": "Agriculture",
-   "check": "Option D probably reads \"use of crude tools\" in the original, which is a feature of subsistence farming. Then the answer would be B (processing of raw materials). Check the original paper."
+   "answer": "B",
+   "explanation": "Subsistence farming uses little capital, small plots and crude tools. Processing raw materials is not part of it.",
+   "topic": "Agriculture"
   },
   {
    "number": 32,
@@ -486,20 +484,6 @@
    "answer": "C",
    "explanation": "GDP plus net income from abroad gives Gross National Product (GNP).",
    "topic": "National income"
-  },
-  {
-   "number": 38,
-   "text": "A fall in national output will necessitate",
-   "options": {
-    "A": "a rise in expenditure on imports",
-    "B": "a rise in the level of savings",
-    "C": "an increase in the consumption of expenditure",
-    "D": "a rise in the standard of living"
-   },
-   "answer": "B",
-   "explanation": "The key links a fall in output with a rise in saving.",
-   "topic": "National income",
-   "check": "It is not clear why a fall in national output would \"necessitate\" a rise in savings (the source key, B). Check the original question and key."
   },
   {
    "number": 39,

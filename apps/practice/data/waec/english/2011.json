@@ -266,10 +266,9 @@
     "C": "agreement",
     "D": "auspices"
    },
-   "answer": "A",
-   "explanation": "The key gives A.",
-   "topic": "Sentence completion",
-   "check": "The fixed phrase is \"under the auspices of the Government\" (D). The source key says A. Check the original key."
+   "answer": "D",
+   "explanation": "The fixed phrase is \"under the auspices of\", meaning with the support of.",
+   "topic": "Sentence completion"
   },
   {
    "number": 20,
@@ -365,10 +364,9 @@
     "C": "she was not impressed by them",
     "D": "she felt sad lonely"
    },
-   "answer": "B",
-   "explanation": "The key gives B.",
-   "topic": "Interpretation",
-   "check": "\"Left her cold\" means she was not impressed or moved by them (C). The source key says B. Check the original key."
+   "answer": "C",
+   "explanation": "If something \"leaves you cold\", it does not impress or move you.",
+   "topic": "Interpretation"
   },
   {
    "number": 28,
@@ -1192,10 +1190,9 @@
     "C": "jug",
     "D": "pot"
    },
-   "answer": "A",
-   "explanation": "The key gives A, \"bowl\".",
-   "topic": "Gap-filling passages",
-   "check": "A smith cools hot iron in a trough of water (B). The source key says A (bowl). Check the original key."
+   "answer": "B",
+   "explanation": "A smith cools hot iron in a trough, a long open container of water.",
+   "topic": "Gap-filling passages"
   },
   {
    "number": 88,

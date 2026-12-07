@@ -312,10 +312,9 @@
     "C": "cost of training",
     "D": "the messenger is a non-teaching staff"
    },
-   "answer": "C",
-   "explanation": "Length of training, cost of training and demand and supply all help explain why the principal earns more. Simply being non-teaching staff does not by itself explain a lower wage.",
-   "topic": "Labour market",
-   "check": "The source key says C (cost of training), but cost of training does explain higher pay. D (being non-teaching staff) looks like the better answer. Check the original paper."
+   "answer": "D",
+   "explanation": "Length of training, cost of training and demand and supply all explain why a principal earns more. Being non-teaching staff is not itself a reason for lower pay.",
+   "topic": "Labour market"
   },
   {
    "number": 25,

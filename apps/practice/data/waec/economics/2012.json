@@ -91,10 +91,9 @@
     "C": "fairly elatic",
     "D": "income inelastic"
    },
-   "answer": "D",
-   "explanation": "The key says demand will be income inelastic: a small item's demand hardly changes when income changes.",
-   "topic": "Demand",
-   "check": "A good that takes a tiny share of income usually has price-inelastic demand (B). The source key says D (income inelastic). Check the original key."
+   "answer": "B",
+   "explanation": "When a good takes a tiny share of income, a price change hardly matters to the buyer, so demand is price inelastic.",
+   "topic": "Demand"
   },
   {
    "number": 8,
@@ -118,10 +117,9 @@
     "C": "less as the total utility falls",
     "D": "more as the average utility falls"
    },
-   "answer": "C",
-   "explanation": "The key ties the downward slope to falling utility: as utility falls with each extra unit, the consumer will pay less for more.",
-   "topic": "Demand",
-   "check": "The usual reason is that the consumer pays less as marginal utility falls (A). The source key says C (total utility falls). Check the original key."
+   "answer": "A",
+   "explanation": "Each extra unit gives less satisfaction (falling marginal utility), so the consumer will pay less for more units. That makes the demand curve slope down.",
+   "topic": "Demand"
   },
   {
    "number": 10,
@@ -210,10 +208,9 @@
     "C": "some outputs are variable",
     "D": "some inputs are variable"
    },
-   "answer": "A",
-   "explanation": "The key links diminishing returns to the short run, when not all inputs can change.",
-   "topic": "Theory of production",
-   "check": "Diminishing returns is short run because some inputs are fixed. The source key says A (\"all inputs are fixed\"), which is not right. Check the original options and key."
+   "answer": "D",
+   "explanation": "In the short run some inputs are fixed while some are variable. Adding more of the variable input to the fixed ones causes diminishing returns.",
+   "topic": "Theory of production"
   },
   {
    "number": 17,
@@ -237,10 +234,9 @@
     "C": "remains unchanged throughout",
     "D": "rises and later falls"
    },
-   "answer": "D",
-   "explanation": "The key says marginal cost rises and later falls.",
-   "topic": "Cost and revenue",
-   "check": "Marginal cost normally falls and then rises (B, the U shape). The source key says D. Check the original key."
+   "answer": "B",
+   "explanation": "Marginal cost first falls and later rises, giving a U-shaped curve.",
+   "topic": "Cost and revenue"
   },
   {
    "number": 19,
@@ -251,10 +247,9 @@
     "C": "all of its variable cost and part of fixed cost",
     "D": "part of its fixed cost and part of varible cost"
    },
-   "answer": "A",
-   "explanation": "The key says the firm covers all of its fixed and variable cost.",
-   "topic": "Market structures",
-   "check": "If price is below average cost but above average variable cost, the firm covers all variable cost and part of fixed cost (C). The source key says A. Check the original question and key."
+   "answer": "C",
+   "explanation": "If price is above average variable cost but below average cost, the firm covers all its variable cost and part of its fixed cost.",
+   "topic": "Market structures"
   },
   {
    "number": 20,
@@ -447,10 +442,9 @@
     "C": "Net National Product at factor cost",
     "D": "Net National Product at market prices"
    },
-   "answer": "B",
-   "explanation": "The key gives national income as GNP at factor cost.",
-   "topic": "National income",
-   "check": "National income is usually defined as Net National Product at factor cost (C). The source key says B. Check the original key."
+   "answer": "C",
+   "explanation": "National income is Net National Product at factor cost.",
+   "topic": "National income"
   },
   {
    "number": 35,
@@ -643,10 +637,9 @@
     "C": "Promotion of social development of member states",
     "D": "harmonization of oil prices to the advantage of member states"
    },
-   "answer": "B",
-   "explanation": "The key gives B as the odd one out.",
-   "topic": "International organisations",
-   "check": "Harmonising oil prices (D) is not a function of the West African Development Bank; financing projects (B) is. The source key says B. Check the original key."
+   "answer": "D",
+   "explanation": "The West African Development Bank promotes investment and finances projects. Harmonising oil prices is not its work.",
+   "topic": "International organisations"
   }
  ]
 }

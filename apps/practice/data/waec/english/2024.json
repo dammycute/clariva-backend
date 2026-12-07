@@ -98,10 +98,9 @@
     "C": "nasty",
     "D": "mean"
    },
-   "answer": "A",
-   "explanation": "The key takes \"indifferent\", not caring, as the opposite of generous.",
-   "topic": "Antonyms",
-   "check": "\"Mean\" (D) is the clearer opposite of \"generous\"; the key gives \"indifferent\" (A)."
+   "answer": "D",
+   "explanation": "Generous is the opposite of mean, unwilling to give.",
+   "topic": "Antonyms"
   },
   {
    "number": 8,
@@ -1754,21 +1753,6 @@
    "answer": "A",
    "explanation": "ecTOpic, enSEMble and enROLment are stressed on the second syllable; ELephant on the first.",
    "topic": "Word stress"
-  },
-  {
-   "number": 128,
-   "text": "<i>In each of the following sentences, the word that receives the <b>emphatic stress</b> is written in <b>capital letters.</b> From the questions lettered A-D, choose the one to which the given sentence is the appropriate answer.</i>\nThe United States will host the next FIFA football competition.",
-   "passage": "",
-   "options": {
-    "A": "Will the United States host the next CAF football competition?",
-    "B": "Will Nigeria host the next FIFA football competition?",
-    "C": "Will the United States fund the next EIEA football competition?",
-    "D": "Will the United States fund the next FIFA basketball competition?"
-   },
-   "answer": "A",
-   "explanation": "The key takes FIFA as the stressed word: \"the next CAF competition?\"",
-   "topic": "Emphatic stress",
-   "check": "No word is shown in capital letters except FIFA, which is always written that way. Check which word the original stressed."
   },
   {
    "number": 129,

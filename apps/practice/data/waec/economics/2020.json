@@ -327,10 +327,9 @@
     "C": "supply of normal goods to decrease",
     "D": "supply of labour to decrease"
    },
-   "answer": "A",
-   "explanation": "The key gives A.",
-   "topic": "Labour market",
-   "check": "It is not clear why higher wages would make demand for food decrease (A, the source key). A backward-bending labour supply (D) is the usual long-run point. Check the original question."
+   "answer": "D",
+   "explanation": "At high wages workers may prefer leisure, so the supply of labour can fall (the backward-bending supply curve).",
+   "topic": "Labour market"
   },
   {
    "number": 27,
@@ -354,10 +353,9 @@
     "C": "Urban-rural migration",
     "D": "Illiteracy"
    },
-   "answer": "D",
-   "explanation": "The key gives D, illiteracy.",
-   "topic": "Agriculture",
-   "check": "Illiteracy (D, the source key) does affect productivity; urban-to-rural migration (C) would hurt it least. Check the original key."
+   "answer": "C",
+   "explanation": "Migration from towns to rural areas adds farm labour, so it hurts productivity least.",
+   "topic": "Agriculture"
   },
   {
    "number": 29,
@@ -407,10 +405,9 @@
     "C": "GNP + Depreciation - Indirect taxes - Subsidies",
     "D": "GNP + Depreciation - Indirect taxes + Subsidies"
    },
-   "answer": "D",
-   "explanation": "The key gives D.",
-   "topic": "National income",
-   "check": "NNP at factor cost = GNP - depreciation - indirect taxes + subsidies (B). The source key says D. Check the original key."
+   "answer": "B",
+   "explanation": "NNP at factor cost = GNP at market prices - depreciation - indirect taxes + subsidies.",
+   "topic": "National income"
   },
   {
    "number": 33,
@@ -447,10 +444,9 @@
     "C": "Emigration of skilled workers to foreign countries",
     "D": "Subsistence production"
    },
-   "answer": "C",
-   "explanation": "The key gives C.",
-   "topic": "National income",
-   "check": "Subsistence production (D) is the classic cause of underestimated national income. The source key says C. Check the original key."
+   "answer": "D",
+   "explanation": "Subsistence production is not sold, so it is often left out of national income figures.",
+   "topic": "National income"
   },
   {
    "number": 36,
@@ -617,10 +613,9 @@
     "C": "members adopt a common external tariff against non- members",
     "D": "members adopt common fiscal and economic policies"
    },
-   "answer": "B",
-   "explanation": "The key gives B.",
-   "topic": "Economic integration",
-   "check": "In a free trade area each member keeps its own barriers against non-members (A). The source key says B. Check the original key."
+   "answer": "A",
+   "explanation": "In a free trade area each member keeps its own barriers against non-members.",
+   "topic": "Economic integration"
   },
   {
    "number": 49,

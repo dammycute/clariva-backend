@@ -130,10 +130,9 @@
     "C": "cost of production",
     "D": "taxation"
    },
-   "answer": "B",
-   "explanation": "The key gives B.",
-   "topic": "Supply",
-   "check": "Better technology (A) shifts supply right; a change in the good's own price (B, the source key) only moves along the curve. Check the original key."
+   "answer": "A",
+   "explanation": "Better technology lowers costs and shifts supply to the right. A change in the good's own price only moves along the curve.",
+   "topic": "Supply"
   },
   {
    "number": 11,
@@ -157,10 +156,9 @@
     "C": "size of consumer income",
     "D": "nature of the product"
    },
-   "answer": "D",
-   "explanation": "The key gives D.",
-   "topic": "Supply",
-   "check": "Consumer income (C) does not affect elasticity of supply; the nature of the product (D, the source key) does. Check the original key."
+   "answer": "C",
+   "explanation": "Consumer income affects demand, not the elasticity of supply.",
+   "topic": "Supply"
   },
   {
    "number": 13,
@@ -236,24 +234,9 @@
     "C": "can save time and produce more",
     "D": "become experts in all areas of production"
    },
-   "answer": "D",
-   "explanation": "The key gives D.",
-   "topic": "Theory of production",
-   "check": "Specialisation helps because people save time and produce more (C). Becoming experts \"in all areas\" (D, the source key) is wrong. Check the original key."
-  },
-  {
-   "number": 19,
-   "text": "which of the following can be added to a firm's profit to obtain total revenue",
-   "options": {
-    "A": "total variable cost",
-    "B": "total fixed cost",
-    "C": "marginal cost",
-    "D": "total revenue"
-   },
-   "answer": "D",
-   "explanation": "The key gives D.",
-   "topic": "Cost and revenue",
-   "check": "Profit + total cost = total revenue, but \"total cost\" is not an option in the source, and the key (D) is \"total revenue\" itself. Check the original options."
+   "answer": "C",
+   "explanation": "Specialisation lets people save time and produce more.",
+   "topic": "Theory of production"
   },
   {
    "number": 20,
@@ -329,10 +312,9 @@
     "C": "residual unemployment",
     "D": "frictional unemployment"
    },
-   "answer": "A",
-   "explanation": "The key gives A, structural unemployment.",
-   "topic": "Labour market",
-   "check": "An engineer teaching primary science because he cannot find engineering work is disguised unemployment / under-employment (B). The source key says A. Check the original key."
+   "answer": "B",
+   "explanation": "A worker doing a job below his skills because he cannot find work in his field is in disguised unemployment (under-employment).",
+   "topic": "Labour market"
   },
   {
    "number": 26,
@@ -408,10 +390,9 @@
     "C": "deduct depreciation of capital assets",
     "D": "add net factor income from abroad"
    },
-   "answer": "D",
-   "explanation": "The key gives D.",
-   "topic": "National income",
-   "check": "The value added method is used to avoid counting the same output more than once (B). The source key says D. Check the original key."
+   "answer": "B",
+   "explanation": "The value added method counts only the value each stage adds, so the same output is not counted twice.",
+   "topic": "National income"
   },
   {
    "number": 33,

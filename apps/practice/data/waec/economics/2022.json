@@ -156,10 +156,9 @@
     "C": "Mining industry",
     "D": "Service industry"
    },
-   "answer": "C",
-   "explanation": "The key gives C, mining.",
-   "topic": "Industrialisation",
-   "check": "Processing industries (B) add most value to primary products. The source key says mining (C). Check the original key."
+   "answer": "B",
+   "explanation": "Processing industries turn primary products into finished goods, adding the most value.",
+   "topic": "Industrialisation"
   },
   {
    "number": 13,
@@ -196,10 +195,9 @@
     "C": "factors of production are free to move and be moved",
     "D": "common currency is in use"
    },
-   "answer": "C",
-   "explanation": "The key gives C.",
-   "topic": "Economic integration",
-   "check": "Not all forms of integration allow factor movement (C, the source key); a free trade area does not. A wider market (B) is common to all forms. Check the original key."
+   "answer": "B",
+   "explanation": "Every form of economic integration widens the market for member countries.",
+   "topic": "Economic integration"
   },
   {
    "number": 16,
@@ -210,10 +208,9 @@
     "C": "competitive supply",
     "D": "market supply"
    },
-   "answer": "A",
-   "explanation": "The key gives A, joint supply.",
-   "topic": "Supply",
-   "check": "Rice and yam on the same land compete for that land: competitive supply (C). The source key says joint supply (A). Check the original key."
+   "answer": "C",
+   "explanation": "Rice and yam on the same farmland compete for that land: competitive supply.",
+   "topic": "Supply"
   },
   {
    "number": 17,
@@ -250,10 +247,9 @@
     "C": "average fixed cost",
     "D": "average cost"
    },
-   "answer": "D",
-   "explanation": "The key gives D, average cost.",
-   "topic": "Cost and revenue",
-   "check": "Average fixed cost (C) falls as output rises; it varies inversely with output. The source key says D. Check the original key."
+   "answer": "C",
+   "explanation": "Average fixed cost falls as output rises, because the same fixed cost is spread over more units.",
+   "topic": "Cost and revenue"
   },
   {
    "number": 20,
@@ -381,10 +377,9 @@
     "C": "increased outflow of aid",
     "D": "underutilization of resources"
    },
-   "answer": "D",
-   "explanation": "The key gives D.",
-   "topic": "Population",
-   "check": "If population grows faster than national income, poverty can increase (B). The source key says D. Check the original key."
+   "answer": "B",
+   "explanation": "If population grows faster than national income, income per head falls and poverty can increase.",
+   "topic": "Population"
   },
   {
    "number": 30,
@@ -499,10 +494,9 @@
     "C": "encourage the importation of non-essential goods",
     "D": "make a country enjoy absolute advantage in production of all goods"
    },
-   "answer": "D",
-   "explanation": "The key gives D.",
-   "topic": "International trade",
-   "check": "Commercial policy (tariffs, quotas) is usually argued for to protect local jobs (B). The source key says D, which is not possible. Check the original key."
+   "answer": "B",
+   "explanation": "Commercial policy such as tariffs and quotas protects local industries and so reduces domestic unemployment.",
+   "topic": "International trade"
   },
   {
    "number": 40,
@@ -643,10 +637,9 @@
     "C": "rural-urban migration is encouraged",
     "D": "the price of the commodity increases"
    },
-   "answer": "D",
-   "explanation": "The key gives D.",
-   "topic": "Supply",
-   "check": "More subsidies (B) shift supply to the right; a rise in the good's own price (D, the source key) does not shift the curve. Check the original key."
+   "answer": "B",
+   "explanation": "A subsidy lowers producers' costs, so supply shifts to the right.",
+   "topic": "Supply"
   },
   {
    "number": 52,

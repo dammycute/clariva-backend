@@ -47,21 +47,6 @@
    "topic": "Vowel sounds"
   },
   {
-   "number": 4,
-   "text": "From the words lettered A to D, choose the word that has the <b>same vowel sound</b> as the one represented by the letter(s) underlined.\ns<u>ay</u>",
-   "passage": "",
-   "options": {
-    "A": "end",
-    "B": "bay",
-    "C": "rain",
-    "D": "fern"
-   },
-   "answer": "B",
-   "explanation": "The \"ay\" in say is the diphthong /eɪ/, as in \"bay\".",
-   "topic": "Vowel sounds",
-   "check": "\"Bay\" (B, the key) and \"rain\" (C) both have the /eɪ/ vowel of \"say\", so two options are correct. Check the original options."
-  },
-  {
    "number": 5,
    "text": "From the words lettered A to D, choose the word that has the <b>same vowel sound</b> as the one represented by the letter(s) underlined.\nc<u>a</u>price",
    "passage": "",
@@ -258,21 +243,6 @@
    "topic": "Consonant sounds"
   },
   {
-   "number": 19,
-   "text": "From the words lettered A to D, choose the word that has the <b>same consonant sound(s)</b> as the one represented by the letter(s) underlined below.\n<b>Th</b>ump",
-   "passage": "",
-   "options": {
-    "A": "think",
-    "B": "there",
-    "C": "breath",
-    "D": "them"
-   },
-   "answer": "A",
-   "explanation": "The \"th\" in thump is /θ/ (voiceless), as in think. \"There\" and \"them\" have the voiced /ð/.",
-   "topic": "Consonant sounds",
-   "check": "\"Think\" (A, the key) and \"breath\" (C) both have the /θ/ of \"thump\". Check the original options."
-  },
-  {
    "number": 20,
    "text": "From the words lettered A to D, choose the word that has the <b>same consonant sound(s)</b> as the one represented by the letter(s) underlined below.\nca<u>s</u>ualty",
    "passage": "",
@@ -439,21 +409,6 @@
    "answer": "C",
    "explanation": "The \"n\" in man is /n/, as in manager. In sing, bring and finger, \"ng\" is /ŋ/.",
    "topic": "Consonant sounds"
-  },
-  {
-   "number": 32,
-   "text": "From the words lettered A to D, choose the word that <b>rhymes</b> with the given word below.\nbattle",
-   "passage": "",
-   "options": {
-    "A": "bitter",
-    "B": "latter",
-    "C": "kettle",
-    "D": "raffle"
-   },
-   "answer": "D",
-   "explanation": "The key gives D, \"raffle\".",
-   "topic": "Rhymes",
-   "check": "None of the options truly rhymes with \"battle\" (/ˈbætl/); the key gives \"raffle\" (D). Check the original options."
   },
   {
    "number": 33,

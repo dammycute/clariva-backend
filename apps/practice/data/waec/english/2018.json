@@ -252,10 +252,9 @@
     "C": "probe",
     "D": "test"
    },
-   "answer": "B",
-   "explanation": "The key takes the diagnosis results to mean the results of the medical checks.",
-   "topic": "Sentence completion",
-   "check": "\"Test results\" (D) is the natural phrase; the key gives \"diagnosis\" (B)."
+   "answer": "D",
+   "explanation": "Medical test results show what disease a patient has.",
+   "topic": "Sentence completion"
   },
   {
    "number": 19,
@@ -813,10 +812,9 @@
     "C": "some excuse or another",
     "D": "some excuse or the other"
    },
-   "answer": "B",
-   "explanation": "He always gives an excuse of one kind or another.",
-   "topic": "Sentence completion",
-   "check": "The usual idiom is \"one excuse or another\" (A); the key gives \"one excuse or the other\" (B)."
+   "answer": "A",
+   "explanation": "The idiom is \"one excuse or another\", meaning some excuse each time.",
+   "topic": "Sentence completion"
   },
   {
    "number": 59,
@@ -915,20 +913,6 @@
    "answer": "D",
    "explanation": "The police \"put out\" (issue) a warning.",
    "topic": "Sentence completion"
-  },
-  {
-   "number": 66,
-   "text": "<b>From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences. </b>\nMy parents taught me a lot of lessons, most of ______ are difficult to forget.",
-   "passage": "",
-   "options": {
-    "A": "what",
-    "B": "who",
-    "C": "whom"
-   },
-   "answer": "A",
-   "explanation": "The key gives \"what\"; standard English needs \"most of which\".",
-   "topic": "Sentence completion",
-   "check": "The correct word, \"which\" (\"most of which are difficult to forget\"), is not among the options; the key gives \"what\"."
   },
   {
    "number": 67,
@@ -1825,20 +1809,6 @@
    "answer": "D",
    "explanation": "/eɪ/ is the vowel in \"neigh\".",
    "topic": "Vowel sounds"
-  },
-  {
-   "number": 131,
-   "text": "/ ɪə /",
-   "passage": "",
-   "options": {
-    "A": "chair",
-    "C": "night",
-    "D": "reign"
-   },
-   "answer": "A",
-   "explanation": "The key gives \"chair\".",
-   "topic": "Vowel sounds",
-   "check": "None of the options (chair, night, reign) has /ɪə/; chair has /eə/. Check the original options."
   },
   {
    "number": 132,

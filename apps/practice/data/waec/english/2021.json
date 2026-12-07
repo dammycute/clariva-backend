@@ -308,10 +308,9 @@
     "C": "an incredible story",
     "D": "a lot of folktales"
    },
-   "answer": "D",
-   "explanation": "The key gives \"a lot of folktales\".",
-   "topic": "Interpretation",
-   "check": "A \"cock-and-bull story\" is an unbelievable story, which is option C (\"an incredible story\"). The key gives D."
+   "answer": "C",
+   "explanation": "A \"cock-and-bull story\" is an unbelievable (incredible) story.",
+   "topic": "Interpretation"
   },
   {
    "number": 23,
@@ -1261,10 +1260,9 @@
     "C": "grew",
     "D": "floor"
    },
-   "answer": "A",
-   "explanation": "The key gives \"sower\".",
-   "topic": "Vowel sounds",
-   "check": "\"Sure\" has /ʊə/ (or /ɔː/). \"Fewer\" (B) is closer than \"sower\" (A, /əʊə/), which the key gives."
+   "answer": "B",
+   "explanation": "The \"ure\" in sure is /ʊə/, the same sound as at the end of fewer (/ˈfjʊə/).",
+   "topic": "Vowel sounds"
   },
   {
    "number": 91,

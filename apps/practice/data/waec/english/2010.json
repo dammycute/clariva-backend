@@ -812,10 +812,9 @@
     "C": "Girl Guide",
     "D": "Girls Guides"
    },
-   "answer": "B",
-   "explanation": "The key gives B.",
-   "topic": "Sentence completion",
-   "check": "The organisation is called the \"Girl Guides\" (A). The source key says B (\"Girls' Guide\"). Check the original key."
+   "answer": "A",
+   "explanation": "The organisation is called the \"Girl Guides\".",
+   "topic": "Sentence completion"
   },
   {
    "number": 63,
@@ -967,10 +966,9 @@
     "C": "from",
     "D": "within"
    },
-   "answer": "C",
-   "explanation": "The key gives C, \"from\".",
-   "topic": "Sentence completion",
-   "check": "The usual phrase is \"the sun rises in the east\" (A). The source key says C (\"from\"). Check the original key."
+   "answer": "A",
+   "explanation": "The usual phrase is \"the sun rises in the east\".",
+   "topic": "Sentence completion"
   },
   {
    "number": 74,

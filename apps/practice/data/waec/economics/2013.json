@@ -169,10 +169,9 @@
     "C": "Store of Wealth",
     "D": "Discounting bills of exchange"
    },
-   "answer": "B",
-   "explanation": "The key gives B, \"measure of securities\".",
-   "topic": "Money and inflation",
-   "check": "\"Store of wealth\" (C) is a function of money. \"Measure of securities\" (B, the source key) is not. Check the original key."
+   "answer": "C",
+   "explanation": "Money is a store of wealth (value). The other options are not functions of money.",
+   "topic": "Money and inflation"
   },
   {
    "number": 14,
@@ -222,10 +221,9 @@
     "C": "state monopoly",
     "D": "international monopoly"
    },
-   "answer": "A",
-   "explanation": "The key gives A, legal monopoly.",
-   "topic": "Market structures",
-   "check": "A monopoly from uneven spread of resources is a natural monopoly (B). The source key says A (legal). Check the original key."
+   "answer": "B",
+   "explanation": "A monopoly that comes from the uneven spread of natural resources is a natural monopoly.",
+   "topic": "Market structures"
   },
   {
    "number": 18,
@@ -327,10 +325,9 @@
     "C": "increased and employment levels are unchanged",
     "D": "increased but employment levels are reduced"
    },
-   "answer": "C",
-   "explanation": "The key says wages rise and employment does not change.",
-   "topic": "Labour market",
-   "check": "If a union pushes wages above the market level, employment usually falls (D). The source key says C. Check the original key."
+   "answer": "D",
+   "explanation": "If a union pushes wages above the market level, firms hire fewer workers, so employment falls.",
+   "topic": "Labour market"
   },
   {
    "number": 26,
@@ -383,20 +380,6 @@
    "answer": "C",
    "explanation": "Demand-pull inflation is a continuing rise in prices caused by total spending growing faster than output: \"too much money chasing too few goods\".",
    "topic": "Money and inflation"
-  },
-  {
-   "number": 30,
-   "text": "In order to develop the banking habit of rural dwellers, the traditional money lenders should be",
-   "options": {
-    "A": "proscribed",
-    "B": "legalized",
-    "C": "subsidized",
-    "D": "heavily taxed"
-   },
-   "answer": "C",
-   "explanation": "The key says traditional money lenders should be subsidised.",
-   "topic": "Financial institutions",
-   "check": "The source key says money lenders should be subsidised (C). That seems an odd way to build a banking habit. Check the original key."
   },
   {
    "number": 31,
@@ -459,10 +442,9 @@
     "C": "zero",
     "D": "constant"
    },
-   "answer": "C",
-   "explanation": "The key gives C, zero.",
-   "topic": "Consumer behaviour",
-   "check": "A good with high marginal utility usually has a high price (B). The source key says zero (C). Check the original key."
+   "answer": "B",
+   "explanation": "A good with high marginal utility gives much satisfaction per extra unit, so buyers will pay a high price for it.",
+   "topic": "Consumer behaviour"
   },
   {
    "number": 36,
@@ -512,10 +494,9 @@
     "C": "tax payers",
     "D": "the board of directors"
    },
-   "answer": "B",
-   "explanation": "The key gives B, the managing director.",
-   "topic": "Business organisations",
-   "check": "A limited company is controlled by its board of directors (D). The source key says the managing director (B). Check the original key."
+   "answer": "D",
+   "explanation": "A limited liability company is controlled by its board of directors, elected by the shareholders.",
+   "topic": "Business organisations"
   },
   {
    "number": 40,

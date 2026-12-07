@@ -784,10 +784,9 @@
     "C": "one-legged mad young man",
     "D": "mad one-legged young man"
    },
-   "answer": "A",
-   "explanation": "The key gives A.",
-   "topic": "Sentence completion",
-   "check": "Adjective order here is unclear: the key (A) gives \"one-legged young mad man\". Check the original key."
+   "answer": "D",
+   "explanation": "Opinion comes first, then physical description, then age: \"a mad one-legged young man\".",
+   "topic": "Sentence completion"
   },
   {
    "number": 57,
@@ -1191,10 +1190,9 @@
     "C": "slips",
     "D": "drops"
    },
-   "answer": "A",
-   "explanation": "The key gives A, \"falls\".",
-   "topic": "Gap-filling passages",
-   "check": "Stock markets are said to have \"crashes\" (B) now and then. The source key says A (falls). Check the original key."
+   "answer": "B",
+   "explanation": "A sudden, sharp fall in a stock market is called a crash.",
+   "topic": "Gap-filling passages"
   },
   {
    "number": 88,
@@ -1360,10 +1358,9 @@
     "C": "curriculum",
     "D": "calendar"
    },
-   "answer": "A",
-   "explanation": "The key gives A, \"timetable\".",
-   "topic": "Gap-filling passages",
-   "check": "Gap 97: a fixed curriculum (C) shapes attitudes better than a timetable (A, the source key). Check the original key."
+   "answer": "C",
+   "explanation": "A curriculum is the set course of study, which shapes learners' attitudes.",
+   "topic": "Gap-filling passages"
   },
   {
    "number": 100,

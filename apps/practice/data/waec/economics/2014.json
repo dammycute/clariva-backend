@@ -52,10 +52,9 @@
     "C": "production is not based on the profit motive",
     "D": "Maximization of public welfare"
    },
-   "answer": "A",
-   "explanation": "The key gives A, collective ownership of resources.",
-   "topic": "Economic systems",
-   "check": "Freedom of enterprise (B) is a feature of capitalism, not socialism. The source key says A (collective ownership), which is a feature of socialism. Check the original key."
+   "answer": "B",
+   "explanation": "Freedom of enterprise is a feature of capitalism. Collective ownership, no profit motive and public welfare are features of socialism.",
+   "topic": "Economic systems"
   },
   {
    "number": 5,
@@ -261,10 +260,9 @@
     "C": "\\$ 25.02",
     "D": "\\$ 125"
    },
-   "answer": "D",
-   "explanation": "The key gives D.",
-   "topic": "Supply",
-   "check": "With P = 0.2Q and Q = 25, P = 5 (B). The source key says D (125), which would need P = 5Q. Check the original question."
+   "answer": "B",
+   "explanation": "P = 0.2Q = 0.2 × 25 = 5, so P = \\$5.00.",
+   "topic": "Supply"
   },
   {
    "number": 21,
@@ -288,10 +286,9 @@
     "C": "average variable cost curves",
     "D": "average variable and total cost curves"
    },
-   "answer": "C",
-   "explanation": "The key gives C.",
-   "topic": "Cost and revenue",
-   "check": "The long-run average cost curve is the envelope of short-run average cost curves (B). The source key says C. Check the original key."
+   "answer": "B",
+   "explanation": "The long-run average cost curve is the envelope of many short-run average cost curves.",
+   "topic": "Cost and revenue"
   },
   {
    "number": 23,
@@ -341,10 +338,9 @@
     "C": "Increase in import",
     "D": "High rate of subsistence production"
    },
-   "answer": "D",
-   "explanation": "The key gives D.",
-   "topic": "National income",
-   "check": "Inflation raises the money (nominal) value of national income (A). The source key says D. Check the original key."
+   "answer": "A",
+   "explanation": "Inflation raises prices, so the money (nominal) value of national income rises even if output does not.",
+   "topic": "National income"
   },
   {
    "number": 27,
@@ -381,10 +377,9 @@
     "C": "means of communication",
     "D": "large number of traders"
    },
-   "answer": "A",
-   "explanation": "The key gives A, many buyers and sellers.",
-   "topic": "Market structures",
-   "check": "Perfect knowledge comes from good means of communication (C). The source key says A. Check the original key."
+   "answer": "C",
+   "explanation": "Buyers and sellers know market prices because of good means of communication.",
+   "topic": "Market structures"
   },
   {
    "number": 30,
@@ -421,10 +416,9 @@
     "C": "Frictional unemployment",
     "D": "Seasonal unemployment"
    },
-   "answer": "D",
-   "explanation": "The key gives D, seasonal unemployment.",
-   "topic": "Labour market",
-   "check": "A change in the pattern of demand causes structural unemployment (B). The source key says D (seasonal). Check the original key."
+   "answer": "B",
+   "explanation": "A change in the pattern of demand leaves some industries declining, causing structural unemployment.",
+   "topic": "Labour market"
   },
   {
    "number": 33,
@@ -594,20 +588,6 @@
    "answer": "D",
    "explanation": "A mineral discovery draws people to the area, bringing wealth, crowding and crime. It does not cause under-population.",
    "topic": "Natural resources"
-  },
-  {
-   "number": 46,
-   "text": "Use the table to answer this question.\n$\\begin{array}{l|l|l|l|l} \\text{X} & 2 & 3 & 4 & 5 \\\\ \\hline \\text{Y (frequency)} & 2 & 5 & 2 & 1 \\end{array}$\nWhat is the mean of the distribution?",
-   "options": {
-    "A": "2.2",
-    "B": "2.5",
-    "C": "3",
-    "D": "4.5"
-   },
-   "answer": "C",
-   "explanation": "The key gives C (3). Using the table: mean = (2x2 + 3x5 + 4x2 + 5x1) / (2 + 5 + 2 + 1) = 32 / 10 = 3.2.",
-   "topic": "Tools of economic analysis",
-   "check": "From the table the mean is 3.2, which is not an option. The source key says C (3). Check the original table and options."
   },
   {
    "number": 47,

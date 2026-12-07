@@ -65,10 +65,9 @@
     "C": "demand falls as output falls",
     "D": "price must be lowered to sell more"
    },
-   "answer": "B",
-   "explanation": "The key gives B.",
-   "topic": "Demand",
-   "check": "A downward-sloping demand curve means price must be lowered to sell more (D). The source key says B. Check the original key."
+   "answer": "D",
+   "explanation": "A downward-sloping demand curve means more is bought only at a lower price.",
+   "topic": "Demand"
   },
   {
    "number": 6,
@@ -144,10 +143,9 @@
     "C": "that labour supply and wage are directly related",
     "D": "that the elasticity of supply is uniform"
    },
-   "answer": "C",
-   "explanation": "The key gives C.",
-   "topic": "Labour market",
-   "check": "A backward-bending labour supply curve shows an abnormal supply situation (A). The source key says C. Check the original key."
+   "answer": "A",
+   "explanation": "A backward-bending labour supply curve is an abnormal supply situation: above a point, higher wages bring less labour.",
+   "topic": "Labour market"
   },
   {
    "number": 12,
@@ -171,10 +169,9 @@
     "C": "total utility is also equal to its price",
     "D": "the market is not in equilibrium"
    },
-   "answer": "C",
-   "explanation": "The key gives C.",
-   "topic": "Consumer behaviour",
-   "check": "When marginal utility equals price, the consumer is in equilibrium (A). The source key says C. Check the original key."
+   "answer": "A",
+   "explanation": "When marginal utility equals price for each good, the consumer is in equilibrium.",
+   "topic": "Consumer behaviour"
   },
   {
    "number": 14,
@@ -227,20 +224,6 @@
    "answer": "B",
    "explanation": "Economies of scale are the cost savings a firm gets as it grows larger, so its average cost falls.",
    "topic": "Theory of production"
-  },
-  {
-   "number": 18,
-   "text": "in the the longrun, a firm must shut down if its average revenue is?",
-   "options": {
-    "A": "greater than average cost",
-    "B": "less than average variable cost",
-    "C": "equal to the minimum average cost",
-    "D": "equal to the average cost"
-   },
-   "answer": "B",
-   "explanation": "The key gives B.",
-   "topic": "Market structures",
-   "check": "In the long run a firm shuts down if average revenue is below average cost; \"below average variable cost\" (B, the source key) is the short-run rule. Check the original question."
   },
   {
    "number": 19,
@@ -394,10 +377,9 @@
     "C": "increase in bank lending rates",
     "D": "increasingly large budget deficit"
    },
-   "answer": "A",
-   "explanation": "The key gives A.",
-   "topic": "Money and inflation",
-   "check": "A large budget deficit adds to demand and causes demand-pull inflation (D). Rising input costs (A, the source key) cause cost-push inflation. Check the original key."
+   "answer": "D",
+   "explanation": "Large budget deficits add to total demand, causing demand-pull inflation. Higher input costs cause cost-push inflation.",
+   "topic": "Money and inflation"
   },
   {
    "number": 31,
@@ -564,10 +546,9 @@
     "C": "common market",
     "D": "economic community"
    },
-   "answer": "D",
-   "explanation": "The key gives D.",
-   "topic": "Economic integration",
-   "check": "In a free trade area each member sets its own duties against non-members (B). The source key says D. Check the original question and key."
+   "answer": "B",
+   "explanation": "In a free trade area each member keeps its own duties against non-members.",
+   "topic": "Economic integration"
   },
   {
    "number": 44,
@@ -617,10 +598,9 @@
     "C": "solar energy",
     "D": "gold"
    },
-   "answer": "C",
-   "explanation": "The key gives C, solar energy.",
-   "topic": "Natural resources",
-   "check": "An iron rod (A) is man-made, so it is not a natural resource. Solar energy (C, the source key) is natural. Check the original key."
+   "answer": "A",
+   "explanation": "An iron rod is man-made, so it is not a natural resource.",
+   "topic": "Natural resources"
   },
   {
    "number": 48,

@@ -65,10 +65,9 @@
     "C": "joint supply",
     "D": "composite supply"
    },
-   "answer": "A",
-   "explanation": "The key gives A.",
-   "topic": "Supply",
-   "check": "Light from a candle, lantern or gas lamp: different sources supply the same want, which is composite supply (D). The source key says A. Check the original key."
+   "answer": "D",
+   "explanation": "Several goods (candle, lantern, gas lamp) satisfying the same want is composite supply.",
+   "topic": "Supply"
   },
   {
    "number": 6,
@@ -210,10 +209,9 @@
     "C": "price elastic",
     "D": "price inelastic"
    },
-   "answer": "D",
-   "explanation": "The key gives D.",
-   "topic": "Demand",
-   "check": "Demand that stays the same as price rises is perfectly inelastic (A). The source key says D. Check the original key."
+   "answer": "A",
+   "explanation": "If quantity demanded does not change at all when price changes, demand is perfectly inelastic.",
+   "topic": "Demand"
   },
   {
    "number": 17,
@@ -224,10 +222,9 @@
     "C": "tertiary production",
     "D": "intermediate production"
    },
-   "answer": "D",
-   "explanation": "The key gives D.",
-   "topic": "Scope of economics",
-   "check": "Warehousing is a commercial service, so it is tertiary production (C). The source key says D. Check the original key."
+   "answer": "C",
+   "explanation": "Warehousing is a commercial service, so it is tertiary production.",
+   "topic": "Scope of economics"
   },
   {
    "number": 18,
@@ -278,10 +275,9 @@
     "C": "vertical",
     "D": "downward sloping"
    },
-   "answer": "C",
-   "explanation": "The key gives C, vertical.",
-   "topic": "Cost and revenue",
-   "check": "The total fixed cost curve is horizontal (A): it stays the same at every output. The source key says C. Check the original key."
+   "answer": "A",
+   "explanation": "Total fixed cost is the same at every output, so its curve is horizontal.",
+   "topic": "Cost and revenue"
   },
   {
    "number": 22,

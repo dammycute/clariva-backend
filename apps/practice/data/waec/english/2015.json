@@ -294,10 +294,9 @@
     "C": "the situation was just desperate",
     "D": "john spent money lavishly"
    },
-   "answer": "C",
+   "answer": "B",
    "explanation": "To \"keep the wolf from the door\" is to have just enough money to avoid hunger.",
-   "topic": "Interpretation",
-   "check": "The idiom \"keep the wolf from the door\" means having just enough to avoid hunger, which is option B (\"the money was just sufficient\"). The key gives C."
+   "topic": "Interpretation"
   },
   {
    "number": 22,

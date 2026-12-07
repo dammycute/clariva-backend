@@ -18,20 +18,6 @@
    "topic": "Scope of economics"
   },
   {
-   "number": 2,
-   "text": "which of the following can be described as land",
-   "options": {
-    "A": "forest",
-    "B": "diamond",
-    "C": "roads",
-    "D": "crude oil"
-   },
-   "answer": "C",
-   "explanation": "The key gives C, roads.",
-   "topic": "Factors of production",
-   "check": "Forest, diamond and crude oil are all land (natural resources); roads are man-made capital. The source key C fits only if the question was \"which cannot be described as land\". Check the original question."
-  },
-  {
    "number": 3,
    "text": "An outward shift of the production possibility curve shows that?",
    "options": {
@@ -40,10 +26,9 @@
     "C": "economic growth has taken place",
     "D": "factors of production are moving outward"
    },
-   "answer": "D",
-   "explanation": "The key gives D.",
-   "topic": "Scope of economics",
-   "check": "An outward shift of the PPC shows economic growth (C). The source key says D. Check the original key."
+   "answer": "C",
+   "explanation": "An outward shift of the production possibility curve means the economy can produce more: economic growth.",
+   "topic": "Scope of economics"
   },
   {
    "number": 4,
@@ -210,10 +195,9 @@
     "C": "minimum pricing",
     "D": "auctioning"
    },
-   "answer": "D",
-   "explanation": "The key gives D, auctioning.",
-   "topic": "Price determination",
-   "check": "Rationing (B) shares out goods; it does not determine prices. Auctioning (D, the source key) does set prices. Check the original key."
+   "answer": "B",
+   "explanation": "Rationing shares out goods; it does not set prices. Maximum pricing, minimum pricing and auctioning all determine prices.",
+   "topic": "Price determination"
   },
   {
    "number": 17,
@@ -224,10 +208,9 @@
     "C": "total product",
     "D": "marginal utility"
    },
-   "answer": "D",
-   "explanation": "The key gives D, marginal utility.",
-   "topic": "Theory of production",
-   "check": "Diminishing marginal returns is about output (total product, C). The source key says D (marginal utility). Check the original key."
+   "answer": "C",
+   "explanation": "The law of diminishing returns is about output: extra units of a variable input add less and less to total product.",
+   "topic": "Theory of production"
   },
   {
    "number": 18,
@@ -290,10 +273,9 @@
     "C": "privatization",
     "D": "imposing high profit tax"
    },
-   "answer": "A",
-   "explanation": "The key gives A, preventing mergers.",
-   "topic": "Market structures",
-   "check": "Preventing mergers (A, the source key) is a way to control monopoly. Indigenisation (B) is not. Check the original key."
+   "answer": "B",
+   "explanation": "Preventing mergers, privatisation and high profit taxes can control monopoly. Indigenisation (handing firms to citizens) does not.",
+   "topic": "Market structures"
   },
   {
    "number": 23,
@@ -408,10 +390,9 @@
     "C": "nearness to the source of money supply",
     "D": "government policy"
    },
-   "answer": "B",
-   "explanation": "The key gives B, the existence of other firms.",
-   "topic": "Industrialisation",
-   "check": "Location is not influenced by \"nearness to the source of money supply\" (C). The source key says B, but nearby firms do influence location. Check the original key."
+   "answer": "C",
+   "explanation": "Raw materials, other firms and government policy affect where firms locate. Nearness to \"the source of money supply\" does not.",
+   "topic": "Industrialisation"
   },
   {
    "number": 32,
@@ -461,10 +442,9 @@
     "C": "a group of firms that sells a closely related set of products",
     "D": "industrial concern that is into production and selling of goods"
    },
-   "answer": "D",
-   "explanation": "The key gives D.",
-   "topic": "Industrialisation",
-   "check": "An industry is a group of firms selling closely related products (C). The source key says D. Check the original key."
+   "answer": "C",
+   "explanation": "An industry is a group of firms producing closely related products.",
+   "topic": "Industrialisation"
   },
   {
    "number": 36,
@@ -488,10 +468,9 @@
     "C": "cash ratio",
     "D": "moral suasion"
    },
-   "answer": "A",
-   "explanation": "The key gives A, demand deposit.",
-   "topic": "Financial institutions",
-   "check": "The share of assets kept as liquid assets is the cash (liquidity) ratio (C). The source key says A. Check the original key."
+   "answer": "C",
+   "explanation": "The share of a bank's assets kept as cash or near-cash is the cash (liquidity) ratio.",
+   "topic": "Financial institutions"
   },
   {
    "number": 38,
@@ -580,10 +559,9 @@
     "C": "common market",
     "D": "economic union"
    },
-   "answer": "D",
-   "explanation": "The key gives D, economic union.",
-   "topic": "Economic integration",
-   "check": "Free trade among members with a common external tariff is a customs union (B). The source key says D. Check the original key."
+   "answer": "B",
+   "explanation": "Free trade among members with a common external tariff against others is a customs union.",
+   "topic": "Economic integration"
   },
   {
    "number": 45,

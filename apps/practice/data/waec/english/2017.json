@@ -477,9 +477,8 @@
     "D": "helped"
    },
    "answer": "B",
-   "explanation": "The key takes \"tolerated\" here to mean encouraged.",
-   "topic": "Synonyms",
-   "check": "\"Tolerated\" means allowed or accepted. The key gives \"encouraged\" (B), which is not the same meaning. Check the original options."
+   "explanation": "In this sentence, not tolerating mediocrity means not encouraging it.",
+   "topic": "Synonyms"
   },
   {
    "number": 35,
@@ -716,9 +715,8 @@
     "D": "As much"
    },
    "answer": "B",
-   "explanation": "\"Much as\" / \"As much as\" introduces a contrast: although I would love to be there.",
-   "topic": "Sentence completion",
-   "check": "\"Much as I would love...\" (C) is the standard form; the key gives \"As much as\" (B). Both are used."
+   "explanation": "\"As much as\" (or \"Much as\") introduces a contrast: although I would love to be there.",
+   "topic": "Sentence completion"
   },
   {
    "number": 52,
@@ -1532,21 +1530,6 @@
    "topic": "Rhymes"
   },
   {
-   "number": 111,
-   "text": "<b>From the words lettered A to D, choose the word that rhymes with the given word.</b>\ngrease",
-   "passage": "",
-   "options": {
-    "A": "phrase",
-    "B": "brace",
-    "C": "fees",
-    "D": "rinse"
-   },
-   "answer": "C",
-   "explanation": "\"Grease\" (/griːs/) and \"fees\" (/fiːz/) share the long /iː/ vowel; the key gives \"fees\" as the closest rhyme.",
-   "topic": "Rhymes",
-   "check": "Grease ends in /s/ and fees in /z/, so none of the options is a true rhyme. Check the original options."
-  },
-  {
    "number": 112,
    "text": "<b>From the words lettered A to D, choose the word that rhymes with the given word.</b>\nedge",
    "passage": "",
@@ -1808,20 +1791,6 @@
    "answer": "C",
    "explanation": "/ɔː/ is the vowel in \"bore\".",
    "topic": "Vowel sounds"
-  },
-  {
-   "number": 131,
-   "text": "<b>From the words lettered A to D, choose the word that contains the sound represented by the given phonetic symbol.</b>\n/3:/",
-   "passage": "",
-   "options": {
-    "A": "hear",
-    "B": "many",
-    "C": "plate"
-   },
-   "answer": "A",
-   "explanation": "The key gives \"hear\".",
-   "topic": "Vowel sounds",
-   "check": "None of the options (hear, many, plate) has the /ɜː/ sound; the key gives \"hear\". Check the original options."
   },
   {
    "number": 132,

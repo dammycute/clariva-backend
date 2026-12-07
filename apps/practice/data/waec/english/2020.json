@@ -826,10 +826,9 @@
     "C": "blue new small",
     "D": "new small blue"
    },
-   "answer": "D",
-   "explanation": "The key gives \"new small blue\".",
-   "topic": "Sentence completion",
-   "check": "Size comes before age and colour, so \"a small new blue fountain pen\" (A) is the usual order. The key gives \"new small blue\" (D)."
+   "answer": "A",
+   "explanation": "Size comes before age, and age before colour: \"a small new blue fountain pen\".",
+   "topic": "Sentence completion"
   },
   {
    "number": 60,
@@ -1880,21 +1879,6 @@
    "answer": "D",
    "explanation": "/e/ is the \"ea\" in \"heaven\".",
    "topic": "Vowel sounds"
-  },
-  {
-   "number": 135,
-   "text": "/ɔː/",
-   "passage": "",
-   "options": {
-    "A": "bore",
-    "B": "warp",
-    "C": "wander",
-    "D": "wonder"
-   },
-   "answer": "A",
-   "explanation": "The key gives \"bore\".",
-   "topic": "Vowel sounds",
-   "check": "The symbol was garbled on the source (\"/boa/\"). If it is /ɔː/, both \"bore\" (A) and \"warp\" (B) have it. Check the original question."
   },
   {
    "number": 136,
