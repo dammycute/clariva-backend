@@ -161,6 +161,11 @@ class PracticeModeTest(PracticeBase):
         self.assertEqual((len(res.json()['questions']), res.json()['topic']), (8, 'Number and numeration'))
         self.assertEqual(self.start(mode='topic', section='Mensuration').status_code, 400)
 
+    def test_a_shared_passage_comes_with_the_question(self):
+        BankQuestion.objects.filter(year=2010, number=1).update(passage='Read this first.')
+        questions = self.start(mode='year', year=2010).json()['questions']
+        self.assertEqual((questions[0]['passage'], questions[1]['passage']), ('Read this first.', ''))
+
     def test_nothing_to_practise_is_said_plainly(self):
         res = self.start(mode='year', year=1999)
         self.assertEqual(res.status_code, 400)

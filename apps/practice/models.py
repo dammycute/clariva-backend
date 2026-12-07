@@ -23,6 +23,8 @@ class BankQuestion(BaseUUIDModel):
     topic = models.CharField(max_length=80, blank=True)
     # Text may hold maths between $...$ (LaTeX), shown with KaTeX on the web.
     text = models.TextField()
+    # A reading or gap-fill passage shared by several questions; repeated on each so a question stands alone.
+    passage = models.TextField(blank=True)
     options = models.JSONField()            # {"A": "...", "B": "...", ...}
     answer = models.CharField(max_length=1)
     explanation = models.TextField(blank=True)

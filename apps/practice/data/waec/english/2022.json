@@ -1,0 +1,1958 @@
+{
+ "exam": "waec",
+ "subject": "English Language",
+ "year": 2022,
+ "source": "myschool.ng WAEC English Language",
+ "questions": [
+  {
+   "number": 1,
+   "text": "In each of the following sentences, there is one underlined word and one gap. From the list of words lettered A-D, choose the one that is <b>most nearly opposite </b>in meaning to the underlined word and that will, at the same time correctly fill the gap in the sentence.\nObi's family is known for their <u>audacity</u>, so one is surprised at his ______",
+   "passage": "",
+   "options": {
+    "A": "cowardice",
+    "B": "irritabilty",
+    "C": "moodiness",
+    "D": "insolence"
+   },
+   "answer": "A",
+   "explanation": "Audacity (boldness) is the opposite of cowardice.",
+   "topic": "Antonyms"
+  },
+  {
+   "number": 2,
+   "text": "<i>Fron the options lettered A-D, choose the word(s) that is opposite in meaning to the word(s) underlined and that will, at the same time, most appropriately fill the gap in the sentence. </i>\nBayo is <u>careless</u> in his ways while Tayo is ________",
+   "passage": "",
+   "options": {
+    "A": "lovable",
+    "B": "meticulous",
+    "C": "difficult",
+    "D": "reserved"
+   },
+   "answer": "B",
+   "explanation": "Careless is the opposite of meticulous, very careful.",
+   "topic": "Antonyms"
+  },
+  {
+   "number": 3,
+   "text": "<i>From the words lettered A. to D below each of the following sentences, choose the word or group of words that is <b>most nearly opposite</b></i><b> in meaning</b><i> to the underlined word and that would appropriately fill the gap in the following sentence:</i>\nIn this country, the law against armed robbery is <u>stringent </u>whereas that against smoking in public places is.........",
+   "passage": "",
+   "options": {
+    "A": "accurate",
+    "B": "complex",
+    "C": "lax",
+    "D": "easy"
+   },
+   "answer": "C",
+   "explanation": "Stringent (strict) is the opposite of lax.",
+   "topic": "Antonyms"
+  },
+  {
+   "number": 4,
+   "text": "The purpose of education is not to..... but to facilitate progress",
+   "passage": "",
+   "options": {
+    "A": "prevent",
+    "B": "impede",
+    "C": "stampede",
+    "D": "restrain"
+   },
+   "answer": "B",
+   "explanation": "To facilitate is to make easier. The opposite is to impede, to hinder.",
+   "topic": "Antonyms"
+  },
+  {
+   "number": 5,
+   "text": "These days, many people concentrate on <u>tempora</u>l things to the detriment of the _______",
+   "passage": "",
+   "options": {
+    "A": "tangible",
+    "B": "durable",
+    "C": "unchanging",
+    "D": "spiritual"
+   },
+   "answer": "D",
+   "explanation": "Temporal (worldly) things are the opposite of spiritual things.",
+   "topic": "Antonyms"
+  },
+  {
+   "number": 6,
+   "text": "While your parents are ........ ., mine are <u>liberal </u>in their views.",
+   "passage": "",
+   "options": {
+    "A": "strict",
+    "B": "intimidating",
+    "C": "conservative",
+    "D": "discerning"
+   },
+   "answer": "C",
+   "explanation": "Liberal (open to new ideas) is the opposite of conservative.",
+   "topic": "Antonyms"
+  },
+  {
+   "number": 7,
+   "text": "FIll in the gap with the appropriate option in the sentence below:\nThe judge expected <u>direct</u> answers but the accused was ....",
+   "passage": "",
+   "options": {
+    "A": "illusive",
+    "B": "secretive",
+    "C": "delusive",
+    "D": "evasive"
+   },
+   "answer": "D",
+   "explanation": "Direct answers are the opposite of evasive ones.",
+   "topic": "Antonyms"
+  },
+  {
+   "number": 8,
+   "text": "Select the option that is <b>most nearly opposite</b> in meaning to the underlined word and that will, at the same time, correctly fill the gap in the sentence.\nKofi is<u> generous</u>, whereas his wife is",
+   "passage": "",
+   "options": {
+    "A": "sparing",
+    "B": "stingy",
+    "C": "unkind",
+    "D": "harsh"
+   },
+   "answer": "B",
+   "explanation": "Generous is the opposite of stingy.",
+   "topic": "Antonyms"
+  },
+  {
+   "number": 9,
+   "text": "His manners are <u>uncouth</u>, while his wife's are ___________.",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "clever",
+    "B": "classic",
+    "C": "refined",
+    "D": "purified"
+   },
+   "answer": "C",
+   "explanation": "Uncouth (rough, rude) is the opposite of refined.",
+   "topic": "Antonyms"
+  },
+  {
+   "number": 10,
+   "text": "The peak of Mount Everest is about six miles from its _______",
+   "passage": "",
+   "options": {
+    "A": "base",
+    "B": "depth",
+    "C": "Source",
+    "D": "root"
+   },
+   "answer": "A",
+   "explanation": "The peak (top) of a mountain is the opposite of its base.",
+   "topic": "Antonyms"
+  },
+  {
+   "number": 11,
+   "text": "The recent floods in some countries have _______ many lives",
+   "passage": "From the words lettered A to D, choose the word that best completes each of the following sentence",
+   "options": {
+    "A": "claimed",
+    "B": "drowned",
+    "C": "buried",
+    "D": "injured"
+   },
+   "answer": "A",
+   "explanation": "A disaster that kills people is said to \"claim\" lives.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 12,
+   "text": "He does not smoke so the gift of an ashtray will not be quite _________",
+   "passage": "From the words lettered A to D, choose the word that best completes each of the following sentence",
+   "options": {
+    "A": "admirable",
+    "B": "applicable",
+    "C": "appropriate",
+    "D": "attractive"
+   },
+   "answer": "C",
+   "explanation": "A gift that does not suit the person is not appropriate.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 13,
+   "text": "The reviewer did an excellent job at the book ______",
+   "passage": "From the words lettered A to D, choose the word that best completes each of the following sentence",
+   "options": {
+    "A": "launch",
+    "B": "premiere",
+    "C": "session",
+    "D": "briefing"
+   },
+   "answer": "A",
+   "explanation": "A book is presented to the public at a book launch.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 14,
+   "text": "The governor filed an _______ against the ruling of the tribunal.",
+   "passage": "",
+   "options": {
+    "A": "injunction",
+    "B": "objection",
+    "C": "application",
+    "D": "appeal"
+   },
+   "answer": "D",
+   "explanation": "An appeal asks a higher court to change a ruling.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 15,
+   "text": "At the terminus, all the passengers on the train will have to ________",
+   "passage": "",
+   "options": {
+    "A": "alight",
+    "B": "disembark",
+    "C": "descend",
+    "D": "dismount"
+   },
+   "answer": "A",
+   "explanation": "Passengers alight (get off) from a train.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 16,
+   "text": "Reading the ______ of the famous King, one would see that he had many things to hide",
+   "passage": "From the words lettered A to D, choose the word that best completes each of the following sentence",
+   "options": {
+    "A": "memoirs",
+    "B": "chronicles",
+    "C": "life",
+    "D": "monument"
+   },
+   "answer": "B",
+   "explanation": "The key gives \"chronicles\", records of his reign.",
+   "topic": "Sentence completion",
+   "check": "\"Memoirs\" (A), the King's own account of his life, fits as well as \"chronicles\" (B), which the key gives."
+  },
+  {
+   "number": 17,
+   "text": "From the words lettered A to D, choose the word that best completes each of the following sentence\nThe smaller boys had always drawn back in fear when the bully raised a fist, but this time they did not ________",
+   "passage": "",
+   "options": {
+    "A": "advance",
+    "B": "agree",
+    "C": "retaliate",
+    "D": "recoil"
+   },
+   "answer": "C",
+   "explanation": "The key gives \"retaliate\".",
+   "topic": "Sentence completion",
+   "check": "The boys used to draw back in fear; \"this time they did not recoil\" (D) completes the contrast. The key gives \"retaliate\" (C)."
+  },
+  {
+   "number": 18,
+   "text": "The old man prayed for the ________ of his sins before he died.",
+   "passage": "From the words lettered A to D, choose the word that best completes each of the following sentence",
+   "options": {
+    "A": "omission",
+    "B": "commission",
+    "C": "permission",
+    "D": "remission"
+   },
+   "answer": "D",
+   "explanation": "Remission of sins is their forgiveness.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 19,
+   "text": "Inflation has caused the cost of goods to _________",
+   "passage": "From the words lettered A to D, choose the word that best completes each of the following sentence",
+   "options": {
+    "A": "escalate",
+    "B": "ascend",
+    "C": "intensify",
+    "D": "progress"
+   },
+   "answer": "A",
+   "explanation": "Costs escalate when they rise quickly.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 20,
+   "text": "The economy of the country has remained _______ despite the crisis",
+   "passage": "From the words lettered A to D, choose the word that best completes each of the following sentence",
+   "options": {
+    "A": "strong",
+    "B": "realistic",
+    "C": "tough",
+    "D": "firm"
+   },
+   "answer": "A",
+   "explanation": "A strong economy survives a crisis.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 21,
+   "text": "The proncipal raised eyebrows at the student's explanation. This means that the principal",
+   "passage": "After each of the following sentences, a list of possible interpretations is given. choose the interpretation that is most appropriate for each sentence",
+   "options": {
+    "A": "was unhappy about the explanation",
+    "B": "rejected the explanation",
+    "C": "considered the explanation",
+    "D": "was surprised by the explanation"
+   },
+   "answer": "D",
+   "explanation": "To \"raise your eyebrows\" at something is to show surprise.",
+   "topic": "Interpretation"
+  },
+  {
+   "number": 22,
+   "text": "Mary made a clean breast of everything. This means that Mary",
+   "passage": "After each of the following sentences, a list of possible interpretations is given. choose the interpretation that is most appropriate for each sentence",
+   "options": {
+    "A": "won everyone over",
+    "B": "told the whole truth",
+    "C": "did everything effficiently",
+    "D": "changed the way things were done"
+   },
+   "answer": "B",
+   "explanation": "To \"make a clean breast of\" something is to confess everything.",
+   "topic": "Interpretation"
+  },
+  {
+   "number": 23,
+   "text": "Had it not rained, I would have visited you. This means that",
+   "passage": "After each of the following sentences, a list of possible interpretations is given. choose the interpretation that is most appropriate for each sentence",
+   "options": {
+    "A": "I visited you even though it rained",
+    "B": "It did not rain and so I visited you",
+    "C": "It rained so I did not visit you",
+    "D": "because it did not rain, I visited you"
+   },
+   "answer": "C",
+   "explanation": "\"Had it not rained...\" is an unreal past: it did rain, so I did not visit.",
+   "topic": "Interpretation"
+  },
+  {
+   "number": 24,
+   "text": "I hadn't finished talking to Halima, when she snapped my head off. This means that she",
+   "passage": "After each of the following sentences, a list of possible interpretations is given. choose the interpretation that is most appropriate for each sentence",
+   "options": {
+    "A": "gave me a sharp slap",
+    "B": "rudely interruped me",
+    "C": "hissed at me",
+    "D": "ordered me to stop talking"
+   },
+   "answer": "B",
+   "explanation": "To \"snap someone's head off\" is to interrupt them rudely and angrily.",
+   "topic": "Interpretation"
+  },
+  {
+   "number": 25,
+   "text": "Franca's behaviour towards Edward leaves much to be desired. This means that Franca's behaviour was",
+   "passage": "After each of the following sentences, a list of possible interpretations is given. choose the interpretation that is most appropriate for each sentence",
+   "options": {
+    "A": "unsatisfactory",
+    "B": "appreciated",
+    "C": "commendable",
+    "D": "unexpected"
+   },
+   "answer": "A",
+   "explanation": "\"Leaves much to be desired\" means it is not satisfactory.",
+   "topic": "Interpretation"
+  },
+  {
+   "number": 26,
+   "text": "The teacher truly had his heart in the right place. This means that he was",
+   "passage": "After each of the following sentences, a list of possible interpretations is given. choose the interpretation that is most appropriate for each sentence",
+   "options": {
+    "A": "kind and considerate",
+    "B": "sharp and thorough",
+    "C": "simple and modest",
+    "D": "focused and direct"
+   },
+   "answer": "A",
+   "explanation": "To have your \"heart in the right place\" is to be kind and well-meaning.",
+   "topic": "Interpretation"
+  },
+  {
+   "number": 27,
+   "text": "Only teachers could afford a car. This means that",
+   "passage": "After each of the following sentences, a list of possible interpretations is given. choose the interpretation that is most appropriate for each sentence",
+   "options": {
+    "A": "teachers could afford a car and nothing else",
+    "B": "teachers and nobody else could afford a car",
+    "C": "teachers and others could afford a car",
+    "D": "few teachers could afford a car"
+   },
+   "answer": "B",
+   "explanation": "\"Only teachers\" means teachers and nobody else.",
+   "topic": "Interpretation"
+  },
+  {
+   "number": 28,
+   "text": "The night watchman was given the marching orders because of his negligence. This means that he was",
+   "passage": "After each of the following sentences, a list of possible interpretations is given. choose the interpretation that is most appropriate for each sentence",
+   "options": {
+    "A": "promoted",
+    "B": "dismissed",
+    "C": "counselled",
+    "D": "suspended"
+   },
+   "answer": "B",
+   "explanation": "To be given \"marching orders\" is to be dismissed.",
+   "topic": "Interpretation"
+  },
+  {
+   "number": 29,
+   "text": "My friend is as dull as ditchwater. This means that my friend is",
+   "passage": "After each of the following sentences, a list of possible interpretations is given. choose the interpretation that is most appropriate for each sentence",
+   "options": {
+    "A": "dark in complexion",
+    "B": "extremely boring",
+    "C": "not intelligent",
+    "D": "not a troublemaker"
+   },
+   "answer": "B",
+   "explanation": "\"As dull as ditchwater\" means extremely boring.",
+   "topic": "Interpretation"
+  },
+  {
+   "number": 30,
+   "text": "The director sees Tim as the joker in the pack. This means that the director considers Tim to be",
+   "passage": "After each of the following sentences, a list of possible interpretations is given. choose the interpretation that is most appropriate for each sentence",
+   "options": {
+    "A": "unpredictable",
+    "B": "humourous",
+    "C": "nonchalant",
+    "D": "unimportant"
+   },
+   "answer": "A",
+   "explanation": "The \"joker in the pack\" is a person whose behaviour cannot be predicted.",
+   "topic": "Interpretation"
+  },
+  {
+   "number": 31,
+   "text": "The president of the student union said it was <u>strategic</u> to boycott classes to press home their demands.",
+   "passage": "<i>From the words lettered A. to D below each of the following sentences, choose the word or group of words that is </i><b>nearest in meaning</b><i> to the underlined word as it is used in the sentences. </i>",
+   "options": {
+    "A": "acceptable",
+    "B": "ethical",
+    "C": "practical",
+    "D": "tactical"
+   },
+   "answer": "D",
+   "explanation": "Strategic here means tactical, planned to get a result.",
+   "topic": "Synonyms"
+  },
+  {
+   "number": 32,
+   "text": "The <u>proscription</u> of the political parties was one of the steps taken by the military.",
+   "passage": "<i>From the words lettered A. to D below each of the following sentences, choose the word or group of words that is </i><b>nearest in meaning</b><i> to the underlined word as it is used in the sentences. </i>",
+   "options": {
+    "A": "launching",
+    "B": "expulsion",
+    "C": "banning",
+    "D": "removal"
+   },
+   "answer": "C",
+   "explanation": "Proscription is banning.",
+   "topic": "Synonyms"
+  },
+  {
+   "number": 33,
+   "text": "Farmers sometimes go through the <u>frustrating</u> experience of having to watch their produce rot",
+   "passage": "<i>From the words lettered A. to D below each of the following sentences, choose the word or group of words that is </i><b>nearest in meaning</b><i> to the underlined word as it is used in the sentences. </i>",
+   "options": {
+    "A": "disheartening",
+    "B": "dismaying",
+    "C": "annoying",
+    "D": "frightening"
+   },
+   "answer": "C",
+   "explanation": "A frustrating experience is annoying and disappointing.",
+   "topic": "Synonyms"
+  },
+  {
+   "number": 34,
+   "text": "The acrobatic displays left the spectators <u>stunned</u>.",
+   "passage": "<i>From the words lettered A. to D below each of the following sentences, choose the word or group of words that is </i><b>nearest in meaning</b><i> to the underlined word as it is used in the sentences. </i>",
+   "options": {
+    "A": "amused",
+    "B": "anticed",
+    "C": "astonished",
+    "D": "elated"
+   },
+   "answer": "C",
+   "explanation": "Stunned means astonished.",
+   "topic": "Synonyms"
+  },
+  {
+   "number": 35,
+   "text": "Binetou looked quite <u>resplendent</u> in that red dress",
+   "passage": "<i>From the words lettered A. to D below each of the following sentences, choose the word or group of words that is </i><b>nearest in meaning</b><i> to the underlined word as it is used in the sentences. </i>",
+   "options": {
+    "A": "expensive",
+    "B": "stunning",
+    "C": "respectable",
+    "D": "conspicuous"
+   },
+   "answer": "B",
+   "explanation": "Resplendent means splendid, stunning.",
+   "topic": "Synonyms"
+  },
+  {
+   "number": 36,
+   "text": "It is foolish to depend entirely on <u>mundane</u> things",
+   "passage": "<i>From the words lettered A. to D below each of the following sentences, choose the word or group of words that is </i><b>nearest in meaning</b><i> to the underlined word as it is used in the sentences. </i>",
+   "options": {
+    "A": "imported",
+    "B": "material",
+    "C": "attractive",
+    "D": "expensive"
+   },
+   "answer": "B",
+   "explanation": "Mundane things are worldly, material things.",
+   "topic": "Synonyms"
+  },
+  {
+   "number": 37,
+   "text": "Only a <u>pragmatic</u> approach will solve this problem.",
+   "passage": "<i>From the words lettered A. to D below each of the following sentences, choose the word or group of words that is </i><b>nearest in meaning</b><i> to the underlined word as it is used in the sentences. </i>",
+   "options": {
+    "A": "constant",
+    "B": "careful",
+    "C": "practical",
+    "D": "drastic"
+   },
+   "answer": "C",
+   "explanation": "A pragmatic approach is practical.",
+   "topic": "Synonyms"
+  },
+  {
+   "number": 38,
+   "text": "The governor <u>rebutted</u> all the allegations against him.",
+   "passage": "<i>From the words lettered A. to D below each of the following sentences, choose the word or group of words that is </i><b>nearest in meaning</b><i> to the underlined word as it is used in the sentences. </i>",
+   "options": {
+    "A": "rejected",
+    "B": "removed",
+    "C": "revoked",
+    "D": "refuted"
+   },
+   "answer": "D",
+   "explanation": "To rebut allegations is to refute them, to show they are false.",
+   "topic": "Synonyms"
+  },
+  {
+   "number": 39,
+   "text": "He was jailed for failing to obey the court <u>injunction</u>.",
+   "passage": "<i>From the words lettered A. to D below each of the following sentences, choose the word or group of words that is </i><b>nearest in meaning</b><i> to the underlined word as it is used in the sentences. </i>",
+   "options": {
+    "A": "law",
+    "B": "order",
+    "C": "fine",
+    "D": "proceedings"
+   },
+   "answer": "B",
+   "explanation": "An injunction is a court order.",
+   "topic": "Synonyms"
+  },
+  {
+   "number": 40,
+   "text": "The World Bank made funds available to the government for poverty <u>alleviation</u>.",
+   "passage": "<i>From the words lettered A. to D below each of the following sentences, choose the word or group of words that is </i><b>nearest in meaning</b><i> to the underlined word as it is used in the sentences. </i>",
+   "options": {
+    "A": "reduction",
+    "B": "removal",
+    "C": "termination",
+    "D": "elimination"
+   },
+   "answer": "A",
+   "explanation": "Poverty alleviation is the reduction of poverty.",
+   "topic": "Synonyms"
+  },
+  {
+   "number": 41,
+   "text": "The two players protested against the",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "fitness twice-weekly practice",
+    "B": "practice fitness twice-weekly",
+    "C": "twice-weekly practice fitness",
+    "D": "Twice-weekly fitness practice"
+   },
+   "answer": "D",
+   "explanation": "The noun \"practice\" comes last, with \"fitness\" just before it: \"twice-weekly fitness practice\".",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 42,
+   "text": "if I _____ what actually happened, I would have punished him.",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "had heard",
+    "B": "have had",
+    "C": "had had",
+    "D": "have heard"
+   },
+   "answer": "A",
+   "explanation": "A third conditional: \"If I had heard..., I would have punished him\".",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 43,
+   "text": "She was certainly going to the cinema, _____?",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "isn't she",
+    "B": "isn't it",
+    "C": "wasn't it",
+    "D": "wasn't she"
+   },
+   "answer": "D",
+   "explanation": "\"She was\" takes the tag \"wasn't she?\".",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 44,
+   "text": "Their _____ house is by the side of the road.",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "father-in-law's",
+    "B": "father's-in-law",
+    "C": "fathers-in-law",
+    "D": "father-in-laws"
+   },
+   "answer": "A",
+   "explanation": "The possessive goes at the end: \"father-in-law's house\".",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 45,
+   "text": "He _____ his ideas very clearly at meetings.",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "puts out",
+    "B": "puts across",
+    "C": "puts away",
+    "D": "puts in"
+   },
+   "answer": "B",
+   "explanation": "To \"put across\" ideas is to explain them clearly.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 46,
+   "text": "Remember to return it to Ruth; _____ hers.",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "is",
+    "B": "it's",
+    "C": "it",
+    "D": "its"
+   },
+   "answer": "B",
+   "explanation": "\"It's\" means \"it is\": it is hers.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 47,
+   "text": "I want to know your religious _____",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "believe",
+    "B": "believing",
+    "C": "beliefs",
+    "D": "believes"
+   },
+   "answer": "C",
+   "explanation": "The plural noun is \"beliefs\". \"Believes\" is a verb.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 48,
+   "text": "The student did the assignment, but not _____ the way I had expected.",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "just",
+    "B": "quite",
+    "C": "hardly",
+    "D": "as"
+   },
+   "answer": "B",
+   "explanation": "\"Not quite\" means not exactly.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 49,
+   "text": "Bola invited Joe and _____ to the show.",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "I",
+    "B": "myself",
+    "C": "me",
+    "D": "himself"
+   },
+   "answer": "C",
+   "explanation": "After \"invited\", the object pronoun is needed: \"Joe and me\".",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 50,
+   "text": "Highlights _____ the events will be televised today.",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "of",
+    "B": "for",
+    "C": "in",
+    "D": "on"
+   },
+   "answer": "A",
+   "explanation": "Highlights \"of\" an event.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 51,
+   "text": "When the fire alarm went off, we all _____ the door.",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "made at",
+    "B": "made to",
+    "C": "made after",
+    "D": "made for"
+   },
+   "answer": "D",
+   "explanation": "To \"make for\" a place is to move quickly towards it.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 52,
+   "text": "Jane has stopped smoking _____?",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "hasn't she",
+    "B": "didn't she",
+    "C": "isn't she",
+    "D": "hadn't she"
+   },
+   "answer": "A",
+   "explanation": "\"Jane has\" takes the tag \"hasn't she?\".",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 53,
+   "text": "Graduates find it difficult to secure _____ nowadays.",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "an employment",
+    "B": "employment",
+    "C": "employments",
+    "D": "few employments"
+   },
+   "answer": "B",
+   "explanation": "Employment is uncountable: no \"an\", no plural.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 54,
+   "text": "I'll try to convince him as _____ I can.",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "best",
+    "B": "best as",
+    "C": "the best",
+    "D": "well as"
+   },
+   "answer": "B",
+   "explanation": "The key gives \"as best as I can\".",
+   "topic": "Sentence completion",
+   "check": "The standard phrase is \"as best I can\" (A); the key gives \"best as\" (B)."
+  },
+  {
+   "number": 55,
+   "text": "_____ were classmates in the university.",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "his sister and I",
+    "B": "me and his sister",
+    "C": "I and his sister",
+    "D": "His sister and me"
+   },
+   "answer": "A",
+   "explanation": "The subject needs \"I\", and politeness puts the other person first: \"His sister and I\".",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 56,
+   "text": "Their shop stocks _____ overwhelming variety of goods.",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "any",
+    "B": "every",
+    "C": "an",
+    "D": "each"
+   },
+   "answer": "C",
+   "explanation": "\"An overwhelming variety\" takes the article \"an\".",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 57,
+   "text": "It's a miracle that the child didn't die after the illness, _____?",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "did she",
+    "B": "isn't it",
+    "C": "didn't she",
+    "D": "wasn't it ones means"
+   },
+   "answer": "B",
+   "explanation": "The main clause is \"It's a miracle\", so the tag is \"isn't it?\".",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 58,
+   "text": "It is always good to live _____ one's means.",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "within",
+    "B": "under",
+    "C": "with",
+    "D": "through"
+   },
+   "answer": "A",
+   "explanation": "To \"live within one's means\" is to spend no more than one earns.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 59,
+   "text": "How I wish she ______ the books before Tunde arrived.",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "sees",
+    "B": "had seen",
+    "C": "has seen",
+    "D": "saw"
+   },
+   "answer": "B",
+   "explanation": "\"Wish\" about the past takes the past perfect: \"had seen\".",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 60,
+   "text": "To _____ did you speak?",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "whose",
+    "B": "whom",
+    "C": "who",
+    "D": "which"
+   },
+   "answer": "B",
+   "explanation": "\"To whom\" is the object after a preposition.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 61,
+   "text": "_____ all probability, the strike will be called off today.",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "Through",
+    "B": "In",
+    "C": "By",
+    "D": "At"
+   },
+   "answer": "B",
+   "explanation": "The phrase is \"in all probability\", meaning very likely.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 62,
+   "text": "Amao _____ his master in every way.",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "takes after",
+    "B": "takes over",
+    "C": "takes up",
+    "D": "takes in"
+   },
+   "answer": "A",
+   "explanation": "To \"take after\" someone is to be like them.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 63,
+   "text": "He ran _____ that the defenders couldn't catch up with him.",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "very fast",
+    "B": "much faster",
+    "C": "so faster",
+    "D": "so fast"
+   },
+   "answer": "D",
+   "explanation": "\"So fast that\" shows result.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 64,
+   "text": "I told them I would come back as soon as I _____",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "should",
+    "B": "can",
+    "C": "could",
+    "D": "will"
+   },
+   "answer": "C",
+   "explanation": "Reported \"as soon as I can\" becomes \"as soon as I could\".",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 65,
+   "text": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>\nIsn't it high time we _____?",
+   "passage": "",
+   "options": {
+    "A": "started eating",
+    "B": "start eating",
+    "C": "had started eating",
+    "D": "start to eat"
+   },
+   "answer": "A",
+   "explanation": "\"High time\" takes the past tense: \"we started eating\".",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 66,
+   "text": "The reason he gave, _____, was most unconvincing.",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "which he had no money",
+    "B": "since he had no money",
+    "C": "that he had no money",
+    "D": "for he had no money"
+   },
+   "answer": "C",
+   "explanation": "\"The reason... that he had no money\" gives the content of the reason.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 67,
+   "text": "Sometimes minor incidents in our lives stand out because we cherish",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "it",
+    "B": "many",
+    "C": "none",
+    "D": "them"
+   },
+   "answer": "D",
+   "explanation": "\"Incidents\" is plural, so \"them\".",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 68,
+   "text": "An act of cleanliness is to dispose _____ useless items.",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "away",
+    "B": "of",
+    "C": "with",
+    "D": "off"
+   },
+   "answer": "B",
+   "explanation": "We \"dispose of\" things we throw away.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 69,
+   "text": "Two of his _____ left for Europe.",
+   "passage": "<i>From the words or group of words lettered A to D, choose the word or group of words that <b>best completes</b> each of the following sentences.</i>",
+   "options": {
+    "A": "friends",
+    "B": "friend's",
+    "C": "friends'",
+    "D": "friend"
+   },
+   "answer": "A",
+   "explanation": "\"Two of his friends\" takes the plural noun.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 70,
+   "text": "Choose the option that best fills gap 71 in the passage.",
+   "passage": "Within the last quarter of the twentieth century, medical experts have been laying emphasis on ___71___ rather than ___72___ measures. Through primary health care programmes, people have been taught about these. When an individual ___73___ a disease, he has to see a doctor for ___74___. At times, the doctor finds it difficult to ___75___ the disease during the initial examination of the patient because many diseases have similar ___76___. When this happens, the patient is either asked to go to the ___77___ for one test or the other or he would have ___78___ taken to help the doctor find out what is happening internally. it is after all these, and sometimes more, that the doctor can ___79___ some drugs for the individual and perhaps give him some ___80___. To save yourself and everyone else from this headache, it is advisable to pay heed to public health programmes.",
+   "options": {
+    "A": "effective",
+    "B": "protective",
+    "C": "defensive",
+    "D": "preventive"
+   },
+   "answer": "D",
+   "explanation": "Preventive measures stop disease before it starts.",
+   "topic": "Gap-filling passages"
+  },
+  {
+   "number": 71,
+   "text": "Choose the option that best fills gap 72 in the passage.",
+   "passage": "Within the last quarter of the twentieth century, medical experts have been laying emphasis on ___71___ rather than ___72___ measures. Through primary health care programmes, people have been taught about these. When an individual ___73___ a disease, he has to see a doctor for ___74___. At times, the doctor finds it difficult to ___75___ the disease during the initial examination of the patient because many diseases have similar ___76___. When this happens, the patient is either asked to go to the ___77___ for one test or the other or he would have ___78___ taken to help the doctor find out what is happening internally. it is after all these, and sometimes more, that the doctor can ___79___ some drugs for the individual and perhaps give him some ___80___. To save yourself and everyone else from this headache, it is advisable to pay heed to public health programmes.",
+   "options": {
+    "A": "curative",
+    "B": "healing",
+    "C": "corrective",
+    "D": "anaesthetic"
+   },
+   "answer": "A",
+   "explanation": "Curative measures cure disease.",
+   "topic": "Gap-filling passages"
+  },
+  {
+   "number": 72,
+   "text": "Choose the option that best fills gap 73 in the passage.",
+   "passage": "Within the last quarter of the twentieth century, medical experts have been laying emphasis on ___71___ rather than ___72___ measures. Through primary health care programmes, people have been taught about these. When an individual ___73___ a disease, he has to see a doctor for ___74___. At times, the doctor finds it difficult to ___75___ the disease during the initial examination of the patient because many diseases have similar ___76___. When this happens, the patient is either asked to go to the ___77___ for one test or the other or he would have ___78___ taken to help the doctor find out what is happening internally. it is after all these, and sometimes more, that the doctor can ___79___ some drugs for the individual and perhaps give him some ___80___. To save yourself and everyone else from this headache, it is advisable to pay heed to public health programmes.",
+   "options": {
+    "A": "acquires",
+    "B": "contracts",
+    "C": "contacts",
+    "D": "develops"
+   },
+   "answer": "B",
+   "explanation": "To contract a disease is to catch it.",
+   "topic": "Gap-filling passages"
+  },
+  {
+   "number": 73,
+   "text": "Choose the option that best fills gap 74 in the passage.",
+   "passage": "Within the last quarter of the twentieth century, medical experts have been laying emphasis on ___71___ rather than ___72___ measures. Through primary health care programmes, people have been taught about these. When an individual ___73___ a disease, he has to see a doctor for ___74___. At times, the doctor finds it difficult to ___75___ the disease during the initial examination of the patient because many diseases have similar ___76___. When this happens, the patient is either asked to go to the ___77___ for one test or the other or he would have ___78___ taken to help the doctor find out what is happening internally. it is after all these, and sometimes more, that the doctor can ___79___ some drugs for the individual and perhaps give him some ___80___. To save yourself and everyone else from this headache, it is advisable to pay heed to public health programmes.",
+   "options": {
+    "A": "consultation",
+    "B": "interaction",
+    "C": "discussion",
+    "D": "instruction"
+   },
+   "answer": "A",
+   "explanation": "A patient sees a doctor for consultation.",
+   "topic": "Gap-filling passages"
+  },
+  {
+   "number": 74,
+   "text": "Choose the option that best fills gap 75 in the passage.",
+   "passage": "Within the last quarter of the twentieth century, medical experts have been laying emphasis on ___71___ rather than ___72___ measures. Through primary health care programmes, people have been taught about these. When an individual ___73___ a disease, he has to see a doctor for ___74___. At times, the doctor finds it difficult to ___75___ the disease during the initial examination of the patient because many diseases have similar ___76___. When this happens, the patient is either asked to go to the ___77___ for one test or the other or he would have ___78___ taken to help the doctor find out what is happening internally. it is after all these, and sometimes more, that the doctor can ___79___ some drugs for the individual and perhaps give him some ___80___. To save yourself and everyone else from this headache, it is advisable to pay heed to public health programmes.",
+   "options": {
+    "A": "explain",
+    "B": "discover",
+    "C": "diagnose",
+    "D": "detect"
+   },
+   "answer": "C",
+   "explanation": "To diagnose a disease is to identify it.",
+   "topic": "Gap-filling passages"
+  },
+  {
+   "number": 75,
+   "text": "Choose the option that best fills gap 76 in the passage.",
+   "passage": "Within the last quarter of the twentieth century, medical experts have been laying emphasis on ___71___ rather than ___72___ measures. Through primary health care programmes, people have been taught about these. When an individual ___73___ a disease, he has to see a doctor for ___74___. At times, the doctor finds it difficult to ___75___ the disease during the initial examination of the patient because many diseases have similar ___76___. When this happens, the patient is either asked to go to the ___77___ for one test or the other or he would have ___78___ taken to help the doctor find out what is happening internally. it is after all these, and sometimes more, that the doctor can ___79___ some drugs for the individual and perhaps give him some ___80___. To save yourself and everyone else from this headache, it is advisable to pay heed to public health programmes.",
+   "options": {
+    "A": "signs",
+    "B": "indications",
+    "C": "symptom",
+    "D": "dues"
+   },
+   "answer": "C",
+   "explanation": "Many diseases have similar symptoms.",
+   "topic": "Gap-filling passages"
+  },
+  {
+   "number": 76,
+   "text": "Choose the option that best fills gap 77 in the passage.",
+   "passage": "Within the last quarter of the twentieth century, medical experts have been laying emphasis on ___71___ rather than ___72___ measures. Through primary health care programmes, people have been taught about these. When an individual ___73___ a disease, he has to see a doctor for ___74___. At times, the doctor finds it difficult to ___75___ the disease during the initial examination of the patient because many diseases have similar ___76___. When this happens, the patient is either asked to go to the ___77___ for one test or the other or he would have ___78___ taken to help the doctor find out what is happening internally. it is after all these, and sometimes more, that the doctor can ___79___ some drugs for the individual and perhaps give him some ___80___. To save yourself and everyone else from this headache, it is advisable to pay heed to public health programmes.",
+   "options": {
+    "A": "pharmacy",
+    "B": "infirmary",
+    "C": "ward",
+    "D": "laboratory"
+   },
+   "answer": "D",
+   "explanation": "Tests are done in a laboratory.",
+   "topic": "Gap-filling passages"
+  },
+  {
+   "number": 77,
+   "text": "Choose the option that best fills gap 78 in the passage.",
+   "passage": "Within the last quarter of the twentieth century, medical experts have been laying emphasis on ___71___ rather than ___72___ measures. Through primary health care programmes, people have been taught about these. When an individual ___73___ a disease, he has to see a doctor for ___74___. At times, the doctor finds it difficult to ___75___ the disease during the initial examination of the patient because many diseases have similar ___76___. When this happens, the patient is either asked to go to the ___77___ for one test or the other or he would have ___78___ taken to help the doctor find out what is happening internally. it is after all these, and sometimes more, that the doctor can ___79___ some drugs for the individual and perhaps give him some ___80___. To save yourself and everyone else from this headache, it is advisable to pay heed to public health programmes.",
+   "options": {
+    "A": "an image",
+    "B": "an x-ray",
+    "C": "a film",
+    "D": "a photograph"
+   },
+   "answer": "B",
+   "explanation": "An x-ray shows what is happening inside the body.",
+   "topic": "Gap-filling passages"
+  },
+  {
+   "number": 78,
+   "text": "Choose the option that best fills gap 79 in the passage.",
+   "passage": "Within the last quarter of the twentieth century, medical experts have been laying emphasis on ___71___ rather than ___72___ measures. Through primary health care programmes, people have been taught about these. When an individual ___73___ a disease, he has to see a doctor for ___74___. At times, the doctor finds it difficult to ___75___ the disease during the initial examination of the patient because many diseases have similar ___76___. When this happens, the patient is either asked to go to the ___77___ for one test or the other or he would have ___78___ taken to help the doctor find out what is happening internally. it is after all these, and sometimes more, that the doctor can ___79___ some drugs for the individual and perhaps give him some ___80___. To save yourself and everyone else from this headache, it is advisable to pay heed to public health programmes.",
+   "options": {
+    "A": "prescribe",
+    "B": "write",
+    "C": "select",
+    "D": "dictate"
+   },
+   "answer": "A",
+   "explanation": "A doctor prescribes drugs.",
+   "topic": "Gap-filling passages"
+  },
+  {
+   "number": 79,
+   "text": "Choose the option that best fills gap 80 in the passage.",
+   "passage": "Within the last quarter of the twentieth century, medical experts have been laying emphasis on ___71___ rather than ___72___ measures. Through primary health care programmes, people have been taught about these. When an individual ___73___ a disease, he has to see a doctor for ___74___. At times, the doctor finds it difficult to ___75___ the disease during the initial examination of the patient because many diseases have similar ___76___. When this happens, the patient is either asked to go to the ___77___ for one test or the other or he would have ___78___ taken to help the doctor find out what is happening internally. it is after all these, and sometimes more, that the doctor can ___79___ some drugs for the individual and perhaps give him some ___80___. To save yourself and everyone else from this headache, it is advisable to pay heed to public health programmes.",
+   "options": {
+    "A": "concoction",
+    "B": "syringes",
+    "C": "additives",
+    "D": "injections"
+   },
+   "answer": "D",
+   "explanation": "A doctor may give injections.",
+   "topic": "Gap-filling passages"
+  },
+  {
+   "number": 80,
+   "text": "From the options lettered A-D, choose the word that has <b>the same vowel sound</b> as the one represented by the letter(s) underlined.\nl<u>y</u>nch",
+   "passage": "",
+   "options": {
+    "A": "flee",
+    "B": "dye",
+    "C": "you",
+    "D": "lick"
+   },
+   "answer": "D",
+   "explanation": "The \"y\" in lynch is /ɪ/, as in lick.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 81,
+   "text": "From the options lettered A-D, choose the option that has <b>the same vowel sound</b> as the one represented by the letter(s) underlined.\ns<u>ai</u>d",
+   "passage": "",
+   "options": {
+    "A": "paid",
+    "B": "maid",
+    "C": "many",
+    "D": "ham"
+   },
+   "answer": "C",
+   "explanation": "The \"ai\" in said is /e/, as the \"a\" in many.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 82,
+   "text": "d<u>a</u>nce",
+   "passage": "From the options lettered A-D, choose the option that has <b>the same vowel sound</b> as the one represented by the letter(s) underlined.",
+   "options": {
+    "A": "dunce",
+    "B": "aunt",
+    "C": "friend",
+    "D": "mace"
+   },
+   "answer": "B",
+   "explanation": "The \"a\" in dance is /ɑː/, as the \"au\" in aunt (British English).",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 83,
+   "text": "c<u>ore</u>",
+   "passage": "From the options lettered A-D, choose the option that has <b>the same vowel sound</b> as the one represented by the letter(s) underlined.",
+   "options": {
+    "A": "pole",
+    "B": "cot",
+    "C": "loud",
+    "D": "saw"
+   },
+   "answer": "D",
+   "explanation": "The \"ore\" in core is /ɔː/, as the \"aw\" in saw.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 84,
+   "text": "n<u>oo</u>k",
+   "passage": "From the options lettered A-D, choose the option that has <b>the same vowel sound</b> as the one represented by the letter(s) underlined.",
+   "options": {
+    "A": "noon",
+    "B": "poor",
+    "C": "good",
+    "D": "food"
+   },
+   "answer": "C",
+   "explanation": "The \"oo\" in nook is /ʊ/, as in good.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 85,
+   "text": "d<u>ou</u>bt",
+   "passage": "From the options lettered A-D, choose the option that has <b>the same vowel sound</b> as the one represented by the letter(s) underlined.",
+   "options": {
+    "A": "nought",
+    "B": "round",
+    "C": "rough",
+    "D": "drove"
+   },
+   "answer": "B",
+   "explanation": "The \"ou\" in doubt is /aʊ/, as in round.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 86,
+   "text": "h<u>u</u>t",
+   "passage": "From the options lettered A-D, choose the option that has <b>the same vowel sound</b> as the one represented by the letter(s) underlined.",
+   "options": {
+    "A": "knob",
+    "B": "rot",
+    "C": "bought",
+    "D": "tonne"
+   },
+   "answer": "D",
+   "explanation": "The \"u\" in hut is /ʌ/, as the \"o\" in tonne.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 87,
+   "text": "al<u>er</u>t",
+   "passage": "From the options lettered A-D, choose the option that has <b>the same vowel sound</b> as the one represented by the letter(s) underlined.",
+   "options": {
+    "A": "pearl",
+    "B": "percent",
+    "C": "heart",
+    "D": "check"
+   },
+   "answer": "A",
+   "explanation": "The \"er\" in alert is /ɜː/, as the \"ear\" in pearl.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 88,
+   "text": "bel<u>ie</u>ve",
+   "passage": "From the options lettered A-D, choose the option that has <b>the same vowel sound</b> as the one represented by the letter(s) underlined.",
+   "options": {
+    "A": "lie",
+    "B": "quay",
+    "C": "lettuce",
+    "D": "kick"
+   },
+   "answer": "B",
+   "explanation": "The \"ie\" in believe is /iː/, as the \"uay\" in quay (/kiː/).",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 89,
+   "text": "b<u>eau</u>ty",
+   "passage": "From the options lettered A-D, choose the option that has <b>the same vowel sound</b> as the one represented by the letter(s) underlined.",
+   "options": {
+    "A": "good",
+    "B": "courier",
+    "C": "put",
+    "D": "few"
+   },
+   "answer": "D",
+   "explanation": "The \"eau\" in beauty is /juː/, as the \"ew\" in few.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 90,
+   "text": "wh<u>i</u>te",
+   "passage": "From the options lettered A-D, choose the option that has <b>the same vowel sound</b> as the one represented by the letter(s) underlined.",
+   "options": {
+    "A": "pair",
+    "B": "hit",
+    "C": "bye",
+    "D": "writ"
+   },
+   "answer": "C",
+   "explanation": "The \"i\" in white is /aɪ/, as in bye.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 91,
+   "text": "h<u>ere</u>",
+   "passage": "From the options lettered A-D, choose the option that has <b>the same vowel sound</b> as the one represented by the letter(s) underlined.",
+   "options": {
+    "A": "chair",
+    "B": "weird",
+    "C": "care",
+    "D": "pair"
+   },
+   "answer": "B",
+   "explanation": "The \"ere\" in here is /ɪə/, as the \"ei\" in weird.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 93,
+   "text": "s<u>ou</u>l",
+   "passage": "From the options lettered A-D, choose the option that has <b>the same vowel sound</b> as the one represented by the letter(s) underlined.",
+   "options": {
+    "A": "how",
+    "B": "plough",
+    "C": "boat",
+    "D": "bouy"
+   },
+   "answer": "C",
+   "explanation": "The \"ou\" in soul is /əʊ/, as in boat.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 94,
+   "text": "b<u>oo</u>t",
+   "passage": "From the options lettered A-D, choose the option that has <b>the same vowel sound</b> as the one represented by the letter(s) underlined.",
+   "options": {
+    "A": "louse",
+    "B": "bull",
+    "C": "cook",
+    "D": "ruse"
+   },
+   "answer": "D",
+   "explanation": "The \"oo\" in boot is /uː/, as the \"u\" in ruse.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 95,
+   "text": "f<u>a</u>ll",
+   "passage": "From the options lettered A-D, choose the option that has <b>the same vowel sound</b> as the one represented by the letter(s) underlined.",
+   "options": {
+    "A": "power",
+    "B": "dole",
+    "C": "dawn"
+   },
+   "answer": "C",
+   "explanation": "The \"a\" in fall is /ɔː/, as in dawn.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 96,
+   "text": "or<u>d</u>er",
+   "passage": "<i>From the words lettered A to D, choose the word that has the </i><b>same consonant sound(s)</b><i> as the one represented by the letter(s) underlined.</i>",
+   "options": {
+    "A": "another",
+    "B": "made",
+    "C": "wedge",
+    "D": "flunked"
+   },
+   "answer": "B",
+   "explanation": "The \"d\" in order is /d/, as in made.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 97,
+   "text": "<u>j</u>oy",
+   "passage": "<i>From the words lettered A to D, choose the word that has the </i><b>same consonant sound(s)</b><i> as the one represented by the letter(s) underlined.</i>",
+   "options": {
+    "A": "ahoy",
+    "B": "huge",
+    "C": "you",
+    "D": "bagged"
+   },
+   "answer": "B",
+   "explanation": "The \"j\" in joy is /dʒ/, as the \"g\" in huge.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 98,
+   "text": "<u>ch</u>unk",
+   "passage": "<i>From the words lettered A to D, choose the word that has the </i><b>same consonant sound(s)</b><i> as the one represented by the letter(s) underlined.</i>",
+   "options": {
+    "A": "choir",
+    "B": "chemise",
+    "C": "matches",
+    "D": "show"
+   },
+   "answer": "C",
+   "explanation": "The \"ch\" in chunk is /tʃ/, as the \"tch\" in matches.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 100,
+   "text": "pre<u>ss</u>ure",
+   "passage": "<i>From the words lettered A to D, choose the word that has the </i><b>same consonant sound(s)</b><i> as the one represented by the letter(s) underlined.</i>",
+   "options": {
+    "A": "sour",
+    "B": "beige",
+    "C": "wash",
+    "D": "measure"
+   },
+   "answer": "C",
+   "explanation": "The \"ss\" in pressure is /ʃ/, as the \"sh\" in wash.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 101,
+   "text": "ea<u>s</u>y",
+   "passage": "<i>From the words lettered A to D, choose the word that has the </i><b>same consonant sound(s)</b><i> as the one represented by the letter(s) underlined.</i>",
+   "options": {
+    "A": "loss",
+    "B": "phase",
+    "C": "curse",
+    "D": "last"
+   },
+   "answer": "B",
+   "explanation": "The \"s\" in easy is /z/, as in phase.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 102,
+   "text": "me<u>th</u>od",
+   "passage": "<i>From the words lettered A to D, choose the word that has the </i><b>same consonant sound(s)</b><i> as the one represented by the letter(s) underlined.</i>",
+   "options": {
+    "A": "brother",
+    "B": "bath",
+    "C": "though",
+    "D": "breathe"
+   },
+   "answer": "C",
+   "explanation": "The key gives \"though\".",
+   "topic": "Consonant sounds",
+   "check": "The \"th\" in method is /θ/, as in bath (B). The key gives \"though\" (C), which has /ð/."
+  },
+  {
+   "number": 103,
+   "text": "rever<u>s</u>e",
+   "passage": "<i>From the words lettered A to D, choose the word that has the </i><b>same consonant sound(s)</b><i> as the one represented by the letter(s) underlined.</i>",
+   "options": {
+    "A": "aisle",
+    "B": "debrise",
+    "C": "cast",
+    "D": "boys"
+   },
+   "answer": "C",
+   "explanation": "The \"s\" in reverse is /s/, as in cast.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 104,
+   "text": "<u>g</u>ang",
+   "passage": "<i>From the words lettered A to D, choose the word that has the </i><b>same consonant sound(s)</b><i> as the one represented by the letter(s) underlined.</i>",
+   "options": {
+    "A": "gene",
+    "B": "gist",
+    "C": "tag",
+    "D": "merge"
+   },
+   "answer": "C",
+   "explanation": "The \"g\" in gang is /g/, as in tag.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 105,
+   "text": "su<u>pp</u>er",
+   "passage": "<i>From the words lettered A to D, choose the word that has the </i><b>same consonant sound(s)</b><i> as the one represented by the letter(s) underlined.</i>",
+   "options": {
+    "A": "psychic",
+    "B": "elephant",
+    "C": "trip",
+    "D": "psalm"
+   },
+   "answer": "C",
+   "explanation": "The \"pp\" in supper is /p/, as in trip.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 106,
+   "text": "bei<u>g</u>e",
+   "passage": "<i>From the words lettered A to D, choose the word that has the </i><b>same consonant sound(s)</b><i> as the one represented by the letter(s) underlined.</i>",
+   "options": {
+    "A": "gag",
+    "B": "genre",
+    "C": "gem",
+    "D": "lough"
+   },
+   "answer": "B",
+   "explanation": "The \"g\" in beige is /ʒ/, as in genre.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 107,
+   "text": "lo<u>n</u>g",
+   "passage": "<i>From the words lettered A to D, choose the word that has the </i><b>same consonant sound(s)</b><i> as the one represented by the letter(s) underlined.</i>",
+   "options": {
+    "A": "plunge",
+    "B": "chunk",
+    "C": "binge",
+    "D": "dawn"
+   },
+   "answer": "B",
+   "explanation": "The \"ng\" in long is /ŋ/, as the \"n\" in chunk.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 108,
+   "text": "ba<u>s</u>k",
+   "passage": "<i>From the words lettered A to D, choose the word that has the </i><b>same consonant sound(s)</b><i> as the one represented by the letter(s) underlined.</i>",
+   "options": {
+    "A": "slacks",
+    "B": "basque",
+    "C": "lacks",
+    "D": "axed"
+   },
+   "answer": "D",
+   "explanation": "The key gives \"axed\".",
+   "topic": "Consonant sounds",
+   "check": "The underlined \"s\" in bask is /s/, and every option has /s/. Check the original question."
+  },
+  {
+   "number": 109,
+   "text": "<i>From the words lettered A to D, choose the word that has the </i><b>same consonant sound(s)</b><i> as the one represented by the letter(s) underlined.</i>\n<u>th</u>en",
+   "passage": "",
+   "options": {
+    "A": "month",
+    "B": "three",
+    "C": "thunder",
+    "D": "thus"
+   },
+   "answer": "D",
+   "explanation": "The \"th\" in then is /ð/, as in thus.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 110,
+   "text": "<u>sp</u>it",
+   "passage": "<i>From the words lettered A to D, choose the word that has the </i><b>same consonant sound(s)</b><i> as the one represented by the letter(s) underlined.</i>",
+   "options": {
+    "A": "sprint",
+    "B": "split",
+    "C": "spendour",
+    "D": "spill"
+   },
+   "answer": "C",
+   "explanation": "The key gives \"spendour\".",
+   "topic": "Consonant sounds",
+   "check": "Sprint, split and spill all begin with /sp/, like spit. The key gives \"spendour\" (C). Check the original options."
+  },
+  {
+   "number": 111,
+   "text": "bla<u>ck</u>",
+   "passage": "<i>From the words lettered A to D, choose the word that has the </i><b>same consonant sound(s)</b><i> as the one represented by the letter(s) underlined.</i>",
+   "options": {
+    "A": "kneed",
+    "B": "know",
+    "C": "scene",
+    "D": "echo"
+   },
+   "answer": "D",
+   "explanation": "The \"ck\" in black is /k/, as the \"ch\" in echo.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 112,
+   "text": "hatch",
+   "passage": "<i>From the words lettered A to D, choose the word that rhymes with the given word.</i>",
+   "options": {
+    "A": "stash",
+    "B": "match",
+    "C": "chain",
+    "D": "chat"
+   },
+   "answer": "B",
+   "explanation": "\"Hatch\" rhymes with \"match\".",
+   "topic": "Rhymes"
+  },
+  {
+   "number": 113,
+   "text": "roam",
+   "passage": "<i>From the words lettered A to D, choose the word that rhymes with the given word.</i>",
+   "options": {
+    "A": "come",
+    "B": "done",
+    "C": "home",
+    "D": "from"
+   },
+   "answer": "C",
+   "explanation": "\"Roam\" rhymes with \"home\".",
+   "topic": "Rhymes"
+  },
+  {
+   "number": 114,
+   "text": "callow",
+   "passage": "<i>From the words lettered A to D, choose the word that rhymes with the given word.</i>",
+   "options": {
+    "A": "colour",
+    "B": "brow",
+    "C": "allow",
+    "D": "shallow"
+   },
+   "answer": "D",
+   "explanation": "\"Callow\" rhymes with \"shallow\".",
+   "topic": "Rhymes"
+  },
+  {
+   "number": 115,
+   "text": "fasted",
+   "passage": "<i>From the words lettered A to D, choose the word that rhymes with the given word.</i>",
+   "options": {
+    "A": "instead",
+    "B": "lasted",
+    "C": "harvest",
+    "D": "practised"
+   },
+   "answer": "B",
+   "explanation": "\"Fasted\" rhymes with \"lasted\".",
+   "topic": "Rhymes"
+  },
+  {
+   "number": 116,
+   "text": "From the words lettered A-D, choose the word that rhymes with the given word.\nlose",
+   "passage": "",
+   "options": {
+    "A": "shoes",
+    "B": "loose",
+    "C": "does",
+    "D": "mouse"
+   },
+   "answer": "A",
+   "explanation": "\"Lose\" (/luːz/) rhymes with \"shoes\".",
+   "topic": "Rhymes"
+  },
+  {
+   "number": 117,
+   "text": "institution",
+   "passage": "<i>In each of the following questions, the main/primary stress is indicated by writing the syllable on which it occurs in capital letters. From the word lettered A. to D, choose the one that has the </i><b>correct stress</b><i>.</i>",
+   "options": {
+    "A": "IN-sti-tu-tion",
+    "B": "in-STI-tu-tion",
+    "C": "in-sti-TU-tion",
+    "D": "in-sti-tu-TION"
+   },
+   "answer": "C",
+   "explanation": "instiTUtion: the stress is on the third syllable.",
+   "topic": "Word stress"
+  },
+  {
+   "number": 119,
+   "text": "spectacular",
+   "passage": "<i>In each of the following questions, the main/primary stress is indicated by writing the syllable on which it occurs in capital letters. From the word lettered A. to D, choose the one that has the </i><b>correct stress</b><i>.</i>",
+   "options": {
+    "A": "SPEC-tac-u-lar",
+    "B": "spec-TAC-u-lar",
+    "C": "spec-tac-U-lar",
+    "D": "spec-tac-u-LAR"
+   },
+   "answer": "B",
+   "explanation": "specTACular: the stress is on the second syllable.",
+   "topic": "Word stress"
+  },
+  {
+   "number": 120,
+   "text": "parochial",
+   "passage": "<i>In each of the following questions, the main/primary stress is indicated by writing the syllable on which it occurs in capital letters. From the word lettered A. to D, choose the one that has the </i><b>correct stress</b><i>.</i>",
+   "options": {
+    "A": "PA-ro-chi-al",
+    "B": "pa-RO-chi-al",
+    "C": "pa-ro-CHI-al",
+    "D": "pa-ro-chi-AL"
+   },
+   "answer": "B",
+   "explanation": "paROchial: the stress is on the second syllable.",
+   "topic": "Word stress"
+  },
+  {
+   "number": 121,
+   "text": "curriculum",
+   "passage": "<i>In each of the following questions, the main/primary stress is indicated by writing the syllable on which it occurs in capital letters. From the word lettered A. to D, choose the one that has the </i><b>correct stress</b><i>.</i>",
+   "options": {
+    "A": "CUR-ric-u-lum",
+    "B": "cur-RIC-u-lum",
+    "C": "cur-ric-U-lum",
+    "D": "cur-ric-u-LUM"
+   },
+   "answer": "B",
+   "explanation": "curRICulum: the stress is on the second syllable.",
+   "topic": "Word stress"
+  },
+  {
+   "number": 122,
+   "text": "affidavit",
+   "passage": "<i>In each of the following questions, the main/primary stress is indicated by writing the syllable on which it occurs in capital letters. From the word lettered A. to D, choose the one that has the </i><b>correct stress</b><i>.</i>",
+   "options": {
+    "A": "AFF-i-da-vit",
+    "B": "aff-I-da-vit",
+    "C": "aff-i-DA-vit",
+    "D": "aff-i-da-VIT"
+   },
+   "answer": "C",
+   "explanation": "affiDAvit: the stress is on the third syllable.",
+   "topic": "Word stress"
+  },
+  {
+   "number": 123,
+   "text": "In the following options lettered A to D, all the words except one have the same stress pattern. Identify the one with the <b>different stress pattern</b> and shade your answer in the usual way.",
+   "passage": "",
+   "options": {
+    "A": "public",
+    "B": "concern",
+    "C": "centre",
+    "D": "people"
+   },
+   "answer": "B",
+   "explanation": "PUBlic, CENtre and PEOple are stressed on the first syllable; conCERN on the second.",
+   "topic": "Word stress"
+  },
+  {
+   "number": 124,
+   "text": "In the following options lettered A to D, all the words except one have the same stress pattern. Identify the one with the <b>different stress pattern</b> and shade your answer in the usual way.",
+   "passage": "",
+   "options": {
+    "A": "standard",
+    "B": "beauty",
+    "C": "statement",
+    "D": "regain"
+   },
+   "answer": "D",
+   "explanation": "STANdard, BEAUty and STATEment are stressed on the first syllable; reGAIN on the second.",
+   "topic": "Word stress"
+  },
+  {
+   "number": 125,
+   "text": "In the following options lettered A to D, all the words except one have the same stress pattern. Identify the one with the <b>different stress pattern</b> and shade your answer in the usual way.",
+   "passage": "",
+   "options": {
+    "A": "discomfort",
+    "B": "aggressive",
+    "C": "quality",
+    "D": "depended"
+   },
+   "answer": "C",
+   "explanation": "disCOMfort, agGRESsive and dePENDed are stressed on the second syllable; QUALity on the first.",
+   "topic": "Word stress"
+  },
+  {
+   "number": 126,
+   "text": "In the following options lettered A to D, all the words except one have the same stress pattern. Identify the one with the <b>different stress pattern</b> and shade your answer in the usual way.",
+   "passage": "",
+   "options": {
+    "A": "confess",
+    "B": "festive",
+    "C": "justice",
+    "D": "haughty"
+   },
+   "answer": "A",
+   "explanation": "FEStive, JUStice and HAUGHty are stressed on the first syllable; conFESS on the second.",
+   "topic": "Word stress"
+  },
+  {
+   "number": 127,
+   "text": "In the following options lettered A to D, all the words except one have the same stress pattern. Identify the one with the <b>different stress pattern</b> and shade your answer in the usual way.",
+   "passage": "",
+   "options": {
+    "A": "foster",
+    "B": "manner",
+    "C": "cadet",
+    "D": "guardian"
+   },
+   "answer": "C",
+   "explanation": "FOSter, MANner and GUARDian are stressed on the first syllable; caDET on the second.",
+   "topic": "Word stress"
+  },
+  {
+   "number": 128,
+   "text": "HE is the press photographer.",
+   "passage": "<i>In each of the following sentences, the word that receives the </i><b>emphatic stress</b><i> is written in </i><b>capital letters.</b><i> From the questions lettered A to D, choose the one to which the given sentence is the appropriate answer.</i>",
+   "options": {
+    "A": "Is she the press photographer?",
+    "B": "Was he the press photographer?",
+    "C": "Is he the museum photographer?",
+    "D": "Is he the press editor?"
+   },
+   "answer": "A",
+   "explanation": "Stressing HE corrects a different person: \"Is she the press photographer?\"",
+   "topic": "Emphatic stress"
+  },
+  {
+   "number": 129,
+   "text": "His cousin is usually HOSPITABLE to strangers.",
+   "passage": "<i>In each of the following sentences, the word that receives the </i><b>emphatic stress</b><i> is written in </i><b>capital letters.</b><i> From the questions lettered A to D, choose the one to which the given sentence is the appropriate answer.</i>",
+   "options": {
+    "A": "Is his mother usually hospitable to strangers?",
+    "B": "Is his cousin usually hostile to strangers?",
+    "C": "Is his cousin seldom hospitable to strangers?",
+    "D": "Is his cousin usually hospitable to foes?"
+   },
+   "answer": "B",
+   "explanation": "Stressing HOSPITABLE corrects a different quality: \"hostile to strangers?\"",
+   "topic": "Emphatic stress"
+  },
+  {
+   "number": 130,
+   "text": "The FRENCH village is located in Badagry.",
+   "passage": "<i>In each of the following sentences, the word that receives the </i><b>emphatic stress</b><i> is written in </i><b>capital letters.</b><i> From the questions lettered A to D, choose the one to which the given sentence is the appropriate answer.</i>",
+   "options": {
+    "A": "Is the German village located in Badagry?",
+    "B": "Is the French embassy located in Badagry?",
+    "C": "Is the French village located in Ikoyi?",
+    "D": "Was the French village located in Badagry?"
+   },
+   "answer": "A",
+   "explanation": "Stressing FRENCH corrects a different nationality: \"the German village?\"",
+   "topic": "Emphatic stress"
+  },
+  {
+   "number": 131,
+   "text": "John's father was PROMOTED yesterday.",
+   "passage": "<i>In each of the following sentences, the word that receives the </i><b>emphatic stress</b><i> is written in </i><b>capital letters.</b><i> From the questions lettered A to D, choose the one to which the given sentence is the appropriate answer.</i>",
+   "options": {
+    "A": "Was Peter's father promoted yesterday?",
+    "B": "Was John's mother promoted yesterday?",
+    "C": "Was John's father sacked yesterday?",
+    "D": "Was John's father promoted last year?"
+   },
+   "answer": "C",
+   "explanation": "Stressing PROMOTED corrects a different event: \"sacked?\"",
+   "topic": "Emphatic stress"
+  },
+  {
+   "number": 132,
+   "text": "The principal punished the students for being DISHONEST.",
+   "passage": "<i>In each of the following sentences, the word that receives the </i><b>emphatic stress</b><i> is written in </i><b>capital letters.</b><i> From the questions lettered A to D, choose the one to which the given sentence is the appropriate answer.</i>",
+   "options": {
+    "A": "Did the teacher punish the students for being dishonest?",
+    "B": "Did the principal praise the students for being dishonest?",
+    "C": "Did the principal punish the students for being sincere?",
+    "D": "Did the principal punish the teachers for being dishonest?"
+   },
+   "answer": "C",
+   "explanation": "Stressing DISHONEST corrects a different reason: \"for being sincere?\"",
+   "topic": "Emphatic stress"
+  },
+  {
+   "number": 133,
+   "text": "/a:/",
+   "passage": "From the words lettered A toD, choose the word that contains the sound represented by the given phonetic symbol.",
+   "options": {
+    "A": "pat",
+    "B": "angry",
+    "C": "lark",
+    "D": "prank"
+   },
+   "answer": "C",
+   "explanation": "/ɑː/ is the \"ar\" in \"lark\".",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 134,
+   "text": "/ʌ/",
+   "passage": "From the words lettered A toD, choose the word that contains the sound represented by the given phonetic symbol.",
+   "options": {
+    "A": "sport",
+    "B": "coat",
+    "C": "could",
+    "D": "flood"
+   },
+   "answer": "D",
+   "explanation": "/ʌ/ is the \"oo\" in \"flood\".",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 135,
+   "text": "/aʊ/",
+   "passage": "From the words lettered A toD, choose the word that contains the sound represented by the given phonetic symbol.",
+   "options": {
+    "A": "fraught",
+    "B": "plough",
+    "C": "fracas",
+    "D": "bat"
+   },
+   "answer": "B",
+   "explanation": "/aʊ/ is the \"ough\" in \"plough\".",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 136,
+   "text": "/w/",
+   "passage": "From the words lettered A toD, choose the word that contains the sound represented by the given phonetic symbol.",
+   "options": {
+    "A": "wrought",
+    "C": "know",
+    "D": "wet"
+   },
+   "answer": "D",
+   "explanation": "/w/ is heard in \"wet\". In wrought and know the w is silent.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 137,
+   "text": "/tʃ/",
+   "passage": "From the words lettered A toD, choose the word that contains the sound represented by the given phonetic symbol.",
+   "options": {
+    "A": "shock",
+    "B": "botched",
+    "C": "machine",
+    "D": "chagrin"
+   },
+   "answer": "B",
+   "explanation": "/tʃ/ is the \"tch\" in \"botched\". Machine and chagrin have /ʃ/.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 138,
+   "text": "/k/",
+   "passage": "From the words lettered A toD, choose the word that contains the sound represented by the given phonetic symbol.",
+   "options": {
+    "A": "champagne",
+    "B": "knife",
+    "C": "knit",
+    "D": "chorus"
+   },
+   "answer": "D",
+   "explanation": "/k/ is the \"ch\" in \"chorus\". In knife and knit the k is silent.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 139,
+   "text": "/iə/",
+   "passage": "From the words lettered A toD, choose the word that contains the sound represented by the given phonetic symbol.",
+   "options": {
+    "A": "pair",
+    "B": "lure",
+    "C": "lower",
+    "D": "peer"
+   },
+   "answer": "D",
+   "explanation": "/ɪə/ is the \"ee\" in \"peer\" (/pɪə/).",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 140,
+   "text": "/ð/",
+   "passage": "From the words lettered A toD, choose the word that contains the sound represented by the given phonetic symbol.",
+   "options": {
+    "A": "thought",
+    "B": "den",
+    "C": "their",
+    "D": "thank"
+   },
+   "answer": "C",
+   "explanation": "/ð/ is the voiced \"th\" in \"their\".",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 141,
+   "text": "/z/",
+   "passage": "",
+   "options": {
+    "A": "insist",
+    "B": "persist",
+    "C": "consist",
+    "D": "resist"
+   },
+   "answer": "D",
+   "explanation": "/z/ is the \"s\" in \"resist\". Insist, persist and consist have /s/.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 142,
+   "text": "/ɪ/",
+   "passage": "From the words lettered A toD, choose the word that contains the sound represented by the given phonetic symbol.",
+   "options": {
+    "A": "key",
+    "B": "brief",
+    "C": "guilt",
+    "D": "seize"
+   },
+   "answer": "C",
+   "explanation": "/ɪ/ is the \"ui\" in \"guilt\". Key, brief and seize have /iː/.",
+   "topic": "Vowel sounds"
+  }
+ ]
+}

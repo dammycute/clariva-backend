@@ -70,7 +70,7 @@ def finish(attempt):
 
 def question_data(q, answer, reveal):
     data = {'id': str(q.pk), 'number': q.number, 'year': q.year, 'topic': q.topic, 'text': q.text,
-            'options': q.options, 'figure': q.figure, 'your_choice': answer.choice if answer else None}
+            'passage': q.passage, 'options': q.options, 'figure': q.figure, 'your_choice': answer.choice if answer else None}
     if reveal and answer:
         data.update(correct=answer.correct, answer=q.answer, explanation=q.explanation)
     elif reveal and answer is None and q.answer:

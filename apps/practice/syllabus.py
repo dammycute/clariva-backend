@@ -28,6 +28,12 @@ SYLLABUS = {
         ('Statistics and probability', ['Statistics', 'Probability']),
         ('Vectors and transformation', ['Vectors in a plane', 'Transformations']),
     ],
+    # WAEC English Language, objective papers: lexis and structure, the gap-fill passage, and oral English.
+    ('waec', 'English Language'): [
+        ('Lexis and structure', ['Synonyms', 'Antonyms', 'Sentence completion', 'Interpretation']),
+        ('Reading', ['Gap-filling passages']),
+        ('Oral English', ['Vowel sounds', 'Consonant sounds', 'Rhymes', 'Word stress', 'Emphatic stress']),
+    ],
     # WAEC Economics: the syllabus's 25 topics, grouped into six sections.
     ('waec', 'Economics'): [
         ('Basic concepts', ['Scope of economics', 'Factors of production', 'Economic systems',

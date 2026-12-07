@@ -68,6 +68,7 @@ def import_paper(paper, school=None):
         problem = '; '.join(problems)[:300]
         values = {
             'topic': (item.get('topic') or '')[:80], 'text': str(item.get('text') or '').strip(),
+            'passage': str(item.get('passage') or '').strip(),
             'options': item.get('options') or {}, 'answer': str(item.get('answer') or '')[:1],
             'explanation': str(item.get('explanation') or '').strip(), 'figure': item.get('figure') or '',
             'source': source[:200], 'problem': problem,

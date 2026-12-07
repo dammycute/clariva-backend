@@ -1,0 +1,1974 @@
+{
+ "exam": "waec",
+ "subject": "English Language",
+ "year": 2023,
+ "source": "myschool.ng WAEC English Language",
+ "questions": [
+  {
+   "number": 1,
+   "text": "From the words lettered A to D, choose the one that has the correct stress\ncumulative",
+   "passage": "",
+   "options": {
+    "A": "CU-mu-la-tive",
+    "B": "cu-MU-la-tive",
+    "C": "cu-mu-LA-tive",
+    "D": "cu-mu-la-TIVE"
+   },
+   "answer": "A",
+   "explanation": "CUmulative: the stress is on the first syllable.",
+   "topic": "Word stress"
+  },
+  {
+   "number": 2,
+   "text": "From the words lettered A to D, choose the one that has the correct stress\nconcessionaire",
+   "passage": "",
+   "options": {
+    "A": "con-cess-ion-AIRE",
+    "B": "con-cess-ION-aire",
+    "C": "con-CESS-ion-aire",
+    "D": "CON-cess-ion-aire"
+   },
+   "answer": "A",
+   "explanation": "concessionAIRE: the stress is on the last syllable.",
+   "topic": "Word stress"
+  },
+  {
+   "number": 3,
+   "text": "From the words lettered A to D, choose the one that has the correct stress\nhorizontal",
+   "passage": "",
+   "options": {
+    "A": "hor-I-zon-tal",
+    "B": "hor-i-zon-TAL",
+    "C": "hor-i-ZON-tal",
+    "D": "HOR-i-zon-tal"
+   },
+   "answer": "C",
+   "explanation": "horiZONtal: the stress is on the third syllable.",
+   "topic": "Word stress"
+  },
+  {
+   "number": 4,
+   "text": "From the words lettered A to D, choose the one that has the correct stress\napathetic",
+   "passage": "",
+   "options": {
+    "A": "ap-a-THET-ic",
+    "B": "AP-a-thet-ic",
+    "C": "ap-A-thet-ic",
+    "D": "ap-a-thet-IC"
+   },
+   "answer": "A",
+   "explanation": "apaTHETic: the stress is on the third syllable.",
+   "topic": "Word stress"
+  },
+  {
+   "number": 5,
+   "text": "From the words lettered A to D, choose the one that has the correct stress\neffeminate",
+   "passage": "",
+   "options": {
+    "A": "e-FFEM-i-nate",
+    "B": "e-ffem-i-NATE",
+    "C": "e-ffem-I-nate",
+    "D": "E-ffem-i-nate"
+   },
+   "answer": "A",
+   "explanation": "efFEMinate: the stress is on the second syllable.",
+   "topic": "Word stress"
+  },
+  {
+   "number": 6,
+   "text": "From the words lettered A to D, choose the word that rhymes with the given word.\nFright",
+   "passage": "",
+   "options": {
+    "A": "height",
+    "B": "hate",
+    "C": "freight",
+    "D": "plait"
+   },
+   "answer": "A",
+   "explanation": "\"Fright\" rhymes with \"height\".",
+   "topic": "Rhymes"
+  },
+  {
+   "number": 7,
+   "text": "From the words lettered A to D, choose the word that rhymes with the given word.\ntie",
+   "passage": "",
+   "options": {
+    "A": "dim",
+    "B": "claim",
+    "C": "aim",
+    "D": "high"
+   },
+   "answer": "D",
+   "explanation": "\"Tie\" rhymes with \"high\".",
+   "topic": "Rhymes"
+  },
+  {
+   "number": 8,
+   "text": "From the words lettered A to D, choose the word that rhymes with the given word.\ntern",
+   "passage": "",
+   "options": {
+    "A": "fan",
+    "B": "birth",
+    "C": "earn",
+    "D": "born"
+   },
+   "answer": "C",
+   "explanation": "\"Tern\" rhymes with \"earn\".",
+   "topic": "Rhymes"
+  },
+  {
+   "number": 9,
+   "text": "From the words lettered A to D, choose the word that rhymes with the given word.\nfear",
+   "passage": "",
+   "options": {
+    "A": "care",
+    "B": "there",
+    "C": "wore",
+    "D": "deer"
+   },
+   "answer": "D",
+   "explanation": "\"Fear\" rhymes with \"deer\".",
+   "topic": "Rhymes"
+  },
+  {
+   "number": 10,
+   "text": "From the words lettered A to D, choose the word that rhymes with the given word.\nmother",
+   "passage": "",
+   "options": {
+    "A": "smoulder",
+    "B": "other",
+    "C": "smoothen",
+    "D": "murder"
+   },
+   "answer": "B",
+   "explanation": "\"Mother\" rhymes with \"other\".",
+   "topic": "Rhymes"
+  },
+  {
+   "number": 11,
+   "text": "Choose the option that is most nearly opposite in meaning to the underlined word and that will correctly fill the gap in the sentence\nThe <u>posh</u> cars were sandwiched between two ______ ones",
+   "passage": "",
+   "options": {
+    "A": "rugged",
+    "B": "rickety",
+    "C": "dented",
+    "D": "modest"
+   },
+   "answer": "D",
+   "explanation": "Posh (expensive, stylish) cars are the opposite of modest ones.",
+   "topic": "Antonyms"
+  },
+  {
+   "number": 12,
+   "text": "Choose the option that is most nearly opposite in meaning to the underlined word and that will correctly fill the gap in the sentence\nA <u>trivial</u> issue often becomes_____ when it is not properly handled.",
+   "passage": "",
+   "options": {
+    "A": "serious",
+    "B": "valuable",
+    "C": "ordinary",
+    "D": "unbearable"
+   },
+   "answer": "A",
+   "explanation": "Trivial is the opposite of serious.",
+   "topic": "Antonyms"
+  },
+  {
+   "number": 13,
+   "text": "Choose the option that is most nearly opposite in meaning to the underlined word and that will correctly fill the gap in the sentence\nThe rockstar's <u>stellar</u> performance contrasted sharply with the ......... showing of the amateur group.",
+   "passage": "",
+   "options": {
+    "A": "awkward",
+    "B": "mudane",
+    "C": "woeful",
+    "D": "routine"
+   },
+   "answer": "B",
+   "explanation": "The key takes \"stellar\" (outstanding) as the opposite of \"mundane\", ordinary.",
+   "topic": "Antonyms",
+   "check": "\"Stellar\" means outstanding; the clear opposite is \"woeful\" (C). The key gives \"mundane\" (B)."
+  },
+  {
+   "number": 14,
+   "text": "Choose the option that is most nearly opposite in meaning to the underlined word and that will correctly fill the gap in the sentence\nTolu was <u>sanctioned</u> for late coming but his friend was.____",
+   "passage": "",
+   "options": {
+    "A": "ignored",
+    "B": "released",
+    "C": "exempted",
+    "D": "pardoned"
+   },
+   "answer": "D",
+   "explanation": "To be sanctioned (punished) is the opposite of being pardoned.",
+   "topic": "Antonyms"
+  },
+  {
+   "number": 15,
+   "text": "Choose the option that is most nearly opposite in meaning to the underlined word and that will correctly fill the gap in the sentence\nWhile other teachers' support for the action was ...., Victor's was <u>dogged.</u>",
+   "passage": "",
+   "options": {
+    "A": "declining",
+    "B": "disappointing",
+    "C": "wavering",
+    "D": "woeful"
+   },
+   "answer": "C",
+   "explanation": "Dogged (determined) support is the opposite of wavering support.",
+   "topic": "Antonyms"
+  },
+  {
+   "number": 16,
+   "text": "Choose the option that is most nearly opposite in meaning to the underlined word and that will correctly fill the gap in the sentence\nSome people are good at <u>terminating</u> other people's projects but are not capable of______ theirs.",
+   "passage": "",
+   "options": {
+    "A": "initiating",
+    "B": "executing",
+    "C": "designing",
+    "D": "organising"
+   },
+   "answer": "A",
+   "explanation": "Terminating (ending) is the opposite of initiating, starting.",
+   "topic": "Antonyms"
+  },
+  {
+   "number": 17,
+   "text": "Choose the option that is most nearly opposite in meaning to the underlined word and that will correctly fill the gap in the sentence\nThe <u>precarious</u> terraces of the stadium have been transformed into a .... walkway.",
+   "passage": "",
+   "options": {
+    "A": "narrow",
+    "B": "smooth",
+    "C": "durable",
+    "D": "secure"
+   },
+   "answer": "D",
+   "explanation": "Precarious (unsafe) is the opposite of secure.",
+   "topic": "Antonyms"
+  },
+  {
+   "number": 18,
+   "text": "Choose the option that is most nearly opposite in meaning to the underlined word and that will correctly fill the gap in the sentence\nJane was <u>loud</u> as a teenager but _____ as an adult.",
+   "passage": "",
+   "options": {
+    "A": "reserved",
+    "B": "peaceful",
+    "C": "humble",
+    "D": "respectful"
+   },
+   "answer": "A",
+   "explanation": "Loud is the opposite of reserved, quiet.",
+   "topic": "Antonyms"
+  },
+  {
+   "number": 19,
+   "text": "Choose the option that is most nearly opposite in meaning to the underlined word and that will correctly fill the gap in the sentence\nDo not always <u>reprimand</u> your children; it is good to ..................... them at times.",
+   "passage": "",
+   "options": {
+    "A": "advise",
+    "B": "forgive",
+    "C": "compliment",
+    "D": "pamper"
+   },
+   "answer": "C",
+   "explanation": "To reprimand is to scold. The opposite is to compliment, to praise.",
+   "topic": "Antonyms"
+  },
+  {
+   "number": 20,
+   "text": "From the words lettered A to D, choose the word that best completes each of the following sentences.\nThe aggrieved customers staged a fierce.... on the street.",
+   "passage": "",
+   "options": {
+    "A": "contest",
+    "B": "argument",
+    "C": "fight",
+    "D": "protest"
+   },
+   "answer": "D",
+   "explanation": "Angry customers stage a protest.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 21,
+   "text": "From the words lettered A to D, choose the word that best completes each of the following sentences.\nThe accused was brought before the jury for a court .....",
+   "passage": "",
+   "options": {
+    "A": "judging",
+    "B": "sitting",
+    "C": "hearing",
+    "D": "proceeding"
+   },
+   "answer": "C",
+   "explanation": "A case in court is heard at a court hearing.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 22,
+   "text": "From the words lettered A to D, choose the word that best completes each of the following sentences.\nFrom his______, one can tell that he is an athlete.",
+   "passage": "",
+   "options": {
+    "A": "stature",
+    "B": "gait",
+    "C": "anatomy",
+    "D": "physique"
+   },
+   "answer": "D",
+   "explanation": "Physique is the shape and size of the body.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 23,
+   "text": "From the words lettered A to D, choose the word that best completes each of the following sentences.\nThe death of that journalist is still _____ in mystery.",
+   "passage": "",
+   "options": {
+    "A": "conveyed",
+    "B": "shadowed",
+    "C": "shrouded",
+    "D": "confined"
+   },
+   "answer": "C",
+   "explanation": "\"Shrouded in mystery\" means hidden and not understood.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 24,
+   "text": "From the words lettered A to D, choose the word that best completes each of the following sentences.\nThe defendant was charged with ................ because he caused his neighbour's death.",
+   "passage": "",
+   "options": {
+    "A": "homicide",
+    "B": "fatricide",
+    "C": "patricide",
+    "D": "genocide"
+   },
+   "answer": "A",
+   "explanation": "Homicide is the killing of a person.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 25,
+   "text": "From the words lettered A to D, choose the word that best completes each of the following sentences.\nSeeing a young crop .... from the soil is a rare experience.",
+   "passage": "",
+   "options": {
+    "A": "trail",
+    "B": "project",
+    "C": "creep",
+    "D": "sprout"
+   },
+   "answer": "D",
+   "explanation": "To sprout is to begin to grow out of the soil.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 26,
+   "text": "From the words lettered A to D, choose the word that best completes each of the following sentences.\nLawyers are still making efforts to interpret the new .......",
+   "passage": "",
+   "options": {
+    "A": "statute",
+    "B": "system",
+    "C": "language",
+    "D": "technique"
+   },
+   "answer": "A",
+   "explanation": "A statute is a written law.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 27,
+   "text": "From the words lettered A to D, choose the word that best completes each of the following sentences.\nThe cargo was intercepted on sea by _____",
+   "passage": "",
+   "options": {
+    "A": "robbers",
+    "B": "thieves",
+    "C": "terrorists",
+    "D": "pirates"
+   },
+   "answer": "D",
+   "explanation": "People who attack ships at sea are pirates.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 28,
+   "text": "From the words lettered A to D, choose the word that best completes each of the following sentences.\nThe doctors .....Bola's grandmother after the heart attack.",
+   "passage": "",
+   "options": {
+    "A": "resuscitated",
+    "B": "regenerated",
+    "C": "revivified",
+    "D": "resurrected"
+   },
+   "answer": "A",
+   "explanation": "To resuscitate is to bring someone back to consciousness.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 29,
+   "text": "From the words lettered A to D, choose the word that best completes each of the following sentences.\nBecause the couple cannot agree on many things, their relationship is now ____.",
+   "passage": "",
+   "options": {
+    "A": "uneasy",
+    "B": "tensed",
+    "C": "stressed",
+    "D": "strained"
+   },
+   "answer": "D",
+   "explanation": "A strained relationship is tense and difficult.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 30,
+   "text": "Choose the option that is most nearly opposite in meaning to the underlined word and that will correctly fill the gap in the sentence\nIf one thing <u>irritates</u> you, it might another",
+   "passage": "",
+   "options": {
+    "A": "concern",
+    "B": "delight",
+    "C": "invigorate",
+    "D": "bother"
+   },
+   "answer": "B",
+   "explanation": "To irritate is the opposite of to delight.",
+   "topic": "Antonyms"
+  },
+  {
+   "number": 31,
+   "text": "Choose the option that best fills gap 71 in the passage.",
+   "passage": "In the following passage, the numbered gaps indicate missing words. Against each number in the is below the passage, our options are given in columns lettered A to D. Choose the word that is most suitable to fill the numbered gaps in the passage.\nJim had his first -71- in professional boxing when he was seventeen and that match has remained indelible in his memory. Before the match, he had gone for a weigh-in along with other boxers. On the D-day, he came into the -72-- amidst loud cheers from the spectators after he had ten called by the -73 -. He was wearing customized trunks and - 74- to prevent damage to his hands.\nJim and his - 75- - moved round throwing punches at each other. Jim threw a right -76-, left himself open and got cut by a strong counter punch. After this attack from his rival, Jim raised his arms and held his -77-- in front of his face to protect himself by -78 - the punches as they came.\nDuring the second --79-, Jim delivered a sucker punch which got his opponent in the ribs lading to loss of consciousness. Consequently, Jim won the game by - 80-",
+   "options": {
+    "A": "session",
+    "B": "bout",
+    "C": "attempt",
+    "D": "entry"
+   },
+   "answer": "B",
+   "explanation": "A bout is a boxing match.",
+   "topic": "Gap-filling passages"
+  },
+  {
+   "number": 32,
+   "text": "Choose the option that best fills gap 72 in the passage.",
+   "passage": "In the following passage, the numbered gaps indicate missing words. Against each number in the is below the passage, our options are given in columns lettered A to D. Choose the word that is most suitable to fill the numbered gaps in the passage.\nJim had his first -71- in professional boxing when he was seventeen and that match has remained indelible in his memory. Before the match, he had gone for a weigh-in along with other boxers. On the D-day, he came into the -72-- amidst loud cheers from the spectators after he had ten called by the -73 -. He was wearing customized trunks and - 74- to prevent damage to his hands.\nJim and his - 75- - moved round throwing punches at each other. Jim threw a right -76-, left himself open and got cut by a strong counter punch. After this attack from his rival, Jim raised his arms and held his -77-- in front of his face to protect himself by -78 - the punches as they came.\nDuring the second --79-, Jim delivered a sucker punch which got his opponent in the ribs lading to loss of consciousness. Consequently, Jim won the game by - 80-",
+   "options": {
+    "A": "stage",
+    "B": "ring",
+    "C": "cage",
+    "D": "podium"
+   },
+   "answer": "B",
+   "explanation": "Boxing takes place in a ring.",
+   "topic": "Gap-filling passages"
+  },
+  {
+   "number": 33,
+   "text": "Choose the option that best fills gap 73 in the passage.",
+   "passage": "In the following passage, the numbered gaps indicate missing words. Against each number in the is below the passage, our options are given in columns lettered A to D. Choose the word that is most suitable to fill the numbered gaps in the passage.\nJim had his first -71- in professional boxing when he was seventeen and that match has remained indelible in his memory. Before the match, he had gone for a weigh-in along with other boxers. On the D-day, he came into the -72-- amidst loud cheers from the spectators after he had ten called by the -73 -. He was wearing customized trunks and - 74- to prevent damage to his hands.\nJim and his - 75- - moved round throwing punches at each other. Jim threw a right -76-, left himself open and got cut by a strong counter punch. After this attack from his rival, Jim raised his arms and held his -77-- in front of his face to protect himself by -78 - the punches as they came.\nDuring the second --79-, Jim delivered a sucker punch which got his opponent in the ribs lading to loss of consciousness. Consequently, Jim won the game by - 80-",
+   "options": {
+    "A": "umpire",
+    "B": "announcer",
+    "C": "starter",
+    "D": "referee"
+   },
+   "answer": "B",
+   "explanation": "An announcer calls the boxers into the ring.",
+   "topic": "Gap-filling passages"
+  },
+  {
+   "number": 34,
+   "text": "Choose the option that best fills gap 74 in the passage.",
+   "passage": "In the following passage, the numbered gaps indicate missing words. Against each number in the is below the passage, our options are given in columns lettered A to D. Choose the word that is most suitable to fill the numbered gaps in the passage.\nJim had his first -71- in professional boxing when he was seventeen and that match has remained indelible in his memory. Before the match, he had gone for a weigh-in along with other boxers. On the D-day, he came into the -72-- amidst loud cheers from the spectators after he had ten called by the -73 -. He was wearing customized trunks and - 74- to prevent damage to his hands.\nJim and his - 75- - moved round throwing punches at each other. Jim threw a right -76-, left himself open and got cut by a strong counter punch. After this attack from his rival, Jim raised his arms and held his -77-- in front of his face to protect himself by -78 - the punches as they came.\nDuring the second --79-, Jim delivered a sucker punch which got his opponent in the ribs lading to loss of consciousness. Consequently, Jim won the game by - 80-",
+   "options": {
+    "A": "braces",
+    "B": "boxing gloves",
+    "C": "parachute",
+    "D": "kid's gloves"
+   },
+   "answer": "B",
+   "explanation": "Boxers wear boxing gloves.",
+   "topic": "Gap-filling passages"
+  },
+  {
+   "number": 35,
+   "text": "Choose the option that best fills gap 75 in the passage.",
+   "passage": "In the following passage, the numbered gaps indicate missing words. Against each number in the is below the passage, our options are given in columns lettered A to D. Choose the word that is most suitable to fill the numbered gaps in the passage.\nJim had his first -71- in professional boxing when he was seventeen and that match has remained indelible in his memory. Before the match, he had gone for a weigh-in along with other boxers. On the D-day, he came into the -72-- amidst loud cheers from the spectators after he had ten called by the -73 -. He was wearing customized trunks and - 74- to prevent damage to his hands.\nJim and his - 75- - moved round throwing punches at each other. Jim threw a right -76-, left himself open and got cut by a strong counter punch. After this attack from his rival, Jim raised his arms and held his -77-- in front of his face to protect himself by -78 - the punches as they came.\nDuring the second --79-, Jim delivered a sucker punch which got his opponent in the ribs lading to loss of consciousness. Consequently, Jim won the game by - 80-",
+   "options": {
+    "A": "contestant",
+    "B": "fighting partner",
+    "C": "opponent",
+    "D": "sparring partner"
+   },
+   "answer": "C",
+   "explanation": "The person you fight is your opponent.",
+   "topic": "Gap-filling passages"
+  },
+  {
+   "number": 36,
+   "text": "Choose the option that best fills gap 76 in the passage.",
+   "passage": "In the following passage, the numbered gaps indicate missing words. Against each number in the is below the passage, our options are given in columns lettered A to D. Choose the word that is most suitable to fill the numbered gaps in the passage.\nJim had his first -71- in professional boxing when he was seventeen and that match has remained indelible in his memory. Before the match, he had gone for a weigh-in along with other boxers. On the D-day, he came into the -72-- amidst loud cheers from the spectators after he had ten called by the -73 -. He was wearing customized trunks and - 74- to prevent damage to his hands.\nJim and his - 75- - moved round throwing punches at each other. Jim threw a right -76-, left himself open and got cut by a strong counter punch. After this attack from his rival, Jim raised his arms and held his -77-- in front of his face to protect himself by -78 - the punches as they came.\nDuring the second --79-, Jim delivered a sucker punch which got his opponent in the ribs lading to loss of consciousness. Consequently, Jim won the game by - 80-",
+   "options": {
+    "A": "kick",
+    "B": "hook",
+    "C": "knock",
+    "D": "smack"
+   },
+   "answer": "B",
+   "explanation": "A hook is a curved punch.",
+   "topic": "Gap-filling passages"
+  },
+  {
+   "number": 37,
+   "text": "Choose the option that best fills gap 77 in the passage.",
+   "passage": "In the following passage, the numbered gaps indicate missing words. Against each number in the is below the passage, our options are given in columns lettered A to D. Choose the word that is most suitable to fill the numbered gaps in the passage.\nJim had his first -71- in professional boxing when he was seventeen and that match has remained indelible in his memory. Before the match, he had gone for a weigh-in along with other boxers. On the D-day, he came into the -72-- amidst loud cheers from the spectators after he had ten called by the -73 -. He was wearing customized trunks and - 74- to prevent damage to his hands.\nJim and his - 75- - moved round throwing punches at each other. Jim threw a right -76-, left himself open and got cut by a strong counter punch. After this attack from his rival, Jim raised his arms and held his -77-- in front of his face to protect himself by -78 - the punches as they came.\nDuring the second --79-, Jim delivered a sucker punch which got his opponent in the ribs lading to loss of consciousness. Consequently, Jim won the game by - 80-",
+   "options": {
+    "A": "fists",
+    "B": "hands",
+    "C": "palms",
+    "D": "elbow"
+   },
+   "answer": "A",
+   "explanation": "A boxer guards his face with his fists.",
+   "topic": "Gap-filling passages"
+  },
+  {
+   "number": 38,
+   "text": "Choose the option that best fills gap 78 in the passage.",
+   "passage": "In the following passage, the numbered gaps indicate missing words. Against each number in the is below the passage, our options are given in columns lettered A to D. Choose the word that is most suitable to fill the numbered gaps in the passage.\nJim had his first -71- in professional boxing when he was seventeen and that match has remained indelible in his memory. Before the match, he had gone for a weigh-in along with other boxers. On the D-day, he came into the -72-- amidst loud cheers from the spectators after he had ten called by the -73 -. He was wearing customized trunks and - 74- to prevent damage to his hands.\nJim and his - 75- - moved round throwing punches at each other. Jim threw a right -76-, left himself open and got cut by a strong counter punch. After this attack from his rival, Jim raised his arms and held his -77-- in front of his face to protect himself by -78 - the punches as they came.\nDuring the second --79-, Jim delivered a sucker punch which got his opponent in the ribs lading to loss of consciousness. Consequently, Jim won the game by - 80-",
+   "options": {
+    "A": "dubbing",
+    "B": "dodging",
+    "C": "defending",
+    "D": "parrying"
+   },
+   "answer": "D",
+   "explanation": "To parry a punch is to turn it aside.",
+   "topic": "Gap-filling passages"
+  },
+  {
+   "number": 39,
+   "text": "Choose the option that best fills gap 79 in the passage.",
+   "passage": "In the following passage, the numbered gaps indicate missing words. Against each number in the is below the passage, our options are given in columns lettered A to D. Choose the word that is most suitable to fill the numbered gaps in the passage.\nJim had his first -71- in professional boxing when he was seventeen and that match has remained indelible in his memory. Before the match, he had gone for a weigh-in along with other boxers. On the D-day, he came into the -72-- amidst loud cheers from the spectators after he had ten called by the -73 -. He was wearing customized trunks and - 74- to prevent damage to his hands.\nJim and his - 75- - moved round throwing punches at each other. Jim threw a right -76-, left himself open and got cut by a strong counter punch. After this attack from his rival, Jim raised his arms and held his -77-- in front of his face to protect himself by -78 - the punches as they came.\nDuring the second --79-, Jim delivered a sucker punch which got his opponent in the ribs lading to loss of consciousness. Consequently, Jim won the game by - 80-",
+   "options": {
+    "A": "turn",
+    "B": "leg",
+    "C": "round",
+    "D": "lap"
+   },
+   "answer": "C",
+   "explanation": "A boxing match is divided into rounds.",
+   "topic": "Gap-filling passages"
+  },
+  {
+   "number": 40,
+   "text": "Choose the option that best fills gap 80 in the passage.",
+   "passage": "In the following passage, the numbered gaps indicate missing words. Against each number in the is below the passage, our options are given in columns lettered A to D. Choose the word that is most suitable to fill the numbered gaps in the passage.\nJim had his first -71- in professional boxing when he was seventeen and that match has remained indelible in his memory. Before the match, he had gone for a weigh-in along with other boxers. On the D-day, he came into the -72-- amidst loud cheers from the spectators after he had ten called by the -73 -. He was wearing customized trunks and - 74- to prevent damage to his hands.\nJim and his - 75- - moved round throwing punches at each other. Jim threw a right -76-, left himself open and got cut by a strong counter punch. After this attack from his rival, Jim raised his arms and held his -77-- in front of his face to protect himself by -78 - the punches as they came.\nDuring the second --79-, Jim delivered a sucker punch which got his opponent in the ribs lading to loss of consciousness. Consequently, Jim won the game by - 80-",
+   "options": {
+    "A": "unanimity",
+    "B": "luck",
+    "C": "default",
+    "D": "knockout"
+   },
+   "answer": "D",
+   "explanation": "A win when the opponent cannot get up is a knockout.",
+   "topic": "Gap-filling passages"
+  },
+  {
+   "number": 41,
+   "text": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\nM<u>o</u>ney",
+   "passage": "",
+   "options": {
+    "A": "port",
+    "B": "coney",
+    "C": "son",
+    "D": "bottle"
+   },
+   "answer": "C",
+   "explanation": "The \"o\" in money is /ʌ/, as in son.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 42,
+   "text": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\np<u>our</u>",
+   "passage": "",
+   "options": {
+    "A": "favour",
+    "B": "ore",
+    "C": "hour",
+    "D": "how"
+   },
+   "answer": "B",
+   "explanation": "The \"our\" in pour is /ɔː/, as in ore.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 43,
+   "text": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\nt<u>ie</u>",
+   "passage": "",
+   "options": {
+    "A": "hail",
+    "B": "hey",
+    "C": "bile",
+    "D": "farce"
+   },
+   "answer": "C",
+   "explanation": "The \"ie\" in tie is /aɪ/, as in bile.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 44,
+   "text": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\np<u>u</u>t",
+   "passage": "",
+   "options": {
+    "A": "fool",
+    "B": "wool",
+    "C": "cool",
+    "D": "school"
+   },
+   "answer": "B",
+   "explanation": "The \"u\" in put is /ʊ/, as the \"oo\" in wool.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 45,
+   "text": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\nt<u>ai</u>lor",
+   "passage": "",
+   "options": {
+    "A": "torn",
+    "B": "partake",
+    "C": "dent",
+    "D": "orchard"
+   },
+   "answer": "B",
+   "explanation": "The \"ai\" in tailor is /eɪ/, as the \"a\" in partake.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 46,
+   "text": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\nf<u>a</u>te",
+   "passage": "",
+   "options": {
+    "A": "weight",
+    "B": "flat",
+    "C": "share",
+    "D": "said"
+   },
+   "answer": "A",
+   "explanation": "The \"a\" in fate is /eɪ/, as the \"eigh\" in weight.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 47,
+   "text": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\nf<u>er</u>n",
+   "passage": "",
+   "options": {
+    "A": "merge",
+    "B": "beryl",
+    "C": "heart",
+    "D": "eureka"
+   },
+   "answer": "A",
+   "explanation": "The \"er\" in fern is /ɜː/, as in merge.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 48,
+   "text": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\np<u>ow</u>der",
+   "passage": "",
+   "options": {
+    "A": "low",
+    "B": "loud",
+    "C": "tour",
+    "D": "potty"
+   },
+   "answer": "B",
+   "explanation": "The \"ow\" in powder is /aʊ/, as the \"ou\" in loud.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 49,
+   "text": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\ncr<u>ui</u>se",
+   "passage": "",
+   "options": {
+    "A": "move",
+    "B": "suite",
+    "C": "quit",
+    "D": "hood"
+   },
+   "answer": "A",
+   "explanation": "The \"ui\" in cruise is /uː/, as the \"o\" in move.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 50,
+   "text": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\np<u>ure</u>",
+   "passage": "",
+   "options": {
+    "A": "favour",
+    "B": "fur",
+    "C": "furore",
+    "D": "schwa"
+   },
+   "answer": "C",
+   "explanation": "The \"ure\" in pure is /ʊə/, as the \"ur\" in furore.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 51,
+   "text": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\nsp<u>o</u>t",
+   "passage": "",
+   "options": {
+    "A": "slot",
+    "B": "sport",
+    "C": "hurt",
+    "D": "glut"
+   },
+   "answer": "A",
+   "explanation": "The \"o\" in spot is /ɒ/, as in slot.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 52,
+   "text": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\nth<u>ere</u>",
+   "passage": "",
+   "options": {
+    "A": "their",
+    "B": "fear",
+    "C": "ear",
+    "D": "peer"
+   },
+   "answer": "A",
+   "explanation": "The \"ere\" in there is /eə/, as the \"eir\" in their.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 53,
+   "text": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\ncr<u>e</u>st",
+   "passage": "",
+   "options": {
+    "A": "goitre",
+    "B": "wheat",
+    "C": "breakfast",
+    "D": "firm"
+   },
+   "answer": "C",
+   "explanation": "The \"e\" in crest is /e/, as the \"ea\" in breakfast.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 54,
+   "text": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\nsh<u>ea</u>th",
+   "passage": "",
+   "options": {
+    "A": "meadow",
+    "B": "weather",
+    "C": "heart",
+    "D": "beach"
+   },
+   "answer": "D",
+   "explanation": "The \"ea\" in sheath is /iː/, as in beach.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 55,
+   "text": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\ng<u>o</u>rilla",
+   "passage": "",
+   "options": {
+    "A": "doe",
+    "B": "colour",
+    "C": "ordain",
+    "D": "tot"
+   },
+   "answer": "B",
+   "explanation": "The \"o\" in gorilla is the weak /ə/, as the second \"o\" in colour.",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 56,
+   "text": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\nOr<u>ch</u>id",
+   "passage": "",
+   "options": {
+    "A": "chagrin",
+    "B": "scepter",
+    "C": "skewer",
+    "D": "sham"
+   },
+   "answer": "C",
+   "explanation": "The \"ch\" in orchid is /k/, as in skewer.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 57,
+   "text": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\npic<u>t</u>ure",
+   "passage": "",
+   "options": {
+    "A": "lurch",
+    "B": "passion",
+    "C": "nation",
+    "D": "castor"
+   },
+   "answer": "A",
+   "explanation": "The \"t\" in picture is /tʃ/, as the \"ch\" in lurch.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 58,
+   "text": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\nfi<u>ss</u>ure",
+   "passage": "",
+   "options": {
+    "A": "unsure",
+    "B": "feature",
+    "C": "erase",
+    "D": "vision"
+   },
+   "answer": "D",
+   "explanation": "The key gives \"vision\".",
+   "topic": "Consonant sounds",
+   "check": "The \"ss\" in fissure is /ʃ/, as in \"unsure\" (A). The key gives \"vision\" (D), which has /ʒ/. The 2025 copy of this question also gives \"unsure\"."
+  },
+  {
+   "number": 59,
+   "text": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\nvi<u>s</u>it",
+   "passage": "",
+   "options": {
+    "A": "mouse",
+    "B": "face",
+    "C": "easy",
+    "D": "peace"
+   },
+   "answer": "C",
+   "explanation": "The \"s\" in visit is /z/, as in easy.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 60,
+   "text": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\n<u>h</u>ack",
+   "passage": "",
+   "options": {
+    "A": "behaviour",
+    "B": "schedule",
+    "C": "exhibit",
+    "D": "honourable"
+   },
+   "answer": "A",
+   "explanation": "The \"h\" in hack is /h/, as in behaviour. In honourable the h is silent.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 61,
+   "text": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\n<u>l</u>eft",
+   "passage": "",
+   "options": {
+    "A": "yolk",
+    "B": "bulk",
+    "C": "half",
+    "D": "could"
+   },
+   "answer": "B",
+   "explanation": "The \"l\" in left is /l/, as in bulk. In yolk, half and could the l is silent.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 62,
+   "text": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\n<u>f</u>ly",
+   "passage": "",
+   "options": {
+    "A": "though",
+    "B": "dough",
+    "C": "revive",
+    "D": "tough"
+   },
+   "answer": "D",
+   "explanation": "The \"f\" in fly is /f/, as the \"gh\" in tough.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 63,
+   "text": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\nte<u>xt</u>",
+   "passage": "",
+   "options": {
+    "A": "risked",
+    "B": "kissed",
+    "C": "west",
+    "D": "fixed"
+   },
+   "answer": "D",
+   "explanation": "The \"xt\" in text is /kst/, as in fixed.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 64,
+   "text": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\nu<u>ncle</u>",
+   "passage": "",
+   "options": {
+    "A": "bangle",
+    "B": "knuckle",
+    "C": "singe",
+    "D": "ankle"
+   },
+   "answer": "D",
+   "explanation": "The \"ncle\" in uncle is /ŋkl/, as in ankle.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 65,
+   "text": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\n<u>d</u>rive",
+   "passage": "",
+   "options": {
+    "A": "risked",
+    "B": "kicked",
+    "C": "jumped",
+    "D": "wounded"
+   },
+   "answer": "D",
+   "explanation": "The \"d\" in drive is /d/, as in wounded. The others end in /t/.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 66,
+   "text": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\nla<u>b</u>oratory",
+   "passage": "",
+   "options": {
+    "A": "debtor",
+    "B": "thumb",
+    "C": "dabble",
+    "D": "subtle"
+   },
+   "answer": "C",
+   "explanation": "The \"b\" in laboratory is /b/, as in dabble. In debtor, thumb and subtle the b is silent.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 67,
+   "text": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\nu<u>ph</u>olstery",
+   "passage": "",
+   "options": {
+    "A": "reception",
+    "B": "rehearsal",
+    "C": "upheaval",
+    "D": "phonetics"
+   },
+   "answer": "C",
+   "explanation": "The \"ph\" in upholstery is /p/ + /h/, as in upheaval.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 68,
+   "text": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\nrou<u> g </u>e",
+   "passage": "",
+   "options": {
+    "A": "gem",
+    "B": "rage",
+    "C": "leisure",
+    "D": "jest"
+   },
+   "answer": "C",
+   "explanation": "The \"g\" in rouge is /ʒ/, as the \"s\" in leisure.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 69,
+   "text": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\n<u>th</u>en",
+   "passage": "",
+   "options": {
+    "A": "thaw",
+    "B": "smooth",
+    "C": "den",
+    "D": "wealthy"
+   },
+   "answer": "B",
+   "explanation": "The \"th\" in then is /ð/, as in smooth.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 70,
+   "text": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\nsi<u>gn</u>",
+   "passage": "",
+   "options": {
+    "A": "fawn",
+    "B": "thing",
+    "C": "hymn",
+    "D": "single"
+   },
+   "answer": "A",
+   "explanation": "The \"gn\" in sign is /n/, as in fawn. In hymn the n is silent.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 71,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nThe fisherman said he sighted a ........... of fish in the river.",
+   "passage": "",
+   "options": {
+    "A": "pack",
+    "B": "colony",
+    "C": "shoal",
+    "D": "swarm"
+   },
+   "answer": "C",
+   "explanation": "A group of fish is a shoal.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 72,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nThe principal corrected no one else but ______.",
+   "passage": "",
+   "options": {
+    "A": "Me",
+    "B": "I",
+    "C": "She",
+    "D": "Myself"
+   },
+   "answer": "A",
+   "explanation": "After \"but\", as the object of \"corrected\": \"no one else but me\".",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 73,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nThe thug was ......... murder.",
+   "passage": "",
+   "options": {
+    "A": "convicted for",
+    "B": "charged with",
+    "C": "charged for",
+    "D": "sued with"
+   },
+   "answer": "B",
+   "explanation": "A person is \"charged with\" a crime.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 74,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nAsokoro office ................ is located in Ibadan.",
+   "passage": "",
+   "options": {
+    "A": "headquarters'",
+    "B": "headquarter",
+    "C": "headquarter's",
+    "D": "headquarters"
+   },
+   "answer": "D",
+   "explanation": "\"Headquarters\" is used with an -s even for one office.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 75,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nJohn should be through with his work,_______?",
+   "passage": "",
+   "options": {
+    "A": "can't he",
+    "B": "didn't he",
+    "C": "shouldn't he",
+    "D": "isn't it"
+   },
+   "answer": "C",
+   "explanation": "\"John should\" takes the tag \"shouldn't he?\".",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 76,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nThis is the man ........... I said told me the interesting story.",
+   "passage": "",
+   "options": {
+    "A": "which",
+    "B": "whose",
+    "C": "whom",
+    "D": "who"
+   },
+   "answer": "C",
+   "explanation": "The key gives \"whom\".",
+   "topic": "Sentence completion",
+   "check": "\"This is the man who I said told me...\" needs \"who\" (D), the subject of \"told\". The key gives \"whom\" (C)."
+  },
+  {
+   "number": 77,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nThe accused forgot ............",
+   "passage": "",
+   "options": {
+    "A": "what the police said",
+    "B": "that the police said",
+    "C": "when the police said",
+    "D": "why the police said"
+   },
+   "answer": "A",
+   "explanation": "\"What the police said\" means the things the police said.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 78,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nThe officer ............. is my brother.",
+   "passage": "",
+   "options": {
+    "A": "on uniform",
+    "B": "in uniform dress",
+    "C": "in uniform",
+    "D": "with uniform"
+   },
+   "answer": "C",
+   "explanation": "Someone wearing a uniform is \"in uniform\".",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 79,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nThe footballers have been practising __________.",
+   "passage": "",
+   "options": {
+    "A": "in the stadium hard all morning",
+    "B": "all morning in the stadium hard",
+    "C": "all morning hard in the stadium",
+    "D": "hard in the stadium all morning"
+   },
+   "answer": "D",
+   "explanation": "Manner, then place, then time: \"hard in the stadium all morning\".",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 80,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nProfessor John is the leader of the ....... committee to review the new book.",
+   "passage": "",
+   "options": {
+    "A": "fifty-men",
+    "B": "fifty-men's",
+    "C": "fifty-man's",
+    "D": "fifty-man"
+   },
+   "answer": "D",
+   "explanation": "A compound adjective uses the singular: \"a fifty-man committee\".",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 81,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nJames appears ............ wiser than his friends.",
+   "passage": "",
+   "options": {
+    "A": "more",
+    "B": "much more",
+    "C": "most",
+    "D": "much"
+   },
+   "answer": "D",
+   "explanation": "\"Much wiser\" uses \"much\" to strengthen a comparative.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 82,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nThat world famous athlete is guilty.......... way you look at it.",
+   "passage": "",
+   "options": {
+    "A": "whenever",
+    "B": "whatever",
+    "C": "however",
+    "D": "whichever"
+   },
+   "answer": "D",
+   "explanation": "\"Whichever way you look at it\" means in every way.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 83,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nWe were all afraid when the alarm ________.",
+   "passage": "",
+   "options": {
+    "A": "died off",
+    "B": "went off",
+    "C": "ran off",
+    "D": "rang up"
+   },
+   "answer": "B",
+   "explanation": "An alarm \"goes off\" when it starts ringing.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 84,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nThe material used for sewing my dress is _______to yours.",
+   "passage": "",
+   "options": {
+    "A": "most superior",
+    "B": "superior",
+    "C": "very superior",
+    "D": "more superior"
+   },
+   "answer": "B",
+   "explanation": "\"Superior to\" is already a comparative; do not add \"more\" or \"very\".",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 85,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nThe Chairman wasn't privy ..... that information.",
+   "passage": "",
+   "options": {
+    "A": "with",
+    "B": "at",
+    "C": "on",
+    "D": "to"
+   },
+   "answer": "D",
+   "explanation": "To be \"privy to\" information is to be allowed to know it.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 86,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nWe were lucky our driver didn't die in the accident, ........... ?",
+   "passage": "",
+   "options": {
+    "A": "did we",
+    "B": "isn't it",
+    "C": "didn't we",
+    "D": "weren't we"
+   },
+   "answer": "D",
+   "explanation": "\"We were lucky\" takes the tag \"weren't we?\".",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 87,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nThe ............ were decorated with flowers.",
+   "passage": "",
+   "options": {
+    "A": "girls shoes",
+    "B": "girls' shoes",
+    "C": "girls' shoes'",
+    "D": "girls shoes'"
+   },
+   "answer": "B",
+   "explanation": "The possessive plural is \"girls' shoes\".",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 88,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nBefore the lecturer entered the hall, we .......... the board.",
+   "passage": "",
+   "options": {
+    "A": "are cleaning",
+    "B": "have cleaned",
+    "C": "clean",
+    "D": "had cleaned"
+   },
+   "answer": "D",
+   "explanation": "An earlier past action takes the past perfect: \"had cleaned\".",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 89,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\n.......... the hours of nine and ten, the surgeons completed the operation.",
+   "passage": "",
+   "options": {
+    "A": "before",
+    "B": "upon",
+    "C": "between",
+    "D": "in"
+   },
+   "answer": "C",
+   "explanation": "\"Between the hours of nine and ten\".",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 90,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nMother bought ............. at the fair.",
+   "passage": "",
+   "options": {
+    "A": "a red expensive Japanese car",
+    "B": "an expensive Japanese red car",
+    "C": "a Japanese red expensive car",
+    "D": "an expensive red Japanese car"
+   },
+   "answer": "D",
+   "explanation": "Opinion, colour, origin: \"an expensive red Japanese car\".",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 91,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nThe duty of our teacher is to give instructions;.......... is to obey.",
+   "passage": "",
+   "options": {
+    "A": "ours",
+    "B": "our",
+    "C": "ours'",
+    "D": "our's"
+   },
+   "answer": "A",
+   "explanation": "The possessive pronoun standing alone is \"ours\".",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 92,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nThe teacher has ......... with the principal.",
+   "passage": "",
+   "options": {
+    "A": "fallen apart",
+    "B": "fallen out",
+    "C": "fallen of",
+    "D": "fallen down"
+   },
+   "answer": "B",
+   "explanation": "To \"fall out\" with someone is to quarrel.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 93,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nA meeting was called ..............the instance of the chairman.",
+   "passage": "",
+   "options": {
+    "A": "by",
+    "B": "for",
+    "C": "on",
+    "D": "at"
+   },
+   "answer": "C",
+   "explanation": "The key gives \"on\".",
+   "topic": "Sentence completion",
+   "check": "The idiom is \"at the instance of\" (D). The key gives \"on\" (C)."
+  },
+  {
+   "number": 94,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nBusiness is poor these days ........... workers are on strike.",
+   "passage": "",
+   "options": {
+    "A": "whereas",
+    "B": "because",
+    "C": "no matter",
+    "D": "so that"
+   },
+   "answer": "B",
+   "explanation": "\"Because\" gives the reason: business is poor because workers are on strike.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 95,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nThe test seemed ................. simple that we thought we would all pass.",
+   "passage": "",
+   "options": {
+    "A": "over",
+    "B": "so",
+    "C": "very",
+    "D": "too"
+   },
+   "answer": "B",
+   "explanation": "\"So... that\" shows result.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 96,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nTayo: I think I can now solve the problem.\nEssien:............",
+   "passage": "",
+   "options": {
+    "A": "So I can",
+    "B": "Either do I",
+    "C": "Neither can I",
+    "D": "So do I"
+   },
+   "answer": "D",
+   "explanation": "\"So do I\" agrees with \"I think...\".",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 97,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nThe .......scientist has discovered a cure for cancer.",
+   "passage": "",
+   "options": {
+    "A": "brilliant young Nigerian",
+    "B": "Nigerian brilliant young",
+    "C": "young brilliant Nigerian",
+    "D": "young Nigerian brilliant"
+   },
+   "answer": "C",
+   "explanation": "The key gives \"young brilliant Nigerian\".",
+   "topic": "Sentence completion",
+   "check": "Opinion comes before age: \"brilliant young Nigerian\" (A). The key gives C; the 2025 copy of this question gives \"brilliant young Nigerian\"."
+  },
+  {
+   "number": 98,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nThe couple _______ their first child when I entered college.",
+   "passage": "",
+   "options": {
+    "A": "hasn't had",
+    "B": "haven't had",
+    "C": "were not having",
+    "D": "hadn't had"
+   },
+   "answer": "D",
+   "explanation": "Before a past point, the past perfect: \"hadn't had their first child\".",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 99,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nThe fire fighters worked hard to .......... the inferno.",
+   "passage": "",
+   "options": {
+    "A": "put by",
+    "B": "put away",
+    "C": "put off",
+    "D": "put out"
+   },
+   "answer": "D",
+   "explanation": "To \"put out\" a fire is to stop it burning.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 100,
+   "text": "From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences.\nThose novels are interesting. I wonder if you can get me ................",
+   "passage": "",
+   "options": {
+    "A": "others such many",
+    "B": "many such others",
+    "C": "such many others",
+    "D": "many others such"
+   },
+   "answer": "B",
+   "explanation": "\"Many such others\" means many more like them.",
+   "topic": "Sentence completion"
+  },
+  {
+   "number": 101,
+   "text": "Identify the word with a different stress pattern",
+   "passage": "",
+   "options": {
+    "A": "maintenance",
+    "B": "candidate",
+    "C": "enigma",
+    "D": "primacy"
+   },
+   "answer": "C",
+   "explanation": "MAINtenance, CANdidate and PRImacy are stressed on the first syllable; eNIGma on the second.",
+   "topic": "Word stress"
+  },
+  {
+   "number": 102,
+   "text": "Identify the word with a different stress pattern",
+   "passage": "",
+   "options": {
+    "A": "mountain",
+    "B": "extrude",
+    "C": "caution",
+    "D": "creature"
+   },
+   "answer": "B",
+   "explanation": "MOUNtain, CAUtion and CREAture are stressed on the first syllable; exTRUDE on the second.",
+   "topic": "Word stress"
+  },
+  {
+   "number": 103,
+   "text": "Identify the word with a different stress pattern",
+   "passage": "",
+   "options": {
+    "A": "believe",
+    "B": "radar",
+    "C": "declare",
+    "D": "annoy"
+   },
+   "answer": "B",
+   "explanation": "beLIEVE, deCLARE and anNOY are stressed on the second syllable; RAdar on the first.",
+   "topic": "Word stress"
+  },
+  {
+   "number": 104,
+   "text": "Identify the word with a different stress pattern",
+   "passage": "",
+   "options": {
+    "A": "penitent",
+    "B": "penitence",
+    "C": "retrospect",
+    "D": "discover"
+   },
+   "answer": "D",
+   "explanation": "PENitent, PENitence and REtrospect are stressed on the first syllable; disCOVer on the second.",
+   "topic": "Word stress"
+  },
+  {
+   "number": 105,
+   "text": "Identify the word with a different stress pattern",
+   "passage": "",
+   "options": {
+    "A": "enjoy",
+    "B": "reason",
+    "C": "refer",
+    "D": "belief"
+   },
+   "answer": "B",
+   "explanation": "enJOY, reFER and beLIEF are stressed on the second syllable; REAson on the first.",
+   "topic": "Word stress"
+  },
+  {
+   "number": 106,
+   "text": "From the words lettered A to D below each of the. following sentences, choose the word or group of words that is nearest in meaning to the underlined word as it is used in the sentence\nParents encourage their children to exercise financial <u>prudence</u>",
+   "passage": "",
+   "options": {
+    "A": "precision",
+    "B": "caution",
+    "C": "credence",
+    "D": "sincerity"
+   },
+   "answer": "B",
+   "explanation": "Prudence is care and caution, especially with money.",
+   "topic": "Synonyms"
+  },
+  {
+   "number": 107,
+   "text": "From the words lettered A to D below each of the. following sentences, choose the word or group of words that is nearest in meaning to the underlined word as it is used in the sentence\nAwa <u>deceived</u> Ahmed into handing over all his savings.",
+   "passage": "",
+   "options": {
+    "A": "cooked",
+    "B": "fooled",
+    "C": "cheated",
+    "D": "betrayed"
+   },
+   "answer": "B",
+   "explanation": "To deceive is to fool.",
+   "topic": "Synonyms"
+  },
+  {
+   "number": 108,
+   "text": "From the words lettered A to D below each of the. following sentences, choose the word or group of words that is nearest in meaning to the underlined word as it is used in the sentence\nIt turned out that the plaintiff's <u>claim </u>was false",
+   "passage": "",
+   "options": {
+    "A": "surmise",
+    "B": "pronouncement",
+    "C": "allegation",
+    "D": "contention"
+   },
+   "answer": "C",
+   "explanation": "A false claim in court is an allegation.",
+   "topic": "Synonyms"
+  },
+  {
+   "number": 109,
+   "text": "From the words lettered A to D below each of the. following sentences, choose the word or group of words that is nearest in meaning to the underlined word as it is used in the sentence\nThe aggrieved faction held a <u>clandestine</u> meeting.",
+   "passage": "",
+   "options": {
+    "A": "secret",
+    "B": "quiet",
+    "C": "quick",
+    "D": "brief"
+   },
+   "answer": "A",
+   "explanation": "Clandestine means secret.",
+   "topic": "Synonyms"
+  },
+  {
+   "number": 110,
+   "text": "From the words lettered A to D below each of the. following sentences, choose the word or group of words that is nearest in meaning to the underlined word as it is used in the sentence\nMorgan Pharmacy is the <u>sole</u> distributor of the antiviral drug.",
+   "passage": "",
+   "options": {
+    "A": "only",
+    "B": "major",
+    "C": "creditable",
+    "D": "first"
+   },
+   "answer": "A",
+   "explanation": "Sole means only.",
+   "topic": "Synonyms"
+  },
+  {
+   "number": 111,
+   "text": "From the words lettered A to D below each of the. following sentences, choose the word or group of words that is nearest in meaning to the underlined word as it is used in the sentence\nPolice officers holding batons <u>impounded</u> the banker's car.",
+   "passage": "",
+   "options": {
+    "A": "collected",
+    "B": "banned",
+    "C": "banished",
+    "D": "seized"
+   },
+   "answer": "D",
+   "explanation": "To impound a car is to seize it officially.",
+   "topic": "Synonyms"
+  },
+  {
+   "number": 112,
+   "text": "From the words lettered A to D below each of the. following sentences, choose the word or group of words that is nearest in meaning to the underlined word as it is used in the sentence\nThe English teacher is always <u>cheerful.</u>",
+   "passage": "",
+   "options": {
+    "A": "careful",
+    "B": "gleeful",
+    "C": "satisfied",
+    "D": "zealous"
+   },
+   "answer": "B",
+   "explanation": "Cheerful means gleeful, happy.",
+   "topic": "Synonyms"
+  },
+  {
+   "number": 113,
+   "text": "From the words lettered A to D below each of the. following sentences, choose the word or group of words that is nearest in meaning to the underlined word as it is used in the sentence\nThe Chairman is of the opinion that laying off workers is <u>pernicious</u> to the growth of the company.",
+   "passage": "",
+   "options": {
+    "A": "crucial",
+    "B": "irrelevant",
+    "C": "indispensible",
+    "D": "harmful"
+   },
+   "answer": "D",
+   "explanation": "Pernicious means harmful.",
+   "topic": "Synonyms"
+  },
+  {
+   "number": 114,
+   "text": "From the words lettered A to D below each of the. following sentences, choose the word or group of words that is nearest in meaning to the underlined word as it is used in the sentence\nIt was she that <u>commanded</u> me to leave the room.",
+   "passage": "",
+   "options": {
+    "A": "encouraged",
+    "B": "induced",
+    "C": "ordered",
+    "D": "persuaded"
+   },
+   "answer": "C",
+   "explanation": "To command is to order.",
+   "topic": "Synonyms"
+  },
+  {
+   "number": 115,
+   "text": "From the words lettered A to D below each of the. following sentences, choose the word or group of words that is nearest in meaning to the underlined word as it is used in the sentence\nThe valedictorian was admired for her <u>perseverance</u> while at school.",
+   "passage": "",
+   "options": {
+    "A": "patience",
+    "B": "tenacity",
+    "C": "enthusiasm",
+    "D": "humility"
+   },
+   "answer": "B",
+   "explanation": "Perseverance is tenacity, refusing to give up.",
+   "topic": "Synonyms"
+  },
+  {
+   "number": 116,
+   "text": "In each of the following sentences, the word that receives the emphatic stress is written in Capital letters. Choose the option to which the given sentence is the appropriate answer.\nOjo won the prize for the best TEACHER.",
+   "passage": "",
+   "options": {
+    "A": "Did Ojo win the prize for the best dancer?",
+    "B": "Did Ojo win the award for the best teacher?",
+    "C": "Did Oke win the prize for the best teacher?",
+    "D": "Did Ojo lose the prize for the best teacher?"
+   },
+   "answer": "A",
+   "explanation": "Stressing TEACHER corrects a different category: \"the best dancer?\"",
+   "topic": "Emphatic stress"
+  },
+  {
+   "number": 117,
+   "text": "In each of the following sentences, the word that receives the emphatic stress is written in Captital letters. Choose the option to which the given sentence is the appropriate answer.\nThe president rewarded some of the OFFICERS.",
+   "passage": "",
+   "options": {
+    "A": "Did the president reward all the officers?",
+    "B": "Did the senator reward some of the officers?",
+    "C": "Did the president reward some of the students?",
+    "D": "Did the president censure some of the officers?"
+   },
+   "answer": "C",
+   "explanation": "Stressing OFFICERS corrects different people: \"some of the students?\"",
+   "topic": "Emphatic stress"
+  },
+  {
+   "number": 118,
+   "text": "In each of the following sentences, the word that receives the emphatic stress is written in Captital letters. Choose the option to which the given sentence is the appropriate answer.\nThe woman bought a CARTON of milk.",
+   "passage": "",
+   "options": {
+    "A": "Did the woman buy a tin of milk?",
+    "B": "Did the woman sell a carton of milk?",
+    "C": "Did the man buy a carton of milk?",
+    "D": "Did the woman buy a carton of fish?"
+   },
+   "answer": "A",
+   "explanation": "Stressing CARTON corrects a different container: \"a tin of milk?\"",
+   "topic": "Emphatic stress"
+  },
+  {
+   "number": 119,
+   "text": "In each of the following sentences, the word that receives the emphatic stress is written in Captital letters. Choose the option to which the given sentence is the appropriate answer.\nShe will send a BAG to him today.",
+   "passage": "",
+   "options": {
+    "A": "Will he send a bag to him today?",
+    "B": "Will she send a bag to her today?",
+    "C": "Will she send a shirt to him today?",
+    "D": "Will she send a bag to him tomorrow?"
+   },
+   "answer": "C",
+   "explanation": "Stressing BAG corrects a different item: \"a shirt?\"",
+   "topic": "Emphatic stress"
+  },
+  {
+   "number": 120,
+   "text": "In each of the following sentences, the word that receives the emphatic stress is written in Captital letters. Choose the option to which the given sentence is the appropriate answer.\nShe slept on the BIG bed.",
+   "passage": "",
+   "options": {
+    "A": "Did she sleep under the big bed?",
+    "B": "Did she sleep on the small bed?",
+    "C": "Did she sleep on the big couch?",
+    "D": "Did he sleep on the big bed?"
+   },
+   "answer": "B",
+   "explanation": "Stressing BIG corrects a different size: \"the small bed?\"",
+   "topic": "Emphatic stress"
+  },
+  {
+   "number": 121,
+   "text": "Choose the word that contains the sound represented by the given phonetic symbol\n/ɔɪ/",
+   "passage": "",
+   "options": {
+    "A": "stock",
+    "B": "roam",
+    "C": "coin",
+    "D": "note"
+   },
+   "answer": "C",
+   "explanation": "/ɔɪ/ is the \"oi\" in \"coin\".",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 122,
+   "text": "Choose the word that contains the sound represented by the given phonetic symbol\n/ɜː/",
+   "passage": "",
+   "options": {
+    "A": "scourge",
+    "B": "water",
+    "C": "heart",
+    "D": "shears"
+   },
+   "answer": "A",
+   "explanation": "/ɜː/ is the \"our\" in \"scourge\".",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 123,
+   "text": "Choose the word that contains the sound represented by the given phonetic symbol\n/ʃ/",
+   "passage": "",
+   "options": {
+    "A": "charade",
+    "B": "fist",
+    "C": "charm",
+    "D": "measure"
+   },
+   "answer": "A",
+   "explanation": "/ʃ/ is the \"ch\" in \"charade\". Charm has /tʃ/; measure has /ʒ/.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 124,
+   "text": "Choose the word that contains the sound represented by the given phonetic symbol\n/ʊ/",
+   "passage": "",
+   "options": {
+    "A": "hook",
+    "B": "juice",
+    "C": "cool",
+    "D": "souse"
+   },
+   "answer": "A",
+   "explanation": "/ʊ/ is the \"oo\" in \"hook\".",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 125,
+   "text": "Choose the word that contains the sound represented by the given phonetic symbol\n/æ/",
+   "passage": "",
+   "options": {
+    "A": "snag",
+    "B": "around",
+    "C": "small",
+    "D": "also"
+   },
+   "answer": "A",
+   "explanation": "/æ/ is the \"a\" in \"snag\".",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 126,
+   "text": "Choose the word that contains the sound represented by the given phonetic symbol\n/dʒ/",
+   "passage": "",
+   "options": {
+    "A": "gear",
+    "B": "siege",
+    "C": "seizure",
+    "D": "suggest"
+   },
+   "answer": "D",
+   "explanation": "/dʒ/ is the \"gg\" in \"suggest\".",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 127,
+   "text": "Choose the word that contains the sound represented by the given phonetic symbol\n/ŋ/",
+   "passage": "",
+   "options": {
+    "A": "reign",
+    "B": "sink",
+    "C": "hinge",
+    "D": "thin"
+   },
+   "answer": "B",
+   "explanation": "/ŋ/ is the \"n\" in \"sink\".",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 128,
+   "text": "Choose the word that contains the sound represented by the given phonetic symbol\n/θ/",
+   "passage": "",
+   "options": {
+    "A": "feather",
+    "B": "wither",
+    "C": "breathe",
+    "D": "stealthy"
+   },
+   "answer": "D",
+   "explanation": "/θ/ is the \"th\" in \"stealthy\". The others have /ð/.",
+   "topic": "Consonant sounds"
+  },
+  {
+   "number": 129,
+   "text": "Choose the word that contains the sound represented by the given phonetic symbol\n/ei/",
+   "passage": "",
+   "options": {
+    "A": "said",
+    "B": "seize",
+    "C": "gale",
+    "D": "nine"
+   },
+   "answer": "C",
+   "explanation": "/eɪ/ is the \"a\" in \"gale\".",
+   "topic": "Vowel sounds"
+  },
+  {
+   "number": 130,
+   "text": "Choose the word that contains the sound represented by the given phonetic symbol\n/j/",
+   "passage": "",
+   "options": {
+    "A": "jest",
+    "B": "flew",
+    "C": "haste",
+    "D": "value"
+   },
+   "answer": "B",
+   "explanation": "The key gives \"flew\".",
+   "topic": "Consonant sounds",
+   "check": "/j/ is heard in \"value\" (/ˈvæljuː/), option D. \"Flew\" (B, the key) has no /j/."
+  },
+  {
+   "number": 131,
+   "text": "After each of the following sentences, a list of possible interpretations is given. Choose the interpretation that is most appropriate for each sentence.\nRevealing that information will cut the ground from under my feet. This means that it will",
+   "passage": "",
+   "options": {
+    "A": "ruin my plans",
+    "B": "support my plans",
+    "C": "promote my plans",
+    "D": "expose my plans"
+   },
+   "answer": "A",
+   "explanation": "To \"cut the ground from under someone's feet\" is to ruin their plans.",
+   "topic": "Interpretation"
+  },
+  {
+   "number": 132,
+   "text": "After each of the following sentences, a list of possible interpretations is given. Choose the interpretation that is most appropriate for each sentence.\nMother always tells me to keep my nose clean. This means that she tells me to",
+   "passage": "",
+   "options": {
+    "A": "stay healthy",
+    "B": "be focused",
+    "C": "do what pleases me",
+    "D": "stay out of trouble"
+   },
+   "answer": "D",
+   "explanation": "To \"keep your nose clean\" is to stay out of trouble.",
+   "topic": "Interpretation"
+  },
+  {
+   "number": 133,
+   "text": "After each of the following sentences, a list of possible interpretations is given. Choose the interpretation that is most appropriate for each sentence.\nThis action effectively puts the mockers on the project. This means that the project.",
+   "passage": "",
+   "options": {
+    "A": "take off soon",
+    "B": "be delayed",
+    "C": "not begin well",
+    "D": "not be executed"
+   },
+   "answer": "D",
+   "explanation": "To \"put the mockers on\" something is to stop it happening.",
+   "topic": "Interpretation"
+  },
+  {
+   "number": 134,
+   "text": "After each of the following sentences, a list of possible interpretations is given. Choose the interpretation that is most appropriate for each sentence.\nYou can see clearly that we are surpassed in numerical strength. This means that we are",
+   "passage": "",
+   "options": {
+    "A": "more than they are",
+    "B": "by far stronger than they",
+    "C": "much weaker than they",
+    "D": "fewer than they are"
+   },
+   "answer": "D",
+   "explanation": "To be \"surpassed in numerical strength\" is to be fewer.",
+   "topic": "Interpretation"
+  },
+  {
+   "number": 135,
+   "text": "After each of the following sentences, a list of possible interpretations is given. Choose the interpretation that is most appropriate for each sentence.\nOne of the athletes was disqualified because she jumped the gun. This means that she started",
+   "passage": "",
+   "options": {
+    "A": "on time",
+    "B": "hurriedly",
+    "C": "without permission",
+    "D": "too soon"
+   },
+   "answer": "D",
+   "explanation": "To \"jump the gun\" is to start too soon.",
+   "topic": "Interpretation"
+  },
+  {
+   "number": 136,
+   "text": "After each of the following sentences, a list of possible interpretations is given. Choose the interpretation that is most appropriate for each sentence.\nBe careful of what you say; there are no flies on the boss. This means that the boss is",
+   "passage": "",
+   "options": {
+    "A": "strict",
+    "B": "smart",
+    "C": "gullible",
+    "D": "neat"
+   },
+   "answer": "B",
+   "explanation": "\"There are no flies on him\" means he is clever and not easily fooled.",
+   "topic": "Interpretation"
+  },
+  {
+   "number": 137,
+   "text": "After each of the following sentences, a list of possible interpretations is given. Choose the interpretation that is most appropriate for each sentence.\nThe students cocked their ears at the principal's speech. This means that they listened with",
+   "passage": "",
+   "options": {
+    "A": "no understanding",
+    "B": "rapt attention",
+    "C": "no interest",
+    "D": "little interest"
+   },
+   "answer": "B",
+   "explanation": "To \"cock your ears\" is to listen with close attention.",
+   "topic": "Interpretation"
+  },
+  {
+   "number": 138,
+   "text": "After each of the following sentences, a list of possible interpretations is given. Choose the interpretation that is most appropriate for each sentence.\nYour daughter will do very well in school. She has a good head on her shoulders. This means that she",
+   "passage": "",
+   "options": {
+    "A": "thinks fast",
+    "B": "is sensible",
+    "C": "is very beautiful",
+    "D": "is well behaved and dilligent"
+   },
+   "answer": "B",
+   "explanation": "To have \"a good head on your shoulders\" is to be sensible.",
+   "topic": "Interpretation"
+  },
+  {
+   "number": 139,
+   "text": "After each of the following sentences, a list of possible interpretations is given. Choose the interpretation that is most appropriate for each sentence.\nThe accountant has been under a cloud since the fraud scandal. This means that the accountant is",
+   "passage": "",
+   "options": {
+    "A": "unhappy",
+    "B": "under suspicion",
+    "C": "worried",
+    "D": "under supervision"
+   },
+   "answer": "B",
+   "explanation": "To be \"under a cloud\" is to be under suspicion.",
+   "topic": "Interpretation"
+  },
+  {
+   "number": 140,
+   "text": "After each of the following sentences, a list of possible interpretations is given. Choose the interpretation that is most appropriate for each sentence.\nImmediately the truth was revealed, Ngozi flew into a rage. This means that Ngozi",
+   "passage": "",
+   "options": {
+    "A": "ran away",
+    "B": "became sad",
+    "C": "became desperate",
+    "D": "suddenly became very angry"
+   },
+   "answer": "D",
+   "explanation": "To \"fly into a rage\" is to suddenly become very angry.",
+   "topic": "Interpretation"
+  }
+ ]
+}
