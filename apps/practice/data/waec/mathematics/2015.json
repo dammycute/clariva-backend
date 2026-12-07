@@ -1,0 +1,589 @@
+{
+ "exam": "waec",
+ "subject": "Mathematics",
+ "year": 2015,
+ "source": "WAEC_Mathematics_2010-2025_Past_Questions.pdf",
+ "questions": [
+  {
+   "number": 1,
+   "text": "If $\\{x : 2 \\le x \\le 19,\\ x \\text{ an integer}\\}$ and $7 + x = 4 \\pmod 9$, find the highest value of $x$.",
+   "options": {
+    "A": "2",
+    "B": "5",
+    "C": "15",
+    "D": "18"
+   },
+   "answer": "C",
+   "explanation": "$7 + x = 4 \\pmod 9$ means $x = 4 - 7 = -3 = 6 \\pmod 9$. So $x$ is 6, 15, 24, … In the range 2 to 19 the values are 6 and 15. The highest is 15.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 2,
+   "text": "The sum of $11011_2$, $11111_2$ and $10000_2$ is $10m10n0_2$. Find the values of $m$ and $n$.",
+   "options": {
+    "A": "$m = 0, n = 0$",
+    "B": "$m = 1, n = 0$",
+    "C": "$m = 0, n = 1$",
+    "D": "$m = 1, n = 1$"
+   },
+   "answer": "C",
+   "explanation": "In base ten: $27 + 31 + 16 = 74$. In base two, $74 = 64 + 8 + 2 = 1001010_2$. Match it with $1\\,0\\,m\\,1\\,0\\,n\\,0$: $m = 0$ and $n = 1$.",
+   "topic": "Number bases"
+  },
+  {
+   "number": 3,
+   "text": "A trader bought an engine for USD 15,000.00 outside Nigeria. If the exchange rate is USD 0.075 to ₦1.00, how much did the engine cost in naira?",
+   "options": {
+    "A": "₦250,000.00",
+    "B": "₦200,000.00",
+    "C": "₦150,000.00",
+    "D": "₦100,000.00"
+   },
+   "answer": "B",
+   "explanation": "Each naira is worth USD 0.075, so the cost in naira is $\\frac{15\\,000}{0.075} = ₦200\\,000$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 4,
+   "text": "If $\\frac{27^x \\times 3^{1-x}}{9^{2x}} = 1$, find the value of $x$.",
+   "options": {
+    "A": "1",
+    "B": "$\\frac{1}{2}$",
+    "C": "$-\\frac{1}{2}$",
+    "D": "−1"
+   },
+   "answer": "B",
+   "explanation": "Write everything as powers of 3: $\\frac{3^{3x} \\times 3^{1-x}}{3^{4x}} = 3^{3x + 1 - x - 4x} = 3^{1 - 2x}$. This equals $1 = 3^0$, so $1 - 2x = 0$ and $x = \\frac{1}{2}$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 5,
+   "text": "Find the 7th term of the sequence $2, 5, 10, 17, 26, \\dots$",
+   "options": {
+    "A": "37",
+    "B": "48",
+    "C": "50",
+    "D": "63"
+   },
+   "answer": "C",
+   "explanation": "Each term is one more than a square: $1^2 + 1, 2^2 + 1, 3^2 + 1, \\dots$ So $T_n = n^2 + 1$ and $T_7 = 49 + 1 = 50$.",
+   "topic": "Sequences and series"
+  },
+  {
+   "number": 6,
+   "text": "Given that $\\log_x 64 = 3$, evaluate $x \\log_2 8$.",
+   "options": {
+    "A": "6",
+    "B": "9",
+    "C": "12",
+    "D": "24"
+   },
+   "answer": "C",
+   "explanation": "$x^3 = 64$, so $x = 4$. $\\log_2 8 = 3$ since $2^3 = 8$. So $x \\log_2 8 = 4 \\times 3 = 12$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 7,
+   "text": "If $2^n = y$, find $2^{\\left(2 + \\frac{n}{3}\\right)}$.",
+   "options": {
+    "A": "$4y^{\\frac{1}{3}}$",
+    "B": "$4y^{-3}$",
+    "C": "$2y^{\\frac{1}{3}}$",
+    "D": "$2y^{-3}$"
+   },
+   "answer": "A",
+   "explanation": "$2^{2 + \\frac{n}{3}} = 2^2 \\times (2^n)^{\\frac{1}{3}} = 4y^{\\frac{1}{3}}$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 8,
+   "text": "Factorize completely: $6ax - 12by - 9ay + 8bx$",
+   "options": {
+    "A": "$(2a - 3b)(4x + 3y)$",
+    "B": "$(3a + 4b)(2x - 3y)$",
+    "C": "$(3a - 4b)(2x + 3y)$",
+    "D": "$(2a + 3b)(4x - 3y)$"
+   },
+   "answer": "B",
+   "explanation": "Group the $a$ terms and the $b$ terms: $(6ax - 9ay) + (8bx - 12by) = 3a(2x - 3y) + 4b(2x - 3y) = (3a + 4b)(2x - 3y)$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 9,
+   "text": "Find the equation whose roots are $\\frac{3}{4}$ and $-4$.",
+   "options": {
+    "A": "$4x^2 - 13x + 12 = 0$",
+    "B": "$4x^2 - 13x - 12 = 0$",
+    "C": "$4x^2 + 13x - 12 = 0$",
+    "D": "$4x^2 + 13x + 12 = 0$"
+   },
+   "answer": "C",
+   "explanation": "The factors are $(4x - 3)$ and $(x + 4)$. Multiply: $4x^2 + 16x - 3x - 12 = 4x^2 + 13x - 12$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 10,
+   "text": "If $m = 4$, $n = 9$ and $r = 16$, evaluate $\\frac{m}{n} - 1\\frac{7}{9} + \\frac{n}{r}$.",
+   "options": {
+    "A": "$1\\frac{5}{16}$",
+    "B": "$1\\frac{1}{16}$",
+    "C": "$\\frac{5}{16}$",
+    "D": "$-\\frac{37}{48}$"
+   },
+   "answer": "D",
+   "explanation": "$\\frac{4}{9} - \\frac{16}{9} + \\frac{9}{16} = -\\frac{12}{9} + \\frac{9}{16} = -\\frac{4}{3} + \\frac{9}{16} = \\frac{-64 + 27}{48} = -\\frac{37}{48}$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 11,
+   "text": "Adding 42 to a given positive number gives the same result as squaring the number. Find the number.",
+   "options": {
+    "A": "14",
+    "B": "13",
+    "C": "7",
+    "D": "6"
+   },
+   "answer": "C",
+   "explanation": "$x + 42 = x^2$, so $x^2 - x - 42 = 0$, i.e. $(x - 7)(x + 6) = 0$. The number is positive, so $x = 7$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 12,
+   "text": "Ada draws the graphs of $y = x^2 - x - 2$ and $y = 2x - 1$ on the same axes. Which of these equations is she solving?",
+   "options": {
+    "A": "$x^2 - x - 3 = 0$",
+    "B": "$x^2 - 3x - 1 = 0$",
+    "C": "$x^2 - 3x - 3 = 0$",
+    "D": "$x^2 + 3x - 1 = 0$"
+   },
+   "answer": "B",
+   "explanation": "Where the graphs meet, the $y$ values are equal: $x^2 - x - 2 = 2x - 1$. Bring everything to one side: $x^2 - 3x - 1 = 0$.",
+   "topic": "Coordinate geometry and graphs"
+  },
+  {
+   "number": 13,
+   "text": "The volume of a cone of height 3 cm is $38\\frac{1}{2}\\ \\text{cm}^3$. Find the radius of its base. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "3.0 cm",
+    "B": "3.5 cm",
+    "C": "4.0 cm",
+    "D": "4.5 cm"
+   },
+   "answer": "B",
+   "explanation": "$\\frac{1}{3}\\pi r^2 h = \\frac{1}{3} \\times \\frac{22}{7} \\times r^2 \\times 3 = \\frac{22}{7}r^2 = 38.5$. So $r^2 = 12.25$ and $r = 3.5$ cm.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 14,
+   "text": "The dimensions of a rectangular tank are 2 m by 7 m by 11 m. If its volume is equal to that of a cylindrical tank of height 4 m, calculate the base radius of the cylindrical tank. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "14 m",
+    "B": "7 m",
+    "C": "$3\\frac{1}{2}$ m",
+    "D": "$1\\frac{3}{4}$ m"
+   },
+   "answer": "C",
+   "explanation": "Volume of the rectangular tank $= 2 \\times 7 \\times 11 = 154\\ \\text{m}^3$. For the cylinder: $\\frac{22}{7} \\times r^2 \\times 4 = 154$, so $r^2 = 12.25$ and $r = 3\\frac{1}{2}$ m.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 15,
+   "text": "In the diagram, O is the centre. If PQ ∥ RS and $\\angle ONS = 140^\\circ$, find the size of $\\angle POM$.",
+   "options": {
+    "A": "$40^\\circ$",
+    "B": "$50^\\circ$",
+    "C": "$60^\\circ$",
+    "D": "$80^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "On the straight line RS, $\\angle ONM = 180^\\circ - 140^\\circ = 40^\\circ$. OM = ON (radii), so $\\angle OMN = 40^\\circ$. PQ ∥ RS, so $\\angle POM = \\angle OMN = 40^\\circ$ (alternate angles).",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2015-15.png"
+  },
+  {
+   "number": 16,
+   "text": "In the diagram, PTR is a tangent to the circle with centre O. If $\\angle TON = 108^\\circ$, calculate the size of $\\angle PTN$.",
+   "options": {
+    "A": "$132^\\circ$",
+    "B": "$126^\\circ$",
+    "C": "$108^\\circ$",
+    "D": "$102^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "OT = ON (radii), so $\\angle OTN = \\frac{180^\\circ - 108^\\circ}{2} = 36^\\circ$. The radius OT meets the tangent at $90^\\circ$, so $\\angle PTN = 90^\\circ + 36^\\circ = 126^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2015-16.png"
+  },
+  {
+   "number": 17,
+   "text": "In the diagram, PQ ∥ RT, QR ∥ SU, $\\angle PQR = 48^\\circ$ and $\\angle RTS = x$. Find the value of $x$.",
+   "options": {
+    "A": "$134^\\circ$",
+    "B": "$132^\\circ$",
+    "C": "$96^\\circ$",
+    "D": "$48^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "PQ ∥ RT, so the line TR points the same way as QP: it makes $48^\\circ$ with the direction of QR. QR ∥ SU, so $\\angle RTU = 48^\\circ$ as well. On the straight line SU: $x = 180^\\circ - 48^\\circ = 132^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2015-17.png"
+  },
+  {
+   "number": 18,
+   "text": "In the diagram, O is the centre, RT is a diameter, $\\angle PQT = 33^\\circ$ and $\\angle TOS = 76^\\circ$. Calculate the value of $\\angle PTR$.",
+   "options": {
+    "A": "$73^\\circ$",
+    "B": "$67^\\circ$",
+    "C": "$57^\\circ$",
+    "D": "$37^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "$\\angle PRT = \\angle PQT = 33^\\circ$ (angles in the same segment, on chord PT). RT is a diameter, so $\\angle RPT = 90^\\circ$. In triangle PRT: $\\angle PTR = 180^\\circ - 90^\\circ - 33^\\circ = 57^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2015-18.png"
+  },
+  {
+   "number": 20,
+   "text": "$\\begin{array}{c|cccc} x & 0 & 1\\frac{1}{4} & 2 & 4 \\\\ \\hline y & 3 & 5\\frac{1}{2} & & \\end{array}$\nThe table shows some values for a linear graph. Find the gradient of the line.",
+   "options": {
+    "A": "1",
+    "B": "2",
+    "C": "3",
+    "D": "4"
+   },
+   "answer": "B",
+   "explanation": "Gradient $= \\frac{\\text{change in } y}{\\text{change in } x} = \\frac{5\\frac{1}{2} - 3}{1\\frac{1}{4} - 0} = \\frac{2.5}{1.25} = 2$.",
+   "topic": "Coordinate geometry and graphs"
+  },
+  {
+   "number": 21,
+   "text": "PQRS is a square. If X is the midpoint of PQ, calculate, correct to the nearest degree, $\\angle PXS$.",
+   "options": {
+    "A": "$53^\\circ$",
+    "B": "$55^\\circ$",
+    "C": "$63^\\circ$",
+    "D": "$65^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "Let the side be 2. Then $PX = 1$ and $PS = 2$, with a right angle at P. $\\tan\\angle PXS = \\frac{PS}{PX} = 2$, so $\\angle PXS \\approx 63.4^\\circ$, which is $63^\\circ$.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 22,
+   "text": "The angle of elevation of an aircraft from a point K on the horizontal ground is $30^\\circ$. If the aircraft is 800 m above the ground, how far is it from K?",
+   "options": {
+    "A": "400.00 m",
+    "B": "692.82 m",
+    "C": "923.76 m",
+    "D": "1,600.00 m"
+   },
+   "answer": "D",
+   "explanation": "The height is opposite the $30^\\circ$ angle and the distance from K is the hypotenuse: $\\sin 30^\\circ = \\frac{800}{d}$, so $d = \\frac{800}{0.5} = 1600$ m.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 23,
+   "text": "The population of students in a school is 810. If this is represented on a pie chart, calculate the sectoral angle for a class of 72 students.",
+   "options": {
+    "A": "$32^\\circ$",
+    "B": "$45^\\circ$",
+    "C": "$60^\\circ$",
+    "D": "$75^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "Angle $= \\frac{72}{810} \\times 360^\\circ = 32^\\circ$.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 24,
+   "text": "The scores of twenty students in a test are as follows: 44, 47, 48, 49, 50, 51, 52, 53, 53, 54, 58, 59, 60, 61, 63, 65, 67, 70, 73, 75. Find the third quartile.",
+   "options": {
+    "A": "62",
+    "B": "63",
+    "C": "64",
+    "D": "65"
+   },
+   "answer": "C",
+   "explanation": "The upper half of the scores (11th to 20th) is 58, 59, 60, 61, 63, 65, 67, 70, 73, 75. The third quartile is the middle of this half: $\\frac{63 + 65}{2} = 64$.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 25,
+   "text": "The table shows the distribution of the scores of some students in a test.\n$\\begin{array}{c|ccc} \\text{Score} & 0 - 4 & 5 - 9 & 10 - 14 \\\\ \\hline \\text{Frequency} & 2 & 1 & 2 \\end{array}$\nCalculate the mean score.",
+   "options": {
+    "A": "5.6",
+    "B": "6.2",
+    "C": "6.6",
+    "D": "7.0"
+   },
+   "answer": "D",
+   "explanation": "Use the class midpoints 2, 7 and 12. $\\sum fx = 2 \\times 2 + 1 \\times 7 + 2 \\times 12 = 35$ and $\\sum f = 5$. Mean $= \\frac{35}{5} = 7.0$.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 26,
+   "text": "The probabilities that Kebba, Ebou and Omar will hit a target are $\\frac{2}{3}$, $\\frac{3}{4}$ and $\\frac{4}{5}$ respectively. Find the probability that only Kebba will hit the target.",
+   "options": {
+    "A": "$\\frac{2}{5}$",
+    "B": "$\\frac{7}{60}$",
+    "C": "$\\frac{1}{30}$",
+    "D": "$\\frac{1}{60}$"
+   },
+   "answer": "C",
+   "explanation": "Kebba hits ($\\frac{2}{3}$), Ebou misses ($\\frac{1}{4}$) and Omar misses ($\\frac{1}{5}$): $\\frac{2}{3} \\times \\frac{1}{4} \\times \\frac{1}{5} = \\frac{2}{60} = \\frac{1}{30}$.",
+   "topic": "Probability"
+  },
+  {
+   "number": 27,
+   "text": "In the diagram, VW ∥ YZ, $|WX| = 6$ cm, $|XY| = 16$ cm, $|YZ| = 20$ cm and $|ZX| = 12$ cm. Calculate $|VX|$.",
+   "options": {
+    "A": "3 cm",
+    "B": "4 cm",
+    "C": "6 cm",
+    "D": "8 cm"
+   },
+   "answer": "D",
+   "explanation": "VW ∥ YZ, so triangles XVW and XYZ are similar (V matches Y, W matches Z). So $\\frac{VX}{XY} = \\frac{WX}{XZ}$, i.e. $\\frac{VX}{16} = \\frac{6}{12}$, which gives $VX = 8$ cm.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2015-27.png"
+  },
+  {
+   "number": 28,
+   "text": "Tom will be 25 years old in $n$ years' time. If he is 5 years younger than Bade, find Bade's present age.",
+   "options": {
+    "A": "$(30 - n)$ years",
+    "B": "$(20 - n)$ years",
+    "C": "$(25 - n)$ years",
+    "D": "$(30 + n)$ years"
+   },
+   "answer": "A",
+   "explanation": "Tom's present age is $25 - n$. Bade is 5 years older: $(25 - n) + 5 = (30 - n)$ years.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 29,
+   "text": "If $\\frac{\\sqrt{2} + \\sqrt{3}}{\\sqrt{3}}$ is simplified as $m + n\\sqrt{6}$, find the value of $(m + n)$.",
+   "options": {
+    "A": "$\\frac{1}{3}$",
+    "B": "$\\frac{2}{3}$",
+    "C": "$1\\frac{1}{3}$",
+    "D": "$1\\frac{2}{3}$"
+   },
+   "answer": "C",
+   "explanation": "Multiply top and bottom by $\\sqrt{3}$: $\\frac{\\sqrt{6} + 3}{3} = 1 + \\frac{1}{3}\\sqrt{6}$. So $m = 1$, $n = \\frac{1}{3}$ and $m + n = 1\\frac{1}{3}$.",
+   "topic": "Surds"
+  },
+  {
+   "number": 30,
+   "text": "In the diagram, QT and PR are straight lines, $\\angle ROS = (3n - 20)^\\circ$, $\\angle SOT = n$, $\\angle POL = m$, $\\angle POT = 2m$ and $\\angle QOL$ is a right angle. Find the value of $n$.",
+   "options": {
+    "A": "$35^\\circ$",
+    "B": "$40^\\circ$",
+    "C": "$55^\\circ$",
+    "D": "$60^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "QT is straight: $90^\\circ + m + 2m = 180^\\circ$, so $m = 30^\\circ$. PR is straight: $2m + n + (3n - 20) = 180^\\circ$, so $60 + 4n - 20 = 180$, $4n = 140$ and $n = 35^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2015-30.png"
+  },
+  {
+   "number": 31,
+   "text": "Make $K$ the subject of the relation $T = \\sqrt{\\frac{TK - H}{K - H}}$.",
+   "options": {
+    "A": "$K = \\frac{H(T^2 - 1)}{T^2 - T}$",
+    "B": "$K = \\frac{HT}{(T - 1)^2}$",
+    "C": "$K = \\frac{H(T^2 + 1)}{T}$",
+    "D": "$K = \\frac{H(T - 1)}{T}$"
+   },
+   "answer": "A",
+   "explanation": "Square: $T^2 = \\frac{TK - H}{K - H}$, so $T^2K - T^2H = TK - H$. Collect the $K$ terms: $K(T^2 - T) = T^2H - H = H(T^2 - 1)$. So $K = \\frac{H(T^2 - 1)}{T^2 - T}$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 32,
+   "text": "Which of the following is used to determine the mode of grouped data?",
+   "options": {
+    "A": "Bar chart",
+    "B": "Frequency polygon",
+    "C": "Ogive",
+    "D": "Histogram"
+   },
+   "answer": "D",
+   "explanation": "The mode of grouped data is estimated from a histogram: draw crossing lines on the tallest bar and read where they meet. (An ogive is used for the median and quartiles.)",
+   "topic": "Statistics"
+  },
+  {
+   "number": 33,
+   "text": "The area of a rhombus is $110\\ \\text{cm}^2$. If the diagonals are 20 cm and $(2x + 1)$ cm long, find the value of $x$.",
+   "options": {
+    "A": "5.0",
+    "B": "4.0",
+    "C": "3.0",
+    "D": "2.5"
+   },
+   "answer": "A",
+   "explanation": "Area of a rhombus $= \\frac{1}{2} \\times d_1 \\times d_2$. So $\\frac{1}{2} \\times 20 \\times (2x + 1) = 110$, giving $2x + 1 = 11$ and $x = 5$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 34,
+   "text": "Simplify $\\frac{3x - y}{xy} - \\frac{2x + 3y}{2xy} + \\frac{1}{2}$",
+   "options": {
+    "A": "$\\frac{4x + 5y - xy}{2xy}$",
+    "B": "$\\frac{5y - 4x + xy}{2xy}$",
+    "C": "$\\frac{5x + 4y - xy}{2xy}$",
+    "D": "$\\frac{4x - 5y + xy}{2xy}$"
+   },
+   "answer": "D",
+   "explanation": "Use the common denominator $2xy$: $\\frac{2(3x - y) - (2x + 3y) + xy}{2xy} = \\frac{6x - 2y - 2x - 3y + xy}{2xy} = \\frac{4x - 5y + xy}{2xy}$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 35,
+   "text": "A farmer uses $\\frac{2}{5}$ of his land to grow cassava, $\\frac{1}{3}$ of the remaining for yam and the rest for maize. Find the part of the land used for maize.",
+   "options": {
+    "A": "$\\frac{2}{15}$",
+    "B": "$\\frac{2}{5}$",
+    "C": "$\\frac{2}{3}$",
+    "D": "$\\frac{4}{5}$"
+   },
+   "answer": "B",
+   "explanation": "After cassava, $\\frac{3}{5}$ is left. Yam takes $\\frac{1}{3} \\times \\frac{3}{5} = \\frac{1}{5}$. Maize gets $\\frac{3}{5} - \\frac{1}{5} = \\frac{2}{5}$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 36,
+   "text": "The rate of consumption of petrol by a vehicle varies directly as the square of the distance covered. If 4 litres of petrol is consumed on a distance of 15 km, how far would the vehicle go on 9 litres of petrol?",
+   "options": {
+    "A": "$22\\frac{1}{2}$ km",
+    "B": "30 km",
+    "C": "$33\\frac{1}{2}$ km",
+    "D": "45 km"
+   },
+   "answer": "A",
+   "explanation": "$P = kd^2$. Since $P$ goes from 4 to 9, $d^2$ goes up by $\\frac{9}{4}$, so $d$ goes up by $\\frac{3}{2}$: $d = 15 \\times \\frac{3}{2} = 22\\frac{1}{2}$ km.",
+   "topic": "Variation"
+  },
+  {
+   "number": 37,
+   "text": "A trader bought 100 oranges at 5 for ₦40.00 and sold them at 20 for ₦120.00. Find the profit or loss percent.",
+   "options": {
+    "A": "20% profit",
+    "B": "20% loss",
+    "C": "25% profit",
+    "D": "25% loss"
+   },
+   "answer": "D",
+   "explanation": "Cost: $\\frac{100}{5} \\times 40 = ₦800$. Sale: $\\frac{100}{20} \\times 120 = ₦600$. Loss $= ₦200$, which is $\\frac{200}{800} \\times 100 = 25\\%$ loss.",
+   "topic": "Commercial arithmetic"
+  },
+  {
+   "number": 38,
+   "text": "Describe the shaded portion in the diagram.",
+   "options": {
+    "A": "$P' \\cap Q \\cap R'$",
+    "B": "$(P' \\cap R)' \\cap R$",
+    "C": "$P' \\cap Q \\cap R$",
+    "D": "$(P \\cap Q)' \\cap R$"
+   },
+   "answer": "A",
+   "explanation": "The shaded part is inside Q but outside both P and R. That is $P' \\cap Q \\cap R'$.",
+   "topic": "Sets",
+   "figure": "/practice/waec/mathematics/2015-38.png"
+  },
+  {
+   "number": 39,
+   "text": "Find the value of $p$ if $\\frac{1}{4}p + 3q = 10$ and $2p - \\frac{1}{3}q = 7$.",
+   "options": {
+    "A": "4",
+    "B": "3",
+    "C": "−3",
+    "D": "−4"
+   },
+   "answer": "A",
+   "explanation": "From the second equation, $q = 3(2p - 7) = 6p - 21$. Put this in the first: $\\frac{1}{4}p + 18p - 63 = 10$, so $\\frac{73}{4}p = 73$ and $p = 4$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 40,
+   "text": "Calculate the mean deviation of 5, 3, 0, 7, 2, 1.",
+   "options": {
+    "A": "0.0",
+    "B": "2.0",
+    "C": "2.5",
+    "D": "3.0"
+   },
+   "answer": "B",
+   "explanation": "Mean $= \\frac{18}{6} = 3$. Distances from 3: 2, 0, 3, 4, 1, 2, total 12. Mean deviation $= \\frac{12}{6} = 2.0$.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 41,
+   "text": "In the diagram, the shaded part is a carpet laid in a room with dimensions 3.5 m by 2.2 m, leaving a margin of 0.5 m round it. Find the area of the margin.",
+   "options": {
+    "A": "$4.7\\ \\text{m}^2$",
+    "B": "$4.9\\ \\text{m}^2$",
+    "C": "$5.7\\ \\text{m}^2$",
+    "D": "$5.9\\ \\text{m}^2$"
+   },
+   "answer": "A",
+   "explanation": "Room: $3.5 \\times 2.2 = 7.7\\ \\text{m}^2$. The carpet is 0.5 m shorter on each side: $2.5 \\times 1.2 = 3\\ \\text{m}^2$. Margin $= 7.7 - 3 = 4.7\\ \\text{m}^2$.",
+   "topic": "Mensuration",
+   "figure": "/practice/waec/mathematics/2015-41.png"
+  },
+  {
+   "number": 42,
+   "text": "Two angles of a pentagon are in the ratio 2 : 3. The others are $60^\\circ$ each. Calculate the smaller of the two angles.",
+   "options": {
+    "A": "$72^\\circ$",
+    "B": "$100^\\circ$",
+    "C": "$120^\\circ$",
+    "D": "$144^\\circ$"
+   },
+   "answer": "D",
+   "explanation": "The angles of a pentagon add up to $540^\\circ$. So $2k + 3k + 3 \\times 60 = 540$, $5k = 360$ and $k = 72$. The smaller angle is $2k = 144^\\circ$.",
+   "topic": "Plane geometry"
+  },
+  {
+   "number": 43,
+   "text": "A letter is selected from the letters of the English alphabet. What is the probability that the letter selected is from the word MATHEMATICS?",
+   "options": {
+    "A": "$\\frac{9}{13}$",
+    "B": "$\\frac{11}{26}$",
+    "C": "$\\frac{4}{13}$",
+    "D": "$\\frac{1}{26}$"
+   },
+   "answer": "C",
+   "explanation": "MATHEMATICS uses 8 different letters: M, A, T, H, E, I, C, S. The alphabet has 26. Probability $= \\frac{8}{26} = \\frac{4}{13}$.",
+   "topic": "Probability"
+  },
+  {
+   "number": 44,
+   "text": "In a circle of radius $r$ cm, a chord $16\\sqrt{3}$ cm long is 10 cm from the centre of the circle. Find, correct to the nearest cm, the value of $r$.",
+   "options": {
+    "A": "22 cm",
+    "B": "17 cm",
+    "C": "16 cm",
+    "D": "15 cm"
+   },
+   "answer": "B",
+   "explanation": "Half the chord is $8\\sqrt{3}$. By Pythagoras, $r^2 = (8\\sqrt{3})^2 + 10^2 = 192 + 100 = 292$, so $r \\approx 17.1$, which is 17 cm.",
+   "topic": "Circle geometry"
+  },
+  {
+   "number": 45,
+   "text": "In the diagram, OX bisects $\\angle YXZ$ and OZ bisects $\\angle YZX$. If $\\angle XYZ = 68^\\circ$, calculate the value of $\\angle XOZ$.",
+   "options": {
+    "A": "$68^\\circ$",
+    "B": "$72^\\circ$",
+    "C": "$112^\\circ$",
+    "D": "$124^\\circ$"
+   },
+   "answer": "D",
+   "explanation": "$\\angle YXZ + \\angle YZX = 180^\\circ - 68^\\circ = 112^\\circ$. Half of each: $\\angle OXZ + \\angle OZX = 56^\\circ$. So $\\angle XOZ = 180^\\circ - 56^\\circ = 124^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2015-45.png"
+  }
+ ]
+}

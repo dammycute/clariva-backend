@@ -1,0 +1,648 @@
+{
+ "exam": "waec",
+ "subject": "Mathematics",
+ "year": 2013,
+ "source": "WAEC_Mathematics_2010-2025_Past_Questions.pdf",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Multiply $2.7 \\times 10^{-4}$ by $6.3 \\times 10^{6}$ and leave your answer in standard form.",
+   "options": {
+    "A": "$1.7 \\times 10^{3}$",
+    "B": "$1.70 \\times 10^{3}$",
+    "C": "$1.701 \\times 10^{3}$",
+    "D": "$17.01 \\times 10^{3}$"
+   },
+   "answer": "C",
+   "explanation": "$2.7 \\times 6.3 = 17.01$ and $10^{-4} \\times 10^{6} = 10^{2}$. So the product is $17.01 \\times 10^2 = 1.701 \\times 10^3$. (17.01 × 10³ is not standard form: the first number must be between 1 and 10.)",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 2,
+   "text": "If $9^{(2 - x)} = 3$, find $x$.",
+   "options": {
+    "A": "1",
+    "B": "$\\frac{3}{2}$",
+    "C": "2",
+    "D": "$\\frac{5}{2}$"
+   },
+   "answer": "B",
+   "explanation": "$9^{2 - x} = 3^{2(2 - x)} = 3^{4 - 2x}$. This equals $3^1$, so $4 - 2x = 1$ and $x = \\frac{3}{2}$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 3,
+   "text": "In what number base is the addition $465 + 24 + 225 = 1050$?",
+   "options": {
+    "A": "ten",
+    "B": "nine",
+    "C": "eight",
+    "D": "seven"
+   },
+   "answer": "D",
+   "explanation": "Try base seven. Units: $5 + 4 + 5 = 14 = 2 \\times 7 + 0$, write 0 carry 2. Next: $6 + 2 + 2 + 2 = 12 = 1 \\times 7 + 5$, write 5 carry 1. Next: $4 + 2 + 1 = 7 = 10_7$. The result is 1050, so the base is seven.",
+   "topic": "Number bases"
+  },
+  {
+   "number": 4,
+   "text": "Simplify $\\frac{1\\frac{7}{8} \\times 2\\frac{2}{5}}{6\\frac{3}{4} \\div \\frac{3}{4}}$",
+   "options": {
+    "A": "9",
+    "B": "$4\\frac{1}{2}$",
+    "C": "2",
+    "D": "$\\frac{1}{2}$"
+   },
+   "answer": "D",
+   "explanation": "Top: $\\frac{15}{8} \\times \\frac{12}{5} = \\frac{9}{2}$. Bottom: $\\frac{27}{4} \\times \\frac{4}{3} = 9$. So the answer is $\\frac{9}{2} \\div 9 = \\frac{1}{2}$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 5,
+   "text": "If $U_n = n(n^2 + 1)$, evaluate $U_5 - U_4$.",
+   "options": {
+    "A": "18",
+    "B": "56",
+    "C": "62",
+    "D": "80"
+   },
+   "answer": "C",
+   "explanation": "$U_5 = 5(25 + 1) = 130$ and $U_4 = 4(16 + 1) = 68$. So $U_5 - U_4 = 62$.",
+   "topic": "Sequences and series"
+  },
+  {
+   "number": 6,
+   "text": "If $\\sqrt{50} - K\\sqrt{8} = \\frac{2}{\\sqrt{2}}$, find $K$.",
+   "options": {
+    "A": "−2",
+    "B": "−1",
+    "C": "1",
+    "D": "2"
+   },
+   "answer": "D",
+   "explanation": "$\\sqrt{50} = 5\\sqrt{2}$, $\\sqrt{8} = 2\\sqrt{2}$ and $\\frac{2}{\\sqrt{2}} = \\sqrt{2}$. So $5\\sqrt{2} - 2K\\sqrt{2} = \\sqrt{2}$, which gives $5 - 2K = 1$ and $K = 2$.",
+   "topic": "Surds"
+  },
+  {
+   "number": 7,
+   "text": "A sales boy gave a change of ₦68 instead of ₦72. Calculate his percentage error.",
+   "options": {
+    "A": "4%",
+    "B": "$5\\frac{5}{9}\\%$",
+    "C": "$5\\frac{15}{17}\\%$",
+    "D": "7%"
+   },
+   "answer": "B",
+   "explanation": "Error $= 72 - 68 = ₦4$. Percentage error $= \\frac{4}{72} \\times 100 = \\frac{50}{9} = 5\\frac{5}{9}\\%$ (divide by the correct value, 72).",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 8,
+   "text": "Four oranges sell for ₦$x$ and three mangoes sell for ₦$y$. Olu bought 24 oranges and 12 mangoes. How much did he pay in terms of $x$ and $y$?",
+   "options": {
+    "A": "₦$(4x + 6y)$",
+    "B": "₦$(6x + 4y)$",
+    "C": "₦$(24x + 12y)$",
+    "D": "₦$(12x + 24y)$"
+   },
+   "answer": "B",
+   "explanation": "24 oranges is $24 \\div 4 = 6$ lots of four, costing $6x$. 12 mangoes is $12 \\div 3 = 4$ lots of three, costing $4y$. Total: ₦$(6x + 4y)$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 9,
+   "text": "Simplify $\\frac{x^2 - y^2}{(x + y)^2} \\div \\frac{(x - y)^2}{3x + 3y}$",
+   "options": {
+    "A": "$\\frac{x - y}{3}$",
+    "B": "$x + y$",
+    "C": "$\\frac{3}{x - y}$",
+    "D": "$x - y$"
+   },
+   "answer": "C",
+   "explanation": "$\\frac{(x - y)(x + y)}{(x + y)^2} \\times \\frac{3(x + y)}{(x - y)^2}$. Cancel $(x + y)^2$ and one $(x - y)$: $\\frac{3}{x - y}$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 10,
+   "text": "Solve the inequality $\\frac{2x - 5}{2} < (2 - x)$.",
+   "options": {
+    "A": "$x > 0$",
+    "B": "$x < \\frac{1}{4}$",
+    "C": "$x > 2\\frac{1}{2}$",
+    "D": "$x < 2\\frac{1}{4}$"
+   },
+   "answer": "D",
+   "explanation": "Multiply by 2: $2x - 5 < 4 - 2x$. So $4x < 9$ and $x < \\frac{9}{4} = 2\\frac{1}{4}$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 11,
+   "text": "If $x = 64$ and $y = 27$, evaluate $\\frac{x^{\\frac{1}{2}} - y^{\\frac{1}{3}}}{y - x^{\\frac{2}{3}}}$.",
+   "options": {
+    "A": "$2\\frac{1}{5}$",
+    "B": "1",
+    "C": "$\\frac{5}{11}$",
+    "D": "$\\frac{11}{43}$"
+   },
+   "answer": "C",
+   "explanation": "$64^{\\frac{1}{2}} = 8$, $27^{\\frac{1}{3}} = 3$ and $64^{\\frac{2}{3}} = 16$. So the value is $\\frac{8 - 3}{27 - 16} = \\frac{5}{11}$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 12,
+   "text": "If $\\frac{1}{2}x + 2y = 3$ and $\\frac{3}{2}x - 2y = 1$, find $(x + y)$.",
+   "options": {
+    "A": "3",
+    "B": "2",
+    "C": "1",
+    "D": "5"
+   },
+   "answer": "A",
+   "explanation": "Add the equations: $2x = 4$, so $x = 2$. Then $1 + 2y = 3$ and $y = 1$. So $x + y = 3$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 13,
+   "text": "Given that $p^{\\frac{1}{3}} = \\frac{\\sqrt[3]{q}}{r}$, make $q$ the subject of the equation.",
+   "options": {
+    "A": "$q = p\\sqrt{r}$",
+    "B": "$q = p^3r$",
+    "C": "$q = pr^3$",
+    "D": "$q = pr^{\\frac{1}{3}}$"
+   },
+   "answer": "C",
+   "explanation": "Cube both sides: $p = \\frac{q}{r^3}$. Multiply by $r^3$: $q = pr^3$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 14,
+   "text": "A chord is 2 cm from the centre of a circle. If the radius of the circle is 5 cm, find the length of the chord.",
+   "options": {
+    "A": "$2\\sqrt{21}$ cm",
+    "B": "$\\sqrt{42}$ cm",
+    "C": "$2\\sqrt{19}$ cm",
+    "D": "$\\sqrt{21}$ cm"
+   },
+   "answer": "A",
+   "explanation": "The line from the centre to the chord cuts it in half at right angles. Half the chord $= \\sqrt{5^2 - 2^2} = \\sqrt{21}$. The whole chord is $2\\sqrt{21}$ cm.",
+   "topic": "Circle geometry"
+  },
+  {
+   "number": 15,
+   "text": "A cube and a cuboid have the same base area. The volume of the cube is $64\\ \\text{cm}^3$ while that of the cuboid is $80\\ \\text{cm}^3$. Find the height of the cuboid.",
+   "options": {
+    "A": "1 cm",
+    "B": "3 cm",
+    "C": "5 cm",
+    "D": "6 cm"
+   },
+   "answer": "C",
+   "explanation": "The cube has side $\\sqrt[3]{64} = 4$ cm, so its base area is $16\\ \\text{cm}^2$. The cuboid has the same base, so its height is $\\frac{80}{16} = 5$ cm.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 16,
+   "text": "If $\\sin x = \\frac{5}{13}$ and $0^\\circ \\le x \\le 90^\\circ$, find the value of $(\\cos x - \\tan x)$.",
+   "options": {
+    "A": "$\\frac{7}{13}$",
+    "B": "$\\frac{12}{13}$",
+    "C": "$\\frac{79}{156}$",
+    "D": "$\\frac{209}{156}$"
+   },
+   "answer": "C",
+   "explanation": "Use the 5-12-13 right triangle: $\\cos x = \\frac{12}{13}$ and $\\tan x = \\frac{5}{12}$. So $\\cos x - \\tan x = \\frac{144 - 65}{156} = \\frac{79}{156}$.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 17,
+   "text": "An object is 6 m away from the base of a mast. The angle of depression of the object from the top of the mast is $50^\\circ$. Find, correct to 2 decimal places, the height of the mast.",
+   "options": {
+    "A": "8.60 m",
+    "B": "7.51 m",
+    "C": "7.15 m",
+    "D": "1.19 m"
+   },
+   "answer": "C",
+   "explanation": "The angle of elevation of the top from the object is also $50^\\circ$. So $\\tan 50^\\circ = \\frac{h}{6}$ and $h = 6 \\times 1.1918 = 7.15$ m.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 18,
+   "text": "The bearing of Y from X is $060^\\circ$ and the bearing of Z from Y is $060^\\circ$. Find the bearing of X from Z.",
+   "options": {
+    "A": "$300^\\circ$",
+    "B": "$240^\\circ$",
+    "C": "$180^\\circ$",
+    "D": "$120^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "Both moves are in the same direction, $060^\\circ$, so X, Y and Z are on one straight line. Going back from Z to X is the opposite direction: $060^\\circ + 180^\\circ = 240^\\circ$.",
+   "topic": "Bearings and distances"
+  },
+  {
+   "number": 19,
+   "text": "Which of the following is not a probability of Mary scoring 85% in a mathematics test?",
+   "options": {
+    "A": "0.15",
+    "B": "0.57",
+    "C": "0.94",
+    "D": "1.01"
+   },
+   "answer": "D",
+   "explanation": "A probability is always between 0 and 1. 1.01 is bigger than 1, so it cannot be a probability.",
+   "topic": "Probability"
+  },
+  {
+   "number": 20,
+   "text": "If $2\\log_x\\left(3\\frac{3}{8}\\right) = 6$, find the value of $x$.",
+   "options": {
+    "A": "$\\frac{3}{2}$",
+    "B": "$\\frac{4}{3}$",
+    "C": "$\\frac{2}{3}$",
+    "D": "$\\frac{1}{2}$"
+   },
+   "answer": "A",
+   "explanation": "Divide by 2: $\\log_x \\frac{27}{8} = 3$, so $x^3 = \\frac{27}{8}$ and $x = \\frac{3}{2}$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 21,
+   "text": "If $P = \\{y : 2y \\ge 6\\}$ and $Q = \\{y : y - 3 \\le 4\\}$, where $y$ is an integer, find $P \\cap Q$.",
+   "options": {
+    "A": "$\\{3, 4\\}$",
+    "B": "$\\{3, 7\\}$",
+    "C": "$\\{3, 4, 5, 6, 7\\}$",
+    "D": "$\\{4, 5, 6\\}$"
+   },
+   "answer": "C",
+   "explanation": "$2y \\ge 6$ means $y \\ge 3$. $y - 3 \\le 4$ means $y \\le 7$. Integers in both: $\\{3, 4, 5, 6, 7\\}$.",
+   "topic": "Sets"
+  },
+  {
+   "number": 22,
+   "text": "Find the values of $k$ in the equation $6k^2 = 5k + 6$.",
+   "options": {
+    "A": "$\\{-\\frac{2}{3}, -\\frac{3}{2}\\}$",
+    "B": "$\\{-\\frac{2}{3}, \\frac{3}{2}\\}$",
+    "C": "$\\{\\frac{2}{3}, -\\frac{3}{2}\\}$",
+    "D": "$\\{\\frac{2}{3}, \\frac{3}{2}\\}$"
+   },
+   "answer": "B",
+   "explanation": "$6k^2 - 5k - 6 = 0$ factorises as $(3k + 2)(2k - 3) = 0$. So $k = -\\frac{2}{3}$ or $k = \\frac{3}{2}$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 23,
+   "text": "If $y$ varies directly as the square root of $(x + 1)$ and $y = 6$ when $x = 3$, find $x$ when $y = 9$.",
+   "options": {
+    "A": "8",
+    "B": "7",
+    "C": "6",
+    "D": "5"
+   },
+   "answer": "A",
+   "explanation": "$y = k\\sqrt{x + 1}$. From $6 = k\\sqrt{4} = 2k$, $k = 3$. Then $9 = 3\\sqrt{x + 1}$, so $x + 1 = 9$ and $x = 8$.",
+   "topic": "Variation"
+  },
+  {
+   "number": 24,
+   "text": "The graph of the relation $y = x^2 + 2x + k$ passes through the point $(2, 0)$. Find the value of $k$.",
+   "options": {
+    "A": "zero",
+    "B": "−2",
+    "C": "−4",
+    "D": "−8"
+   },
+   "answer": "D",
+   "explanation": "Put $x = 2$, $y = 0$: $0 = 4 + 4 + k$, so $k = -8$.",
+   "topic": "Coordinate geometry and graphs"
+  },
+  {
+   "number": 25,
+   "text": "What is the locus of a point X which moves relative to two fixed points P and M on a plane such that $\\angle PXM = 30^\\circ$?",
+   "options": {
+    "A": "the bisector of the straight line joining P and M",
+    "B": "an arc of a circle with PM as a chord",
+    "C": "the bisector of angle PXM",
+    "D": "a circle with centre X and radius PM"
+   },
+   "answer": "B",
+   "explanation": "Angles in the same segment are equal. So every point X that sees PM at the same angle ($30^\\circ$) lies on an arc of a circle through P and M, with PM as a chord.",
+   "topic": "Plane geometry"
+  },
+  {
+   "number": 26,
+   "text": "When a number is subtracted from 2, the result equals 4 less than one-fifth of the number. Find the number.",
+   "options": {
+    "A": "11",
+    "B": "$\\frac{15}{2}$",
+    "C": "5",
+    "D": "$\\frac{5}{2}$"
+   },
+   "answer": "C",
+   "explanation": "$2 - n = \\frac{n}{5} - 4$. So $6 = \\frac{n}{5} + n = \\frac{6n}{5}$, which gives $n = 5$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 27,
+   "text": "Express $\\frac{2}{x + 3} - \\frac{1}{x - 2}$ as a single fraction.",
+   "options": {
+    "A": "$\\frac{x - 7}{x^2 + x - 6}$",
+    "B": "$\\frac{x - 1}{x^2 + x - 6}$",
+    "C": "$\\frac{x - 2}{x^2 + x - 6}$",
+    "D": "$\\frac{x - 27}{x^2 + x - 6}$"
+   },
+   "answer": "A",
+   "explanation": "Common denominator $(x + 3)(x - 2) = x^2 + x - 6$. Numerator: $2(x - 2) - (x + 3) = 2x - 4 - x - 3 = x - 7$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 28,
+   "text": "An interior angle of a regular polygon is 5 times each exterior angle. How many sides has the polygon?",
+   "options": {
+    "A": "15",
+    "B": "12",
+    "C": "9",
+    "D": "6"
+   },
+   "answer": "B",
+   "explanation": "Interior + exterior $= 180^\\circ$, so $5e + e = 180^\\circ$ and $e = 30^\\circ$. Number of sides $= \\frac{360}{30} = 12$.",
+   "topic": "Plane geometry"
+  },
+  {
+   "number": 29,
+   "text": "Given that $P = x^2 + 4x - 2$, $Q = 2x - 1$ and $Q - P = 2$, find $x$.",
+   "options": {
+    "A": "−2",
+    "B": "−1",
+    "C": "1",
+    "D": "2"
+   },
+   "answer": "B",
+   "explanation": "$Q - P = 2x - 1 - x^2 - 4x + 2 = -x^2 - 2x + 1$. Set it equal to 2: $-x^2 - 2x - 1 = 0$, i.e. $(x + 1)^2 = 0$. So $x = -1$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 30,
+   "text": "A pyramid has a rectangular base with dimensions 12 m by 8 m. If its height is 14 m, calculate the volume.",
+   "options": {
+    "A": "$322\\ \\text{m}^3$",
+    "B": "$448\\ \\text{m}^3$",
+    "C": "$632\\ \\text{m}^3$",
+    "D": "$840\\ \\text{m}^3$"
+   },
+   "answer": "B",
+   "explanation": "Volume of a pyramid $= \\frac{1}{3} \\times \\text{base area} \\times \\text{height} = \\frac{1}{3} \\times 12 \\times 8 \\times 14 = 448\\ \\text{m}^3$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 31,
+   "text": "The slant height of a cone is 5 cm and the radius of its base is 3 cm. Find, correct to the nearest whole number, the volume of the cone. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "$48\\ \\text{cm}^3$",
+    "B": "$47\\ \\text{cm}^3$",
+    "C": "$38\\ \\text{cm}^3$",
+    "D": "$12\\ \\text{cm}^3$"
+   },
+   "answer": "C",
+   "explanation": "Height $= \\sqrt{5^2 - 3^2} = 4$ cm. Volume $= \\frac{1}{3}\\pi r^2 h = \\frac{1}{3} \\times \\frac{22}{7} \\times 9 \\times 4 \\approx 37.7$, which is $38\\ \\text{cm}^3$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 32,
+   "text": "The distance between two towns is 50 km. It is represented on a map by 5 cm. Find the scale used.",
+   "options": {
+    "A": "1 : 1,000,000",
+    "B": "1 : 500,000",
+    "C": "1 : 100,000",
+    "D": "1 : 10,000"
+   },
+   "answer": "A",
+   "explanation": "50 km $= 5\\,000\\,000$ cm. So 5 cm stands for 5,000,000 cm, which is 1 cm for 1,000,000 cm: the scale is 1 : 1,000,000.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 33,
+   "text": "Given that $(x + 2)(x^2 - 3x + 2) + 2(x + 2)(x - 1) = (x + 2)M$, find $M$.",
+   "options": {
+    "A": "$(x + 2)^2$",
+    "B": "$x(x + 2)$",
+    "C": "$x + 2$",
+    "D": "$x^2 - x$"
+   },
+   "answer": "D",
+   "explanation": "Take out $(x + 2)$: $M = x^2 - 3x + 2 + 2(x - 1) = x^2 - 3x + 2 + 2x - 2 = x^2 - x$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 34,
+   "text": "An open cone with base radius 28 cm and perpendicular height 96 cm was opened out to form the sector of a circle. Calculate the area of the sector. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "$8800\\ \\text{cm}^2$",
+    "B": "$8448\\ \\text{cm}^2$",
+    "C": "$4400\\ \\text{cm}^2$",
+    "D": "$4224\\ \\text{cm}^2$"
+   },
+   "answer": "A",
+   "explanation": "Slant height $l = \\sqrt{28^2 + 96^2} = \\sqrt{10\\,000} = 100$ cm. The sector is the curved surface of the cone: $\\pi r l = \\frac{22}{7} \\times 28 \\times 100 = 8800\\ \\text{cm}^2$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 35,
+   "text": "In the diagram, PRST is a square. If $|PQ| = 24$ cm, $|QR| = 10$ cm and $\\angle PQR = 90^\\circ$, find the perimeter of the polygon PQRST.",
+   "options": {
+    "A": "112 cm",
+    "B": "98 cm",
+    "C": "86 cm",
+    "D": "84 cm"
+   },
+   "answer": "A",
+   "explanation": "By Pythagoras, $PR = \\sqrt{24^2 + 10^2} = 26$ cm, which is the side of the square. The perimeter of PQRST goes round PQ, QR and three sides of the square: $24 + 10 + 3 \\times 26 = 112$ cm.",
+   "topic": "Mensuration",
+   "figure": "/practice/waec/mathematics/2013-35.png"
+  },
+  {
+   "number": 36,
+   "text": "In the diagram, the height of a flagpole $|TF|$ and the length of its shadow $|FL|$ are in the ratio 6 : 8. Using $k$ as a constant of proportionality, find the shortest distance between T and L.",
+   "options": {
+    "A": "7k units",
+    "B": "10k units",
+    "C": "12k units",
+    "D": "14k units"
+   },
+   "answer": "B",
+   "explanation": "Let $TF = 6k$ and $FL = 8k$. The angle at F is a right angle, so $TL = \\sqrt{(6k)^2 + (8k)^2} = \\sqrt{100k^2} = 10k$ units.",
+   "topic": "Trigonometry",
+   "figure": "/practice/waec/mathematics/2013-36.png"
+  },
+  {
+   "number": 37,
+   "text": "In the diagrams, $|XZ| = |MN|$, $|ZY| = |MO|$ and $|XY| = |NO|$. Which of the following statements is true?",
+   "options": {
+    "A": "△ZYX ≡ △OMN",
+    "B": "△YZX ≡ △NOM",
+    "C": "△ZXY ≡ △MON",
+    "D": "△XYZ ≡ △NOM"
+   },
+   "answer": "D",
+   "explanation": "Match the corners from the equal sides: XZ = NM, ZY = MO, XY = NO. So X matches N, Y matches O and Z matches M. Written in that order: △XYZ ≡ △NOM.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2013-37.png"
+  },
+  {
+   "number": 38,
+   "text": "In the diagram, PQRS is a rhombus and $\\angle PSQ = 35^\\circ$. Calculate the size of $\\angle PRQ$.",
+   "options": {
+    "A": "$65^\\circ$",
+    "B": "$55^\\circ$",
+    "C": "$45^\\circ$",
+    "D": "$35^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "The diagonals of a rhombus cross at right angles. In the triangle made by P, S and the centre, $\\angle SPR = 180^\\circ - 90^\\circ - 35^\\circ = 55^\\circ$. PS ∥ QR, so $\\angle PRQ = \\angle SPR = 55^\\circ$ (alternate angles).",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2013-38.png"
+  },
+  {
+   "number": 39,
+   "text": "Find the value of $m$ in the diagram.",
+   "options": {
+    "A": "$34^\\circ$",
+    "B": "$27^\\circ$",
+    "C": "$23^\\circ$",
+    "D": "$17^\\circ$"
+   },
+   "answer": "D",
+   "explanation": "The two arrowed lines are parallel. Draw a third parallel line through the bend. It splits the $153^\\circ$ angle into two parts, which are alternate angles to $7m$ and $2m$. So $7m + 2m = 153^\\circ$, $9m = 153^\\circ$ and $m = 17^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2013-39.png",
+   "check": "key says B (27°); measuring each angle from the parallel lines gives 7m + 2m = 153°, so m = 17° (D)"
+  },
+  {
+   "number": 40,
+   "text": "In the diagram, O is the centre of the circle, OM ∥ XZ and $\\angle ZOM = 25^\\circ$. Calculate $\\angle XYZ$.",
+   "options": {
+    "A": "$50^\\circ$",
+    "B": "$55^\\circ$",
+    "C": "$60^\\circ$",
+    "D": "$65^\\circ$"
+   },
+   "answer": "D",
+   "explanation": "OM ∥ XZ, so $\\angle XZO = \\angle ZOM = 25^\\circ$ (alternate angles). OX = OZ (radii), so $\\angle ZXO = 25^\\circ$ and $\\angle XOZ = 180^\\circ - 50^\\circ = 130^\\circ$. The angle at the circumference is half the angle at the centre: $\\angle XYZ = 65^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2013-40.png"
+  },
+  {
+   "number": 41,
+   "text": "Using the histogram, estimate the mode of the distribution.",
+   "options": {
+    "A": "51.5",
+    "B": "52.5",
+    "C": "53.5",
+    "D": "54.5"
+   },
+   "answer": "C",
+   "explanation": "The tallest bar is 50.5–60.5 (15 students); the bars on each side have 12 and 8. Mode $= 50.5 + \\frac{15 - 12}{(15 - 12) + (15 - 8)} \\times 10 = 50.5 + \\frac{3}{10} \\times 10 = 53.5$.",
+   "topic": "Statistics",
+   "figure": "/practice/waec/mathematics/2013-41.png"
+  },
+  {
+   "number": 42,
+   "text": "Using the histogram, what is the median class?",
+   "options": {
+    "A": "60.5 – 70.5",
+    "B": "50.5 – 60.5",
+    "C": "40.5 – 50.5",
+    "D": "30.5 – 40.5"
+   },
+   "answer": "C",
+   "explanation": "The bars read 2, 10, 12, 15, 8 and 3, a total of 50. The median is between the 25th and 26th marks. Running totals: 2, 12, 24, 39, … The 25th and 26th come after 24, in the class 50.5–60.5.",
+   "topic": "Statistics",
+   "figure": "/practice/waec/mathematics/2013-42.png",
+   "check": "key says C (40.5–50.5); the bars read 2, 10, 12, 15, 8, 3 (total 50), so the 25th and 26th marks are in 50.5–60.5 (B)"
+  },
+  {
+   "number": 43,
+   "text": "The pie chart shows the distribution of 600 mathematics textbooks for Arts, Business, Science and Technical classes. How many textbooks are for the Technical class?",
+   "options": {
+    "A": "100",
+    "B": "150",
+    "C": "200",
+    "D": "250"
+   },
+   "answer": "D",
+   "explanation": "Technical angle $= 360^\\circ - 90^\\circ - 75^\\circ - 45^\\circ = 150^\\circ$. Number $= \\frac{150}{360} \\times 600 = 250$.",
+   "topic": "Statistics",
+   "figure": "/practice/waec/mathematics/2013-43.png"
+  },
+  {
+   "number": 44,
+   "text": "The pie chart shows the distribution of 600 mathematics textbooks for Arts, Business, Science and Technical classes. What percentage of the total number of textbooks belongs to Science?",
+   "options": {
+    "A": "$12\\frac{1}{2}\\%$",
+    "B": "$\\frac{205}{6}\\%$",
+    "C": "25%",
+    "D": "$\\frac{412}{3}\\%$"
+   },
+   "answer": "A",
+   "explanation": "Science has $45^\\circ$ of the $360^\\circ$: $\\frac{45}{360} \\times 100 = 12\\frac{1}{2}\\%$.",
+   "topic": "Statistics",
+   "figure": "/practice/waec/mathematics/2013-44.png"
+  },
+  {
+   "number": 45,
+   "text": "In the diagram, PQRST is a regular polygon with sides QR and TS produced to meet at V. Find the size of $\\angle RVS$.",
+   "options": {
+    "A": "$36^\\circ$",
+    "B": "$54^\\circ$",
+    "C": "$60^\\circ$",
+    "D": "$72^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "Each exterior angle of a regular pentagon is $\\frac{360^\\circ}{5} = 72^\\circ$. In triangle RSV the angles at R and S are exterior angles, $72^\\circ$ each. So $\\angle RVS = 180^\\circ - 144^\\circ = 36^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2013-45.png"
+  },
+  {
+   "number": 46,
+   "text": "In the diagram, PQ is a straight line. Calculate the value of the angle labelled $2y$.",
+   "options": {
+    "A": "$130^\\circ$",
+    "B": "$120^\\circ$",
+    "C": "$110^\\circ$",
+    "D": "$100^\\circ$"
+   },
+   "answer": "D",
+   "explanation": "Below PQ the angles make a straight line: $80 + 50 + (x + 10) = 180$, so $x = 40$. Above PQ: $2y + 2x = 180$, so $2y = 180 - 80 = 100^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2013-46.png"
+  },
+  {
+   "number": 47,
+   "text": "In the diagram, ST ∥ PQ, reflex $\\angle SRQ = 198^\\circ$ and $\\angle RQP = 72^\\circ$. Find the value of $y$.",
+   "options": {
+    "A": "$18^\\circ$",
+    "B": "$54^\\circ$",
+    "C": "$87^\\circ$",
+    "D": "$92^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "Draw a line through R parallel to ST and PQ. The reflex angle at R is made of $(180^\\circ - y)$ above this line (co-interior with $y$) and $72^\\circ$ below it (alternate with $\\angle RQP$). So $180 - y + 72 = 198$ and $y = 54^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2013-47.png"
+  },
+  {
+   "number": 48,
+   "text": "Using the Venn diagram, find $n(X \\cap Y')$.",
+   "options": {
+    "A": "2",
+    "B": "3",
+    "C": "4",
+    "D": "6"
+   },
+   "answer": "A",
+   "explanation": "$X \\cap Y'$ means in X but not in Y. Only a and b are in that part of the diagram, so $n(X \\cap Y') = 2$.",
+   "topic": "Sets",
+   "figure": "/practice/waec/mathematics/2013-48.png"
+  }
+ ]
+}

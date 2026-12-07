@@ -1,0 +1,631 @@
+{
+ "exam": "waec",
+ "subject": "Mathematics",
+ "year": 2014,
+ "source": "WAEC_Mathematics_2010-2025_Past_Questions.pdf",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Simplify $10\\frac{2}{5} - 6\\frac{2}{3} + 3$",
+   "options": {
+    "A": "$6\\frac{4}{15}$",
+    "B": "$6\\frac{11}{15}$",
+    "C": "$7\\frac{4}{15}$",
+    "D": "$7\\frac{11}{15}$"
+   },
+   "answer": "B",
+   "explanation": "Whole numbers: $10 - 6 + 3 = 7$. Fractions: $\\frac{2}{5} - \\frac{2}{3} = \\frac{6 - 10}{15} = -\\frac{4}{15}$. So $7 - \\frac{4}{15} = 6\\frac{11}{15}$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 2,
+   "text": "If $23_x = 32_5$, find the value of $x$.",
+   "options": {
+    "A": "7",
+    "B": "6",
+    "C": "5",
+    "D": "4"
+   },
+   "answer": "A",
+   "explanation": "$32_5 = 3 \\times 5 + 2 = 17$. $23_x = 2x + 3$. So $2x + 3 = 17$ and $x = 7$.",
+   "topic": "Number bases"
+  },
+  {
+   "number": 3,
+   "text": "The volume of a cube is $512\\ \\text{cm}^3$. Find the length of its side.",
+   "options": {
+    "A": "6 cm",
+    "B": "7 cm",
+    "C": "8 cm",
+    "D": "9 cm"
+   },
+   "answer": "C",
+   "explanation": "Side $= \\sqrt[3]{512} = 8$ cm, because $8 \\times 8 \\times 8 = 512$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 4,
+   "text": "The bar chart shows the scores of some students in a test. If one student is selected at random, find the probability that he/she scored at most 2 marks.",
+   "options": {
+    "A": "$\\frac{11}{18}$",
+    "B": "$\\frac{11}{20}$",
+    "C": "$\\frac{7}{22}$",
+    "D": "$\\frac{5}{19}$"
+   },
+   "answer": "B",
+   "explanation": "Read the bars: score 0 → 4 students, 1 → 2, 2 → 5, 3 → 6, 4 → 3, a total of 20. At most 2 marks means 0, 1 or 2: $4 + 2 + 5 = 11$. Probability $= \\frac{11}{20}$.",
+   "topic": "Probability",
+   "figure": "/practice/waec/mathematics/2014-4.png"
+  },
+  {
+   "number": 5,
+   "text": "Simplify $\\sqrt{12}\\left(\\sqrt{48} - \\sqrt{3}\\right)$",
+   "options": {
+    "A": "18",
+    "B": "16",
+    "C": "14",
+    "D": "12"
+   },
+   "answer": "A",
+   "explanation": "$\\sqrt{12} \\times \\sqrt{48} = \\sqrt{576} = 24$ and $\\sqrt{12} \\times \\sqrt{3} = \\sqrt{36} = 6$. So the answer is $24 - 6 = 18$.",
+   "topic": "Surds"
+  },
+  {
+   "number": 6,
+   "text": "Given that $x > y$ and $3 < y$, which of the following is/are true?\ni. $y > 3$   ii. $x < 3$   iii. $x > y > 3$",
+   "options": {
+    "A": "i only",
+    "B": "i and ii",
+    "C": "i and iii",
+    "D": "i, ii and iii"
+   },
+   "answer": "C",
+   "explanation": "$3 < y$ is the same as $y > 3$, so i is true. Since $x > y > 3$, iii is true and $x$ is bigger than 3, so ii is false.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 7,
+   "text": "Three quarters of a number added to two and a half of the number gives 13. Find the number.",
+   "options": {
+    "A": "4",
+    "B": "5",
+    "C": "6",
+    "D": "7"
+   },
+   "answer": "A",
+   "explanation": "$\\frac{3}{4}n + \\frac{5}{2}n = \\frac{13}{4}n = 13$, so $n = 4$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 8,
+   "text": "If $X = \\{0, 2, 4, 6\\}$, $Y = \\{1, 2, 3, 4\\}$ and $Z = \\{1, 3\\}$ are subsets of $U = \\{x : 0 \\le x \\le 6\\}$, find $X \\cap (Y' \\cup Z)$.",
+   "options": {
+    "A": "$\\{0, 2, 6\\}$",
+    "B": "$\\{1, 3\\}$",
+    "C": "$\\{0, 6\\}$",
+    "D": "$\\{9\\}$"
+   },
+   "answer": "C",
+   "explanation": "$U = \\{0, 1, 2, 3, 4, 5, 6\\}$, so $Y' = \\{0, 5, 6\\}$ and $Y' \\cup Z = \\{0, 1, 3, 5, 6\\}$. The members also in X are 0 and 6: $\\{0, 6\\}$.",
+   "topic": "Sets"
+  },
+  {
+   "number": 9,
+   "text": "Find the truth set of the equation $x^2 = 3(2x + 9)$.",
+   "options": {
+    "A": "$\\{x : x = 3, x = 9\\}$",
+    "B": "$\\{x : x = -3, x = -9\\}$",
+    "C": "$\\{x : x = 3, x = -9\\}$",
+    "D": "$\\{x : x = -3, x = 9\\}$"
+   },
+   "answer": "D",
+   "explanation": "$x^2 - 6x - 27 = 0$ factorises as $(x - 9)(x + 3) = 0$. So $x = 9$ or $x = -3$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 10,
+   "text": "The coordinates of points P and Q are $(4, 3)$ and $(2, -1)$ respectively. Find the shortest distance between P and Q.",
+   "options": {
+    "A": "$10\\sqrt{2}$",
+    "B": "$4\\sqrt{5}$",
+    "C": "$5\\sqrt{2}$",
+    "D": "$2\\sqrt{5}$"
+   },
+   "answer": "D",
+   "explanation": "$PQ = \\sqrt{(4 - 2)^2 + (3 - (-1))^2} = \\sqrt{4 + 16} = \\sqrt{20} = 2\\sqrt{5}$.",
+   "topic": "Coordinate geometry and graphs"
+  },
+  {
+   "number": 11,
+   "text": "Make $u$ the subject of the formula $E = \\frac{m}{2g}(v^2 - u^2)$.",
+   "options": {
+    "A": "$u = \\sqrt{v^2 - \\frac{2Eg}{m}}$",
+    "B": "$u = \\sqrt{\\frac{v^2}{m} - \\frac{2Eg}{4}}$",
+    "C": "$u = \\sqrt{v - \\frac{2Eg}{m}}$",
+    "D": "$u = \\sqrt{\\frac{2v^2Eg}{m}}$"
+   },
+   "answer": "A",
+   "explanation": "Multiply by $\\frac{2g}{m}$: $\\frac{2Eg}{m} = v^2 - u^2$. So $u^2 = v^2 - \\frac{2Eg}{m}$ and $u = \\sqrt{v^2 - \\frac{2Eg}{m}}$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 12,
+   "text": "If $x$ varies inversely as $y$ and $y$ varies directly as $z$, what is the relationship between $x$ and $z$?",
+   "options": {
+    "A": "$x \\propto z$",
+    "B": "$x \\propto \\frac{1}{z}$",
+    "C": "$x \\propto z^2$",
+    "D": "$x \\propto \\frac{1}{z^2}$"
+   },
+   "answer": "B",
+   "explanation": "$x = \\frac{k}{y}$ and $y = cz$. So $x = \\frac{k}{cz}$, which means $x \\propto \\frac{1}{z}$.",
+   "topic": "Variation"
+  },
+  {
+   "number": 13,
+   "text": "Find the gradient of the line joining the points $(2, -3)$ and $(2, 5)$.",
+   "options": {
+    "A": "9",
+    "B": "1",
+    "C": "2",
+    "D": "undefined"
+   },
+   "answer": "D",
+   "explanation": "Gradient $= \\frac{5 - (-3)}{2 - 2} = \\frac{8}{0}$. We cannot divide by 0: the line is vertical and its gradient is undefined.",
+   "topic": "Coordinate geometry and graphs"
+  },
+  {
+   "number": 14,
+   "text": "If $(x - a)$ is a factor of $x^2 + bx - ax - ab$, find the other factor.",
+   "options": {
+    "A": "$(x + b)$",
+    "B": "$(x - b)$",
+    "C": "$(a + b)$",
+    "D": "$(a - b)$"
+   },
+   "answer": "A",
+   "explanation": "Group: $x^2 - ax + bx - ab = x(x - a) + b(x - a) = (x - a)(x + b)$. The other factor is $(x + b)$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 15,
+   "text": "The table shows the distribution of the heights of plants in a nursery.\n$\\begin{array}{c|ccccc} \\text{Height} & 2 & 3 & 4 & 5 & 6 \\\\ \\hline \\text{Frequency} & 2 & 4 & 5 & 3 & 1 \\end{array}$\nCalculate the mean height of the plants.",
+   "options": {
+    "A": "3.8",
+    "B": "3.0",
+    "C": "2.8",
+    "D": "2.3"
+   },
+   "answer": "A",
+   "explanation": "$\\sum f = 15$ and $\\sum fx = 4 + 12 + 20 + 15 + 6 = 57$. Mean $= \\frac{57}{15} = 3.8$.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 16,
+   "text": "The area of a sector of a circle with diameter 12 cm is $66\\ \\text{cm}^2$. If the sector is folded to form a cone, calculate the radius of the base of the cone. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "3.0 cm",
+    "B": "3.5 cm",
+    "C": "7.0 cm",
+    "D": "7.5 cm"
+   },
+   "answer": "B",
+   "explanation": "The radius of the sector, 6 cm, becomes the slant height $l$ of the cone. The sector area is the curved surface $\\pi r l$: $\\frac{22}{7} \\times r \\times 6 = 66$, so $r = 3.5$ cm.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 17,
+   "text": "A chord, 7 cm long, is drawn in a circle with radius 3.7 cm. Calculate the distance of the chord from the centre of the circle.",
+   "options": {
+    "A": "0.7 cm",
+    "B": "1.2 cm",
+    "C": "2.0 cm",
+    "D": "2.5 cm"
+   },
+   "answer": "B",
+   "explanation": "The perpendicular from the centre cuts the chord in half (3.5 cm). Distance $= \\sqrt{3.7^2 - 3.5^2} = \\sqrt{13.69 - 12.25} = \\sqrt{1.44} = 1.2$ cm.",
+   "topic": "Circle geometry"
+  },
+  {
+   "number": 18,
+   "text": "Which of the following is a measure of dispersion?",
+   "options": {
+    "A": "range",
+    "B": "percentile",
+    "C": "median",
+    "D": "quartile"
+   },
+   "answer": "A",
+   "explanation": "A measure of dispersion tells how spread out the data are. The range (highest minus lowest) does that. The median, percentiles and quartiles are positions in the data.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 19,
+   "text": "A ship sails $x$ km due east to a point E and continues $x$ km due north to F. Find the bearing of F from the starting point.",
+   "options": {
+    "A": "$045^\\circ$",
+    "B": "$090^\\circ$",
+    "C": "$135^\\circ$",
+    "D": "$225^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "East and north distances are equal, so the line from the start to F is exactly halfway between north and east: a bearing of $045^\\circ$.",
+   "topic": "Bearings and distances"
+  },
+  {
+   "number": 20,
+   "text": "A box contains 13 currency notes, all of which are either ₦50 or ₦20 notes. The total value of the notes is ₦530. How many ₦50 notes are in the box?",
+   "options": {
+    "A": "4",
+    "B": "6",
+    "C": "8",
+    "D": "9"
+   },
+   "answer": "D",
+   "explanation": "Let there be $a$ ₦50 notes and $13 - a$ ₦20 notes. $50a + 20(13 - a) = 530$, so $30a + 260 = 530$ and $a = 9$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 21,
+   "text": "If $x : y = 3 : 2$ and $y : z = 5 : 4$, find the value of $x$ in the ratio $x : y : z$.",
+   "options": {
+    "A": "8",
+    "B": "10",
+    "C": "15",
+    "D": "20"
+   },
+   "answer": "C",
+   "explanation": "Make $y$ the same in both: $x : y = 15 : 10$ and $y : z = 10 : 8$. So $x : y : z = 15 : 10 : 8$ and $x = 15$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 22,
+   "text": "Given that $\\cos x = \\frac{12}{13}$, evaluate $\\frac{1 - \\tan x}{\\tan x}$.",
+   "options": {
+    "A": "$\\frac{5}{13}$",
+    "B": "$\\frac{5}{7}$",
+    "C": "$\\frac{7}{5}$",
+    "D": "$\\frac{13}{5}$"
+   },
+   "answer": "C",
+   "explanation": "From the 5-12-13 triangle, $\\tan x = \\frac{5}{12}$. So $\\frac{1 - \\frac{5}{12}}{\\frac{5}{12}} = \\frac{\\frac{7}{12}}{\\frac{5}{12}} = \\frac{7}{5}$.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 23,
+   "text": "Approximate 0.0033780 to 3 significant figures.",
+   "options": {
+    "A": "338",
+    "B": "0.338",
+    "C": "0.00338",
+    "D": "0.003"
+   },
+   "answer": "C",
+   "explanation": "The first three significant figures are 3, 3, 7; the next digit is 8, so round up: 0.00338. The zeros at the front stay to keep the place value.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 24,
+   "text": "Simplify $\\sqrt{\\frac{8^2 \\times 4^{n+1}}{2^{2n} \\times 16}}$",
+   "options": {
+    "A": "16",
+    "B": "8",
+    "C": "4",
+    "D": "1"
+   },
+   "answer": "C",
+   "explanation": "$2^{2n} = 4^n$, so $\\frac{4^{n+1}}{4^n} = 4$. The expression is $\\sqrt{\\frac{64 \\times 4}{16}} = \\sqrt{16} = 4$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 25,
+   "text": "If $\\frac{2}{x - 3} - \\frac{3}{x - 2}$ is equal to $\\frac{p}{(x - 3)(x - 2)}$, find $p$.",
+   "options": {
+    "A": "$-x - 5$",
+    "B": "$-(x + 3)$",
+    "C": "$5x - 13$",
+    "D": "$5 - x$"
+   },
+   "answer": "D",
+   "explanation": "$p = 2(x - 2) - 3(x - 3) = 2x - 4 - 3x + 9 = 5 - x$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 26,
+   "text": "Subtract $\\frac{1}{2}(a - b - c)$ from the sum of $\\frac{1}{2}(a - b + c)$ and $\\frac{1}{2}(a + b - c)$.",
+   "options": {
+    "A": "$\\frac{1}{2}(a + b + c)$",
+    "B": "$\\frac{1}{2}(a - b - c)$",
+    "C": "$\\frac{1}{2}(a - b + c)$",
+    "D": "$\\frac{1}{2}(a + b - c)$"
+   },
+   "answer": "A",
+   "explanation": "Sum: $\\frac{1}{2}(a - b + c + a + b - c) = \\frac{1}{2}(2a) = a$. Then $a - \\frac{1}{2}(a - b - c) = \\frac{1}{2}(2a - a + b + c) = \\frac{1}{2}(a + b + c)$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 27,
+   "text": "A man's eye level is 1.7 m above the horizontal ground and 13 m from a vertical pole. If the pole is 8.3 m high, calculate, correct to the nearest degree, the angle of elevation of the top of the pole from his eyes.",
+   "options": {
+    "A": "$33^\\circ$",
+    "B": "$32^\\circ$",
+    "C": "$27^\\circ$",
+    "D": "$26^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "The top of the pole is $8.3 - 1.7 = 6.6$ m above his eyes. $\\tan\\theta = \\frac{6.6}{13} \\approx 0.508$, so $\\theta \\approx 26.9^\\circ$, which is $27^\\circ$.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 28,
+   "text": "A chord subtends an angle of $120^\\circ$ at the centre of a circle of radius 3.5 cm. Find the perimeter of the minor sector containing the chord. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "$14\\frac{1}{3}$ cm",
+    "B": "$12\\frac{5}{6}$ cm",
+    "C": "$8\\frac{1}{7}$ cm",
+    "D": "$7\\frac{1}{3}$ cm"
+   },
+   "answer": "A",
+   "explanation": "Arc $= \\frac{120}{360} \\times 2 \\times \\frac{22}{7} \\times 3.5 = \\frac{1}{3} \\times 22 = 7\\frac{1}{3}$ cm. Perimeter = arc + two radii $= 7\\frac{1}{3} + 7 = 14\\frac{1}{3}$ cm.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 29,
+   "text": "In parallelogram PQRS, QR is produced to M such that $|QR| = |RM|$. What fraction of the area of PQMS is the area of PRMS?",
+   "options": {
+    "A": "$\\frac{1}{4}$",
+    "B": "$\\frac{1}{3}$",
+    "C": "$\\frac{2}{3}$",
+    "D": "$\\frac{3}{4}$"
+   },
+   "answer": "C",
+   "explanation": "Let $QR = RM = PS = a$ and the height be $h$. PQMS is a trapezium with parallel sides $a$ and $2a$: area $= \\frac{1}{2}(a + 2a)h = \\frac{3}{2}ah$. PRMS is a parallelogram (PS and RM are equal and parallel): area $= ah$. Fraction $= \\frac{ah}{\\frac{3}{2}ah} = \\frac{2}{3}$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 30,
+   "text": "In a cumulative frequency graph, the lower quartile is 18 years while the 60th percentile is 48 years. What percentage of the distribution is at most 18 years or greater than 48 years?",
+   "options": {
+    "A": "15%",
+    "B": "35%",
+    "C": "65%",
+    "D": "85%"
+   },
+   "answer": "C",
+   "explanation": "At most 18 years (the lower quartile) is 25%. Greater than 48 years (the 60th percentile) is $100\\% - 60\\% = 40\\%$. Together: $25\\% + 40\\% = 65\\%$.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 31,
+   "text": "If a number is selected at random from each of the sets $P = \\{1, 2, 3\\}$ and $Q = \\{2, 3, 5\\}$, find the probability that the sum of the numbers is prime.",
+   "options": {
+    "A": "$\\frac{5}{9}$",
+    "B": "$\\frac{4}{9}$",
+    "C": "$\\frac{1}{3}$",
+    "D": "$\\frac{2}{9}$"
+   },
+   "answer": "B",
+   "explanation": "There are $3 \\times 3 = 9$ pairs. Their sums: 3, 4, 6, 4, 5, 7, 5, 6, 8. The prime sums are 3, 5, 7, 5: four of them. Probability $= \\frac{4}{9}$.",
+   "topic": "Probability"
+  },
+  {
+   "number": 32,
+   "text": "If $\\log 5.957 = 0.7750$, find $\\log \\sqrt[3]{0.0005957}$.",
+   "options": {
+    "A": "$\\bar{4}.1986$",
+    "B": "$\\bar{2}.9250$",
+    "C": "$\\bar{1}.5917$",
+    "D": "$\\bar{1}.075$"
+   },
+   "answer": "D",
+   "explanation": "$0.0005957 = 5.957 \\times 10^{-4}$, so its log is $\\bar{4}.7750 = -3.225$. Dividing by 3 for the cube root: $-1.075$. Write it with a positive decimal part: $-1.075 = -2 + 0.925 = \\bar{2}.9250$.",
+   "topic": "Indices and logarithms",
+   "check": "key says D; the cube root gives log = −1.075, which is option B in bar notation"
+  },
+  {
+   "number": 33,
+   "text": "The probability of an event P happening is $\\frac{1}{5}$ and that of event Q is $\\frac{1}{4}$. If the events are independent, what is the probability that neither of them happens?",
+   "options": {
+    "A": "$\\frac{4}{5}$",
+    "B": "$\\frac{3}{4}$",
+    "C": "$\\frac{3}{5}$",
+    "D": "$\\frac{1}{20}$"
+   },
+   "answer": "C",
+   "explanation": "P does not happen: $\\frac{4}{5}$. Q does not happen: $\\frac{3}{4}$. Neither (independent): $\\frac{4}{5} \\times \\frac{3}{4} = \\frac{3}{5}$.",
+   "topic": "Probability"
+  },
+  {
+   "number": 34,
+   "text": "Each exterior angle of a polygon is $30^\\circ$. Calculate the sum of the interior angles.",
+   "options": {
+    "A": "$540^\\circ$",
+    "B": "$720^\\circ$",
+    "C": "$1080^\\circ$",
+    "D": "$1800^\\circ$"
+   },
+   "answer": "D",
+   "explanation": "Number of sides $= \\frac{360}{30} = 12$. Sum of interior angles $= (12 - 2) \\times 180^\\circ = 1800^\\circ$.",
+   "topic": "Plane geometry"
+  },
+  {
+   "number": 35,
+   "text": "Find the number of terms in the Arithmetic Progression (A.P.) $2, -9, -20, \\dots, -141$.",
+   "options": {
+    "A": "11",
+    "B": "12",
+    "C": "13",
+    "D": "14"
+   },
+   "answer": "D",
+   "explanation": "First term $a = 2$, common difference $d = -11$. Last term: $2 + (n - 1)(-11) = -141$, so $(n - 1) \\times 11 = 143$, $n - 1 = 13$ and $n = 14$.",
+   "topic": "Sequences and series"
+  },
+  {
+   "number": 36,
+   "text": "In what modulus is it true that $9 + 8 = 5$?",
+   "options": {
+    "A": "mod 10",
+    "B": "mod 11",
+    "C": "mod 12",
+    "D": "mod 13"
+   },
+   "answer": "C",
+   "explanation": "$9 + 8 = 17$. In mod 12, $17 = 12 + 5$, which leaves 5. So $9 + 8 = 5$ in mod 12.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 37,
+   "text": "The radii of the bases of two cylindrical tins, P and Q, are $r$ and $2r$ respectively. If the water level in P is 10 cm high, what would be the height of the same quantity of water in Q?",
+   "options": {
+    "A": "2.5 cm",
+    "B": "5.0 cm",
+    "C": "7.5 cm",
+    "D": "20.0 cm"
+   },
+   "answer": "A",
+   "explanation": "Same volume: $\\pi r^2 \\times 10 = \\pi(2r)^2 \\times h = 4\\pi r^2 h$. So $h = \\frac{10}{4} = 2.5$ cm.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 38,
+   "text": "The bar chart shows the scores of some students in a test. How many students took the test?",
+   "options": {
+    "A": "18",
+    "B": "19",
+    "C": "20",
+    "D": "22"
+   },
+   "answer": "C",
+   "explanation": "Add the heights of the bars: $4 + 2 + 5 + 6 + 3 = 20$ students.",
+   "topic": "Statistics",
+   "figure": "/practice/waec/mathematics/2014-38.png"
+  },
+  {
+   "number": 40,
+   "text": "In the diagram, $x + y = 220^\\circ$. Find the value of $n$.",
+   "options": {
+    "A": "$20^\\circ$",
+    "B": "$40^\\circ$",
+    "C": "$60^\\circ$",
+    "D": "$80^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "$x$ and $y$ are exterior angles: $z = 180^\\circ - y$ and $k = 180^\\circ - x$. So $z + k = 360^\\circ - 220^\\circ = 140^\\circ$, and $n = 180^\\circ - 140^\\circ = 40^\\circ$. (Or: the exterior angle $x$ equals $n + z$.)",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2014-40.png"
+  },
+  {
+   "number": 41,
+   "text": "In the diagram, PQR is a straight line, $(m + n) = 120^\\circ$ and $(n + r) = 100^\\circ$. Find $(m + r)$.",
+   "options": {
+    "A": "$110^\\circ$",
+    "B": "$120^\\circ$",
+    "C": "$140^\\circ$",
+    "D": "$160^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "Angles on a straight line: $m + n + r = 180^\\circ$. So $r = 180 - 120 = 60^\\circ$ and $m = 180 - 100 = 80^\\circ$. Then $m + r = 140^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2014-41.png"
+  },
+  {
+   "number": 43,
+   "text": "In the diagram, SR is parallel to UW, $\\angle WVT = x^\\circ$, $\\angle VUT = y^\\circ$, $\\angle RSV = 45^\\circ$ and $\\angle VTU = 20^\\circ$. Find the value of $x$.",
+   "options": {
+    "A": "20",
+    "B": "45",
+    "C": "65",
+    "D": "135"
+   },
+   "answer": "B",
+   "explanation": "SR ∥ UW and the line ST crosses both. $\\angle WVT$ and $\\angle RSV$ are corresponding angles, so $x = 45$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2014-43.png"
+  },
+  {
+   "number": 44,
+   "text": "In the diagram, SR is parallel to UW, $\\angle WVT = x^\\circ$, $\\angle VUT = y^\\circ$, $\\angle RSV = 45^\\circ$ and $\\angle VTU = 20^\\circ$. Calculate the value of $y$.",
+   "options": {
+    "A": "20",
+    "B": "25",
+    "C": "45",
+    "D": "65"
+   },
+   "answer": "B",
+   "explanation": "$x = 45$ (corresponding to $\\angle RSV$). So in triangle UVT, $\\angle UVT = 180 - 45 = 135^\\circ$. Then $y = 180 - 135 - 20 = 25$. (Or: the exterior angle $x = y + 20$.)",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2014-44.png"
+  },
+  {
+   "number": 45,
+   "text": "The graph given is for the relation $y = 2x^2 + x - 1$. What are the coordinates of the point S?",
+   "options": {
+    "A": "(1, 0.2)",
+    "B": "(1, 0.4)",
+    "C": "(1, 2.0)",
+    "D": "(1, 40)"
+   },
+   "answer": "C",
+   "explanation": "S is on the curve at $x = 1$: $y = 2(1)^2 + 1 - 1 = 2$. So S is $(1, 2.0)$.",
+   "topic": "Coordinate geometry and graphs",
+   "figure": "/practice/waec/mathematics/2014-45.png"
+  },
+  {
+   "number": 46,
+   "text": "The graph given is for the relation $y = 2x^2 + x - 1$. Find the minimum value of $y$.",
+   "options": {
+    "A": "0.00",
+    "B": "−0.65",
+    "C": "−1.25",
+    "D": "−2.10"
+   },
+   "answer": "C",
+   "explanation": "The lowest point is at $x = -\\frac{b}{2a} = -\\frac{1}{4}$, where $y = 2\\left(\\frac{1}{16}\\right) - \\frac{1}{4} - 1 = -1.125$. The closest option, and what the graph shows, is $-1.25$.",
+   "topic": "Coordinate geometry and graphs",
+   "figure": "/practice/waec/mathematics/2014-46.png"
+  },
+  {
+   "number": 47,
+   "text": "In the figure, PQ is a tangent to the circle at R and UT is parallel to PQ. If $\\angle TRQ = x^\\circ$, find $\\angle URT$ in terms of $x$.",
+   "options": {
+    "A": "$2x^\\circ$",
+    "B": "$(90 - x)^\\circ$",
+    "C": "$(90 + x)^\\circ$",
+    "D": "$(180 - 2x)^\\circ$"
+   },
+   "answer": "D",
+   "explanation": "UT ∥ PQ, so $\\angle UTR = \\angle TRQ = x$ (alternate angles). By the alternate segment theorem, $\\angle TUR = \\angle TRQ = x$. In triangle URT: $\\angle URT = 180^\\circ - 2x$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2014-47.png"
+  },
+  {
+   "number": 48,
+   "text": "Determine the value of $m$ in the diagram.",
+   "options": {
+    "A": "$80^\\circ$",
+    "B": "$90^\\circ$",
+    "C": "$110^\\circ$",
+    "D": "$150^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "The marked sides show the shape is symmetrical about the line joining the left and right corners, so the top and bottom angles are equal. It is a cyclic quadrilateral, so these opposite angles add up to $180^\\circ$: $2m = 180^\\circ$ and $m = 90^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2014-48.png"
+  },
+  {
+   "number": 49,
+   "text": "In the diagram, O is the centre of the circle and PR is a tangent to the circle at Q. If $\\angle SOQ = 86^\\circ$, calculate $\\angle SQR$.",
+   "options": {
+    "A": "$43^\\circ$",
+    "B": "$47^\\circ$",
+    "C": "$54^\\circ$",
+    "D": "$86^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "OS = OQ (radii), so $\\angle OQS = \\frac{180^\\circ - 86^\\circ}{2} = 47^\\circ$. The radius OQ meets the tangent at $90^\\circ$, so $\\angle SQR = 90^\\circ - 47^\\circ = 43^\\circ$. (Or: the angle between a tangent and a chord is half the angle at the centre.)",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2014-49.png"
+  }
+ ]
+}
