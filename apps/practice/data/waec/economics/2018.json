@@ -1,0 +1,626 @@
+{
+ "exam": "waec",
+ "subject": "Economics",
+ "year": 2018,
+ "source": "myschool.ng WAEC Economics",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Economic problem arise in all society because?",
+   "options": {
+    "A": "resources are mismanaged by leaders",
+    "B": "there is no proper planning",
+    "C": "resources are not in adequate supply",
+    "D": "the services of economist are not employed"
+   },
+   "answer": "C",
+   "explanation": "Economic problems exist everywhere because resources are not enough to meet all wants: they are scarce.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 2,
+   "text": "which of the following is not emphasized in a production possibility curve",
+   "options": {
+    "A": "scarcity of resources",
+    "B": "economic development",
+    "C": "inefficiency in the use of resources",
+    "D": "unemployment of labour"
+   },
+   "answer": "B",
+   "explanation": "A production possibility curve shows scarcity, choice and the waste of resources (points inside the curve). It does not show economic development, which is broader than output.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 3,
+   "text": "the organisation of productive factors is the reponsibility of the?",
+   "options": {
+    "A": "management",
+    "B": "entrepreneur",
+    "C": "production manager",
+    "D": "labour union"
+   },
+   "answer": "B",
+   "explanation": "The entrepreneur brings land, labour and capital together, organises them and bears the risk.",
+   "topic": "Factors of production"
+  },
+  {
+   "number": 4,
+   "text": "producers operating in a free market economy are more efficient as a resulf of?",
+   "options": {
+    "A": "the existence of competition",
+    "B": "the very few number of participants",
+    "C": "the commitment of the shareholders",
+    "D": "government regulation of their activities"
+   },
+   "answer": "A",
+   "explanation": "In a free market, firms must compete for customers, so they work hard to cut costs and improve quality. Competition makes them efficient.",
+   "topic": "Economic systems"
+  },
+  {
+   "number": 5,
+   "text": "a downward sloping demand curve means that?",
+   "options": {
+    "A": "total revenue declines as price is lowered",
+    "B": "demand falls as output rises",
+    "C": "demand falls as output falls",
+    "D": "price must be lowered to sell more"
+   },
+   "answer": "B",
+   "explanation": "The key gives B.",
+   "topic": "Demand",
+   "check": "A downward-sloping demand curve means price must be lowered to sell more (D). The source key says B. Check the original key."
+  },
+  {
+   "number": 6,
+   "text": "if the price of commodity X rises and consumers shift to commodity Y, then commodity X and Y are?",
+   "options": {
+    "A": "substitutes",
+    "B": "complements",
+    "C": "inferior goods",
+    "D": "bought goods"
+   },
+   "answer": "A",
+   "explanation": "Consumers switch from X to Y when X gets dearer, so Y can replace X. They are substitutes.",
+   "topic": "Demand"
+  },
+  {
+   "number": 7,
+   "text": "goods whose demand vary directly with money income are called?",
+   "options": {
+    "A": "inferior goods",
+    "B": "complementary goods",
+    "C": "substitutes",
+    "D": "normal goods"
+   },
+   "answer": "D",
+   "explanation": "Normal goods are bought more when income rises and less when it falls: demand moves directly with income.",
+   "topic": "Demand"
+  },
+  {
+   "number": 8,
+   "text": "an exceptional demand curve can result from?",
+   "options": {
+    "A": "increase in prices of raw materials",
+    "B": "increase in the size of the population",
+    "C": "expectation of future price increase",
+    "D": "change in taste of the consumer"
+   },
+   "answer": "C",
+   "explanation": "If people expect prices to rise further, they buy more now even at a higher price. This gives an exceptional (upward-sloping) demand curve.",
+   "topic": "Demand"
+  },
+  {
+   "number": 9,
+   "text": "palm oil and palm kernel are in?",
+   "options": {
+    "A": "joint supply",
+    "B": "competitive demand",
+    "C": "competitive supply",
+    "D": "complementary demand"
+   },
+   "answer": "A",
+   "explanation": "Palm oil and palm kernel come from the same fruit, so they are in joint supply.",
+   "topic": "Supply"
+  },
+  {
+   "number": 10,
+   "text": "which of the following is true about supply of land?",
+   "options": {
+    "A": "its higher in the urban than rural areas",
+    "B": "varies with time",
+    "C": "rises with demand",
+    "D": "is fixed"
+   },
+   "answer": "D",
+   "explanation": "The total amount of land on earth cannot be increased, so the supply of land is fixed.",
+   "topic": "Factors of production"
+  },
+  {
+   "number": 11,
+   "text": "the backward bending supply curve of labour indicates?",
+   "options": {
+    "A": "an abnormal supply situation",
+    "B": "the law of supply",
+    "C": "that labour supply and wage are directly related",
+    "D": "that the elasticity of supply is uniform"
+   },
+   "answer": "C",
+   "explanation": "The key gives C.",
+   "topic": "Labour market",
+   "check": "A backward-bending labour supply curve shows an abnormal supply situation (A). The source key says C. Check the original key."
+  },
+  {
+   "number": 12,
+   "text": "A supply curve parallel to the X- axis indicates?",
+   "options": {
+    "A": "fairly elastic supply",
+    "B": "infinitely elastic supply",
+    "C": "fairly inelastic supply",
+    "D": "perfectly inelastic"
+   },
+   "answer": "B",
+   "explanation": "A supply curve parallel to the X-axis is horizontal: sellers will supply any amount at that one price. Supply is infinitely (perfectly) elastic.",
+   "topic": "Supply"
+  },
+  {
+   "number": 13,
+   "text": "if the marginal utility of a commodity is equal to its price then",
+   "options": {
+    "A": "the consumer is in equilibrium",
+    "B": "more of the commodity can be consumed",
+    "C": "total utility is also equal to its price",
+    "D": "the market is not in equilibrium"
+   },
+   "answer": "C",
+   "explanation": "The key gives C.",
+   "topic": "Consumer behaviour",
+   "check": "When marginal utility equals price, the consumer is in equilibrium (A). The source key says C. Check the original key."
+  },
+  {
+   "number": 14,
+   "text": "A price floor is usually fixed",
+   "options": {
+    "A": "at the equilibrium and causes shortage",
+    "B": "above the equilibrium and causes shortage",
+    "C": "below the equilibrium and causes shortage",
+    "D": "above the equilibrium and causes surplus"
+   },
+   "answer": "D",
+   "explanation": "A price floor is a minimum price set above equilibrium. At that price sellers offer more than buyers want, so there is a surplus.",
+   "topic": "Price determination"
+  },
+  {
+   "number": 15,
+   "text": "A market is in equilibrium when?",
+   "options": {
+    "A": "there is no government intervention",
+    "B": "the demand is the same as the supply",
+    "C": "buyers and sellers are free to sell more goods",
+    "D": "there is no free entry and exit"
+   },
+   "answer": "B",
+   "explanation": "A market is in equilibrium when the quantity demanded equals the quantity supplied.",
+   "topic": "Price determination"
+  },
+  {
+   "number": 16,
+   "text": "A firm average cost decreases in the longrun because?",
+   "options": {
+    "A": "increasing returns to scale",
+    "B": "diminishing average returns",
+    "C": "decreasing marginal returns",
+    "D": "decreasing average fixed cost"
+   },
+   "answer": "A",
+   "explanation": "In the long run a growing firm can get increasing returns to scale: output grows faster than inputs, so average cost falls.",
+   "topic": "Theory of production"
+  },
+  {
+   "number": 17,
+   "text": "The larger a firm, the lower its cost of production\nThis statement explains the?",
+   "options": {
+    "A": "law of diminishing marginal returns",
+    "B": "concept of economies of scale",
+    "C": "law of comparative cost advantage",
+    "D": "theory of division of labour"
+   },
+   "answer": "B",
+   "explanation": "Economies of scale are the cost savings a firm gets as it grows larger, so its average cost falls.",
+   "topic": "Theory of production"
+  },
+  {
+   "number": 18,
+   "text": "in the the longrun, a firm must shut down if its average revenue is?",
+   "options": {
+    "A": "greater than average cost",
+    "B": "less than average variable cost",
+    "C": "equal to the minimum average cost",
+    "D": "equal to the average cost"
+   },
+   "answer": "B",
+   "explanation": "The key gives B.",
+   "topic": "Market structures",
+   "check": "In the long run a firm shuts down if average revenue is below average cost; \"below average variable cost\" (B, the source key) is the short-run rule. Check the original question."
+  },
+  {
+   "number": 19,
+   "text": "public limited liability companies are democratic in nature because?",
+   "options": {
+    "A": "government appointees are members of the board",
+    "B": "they are run by elected public officers",
+    "C": "electoral principles are adopted in the day-to-day management",
+    "D": "shareholders elect the board of directors"
+   },
+   "answer": "D",
+   "explanation": "Shareholders vote at the annual general meeting to elect the board of directors. That is why public companies are called democratic.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 20,
+   "text": "in the event of bankruptcy owners of joint-stock companies lose?",
+   "options": {
+    "A": "their private properties",
+    "B": "both company and private properties",
+    "C": "only the capital invested",
+    "D": "only their dividends"
+   },
+   "answer": "C",
+   "explanation": "Owners of joint-stock companies have limited liability: if the company fails they lose only the capital they invested, not their private property.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 21,
+   "text": "wholesalers play an important role in the distribution of goods and services because they?",
+   "options": {
+    "A": "are located very close to consumers",
+    "B": "finance both producers and retailers",
+    "C": "pass information on from retailers to consumers",
+    "D": "sell in small units to consumers"
+   },
+   "answer": "B",
+   "explanation": "Wholesalers buy in bulk and pay producers early, and give credit to retailers. So they help finance both producers and retailers.",
+   "topic": "Distributive trade"
+  },
+  {
+   "number": 22,
+   "text": "if workers at the school canteen sell during the holidays, this is an example of?",
+   "options": {
+    "A": "structural unemployment",
+    "B": "frictional unemployment",
+    "C": "seasonal unemployment",
+    "D": "residual unemployment"
+   },
+   "answer": "C",
+   "explanation": "Work that stops at certain times of the year, like a school canteen during holidays, causes seasonal unemployment.",
+   "topic": "Labour market"
+  },
+  {
+   "number": 23,
+   "text": "positive checks as envisaged by Thamos Malthus can be prevented if",
+   "options": {
+    "A": "date rate is reduced",
+    "B": "marriage is abolished",
+    "C": "more hospitals are built",
+    "D": "more restraint is adopted"
+   },
+   "answer": "D",
+   "explanation": "Malthus said population growth is held back by positive checks (famine, disease, war) unless people use preventive checks such as moral restraint (late marriage, fewer children).",
+   "topic": "Population"
+  },
+  {
+   "number": 24,
+   "text": "which of the following factors is not a reason for farmer's unstable incomes",
+   "options": {
+    "A": "dependence on too many crops",
+    "B": "poor storage facilities",
+    "C": "adverse weather condition",
+    "D": "recession in the world economy"
+   },
+   "answer": "A",
+   "explanation": "Poor storage, bad weather and world recessions all make farm incomes unstable. Growing many crops spreads risk and makes income more stable, so it is not a cause.",
+   "topic": "Agriculture"
+  },
+  {
+   "number": 25,
+   "text": "local firms can help in reducing unemployment in a country when?",
+   "options": {
+    "A": "land acquisition becomes centralized",
+    "B": "imports of substitutes are reduced",
+    "C": "waste in the firm is eliminated",
+    "D": "subsidies to firms are decreased"
+   },
+   "answer": "B",
+   "explanation": "If fewer foreign substitutes are imported, people buy local goods instead. Local firms then produce more and hire more workers.",
+   "topic": "Labour market"
+  },
+  {
+   "number": 26,
+   "text": "an industry is described as a group of firms",
+   "options": {
+    "A": "that provides jobs for many people",
+    "B": "which uses advance technology in production",
+    "C": "which produces similar products",
+    "D": "that provides jobs for few people"
+   },
+   "answer": "C",
+   "explanation": "An industry is a group of firms producing similar products, such as the cement industry.",
+   "topic": "Industrialisation"
+  },
+  {
+   "number": 27,
+   "text": "The largest component of national income in developing countries consist of?",
+   "options": {
+    "A": "profits",
+    "B": "profit and rent",
+    "C": "rent",
+    "D": "wages and salaries"
+   },
+   "answer": "D",
+   "explanation": "In developing countries most income is earned as wages and salaries, so they are the largest part of national income.",
+   "topic": "National income"
+  },
+  {
+   "number": 28,
+   "text": "A baker bought flour and other ingredients for \\$250.00, spent \\$52.00 on distribution, sold the bread for \\$320.00. the value added by the baker is?",
+   "options": {
+    "A": "\\$302.00",
+    "B": "\\$52.00",
+    "C": "\\$18.00",
+    "D": "\\$622.00"
+   },
+   "answer": "C",
+   "explanation": "Value added = sales - cost of bought-in inputs. Treating the distribution spending as bought-in services: 320 - 250 - 52 = \\$18.00.",
+   "topic": "National income"
+  },
+  {
+   "number": 29,
+   "text": "in a country with large population of full-time housewives, national income",
+   "options": {
+    "A": "will be composed of goods produced by women",
+    "B": "figures will be grossly over-stated",
+    "C": "statistics will be difficult to calculate",
+    "D": "figures will be grossly under-stated"
+   },
+   "answer": "D",
+   "explanation": "Work done by full-time housewives is not paid, so it is not counted in national income. National income is therefore understated.",
+   "topic": "National income"
+  },
+  {
+   "number": 30,
+   "text": "demand pull inflation is likely to be caused by?",
+   "options": {
+    "A": "an increase in the cost of factors inputs",
+    "B": "increase in the income tax rate",
+    "C": "increase in bank lending rates",
+    "D": "increasingly large budget deficit"
+   },
+   "answer": "A",
+   "explanation": "The key gives A.",
+   "topic": "Money and inflation",
+   "check": "A large budget deficit adds to demand and causes demand-pull inflation (D). Rising input costs (A, the source key) cause cost-push inflation. Check the original key."
+  },
+  {
+   "number": 31,
+   "text": "Holding money to take care of contigencies is?",
+   "options": {
+    "A": "a speculative motive",
+    "B": "a transaction motive",
+    "C": "a precautionary motive",
+    "D": "an expansionary motive"
+   },
+   "answer": "C",
+   "explanation": "Holding money for emergencies (contingencies) is the precautionary motive.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 32,
+   "text": "if a housewife has meat and tomatoes, she must find someone who wants meat and has tomatoes to give. this concept is described as?",
+   "options": {
+    "A": "opportunity cost",
+    "B": "scale of preference",
+    "C": "complementary demand",
+    "D": "double of coincidence of wants"
+   },
+   "answer": "D",
+   "explanation": "In barter each person must have what the other wants. This need is called the double coincidence of wants.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 33,
+   "text": "the stock exchange is an example of the?",
+   "options": {
+    "A": "labour market",
+    "B": "money market",
+    "C": "commodity market",
+    "D": "capital market"
+   },
+   "answer": "D",
+   "explanation": "The stock exchange deals in long-term securities such as shares and bonds, so it is part of the capital market.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 34,
+   "text": "what happens when the central bank increases bank rate in an economy",
+   "options": {
+    "A": "borrowing is discouraged",
+    "B": "customers increase their borrowing",
+    "C": "banks can increase their lending",
+    "D": "money supply increases"
+   },
+   "answer": "A",
+   "explanation": "A higher bank rate makes all loans dearer, so people and firms borrow less.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 35,
+   "text": "income is redistributed when the rich are progressively taxed and?",
+   "options": {
+    "A": "more private schools are established",
+    "B": "subsidy is provided on petroleum products",
+    "C": "more public goods are provided",
+    "D": "farmers are given guaranteed prices"
+   },
+   "answer": "C",
+   "explanation": "Taxing the rich more and using the money for public goods (schools, hospitals, roads) that everyone uses moves income from rich to poor.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 36,
+   "text": "in order to increase revenue, government should tax commodities for which demand is?",
+   "options": {
+    "A": "perfectly price inelastic",
+    "B": "price inelastic",
+    "C": "price elastic",
+    "D": "unitary elastic"
+   },
+   "answer": "A",
+   "explanation": "With perfectly inelastic demand, people buy the same amount after the tax, so the government gets the most revenue.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 37,
+   "text": "which of the following activities will not lead to economic growth?",
+   "options": {
+    "A": "massive importation of capital goods",
+    "B": "intensive capital formation locally",
+    "C": "use of modern technology",
+    "D": "massive importation of consumer goods"
+   },
+   "answer": "D",
+   "explanation": "Capital goods, local capital formation and modern technology raise future output. Importing lots of consumer goods does not add to productive capacity.",
+   "topic": "Development and planning"
+  },
+  {
+   "number": 38,
+   "text": "the poorer the country, the larger the percentage of labour force engaged in?",
+   "options": {
+    "A": "Agricultural",
+    "B": "mining",
+    "C": "trading",
+    "D": "manufacturing"
+   },
+   "answer": "A",
+   "explanation": "In poorer countries most of the labour force works in agriculture.",
+   "topic": "Development and planning"
+  },
+  {
+   "number": 39,
+   "text": "which of the following measure can be adopted to stabilize the external value of the local currency?",
+   "options": {
+    "A": "reduce the volume of export",
+    "B": "increase the demand for imports",
+    "C": "increase domestic money supply",
+    "D": "reduce the demand for imports"
+   },
+   "answer": "D",
+   "explanation": "Lower demand for imports means less demand for foreign currency, which supports the external value of the local currency.",
+   "topic": "International trade"
+  },
+  {
+   "number": 40,
+   "text": "which of the following is not a measure for reducing balance of payments deficits?",
+   "options": {
+    "A": "export drive",
+    "B": "reducing tarriffs",
+    "C": "adding to export goods",
+    "D": "increasing local production"
+   },
+   "answer": "B",
+   "explanation": "Export drives and more local production help reduce a deficit. Reducing tariffs makes imports cheaper and increases them, so it makes the deficit worse.",
+   "topic": "International trade"
+  },
+  {
+   "number": 41,
+   "text": "Nations engage in international trade because of difference in?",
+   "options": {
+    "A": "absolute cost",
+    "B": "comparative cost",
+    "C": "fixed cost",
+    "D": "variable cost"
+   },
+   "answer": "B",
+   "explanation": "Countries trade because their comparative costs differ: each can make some goods at a lower opportunity cost than others.",
+   "topic": "International trade"
+  },
+  {
+   "number": 42,
+   "text": "one advantage of international trade is that",
+   "options": {
+    "A": "prices of goods become stable",
+    "B": "countries become self-sufficient",
+    "C": "goods consumed are produced at a very high cost",
+    "D": "it makes possible the consumption of variety of goods"
+   },
+   "answer": "D",
+   "explanation": "Trade lets people consume a wider variety of goods, including those their own country cannot produce.",
+   "topic": "International trade"
+  },
+  {
+   "number": 43,
+   "text": "which of the following forms of economic integration is a member nation free to impose duty against",
+   "options": {
+    "A": "custom union",
+    "B": "free trade area",
+    "C": "common market",
+    "D": "economic community"
+   },
+   "answer": "D",
+   "explanation": "The key gives D.",
+   "topic": "Economic integration",
+   "check": "In a free trade area each member sets its own duties against non-members (B). The source key says D. Check the original question and key."
+  },
+  {
+   "number": 44,
+   "text": "The International bank for reconstruction and development (IBRD) performs the following functions except?",
+   "options": {
+    "A": "granting long-term loans",
+    "B": "assisting with technical expertise",
+    "C": "reducing tariff among members",
+    "D": "developing human resource"
+   },
+   "answer": "C",
+   "explanation": "The IBRD gives long-term loans, technical help and supports human development. Reducing tariffs among members is the work of the WTO, not the IBRD.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 45,
+   "text": "An electrical engineer who is teaching physics in a secondary school is said to be",
+   "options": {
+    "A": "under-employed",
+    "B": "unemployed",
+    "C": "fully employed",
+    "D": "technically unemployed"
+   },
+   "answer": "A",
+   "explanation": "An electrical engineer teaching school physics is working below his skills, so he is under-employed.",
+   "topic": "Labour market"
+  },
+  {
+   "number": 46,
+   "text": "one benefit a country can derive from the extraction of crude oil is increase in?",
+   "options": {
+    "A": "population",
+    "B": "employment",
+    "C": "money",
+    "D": "demand for imports"
+   },
+   "answer": "B",
+   "explanation": "Oil extraction creates jobs in drilling, refining, transport and services, so employment increases.",
+   "topic": "Natural resources"
+  },
+  {
+   "number": 47,
+   "text": "which of the following cannot be classified as a natural resource",
+   "options": {
+    "A": "iron rod",
+    "B": "wild life",
+    "C": "solar energy",
+    "D": "gold"
+   },
+   "answer": "C",
+   "explanation": "The key gives C, solar energy.",
+   "topic": "Natural resources",
+   "check": "An iron rod (A) is man-made, so it is not a natural resource. Solar energy (C, the source key) is natural. Check the original key."
+  }
+ ]
+}

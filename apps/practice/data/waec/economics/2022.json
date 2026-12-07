@@ -1,0 +1,665 @@
+{
+ "exam": "waec",
+ "subject": "Economics",
+ "year": 2022,
+ "source": "myschool.ng WAEC Economics",
+ "questions": [
+  {
+   "number": 1,
+   "text": "The sufficient condition for a firm to be in equilibrium is that the",
+   "options": {
+    "A": "marginal revenue curve is above the average revenue curve",
+    "B": "marginal cost curve cuts the marginal revenue curve from below",
+    "C": "firm must show that it is profitable",
+    "D": "marginal cost must be equal to average revenue"
+   },
+   "answer": "B",
+   "explanation": "MC = MR is needed for profit maximisation. The sufficient condition is that MC cuts MR from below, so the firm is at a maximum, not a minimum.",
+   "topic": "Market structures"
+  },
+  {
+   "number": 2,
+   "text": "A minimum price legislation is also called",
+   "options": {
+    "A": "price ceiling",
+    "B": "price mechanism",
+    "C": "price control",
+    "D": "price floor"
+   },
+   "answer": "D",
+   "explanation": "A minimum price set by law is a price floor: the price may not fall below it.",
+   "topic": "Price determination"
+  },
+  {
+   "number": 3,
+   "text": "Which of the following factors is not a cause of change in demand? Changes in",
+   "options": {
+    "A": "the size of the population",
+    "B": "price of the commodity",
+    "C": "income distribution",
+    "D": "taste and fashion"
+   },
+   "answer": "B",
+   "explanation": "Population, income distribution and taste shift the demand curve (change in demand). A change in the good's own price only changes quantity demanded.",
+   "topic": "Demand"
+  },
+  {
+   "number": 4,
+   "text": "Cooperative societies are formed mainly to",
+   "options": {
+    "A": "break the monopolies of private companies",
+    "B": "encourage thrift and credit among members",
+    "C": "assist producers to maximize their profits",
+    "D": "promote and maintain the welfare of members"
+   },
+   "answer": "D",
+   "explanation": "Co-operatives are formed mainly to promote the welfare of their members, not to make the most profit.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 5,
+   "text": "If the quantity demanded of a commodity increases from 20 units to 30 units when there is an increase in price from \\$4.00 to \\$5.00, the elasticity of demand is",
+   "options": {
+    "A": "2.00",
+    "B": "0.50",
+    "C": "0.65",
+    "D": "2.50"
+   },
+   "answer": "A",
+   "explanation": "Change in quantity = 10 / 20 = 50%. Change in price = 1 / 4 = 25%. Elasticity = 50 / 25 = 2.00.",
+   "topic": "Demand"
+  },
+  {
+   "number": 6,
+   "text": "The use of the bank rate, cash ratio and open market operations constitute",
+   "options": {
+    "A": "monetary policy",
+    "B": "export policy",
+    "C": "fiscal policy",
+    "D": "import policy"
+   },
+   "answer": "A",
+   "explanation": "Bank rate, cash ratio and open market operations are tools the Central Bank uses to control money and credit: monetary policy.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 7,
+   "text": "Scale of preference shows",
+   "options": {
+    "A": "opportunity cost of goods consumed",
+    "B": "incomes of consumers in order of size",
+    "C": "utilities enjoyed by consumers",
+    "D": "consumer's wants in order of priority"
+   },
+   "answer": "D",
+   "explanation": "A scale of preference is a list of a person's wants arranged in order of importance (priority).",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 8,
+   "text": "Gross National Product (GNP) less the provision for the wear and tear of assets is the",
+   "options": {
+    "A": "net factor income",
+    "B": "net indirect taxes",
+    "C": "net national product",
+    "D": "net present value"
+   },
+   "answer": "C",
+   "explanation": "GNP minus depreciation (wear and tear of assets) is Net National Product.",
+   "topic": "National income"
+  },
+  {
+   "number": 9,
+   "text": "Which of the following factors is not a cause of diminishing returns?",
+   "options": {
+    "A": "Increase in variable inputs",
+    "B": "constant technology",
+    "C": "Land fragmentation",
+    "D": "Technological innovations"
+   },
+   "answer": "D",
+   "explanation": "Diminishing returns come from adding more variable inputs to fixed factors with constant technology. New technology works against diminishing returns, so it is not a cause.",
+   "topic": "Theory of production"
+  },
+  {
+   "number": 10,
+   "text": "In perfectly elastic supply, the supply curve",
+   "options": {
+    "A": "is vertical",
+    "B": "is horizontal",
+    "C": "slopes downward",
+    "D": "slopes upward"
+   },
+   "answer": "B",
+   "explanation": "Perfectly elastic supply means sellers will supply any amount at one price, so the curve is horizontal.",
+   "topic": "Supply"
+  },
+  {
+   "number": 11,
+   "text": "An example of transfer payments in national income accounting is",
+   "options": {
+    "A": "money transferred to another country",
+    "B": "transfer of funds from one bank to another",
+    "C": "unemployment allowance paid to the citizens",
+    "D": "the amount paid to a worker on transfer"
+   },
+   "answer": "C",
+   "explanation": "Unemployment allowance is paid without any work in return, so it is a transfer payment.",
+   "topic": "National income"
+  },
+  {
+   "number": 12,
+   "text": "Which of the following industries will add more value to primary products?",
+   "options": {
+    "A": "Construction industry",
+    "B": "Processing industry",
+    "C": "Mining industry",
+    "D": "Service industry"
+   },
+   "answer": "C",
+   "explanation": "The key gives C, mining.",
+   "topic": "Industrialisation",
+   "check": "Processing industries (B) add most value to primary products. The source key says mining (C). Check the original key."
+  },
+  {
+   "number": 13,
+   "text": "A consumer of a single commodity is in equilibrium when",
+   "options": {
+    "A": "his marginal utility is equal to zero",
+    "B": "he can equate his demand with price",
+    "C": "he equates marginal utility and price",
+    "D": "he can equate his marginal and total utilities"
+   },
+   "answer": "C",
+   "explanation": "With one good, the consumer is in equilibrium when the marginal utility of the last unit equals its price.",
+   "topic": "Consumer behaviour"
+  },
+  {
+   "number": 14,
+   "text": "Foreign investment and long term securities in the balance of payment accounts are recorded as",
+   "options": {
+    "A": "current account transaction",
+    "B": "capital account transaction",
+    "C": "balance of trade account transaction",
+    "D": "invisible balance account transaction"
+   },
+   "answer": "B",
+   "explanation": "Foreign investment and long-term securities are capital flows, recorded in the capital account.",
+   "topic": "International trade"
+  },
+  {
+   "number": 15,
+   "text": "A benefit that is present in all forms of economic integration is that",
+   "options": {
+    "A": "common agricultural policy is in place",
+    "B": "the size of the market is widened",
+    "C": "factors of production are free to move and be moved",
+    "D": "common currency is in use"
+   },
+   "answer": "C",
+   "explanation": "The key gives C.",
+   "topic": "Economic integration",
+   "check": "Not all forms of integration allow factor movement (C, the source key); a free trade area does not. A wider market (B) is common to all forms. Check the original key."
+  },
+  {
+   "number": 16,
+   "text": "The production of rice and yam on the same farmland is an example of",
+   "options": {
+    "A": "joint supply",
+    "B": "composite supply",
+    "C": "competitive supply",
+    "D": "market supply"
+   },
+   "answer": "A",
+   "explanation": "The key gives A, joint supply.",
+   "topic": "Supply",
+   "check": "Rice and yam on the same land compete for that land: competitive supply (C). The source key says joint supply (A). Check the original key."
+  },
+  {
+   "number": 17,
+   "text": "If the government imposes a minimum price on a commodity",
+   "options": {
+    "A": "market surplus occurs",
+    "B": "the market will be cleared in the short-run",
+    "C": "excess demand occurs",
+    "D": "government regulation is no longer needed"
+   },
+   "answer": "A",
+   "explanation": "A minimum price above equilibrium makes sellers offer more than buyers want, so a market surplus occurs.",
+   "topic": "Price determination"
+  },
+  {
+   "number": 18,
+   "text": "In manufacturing, division of labour may be hindered by",
+   "options": {
+    "A": "excessive demand for the product",
+    "B": "low level of technology",
+    "C": "excess supply of labour",
+    "D": "increase in the export of goods"
+   },
+   "answer": "B",
+   "explanation": "Division of labour needs machines and methods that split work into tasks. With low technology there is less room to divide labour.",
+   "topic": "Theory of production"
+  },
+  {
+   "number": 19,
+   "text": "The production cost that varies inversely with output is the",
+   "options": {
+    "A": "total fixed cost",
+    "B": "marginal cost",
+    "C": "average fixed cost",
+    "D": "average cost"
+   },
+   "answer": "D",
+   "explanation": "The key gives D, average cost.",
+   "topic": "Cost and revenue",
+   "check": "Average fixed cost (C) falls as output rises; it varies inversely with output. The source key says D. Check the original key."
+  },
+  {
+   "number": 20,
+   "text": "A firm that closes down will still incur",
+   "options": {
+    "A": "variable cost",
+    "B": "fixed cost",
+    "C": "total cost",
+    "D": "marginal cost"
+   },
+   "answer": "B",
+   "explanation": "Fixed costs, like rent and loan repayments, must still be paid even when the firm produces nothing.",
+   "topic": "Cost and revenue"
+  },
+  {
+   "number": 21,
+   "text": "A disadvantage of a jont-stock company is",
+   "options": {
+    "A": "unlimited liability",
+    "B": "limited liability",
+    "C": "lack of continuity when a shareholder dies",
+    "D": "limited control in management by shareholders"
+   },
+   "answer": "D",
+   "explanation": "Shareholders own the company but have little say in running it day to day. That limited control is a disadvantage.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 22,
+   "text": "The middlemen is responsible for",
+   "options": {
+    "A": "providing research facilities",
+    "B": "purchasing raw materials",
+    "C": "designing the product",
+    "D": "breaking the bulk"
+   },
+   "answer": "D",
+   "explanation": "Middlemen such as wholesalers buy in bulk and sell in smaller quantities: they break the bulk.",
+   "topic": "Distributive trade"
+  },
+  {
+   "number": 23,
+   "text": "A major function of the retailer is to",
+   "options": {
+    "A": "grant credit to the wholesaler",
+    "B": "break bulk and sell products in small units",
+    "C": "reduce cost of distribution",
+    "D": "generate demand for products through advertisement"
+   },
+   "answer": "B",
+   "explanation": "The retailer buys in bulk from the wholesaler and sells to consumers in small units.",
+   "topic": "Distributive trade"
+  },
+  {
+   "number": 24,
+   "text": "A positive effect of a rapid population increase is",
+   "options": {
+    "A": "an excessive budget deficit",
+    "B": "a reduction in standard of living",
+    "C": "a wider market for goods and services",
+    "D": "a higher dependency ratio"
+   },
+   "answer": "C",
+   "explanation": "More people means more buyers, so producers have a wider market for their goods and services.",
+   "topic": "Population"
+  },
+  {
+   "number": 25,
+   "text": "Which of the following factors may not affect the efficiency of labour?",
+   "options": {
+    "A": "Education and training",
+    "B": "Provision of welfare service",
+    "C": "Race and colour of workforce",
+    "D": "Quality of other factor inputs"
+   },
+   "answer": "C",
+   "explanation": "Education, welfare and the quality of other inputs affect efficiency. Race and colour do not.",
+   "topic": "Labour market"
+  },
+  {
+   "number": 26,
+   "text": "The type of unemployment found among workers who leave their jobs in search of other jobs is termed",
+   "options": {
+    "A": "seasonal unemployment",
+    "B": "structural unemployment",
+    "C": "frictional unemployment",
+    "D": "cyclical unemployment"
+   },
+   "answer": "C",
+   "explanation": "People who are between jobs, after leaving one to look for another, are frictionally unemployed.",
+   "topic": "Labour market"
+  },
+  {
+   "number": 27,
+   "text": "The main objective of marketing boards is to",
+   "options": {
+    "A": "accumulate revenue for government",
+    "B": "educate farmers on pricing of cash crops",
+    "C": "stabilize the incomes of cash crop farmers",
+    "D": "provide warehousing facilities"
+   },
+   "answer": "C",
+   "explanation": "Marketing boards were set up mainly to stabilise the incomes of cash crop farmers by paying steady prices.",
+   "topic": "Agriculture"
+  },
+  {
+   "number": 28,
+   "text": "The use of mass advertising media enable a firm to enjoy",
+   "options": {
+    "A": "managerial economies",
+    "B": "financial economies",
+    "C": "marketing economies",
+    "D": "welfare economies"
+   },
+   "answer": "C",
+   "explanation": "A large firm can afford mass advertising and spread its cost over many units: a marketing economy of scale.",
+   "topic": "Theory of production"
+  },
+  {
+   "number": 29,
+   "text": "Increasing national income without effective control of population size in a country can lead to",
+   "options": {
+    "A": "higher per capita income",
+    "B": "increase in poverty",
+    "C": "increased outflow of aid",
+    "D": "underutilization of resources"
+   },
+   "answer": "D",
+   "explanation": "The key gives D.",
+   "topic": "Population",
+   "check": "If population grows faster than national income, poverty can increase (B). The source key says D. Check the original key."
+  },
+  {
+   "number": 30,
+   "text": "An example of commodity money is",
+   "options": {
+    "A": "currency note",
+    "B": "mobile money",
+    "C": "cheques",
+    "D": "silver"
+   },
+   "answer": "D",
+   "explanation": "Commodity money is a good with its own value used as money, like silver or gold. Notes and cheques are not.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 31,
+   "text": "If inflation is anticipated, people may",
+   "options": {
+    "A": "save more money",
+    "B": "spend more money",
+    "C": "give out more loans",
+    "D": "spend less money"
+   },
+   "answer": "B",
+   "explanation": "If people expect prices to rise, they buy now before goods get dearer, so they spend more.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 32,
+   "text": "If the Central Bank increases its bank rate",
+   "options": {
+    "A": "many banks will shut down their operations",
+    "B": "customers will borrow more from banks",
+    "C": "the supply of money may be reduced",
+    "D": "interest charges by banks will fall"
+   },
+   "answer": "C",
+   "explanation": "A higher bank rate makes borrowing dearer, so banks lend less and the money supply may fall.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 33,
+   "text": "Commercial banks are different from development banks in that the latter",
+   "options": {
+    "A": "lend on short-term basis",
+    "B": "pay interest on current accounts only",
+    "C": "are mostly joint-stock companies",
+    "D": "do not deal in foreign currencies"
+   },
+   "answer": "D",
+   "explanation": "The key says development banks, unlike commercial banks, do not deal in foreign currencies. Development banks mainly give long-term loans for projects.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 34,
+   "text": "Fiscal policy measures imply a change in",
+   "options": {
+    "A": "only taxation to control aggregate demand",
+    "B": "bank rate to infulence lending",
+    "C": "only government expenditure to regulate an economy",
+    "D": "government revenue and expenditure to regulate an economy"
+   },
+   "answer": "D",
+   "explanation": "Fiscal policy uses both government revenue (taxes) and spending to regulate the economy.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 35,
+   "text": "If demand is perfectly inelastic, a tax imposed",
+   "options": {
+    "A": "is borne only by the producer",
+    "B": "is borne only by the consumer",
+    "C": "will have greater impact on the seller",
+    "D": "will have no impact on the buyer"
+   },
+   "answer": "B",
+   "explanation": "With perfectly inelastic demand, buyers purchase the same amount whatever the price, so the seller passes the whole tax to the consumer.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 36,
+   "text": "Development planning focuses mainly on",
+   "options": {
+    "A": "allocation of resources by the entrepreneurs",
+    "B": "mapping out strategies by the government",
+    "C": "developing some areas of the country by the government",
+    "D": "deciding on which types of homes to build"
+   },
+   "answer": "B",
+   "explanation": "Development planning is government mapping out strategies to reach its economic goals.",
+   "topic": "Development and planning"
+  },
+  {
+   "number": 37,
+   "text": "Political instability hinders economic growth because it",
+   "options": {
+    "A": "scares many people from politics",
+    "B": "prevent politicians from playing effective politics",
+    "C": "discourage entrepreneurs generally",
+    "D": "encourages urban-rural migration"
+   },
+   "answer": "C",
+   "explanation": "Political instability makes the future uncertain, so entrepreneurs are afraid to invest.",
+   "topic": "Development and planning"
+  },
+  {
+   "number": 39,
+   "text": "An argument for the use of commercial policy rest on the need to",
+   "options": {
+    "A": "make imported goods affordable",
+    "B": "reduce domestic unemployment",
+    "C": "encourage the importation of non-essential goods",
+    "D": "make a country enjoy absolute advantage in production of all goods"
+   },
+   "answer": "D",
+   "explanation": "The key gives D.",
+   "topic": "International trade",
+   "check": "Commercial policy (tariffs, quotas) is usually argued for to protect local jobs (B). The source key says D, which is not possible. Check the original key."
+  },
+  {
+   "number": 40,
+   "text": "Which of the following measures can lead to an increase in exports?",
+   "options": {
+    "A": "Increase in export duties",
+    "B": "Increase in excise duties",
+    "C": "Depreciation of currency",
+    "D": "Total ban on imports"
+   },
+   "answer": "C",
+   "explanation": "When the currency depreciates, exports become cheaper for foreigners, so exports increase.",
+   "topic": "International trade"
+  },
+  {
+   "number": 41,
+   "text": "Given that a country's index of export price is 180 and that of import is 200, the terms of trade is",
+   "options": {
+    "A": "0.09",
+    "B": "2.00",
+    "C": "90.00",
+    "D": "380.00"
+   },
+   "answer": "C",
+   "explanation": "Terms of trade = export price index / import price index x 100 = 180 / 200 x 100 = 90.",
+   "topic": "International trade"
+  },
+  {
+   "number": 43,
+   "text": "The main function of the African Development Bank (AFDB) is to",
+   "options": {
+    "A": "promote free trade and development among members",
+    "B": "provide loans to finance balance of payment problems",
+    "C": "provide loans to members to finance viable projects",
+    "D": "help members overcome their internal problems"
+   },
+   "answer": "C",
+   "explanation": "The AfDB gives loans to member countries to finance viable development projects.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 44,
+   "text": "If petrol is no longer needed to produce energy, then demand for crude oil",
+   "options": {
+    "A": "will increase",
+    "B": "will remain constant",
+    "C": "may be limited to chemical industries",
+    "D": "will make producing countries richer"
+   },
+   "answer": "C",
+   "explanation": "If petrol were not needed for energy, crude oil would be wanted mainly for other uses, such as making chemicals and plastics.",
+   "topic": "Natural resources"
+  },
+  {
+   "number": 45,
+   "text": "There is unemployment of resources when production is",
+   "options": {
+    "A": "within the production possibility curve",
+    "B": "outside the production possibility curve",
+    "C": "along the production possibility curve",
+    "D": "adequate to meet market demand"
+   },
+   "answer": "A",
+   "explanation": "Production inside the production possibility curve means some resources are idle (unemployed).",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 46,
+   "text": "A major characteristic of natural resources is that they",
+   "options": {
+    "A": "are unlimited in supply",
+    "B": "have high cost of production",
+    "C": "are free gifts of nature",
+    "D": "do not command any price"
+   },
+   "answer": "C",
+   "explanation": "Natural resources are free gifts of nature: land, minerals, forests and water.",
+   "topic": "Natural resources"
+  },
+  {
+   "number": 47,
+   "text": "A major disadvantage of a capitalist economy is that it",
+   "options": {
+    "A": "leads to low production of goods and services",
+    "B": "requires large number of officials to operate",
+    "C": "considers individual consumers' satisfaction",
+    "D": "worsens income inequality among the citizens"
+   },
+   "answer": "D",
+   "explanation": "In capitalism the owners of capital earn more and more, so the gap between rich and poor widens.",
+   "topic": "Economic systems"
+  },
+  {
+   "number": 48,
+   "text": "The mining sector of an economy contributes 60% to the Gross Domestic Product(GDP). If the GDP is \\$540, what is the contribution of the mining sector?",
+   "options": {
+    "A": "\\$ 90.00",
+    "B": "\\$ 180.00",
+    "C": "\\$ 324.00",
+    "D": "\\$ 350.00"
+   },
+   "answer": "C",
+   "explanation": "Mining contribution = 60% of 540 = 0.6 x 540 = \\$324.00.",
+   "topic": "National income"
+  },
+  {
+   "number": 49,
+   "text": "The increase in the demand for a commodity may lead to a decrease in the demand for another if both are",
+   "options": {
+    "A": "in complementary demand",
+    "B": "of the same quality",
+    "C": "in composite demand",
+    "D": "in competitive demand"
+   },
+   "answer": "D",
+   "explanation": "If more of one good is demanded and less of another, they are substitutes, in competitive demand.",
+   "topic": "Demand"
+  },
+  {
+   "number": 50,
+   "text": "The demand curve for goods of ostentation is usually",
+   "options": {
+    "A": "negatively sloped",
+    "B": "positively sloped",
+    "C": "vertical",
+    "D": "horizontal"
+   },
+   "answer": "B",
+   "explanation": "Goods of ostentation (status goods) are wanted more when they are dearer, so their demand curve slopes upward (positively).",
+   "topic": "Demand"
+  },
+  {
+   "number": 51,
+   "text": "The supply curve of a locally-produced good may shift to the right if",
+   "options": {
+    "A": "there is an increase in taxes on inputs",
+    "B": "government increases subsidies",
+    "C": "rural-urban migration is encouraged",
+    "D": "the price of the commodity increases"
+   },
+   "answer": "D",
+   "explanation": "The key gives D.",
+   "topic": "Supply",
+   "check": "More subsidies (B) shift supply to the right; a rise in the good's own price (D, the source key) does not shift the curve. Check the original key."
+  },
+  {
+   "number": 52,
+   "text": "An increase in the price of commodity X led to a fall in the supply of commodity Y. Commodities X and Y are",
+   "options": {
+    "A": "competitive goods",
+    "B": "composite goods",
+    "C": "jointly supplied",
+    "D": "derived goods"
+   },
+   "answer": "A",
+   "explanation": "A higher price of X makes producers switch resources to X, so less Y is supplied. X and Y are in competitive supply.",
+   "topic": "Supply"
+  }
+ ]
+}

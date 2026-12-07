@@ -1,0 +1,615 @@
+{
+ "exam": "waec",
+ "subject": "Economics",
+ "year": 2015,
+ "source": "myschool.ng WAEC Economics",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Economics is regarded as a science because it?",
+   "options": {
+    "A": "studies laws that govern human behaviour",
+    "B": "uses scientific method to explain human behaviour",
+    "C": "makes use of controlled experiments to explain human behaviour",
+    "D": "makes use of machines to study human behaviour"
+   },
+   "answer": "B",
+   "explanation": "Economics is a science because it uses the scientific method: it observes facts, forms theories and tests them to explain human behaviour.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 2,
+   "text": "which of the following can be described as land",
+   "options": {
+    "A": "forest",
+    "B": "diamond",
+    "C": "roads",
+    "D": "crude oil"
+   },
+   "answer": "C",
+   "explanation": "The key gives C, roads.",
+   "topic": "Factors of production",
+   "check": "Forest, diamond and crude oil are all land (natural resources); roads are man-made capital. The source key C fits only if the question was \"which cannot be described as land\". Check the original question."
+  },
+  {
+   "number": 3,
+   "text": "An outward shift of the production possibility curve shows that?",
+   "options": {
+    "A": "production is shifting to the left",
+    "B": "resources are under-utilized",
+    "C": "economic growth has taken place",
+    "D": "factors of production are moving outward"
+   },
+   "answer": "D",
+   "explanation": "The key gives D.",
+   "topic": "Scope of economics",
+   "check": "An outward shift of the PPC shows economic growth (C). The source key says D. Check the original key."
+  },
+  {
+   "number": 4,
+   "text": "The following constitute the criteria for identifying an economic system except?",
+   "options": {
+    "A": "ownership of resources",
+    "B": "scarcity of resources",
+    "C": "method of decision making",
+    "D": "motivation for production"
+   },
+   "answer": "B",
+   "explanation": "Economic systems are told apart by who owns resources, how decisions are made and why people produce. Scarcity exists in every system, so it does not tell them apart.",
+   "topic": "Economic systems"
+  },
+  {
+   "number": 5,
+   "text": "A disadvantage of the mean as measure of central tendency is that?",
+   "options": {
+    "A": "is affected by extreme values",
+    "B": "can only be used for continuous data",
+    "C": "cannot be used to measure the qualities of a population",
+    "D": "cannot be determined in group data"
+   },
+   "answer": "A",
+   "explanation": "The mean uses every value, so one very large or very small value (an extreme value) can pull it up or down.",
+   "topic": "Tools of economic analysis"
+  },
+  {
+   "number": 6,
+   "text": "which of the following is not an effect of many middlemen in the chain of production",
+   "options": {
+    "A": "shortage of commodities",
+    "B": "low retail prices",
+    "C": "hoarding of goods",
+    "D": "high retail prices"
+   },
+   "answer": "B",
+   "explanation": "Many middlemen raise prices and may hoard goods, causing shortages. They do not lead to low retail prices.",
+   "topic": "Distributive trade"
+  },
+  {
+   "number": 7,
+   "text": "If the price of flour rises, then bread",
+   "options": {
+    "A": "demand curve will shift to the left while supply curve will shift to the right",
+    "B": "supply curve will shift to the left",
+    "C": "supply curve will shift to the right",
+    "D": "demand curve will shift to the right while supply curve remains unchanged"
+   },
+   "answer": "B",
+   "explanation": "Flour is an input for bread. When flour costs more, bakers supply less bread at each price, so the supply curve of bread shifts left.",
+   "topic": "Supply"
+  },
+  {
+   "number": 8,
+   "text": "which of the following is not a reason for abnormal demand",
+   "options": {
+    "A": "price of the commodity",
+    "B": "goods of ostentation",
+    "C": "giffen goods",
+    "D": "rare commodity"
+   },
+   "answer": "A",
+   "explanation": "Abnormal demand comes from goods of ostentation, Giffen goods and rare goods. The ordinary price of a commodity is not a reason for abnormal demand.",
+   "topic": "Demand"
+  },
+  {
+   "number": 9,
+   "text": "increase in production subsidies will shift",
+   "options": {
+    "A": "the demand curve to the left",
+    "B": "the supply curve to the right",
+    "C": "both the supply demand curves to the left",
+    "D": "supply curve to the left and demand curve to the right"
+   },
+   "answer": "B",
+   "explanation": "A subsidy lowers producers' costs, so they supply more at every price. The supply curve shifts to the right.",
+   "topic": "Supply"
+  },
+  {
+   "number": 10,
+   "text": "The market supply curve slopes upward from left to right indicating that?",
+   "options": {
+    "A": "producers pay high taxes",
+    "B": "two commodities can be supplied at the same time",
+    "C": "at a lower price, less is supplied",
+    "D": "at a lower price, more is supplied and demanded"
+   },
+   "answer": "C",
+   "explanation": "An upward-sloping supply curve means that at a lower price less is supplied, and at a higher price more is supplied.",
+   "topic": "Supply"
+  },
+  {
+   "number": 11,
+   "text": "if a given change in price brings a proportionately larger change in quantity demanded, the",
+   "options": {
+    "A": "demand is relatively price elastic",
+    "B": "demand is relatively price inelastic",
+    "C": "price elasticity of demand is unitary",
+    "D": "price elasticity of demand is constant"
+   },
+   "answer": "A",
+   "explanation": "If quantity demanded changes by a bigger percentage than price, demand is price elastic.",
+   "topic": "Demand"
+  },
+  {
+   "number": 12,
+   "text": "Government revenue will increase if taxes are levied on goods with?",
+   "options": {
+    "A": "perfectly elastic demand",
+    "B": "fairly elastic demand",
+    "C": "perfectly inelastic demand",
+    "D": "unitary elastic demand"
+   },
+   "answer": "C",
+   "explanation": "With perfectly inelastic demand, people buy the same amount whatever the price, so a tax does not reduce sales and brings in the most revenue.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 13,
+   "text": "if the price of a commodity Z falls and a consumer buys less of it, then commodity Z is a",
+   "options": {
+    "A": "necessity",
+    "B": "good of ostentation",
+    "C": "normal good",
+    "D": "giffen good"
+   },
+   "answer": "B",
+   "explanation": "Buying less when the price falls is abnormal. For goods of ostentation (status goods), a lower price makes them less attractive to show-off buyers.",
+   "topic": "Demand"
+  },
+  {
+   "number": 14,
+   "text": "In order to calculate total utility (TU) from given levels of marginal utility (MU), one has to?",
+   "options": {
+    "A": "subtract MU from TU",
+    "B": "Add MU from the various levels",
+    "C": "multiply MU by the initial TU",
+    "D": "Divide current MU by previous MU"
+   },
+   "answer": "B",
+   "explanation": "Total utility is the sum of the marginal utilities of all the units consumed, so you add the MU at each level.",
+   "topic": "Consumer behaviour"
+  },
+  {
+   "number": 15,
+   "text": "which of the following will not affect the market price of a commodity",
+   "options": {
+    "A": "increase in demand",
+    "B": "change in taste",
+    "C": "intersection of demand and supply",
+    "D": "increase in supply"
+   },
+   "answer": "C",
+   "explanation": "Changes in demand, taste or supply move the market price. The point where demand and supply meet is just where the price is set; it is not a force that changes it.",
+   "topic": "Price determination"
+  },
+  {
+   "number": 16,
+   "text": "All the following are methods of determing prices except?",
+   "options": {
+    "A": "maximum pricing",
+    "B": "rationing",
+    "C": "minimum pricing",
+    "D": "auctioning"
+   },
+   "answer": "D",
+   "explanation": "The key gives D, auctioning.",
+   "topic": "Price determination",
+   "check": "Rationing (B) shares out goods; it does not determine prices. Auctioning (D, the source key) does set prices. Check the original key."
+  },
+  {
+   "number": 17,
+   "text": "The law of diminishing marginal returns relate to?",
+   "options": {
+    "A": "total utility",
+    "B": "average utility",
+    "C": "total product",
+    "D": "marginal utility"
+   },
+   "answer": "D",
+   "explanation": "The key gives D, marginal utility.",
+   "topic": "Theory of production",
+   "check": "Diminishing marginal returns is about output (total product, C). The source key says D (marginal utility). Check the original key."
+  },
+  {
+   "number": 18,
+   "text": "Total cost is obtain by?",
+   "options": {
+    "A": "adding up the marginal cost at each level",
+    "B": "dividing the total cost of output at each level",
+    "C": "adding up the average variable cost at each level",
+    "D": "adding up the total variable cost and total fixed cost"
+   },
+   "answer": "D",
+   "explanation": "Total cost = total fixed cost + total variable cost.",
+   "topic": "Cost and revenue"
+  },
+  {
+   "number": 19,
+   "text": "By adding all the marginal products at each level of employment of the variable input, we obtain a value equal to",
+   "options": {
+    "A": "average product",
+    "B": "total product",
+    "C": "average variable cost",
+    "D": "total cost"
+   },
+   "answer": "B",
+   "explanation": "Total product is the sum of the marginal products of all the units of the variable input employed.",
+   "topic": "Theory of production"
+  },
+  {
+   "number": 20,
+   "text": "which of the following curves is not U shaped",
+   "options": {
+    "A": "marginal cost curve",
+    "B": "average fixed cost curve",
+    "C": "average total cost curve",
+    "D": "average variable cost"
+   },
+   "answer": "B",
+   "explanation": "Average fixed cost keeps falling as output rises, because the same fixed cost is spread over more units. It is not U-shaped.",
+   "topic": "Cost and revenue"
+  },
+  {
+   "number": 21,
+   "text": "which of the following business organisations is likely to experience disagreements between management and shareholders",
+   "options": {
+    "A": "co-operative society",
+    "B": "sole trader",
+    "C": "partnership",
+    "D": "joint-stock company"
+   },
+   "answer": "D",
+   "explanation": "In a joint-stock company the owners (shareholders) and the managers are different people, so they may disagree. In the other forms the owners usually manage.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 22,
+   "text": "which of the following is not a method of controlling monopoly",
+   "options": {
+    "A": "preventing mergers",
+    "B": "indigenization",
+    "C": "privatization",
+    "D": "imposing high profit tax"
+   },
+   "answer": "A",
+   "explanation": "The key gives A, preventing mergers.",
+   "topic": "Market structures",
+   "check": "Preventing mergers (A, the source key) is a way to control monopoly. Indigenisation (B) is not. Check the original key."
+  },
+  {
+   "number": 23,
+   "text": "which of the following features distinguishes a public limited company from a private limited company",
+   "options": {
+    "A": "perpetual existence",
+    "B": "limited liability",
+    "C": "legal entity",
+    "D": "sales of shares to the public"
+   },
+   "answer": "D",
+   "explanation": "Both types have limited liability, perpetual existence and are legal entities. Only a public limited company may sell shares to the general public.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 24,
+   "text": "Inflation may occur if there is?",
+   "options": {
+    "A": "excess supply over demand",
+    "B": "increase in productivity",
+    "C": "excessive demand with limited supply",
+    "D": "increased government spending in a depressed economy"
+   },
+   "answer": "C",
+   "explanation": "When demand is greater than the goods available, prices are pulled up. This is demand-pull inflation.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 25,
+   "text": "Frictional unemployment occurs when?",
+   "options": {
+    "A": "there is a change in the technique of production",
+    "B": "job seekers lack information where jobs exist",
+    "C": "bad weather prevents work from progressing",
+    "D": "job seekers have disabilities"
+   },
+   "answer": "B",
+   "explanation": "Frictional unemployment happens when people are between jobs, often because they do not know where the vacancies are.",
+   "topic": "Labour market"
+  },
+  {
+   "number": 26,
+   "text": "which of the following will increase the demand for labour",
+   "options": {
+    "A": "Increase wage rate",
+    "B": "labour's demand for output",
+    "C": "low wage rate",
+    "D": "low marginal productivity"
+   },
+   "answer": "C",
+   "explanation": "Firms hire more workers when wages are low, because labour is cheaper. So a low wage rate increases the quantity of labour demanded.",
+   "topic": "Labour market"
+  },
+  {
+   "number": 27,
+   "text": "one reason for low agrictural productivity in most west African countries is that?",
+   "options": {
+    "A": "farmers are not capable of producing cash crops",
+    "B": "it does not provide income to farmers with large families",
+    "C": "farmers find it difficult getting help from financial institutions",
+    "D": "it is not the only source of raw materials for agro-based industries"
+   },
+   "answer": "C",
+   "explanation": "Most West African farmers cannot get loans from banks, so they cannot buy machines, fertiliser or improved seeds. This keeps productivity low.",
+   "topic": "Agriculture"
+  },
+  {
+   "number": 28,
+   "text": "The movement of labour from one grade to an entirely different grade is an example of?",
+   "options": {
+    "A": "industrial labour mobility",
+    "B": "horizontal occupational mobility",
+    "C": "vertical occupational mobility",
+    "D": "geographical mobility"
+   },
+   "answer": "C",
+   "explanation": "Moving to an entirely different grade or level of job, such as from clerk to manager, is vertical occupational mobility.",
+   "topic": "Labour market"
+  },
+  {
+   "number": 29,
+   "text": "which of the following is not a strong basis for trade unions demand for higher wages",
+   "options": {
+    "A": "company is making higher profit",
+    "B": "productivity of workers has increased",
+    "C": "members of the union have high qualifications",
+    "D": "commodity produced by the workers is very essential"
+   },
+   "answer": "C",
+   "explanation": "Higher profits, higher productivity and essential output all justify higher pay. Members' qualifications alone are a weaker basis, since pay depends on what the job is worth to the firm.",
+   "topic": "Labour market"
+  },
+  {
+   "number": 30,
+   "text": "The difference between the gross domestic product (GDP) and gross national product (GNP) IS?",
+   "options": {
+    "A": "depreciation",
+    "B": "transfer payment",
+    "C": "net income from abroad",
+    "D": "direct taxes"
+   },
+   "answer": "C",
+   "explanation": "GNP = GDP + net income from abroad. So the difference between them is net income from abroad.",
+   "topic": "National income"
+  },
+  {
+   "number": 31,
+   "text": "location of firms of an industry is not influenced by?",
+   "options": {
+    "A": "availability of raw material",
+    "B": "existence of other firms",
+    "C": "nearness to the source of money supply",
+    "D": "government policy"
+   },
+   "answer": "B",
+   "explanation": "The key gives B, the existence of other firms.",
+   "topic": "Industrialisation",
+   "check": "Location is not influenced by \"nearness to the source of money supply\" (C). The source key says B, but nearby firms do influence location. Check the original key."
+  },
+  {
+   "number": 32,
+   "text": "In national income accounting, the term ''net'' is used to indicate that a value-----",
+   "options": {
+    "A": "includes income of foreigners",
+    "B": "includes income of citizens",
+    "C": "includes depreciation",
+    "D": "excludes depreciation"
+   },
+   "answer": "D",
+   "explanation": "\"Net\" means after taking away depreciation (capital consumption). For example NNP = GNP - depreciation.",
+   "topic": "National income"
+  },
+  {
+   "number": 33,
+   "text": "which of the following best describes token money?",
+   "options": {
+    "A": "money in the vaults of commercial banks",
+    "B": "currency and coins in circulation",
+    "C": "money with face value higher than its material content",
+    "D": "coins and notes made of poor quality material"
+   },
+   "answer": "C",
+   "explanation": "Token money has a face value higher than the value of the material it is made of, like coins and paper notes.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 34,
+   "text": "In developing countries, a larger percentage of the labour force is employed in the",
+   "options": {
+    "A": "trade sector",
+    "B": "tertiary sector",
+    "C": "primary sector",
+    "D": "secondary sector"
+   },
+   "answer": "C",
+   "explanation": "In developing countries most people work in the primary sector, mainly farming.",
+   "topic": "Development and planning"
+  },
+  {
+   "number": 35,
+   "text": "An industry is best described as",
+   "options": {
+    "A": "firm that sells a set of closely related commodities",
+    "B": "a factory that produces different lines of product",
+    "C": "a group of firms that sells a closely related set of products",
+    "D": "industrial concern that is into production and selling of goods"
+   },
+   "answer": "D",
+   "explanation": "The key gives D.",
+   "topic": "Industrialisation",
+   "check": "An industry is a group of firms selling closely related products (C). The source key says D. Check the original key."
+  },
+  {
+   "number": 36,
+   "text": "The main item traded on a stock exchange market is",
+   "options": {
+    "A": "treasury bills",
+    "B": "travellers cheque",
+    "C": "foreign currencies",
+    "D": "new shares"
+   },
+   "answer": "D",
+   "explanation": "The stock exchange is where shares and other securities are bought and sold.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 37,
+   "text": "The proportion of commercial banks' total assets kept in the form of highly liquid assets is known as",
+   "options": {
+    "A": "demand deposit",
+    "B": "fixed deposit",
+    "C": "cash ratio",
+    "D": "moral suasion"
+   },
+   "answer": "A",
+   "explanation": "The key gives A, demand deposit.",
+   "topic": "Financial institutions",
+   "check": "The share of assets kept as liquid assets is the cash (liquidity) ratio (C). The source key says A. Check the original key."
+  },
+  {
+   "number": 38,
+   "text": "which of the following is not an objective of economic planning",
+   "options": {
+    "A": "need to direct economic development of the country towards the desired direction",
+    "B": "desire to ensure a sustained cultural development of the country",
+    "C": "desire to widen the gap between developing countries and the developed world",
+    "D": "management of scarce resources in the face of unlimited wants of the citizens"
+   },
+   "answer": "C",
+   "explanation": "Planning aims to guide development and manage scarce resources. Widening the gap with rich countries is the opposite of what planning wants.",
+   "topic": "Development and planning"
+  },
+  {
+   "number": 39,
+   "text": "In order to control inflation, the government should",
+   "options": {
+    "A": "reduce the cost of borrowing",
+    "B": "buy securities in the open market",
+    "C": "adopt restrictive monetary policy",
+    "D": "discourage savings"
+   },
+   "answer": "C",
+   "explanation": "Restrictive monetary policy, like raising interest rates, reduces borrowing and spending, which slows inflation. Cheaper borrowing and buying securities would add to inflation.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 40,
+   "text": "when the demand for foreign exchange exceeds its supply, the value of the domestic currency",
+   "options": {
+    "A": "appreciates",
+    "B": "depreciates",
+    "C": "remains inchanged",
+    "D": "expands"
+   },
+   "answer": "B",
+   "explanation": "When more people want foreign currency than is available, foreign currency becomes dearer. The home currency is worth less: it depreciates.",
+   "topic": "International trade"
+  },
+  {
+   "number": 41,
+   "text": "The export of west A frican countries are mostly composed of",
+   "options": {
+    "A": "service",
+    "B": "raw materials",
+    "C": "manufactured goods",
+    "D": "consumer goods"
+   },
+   "answer": "B",
+   "explanation": "West African exports are mostly raw materials such as cocoa, crude oil, cotton and minerals.",
+   "topic": "International trade"
+  },
+  {
+   "number": 42,
+   "text": "A concious effort of government to achieve a specific set of goals is?",
+   "options": {
+    "A": "economic planning",
+    "B": "economic development",
+    "C": "economic growth",
+    "D": "economic target"
+   },
+   "answer": "A",
+   "explanation": "Economic planning is a deliberate effort by government to reach specific economic goals over a period.",
+   "topic": "Development and planning"
+  },
+  {
+   "number": 43,
+   "text": "A country has favourable terms of trade when the prices of her",
+   "options": {
+    "A": "exports rises relative to the price of her imports",
+    "B": "exports falls relative to the price of her imports",
+    "C": "imports rise faster than the prices of imports",
+    "D": "imports and exports move in the same direction"
+   },
+   "answer": "A",
+   "explanation": "Terms of trade are favourable when export prices rise relative to import prices.",
+   "topic": "International trade"
+  },
+  {
+   "number": 44,
+   "text": "The abolition of all forms of trade barriers among member countries while maintaining common external tariffs against non members is a feature of a",
+   "options": {
+    "A": "free trade",
+    "B": "custom union",
+    "C": "common market",
+    "D": "economic union"
+   },
+   "answer": "D",
+   "explanation": "The key gives D, economic union.",
+   "topic": "Economic integration",
+   "check": "Free trade among members with a common external tariff is a customs union (B). The source key says D. Check the original key."
+  },
+  {
+   "number": 45,
+   "text": "In order to correct adverse balance of payments problem, government should?",
+   "options": {
+    "A": "reduce tariffs",
+    "B": "increase subsidies on exports",
+    "C": "increase tax on local industries",
+    "D": "reduce personal income tax"
+   },
+   "answer": "B",
+   "explanation": "Export subsidies make exports cheaper abroad, so the country sells more and earns more foreign exchange. This helps fix a deficit.",
+   "topic": "International trade"
+  },
+  {
+   "number": 46,
+   "text": "which of the following is a benefit to a member country of World Bank?",
+   "options": {
+    "A": "easy access to long term loans",
+    "B": "management of foreign exchange",
+    "C": "mediating in labour dispute",
+    "D": "financing balance of payment deficit"
+   },
+   "answer": "A",
+   "explanation": "The World Bank (IBRD) gives member countries long-term loans for development projects.",
+   "topic": "International organisations"
+  }
+ ]
+}

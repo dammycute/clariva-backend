@@ -1,0 +1,612 @@
+{
+ "exam": "waec",
+ "subject": "Economics",
+ "year": 2013,
+ "source": "myschool.ng WAEC Economics",
+ "questions": [
+  {
+   "number": 1,
+   "text": "The action of government to forgo road construction in order to provide more health facilities denotes",
+   "options": {
+    "A": "sound economic decision",
+    "B": "opportunity cost",
+    "C": "practicable government policy",
+    "D": "scale of preference"
+   },
+   "answer": "B",
+   "explanation": "Health facilities were chosen and the roads were given up. The roads forgone are the opportunity cost of the choice.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 2,
+   "text": "In Economics , a market is defined as any",
+   "options": {
+    "A": "agreement made for consumers to buy all they need",
+    "B": "arrangement made for producers to sell all their goods",
+    "C": "agreement to sell commodities at low prices",
+    "D": "arrangement whereby the buyers and sellers are in contact"
+   },
+   "answer": "D",
+   "explanation": "In economics a market is any arrangement that brings buyers and sellers into contact to trade. It need not be a physical place.",
+   "topic": "Price determination"
+  },
+  {
+   "number": 3,
+   "text": "Which of the following is not a function of an insurance company?",
+   "options": {
+    "A": "pooling resources together against risks",
+    "B": "Mobilization of funds through premiums collected",
+    "C": "Encouragement of investment by security of capital",
+    "D": "collection of deposits from the public for investment"
+   },
+   "answer": "D",
+   "explanation": "Insurance companies pool risks, collect premiums and invest the funds. Taking deposits from the public is the work of banks.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 4,
+   "text": "A debenture holder earns",
+   "options": {
+    "A": "commission",
+    "B": "profits",
+    "C": "fixed interest",
+    "D": "quasi-rent"
+   },
+   "answer": "C",
+   "explanation": "A debenture is a loan to a company. The holder is a creditor and earns a fixed rate of interest, whether or not the company makes a profit.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 5,
+   "text": "All economic systems must decide what to produce because",
+   "options": {
+    "A": "resources are not available",
+    "B": "consumers want maximum satisfaction",
+    "C": "resources are limited in supply",
+    "D": "producers want maximum profit"
+   },
+   "answer": "C",
+   "explanation": "Resources are limited while wants are unlimited, so every economy must choose what to produce.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 6,
+   "text": "Trade between two countries is known as",
+   "options": {
+    "A": "bilateral trade.",
+    "B": "bilateria trade",
+    "C": "multilateral trade",
+    "D": "internal trade"
+   },
+   "answer": "A",
+   "explanation": "Trade between two countries is bilateral trade. Trade among many countries is multilateral.",
+   "topic": "International trade"
+  },
+  {
+   "number": 7,
+   "text": "In the balance of payments of a country, tourism is classified under",
+   "options": {
+    "A": "capital account",
+    "B": "invisible trade",
+    "C": "merchandise trade",
+    "D": "official reserves"
+   },
+   "answer": "B",
+   "explanation": "Tourism is a service, not a physical good, so it is recorded as invisible trade in the current account.",
+   "topic": "International trade"
+  },
+  {
+   "number": 8,
+   "text": "General rise in the price level induced by increased price of inputs is referred to as",
+   "options": {
+    "A": "run-away inflation",
+    "B": "cost -push inflation",
+    "C": "demand -pull inflation",
+    "D": "imported inflation"
+   },
+   "answer": "B",
+   "explanation": "When rising input costs (wages, fuel, raw materials) push up prices, it is cost-push inflation.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 9,
+   "text": "Which of the following is a function of merchant banks?",
+   "options": {
+    "A": "Acting as bankers' bank.",
+    "B": "Lending to the commercial banks as a last resort",
+    "C": "controlling inflation in the economy",
+    "D": "underwriting and issuing of shares"
+   },
+   "answer": "D",
+   "explanation": "Merchant banks help companies raise long-term funds, for example by underwriting and issuing shares. Banker's bank and lender of last resort are Central Bank roles.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 10,
+   "text": "A budget is balance when expected total revenue is",
+   "options": {
+    "A": "greater than expected expected expenditure",
+    "B": "less than total expenditure",
+    "C": "equal to expected expenditure",
+    "D": "greater than total expenditure"
+   },
+   "answer": "C",
+   "explanation": "A balanced budget is when expected revenue equals expected expenditure.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 11,
+   "text": "A co-operative society is a",
+   "options": {
+    "A": "finance house",
+    "B": "self -help business organization",
+    "C": "public corporation",
+    "D": "non-democratic business organization"
+   },
+   "answer": "B",
+   "explanation": "A co-operative society is a self-help business owned and run by its members for their common benefit, with one member one vote.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 12,
+   "text": "The value of money is effected by the",
+   "options": {
+    "A": "speculative motive",
+    "B": "price level",
+    "C": "precautionary motive",
+    "D": "intervention of development"
+   },
+   "answer": "B",
+   "explanation": "The value of money is what it can buy, so it depends on the general price level. When prices rise, the value of money falls.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 13,
+   "text": "Which of the following is a function of money?",
+   "options": {
+    "A": "Medium of Communication",
+    "B": "Measure of securities",
+    "C": "Store of Wealth",
+    "D": "Discounting bills of exchange"
+   },
+   "answer": "B",
+   "explanation": "The key gives B, \"measure of securities\".",
+   "topic": "Money and inflation",
+   "check": "\"Store of wealth\" (C) is a function of money. \"Measure of securities\" (B, the source key) is not. Check the original key."
+  },
+  {
+   "number": 14,
+   "text": "Which of the following is an asset of a commercial bank?",
+   "options": {
+    "A": "Reserve funds",
+    "B": "Shareholders capital",
+    "C": "Customers' deposits",
+    "D": "Treasury bills"
+   },
+   "answer": "D",
+   "explanation": "Treasury bills are investments the bank holds, so they are assets. Customers' deposits, reserve funds and shareholders' capital are liabilities of the bank.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 15,
+   "text": "An increase in the supply of a commodity X automatically results in an increase in the supply of another commodity Y. This is a cause of",
+   "options": {
+    "A": "elastic supply",
+    "B": "joint supply",
+    "C": "exceptional supply",
+    "D": "competitive supply"
+   },
+   "answer": "B",
+   "explanation": "When producing more of X automatically gives more of Y, the two are produced together. That is joint supply, like beef and hides.",
+   "topic": "Supply"
+  },
+  {
+   "number": 16,
+   "text": "Why would an individual increase his level of consumption during inflationary periods?",
+   "options": {
+    "A": "The real value of any amount saved falls over time",
+    "B": "Interest rates are generally low",
+    "C": "There are varieties of goods to buy",
+    "D": "Wages and salaries stagnate during inflation"
+   },
+   "answer": "A",
+   "explanation": "During inflation money loses value, so money saved buys less later. People prefer to spend now.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 17,
+   "text": "The type of monopoly that develops as a result of uneven distribution of resources is called",
+   "options": {
+    "A": "legal monopoly",
+    "B": "natural monopoly",
+    "C": "state monopoly",
+    "D": "international monopoly"
+   },
+   "answer": "A",
+   "explanation": "The key gives A, legal monopoly.",
+   "topic": "Market structures",
+   "check": "A monopoly from uneven spread of resources is a natural monopoly (B). The source key says A (legal). Check the original key."
+  },
+  {
+   "number": 18,
+   "text": "Goods which have to be paid for are known as",
+   "options": {
+    "A": "physical goods",
+    "B": "economic goods",
+    "C": "free goods",
+    "D": "intangible goods"
+   },
+   "answer": "B",
+   "explanation": "Economic goods are scarce and must be paid for. Free goods, like air, have no price.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 19,
+   "text": "Goods are said to be in competitive demand when they are",
+   "options": {
+    "A": "substitutes",
+    "B": "complementary",
+    "C": "jointly demanded",
+    "D": "identical"
+   },
+   "answer": "A",
+   "explanation": "Goods in competitive demand are substitutes: buying more of one means buying less of the other, like tea and coffee.",
+   "topic": "Demand"
+  },
+  {
+   "number": 20,
+   "text": "In the long term run factors of production are considered to be",
+   "options": {
+    "A": "at maximum",
+    "B": "fixed",
+    "C": "variable",
+    "D": "increasing"
+   },
+   "answer": "C",
+   "explanation": "In the long run the firm has time to change all its inputs, so all factors of production are variable.",
+   "topic": "Theory of production"
+  },
+  {
+   "number": 21,
+   "text": "Which of the following will enhance productivity in an economy?",
+   "options": {
+    "A": "The use of obsolete capital",
+    "B": "Technological change",
+    "C": "Expansion of land under cultivation",
+    "D": "An increase in the labour force"
+   },
+   "answer": "B",
+   "explanation": "Better technology lets the same inputs produce more output, which raises productivity. More land or labour raises total output, not output per unit of input.",
+   "topic": "Theory of production"
+  },
+  {
+   "number": 22,
+   "text": "Post harvest losses in West African countries can be reduced if",
+   "options": {
+    "A": "the land tenure system could be reformed",
+    "B": "more irrigation schemes could be provided",
+    "C": "better storage facilities could be provided",
+    "D": "erosion is controlled"
+   },
+   "answer": "C",
+   "explanation": "Much of the harvest rots or is eaten by pests after harvest. Good storage facilities reduce these post-harvest losses.",
+   "topic": "Agriculture"
+  },
+  {
+   "number": 23,
+   "text": "Which of the following best explains what to produce?",
+   "options": {
+    "A": "How much goods are to be produced",
+    "B": "The combination of resources to be used",
+    "C": "Which goods and services to be produced",
+    "D": "How many wants are to be satisfied"
+   },
+   "answer": "C",
+   "explanation": "\"What to produce\" is the choice of which goods and services to make, and in what quantities.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 24,
+   "text": "The demand for money is described as a",
+   "options": {
+    "A": "competitive demand",
+    "B": "joint demand",
+    "C": "derived demand",
+    "D": "composite demand"
+   },
+   "answer": "C",
+   "explanation": "The key calls the demand for money derived demand: money is wanted for what it can buy, not for itself.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 25,
+   "text": "Which of the following is the main outcome of a trade union's interference with the wage rate? Wages are",
+   "options": {
+    "A": "lowered but more employment opportunities are created",
+    "B": "lowered but employment level remains unchanged",
+    "C": "increased and employment levels are unchanged",
+    "D": "increased but employment levels are reduced"
+   },
+   "answer": "C",
+   "explanation": "The key says wages rise and employment does not change.",
+   "topic": "Labour market",
+   "check": "If a union pushes wages above the market level, employment usually falls (D). The source key says C. Check the original key."
+  },
+  {
+   "number": 26,
+   "text": "The introduction of tariffs and quotas",
+   "options": {
+    "A": "reduce th prices of imports",
+    "B": "increase the demand for locally made goods",
+    "C": "discourage domestic industries from becoming more efficient",
+    "D": "reduce the prices of locally made goods"
+   },
+   "answer": "B",
+   "explanation": "Tariffs and quotas make imports dearer or scarce, so people turn to locally made goods and demand for them rises.",
+   "topic": "International trade"
+  },
+  {
+   "number": 27,
+   "text": "A government that wants to get more revenue will increase the tax on commodities with a",
+   "options": {
+    "A": "high price elasticity of demand",
+    "B": "low price elasticity of demand",
+    "C": "high income elasticity of demand",
+    "D": "low income elasticity of demand"
+   },
+   "answer": "B",
+   "explanation": "If demand has low price elasticity, people keep buying after the tax raises the price, so the tax brings in more revenue.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 28,
+   "text": "Which of the following is involved in the money market?",
+   "options": {
+    "A": "Building society",
+    "B": "Development banks",
+    "C": "Commercial banks",
+    "D": "Stock exchange"
+   },
+   "answer": "C",
+   "explanation": "Commercial banks deal in short-term loans and funds, so they are part of the money market. Building societies, development banks and the stock exchange deal in long-term funds (capital market).",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 29,
+   "text": "Demand pull inflation can aptly be described as",
+   "options": {
+    "A": "inflation induced by rising costs of production",
+    "B": "reduction in government expenditure",
+    "C": "persistent rise in prices due to increase in expenditure",
+    "D": "massive importation of goods from a country with hyper inflation"
+   },
+   "answer": "C",
+   "explanation": "Demand-pull inflation is a continuing rise in prices caused by total spending growing faster than output: \"too much money chasing too few goods\".",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 30,
+   "text": "In order to develop the banking habit of rural dwellers, the traditional money lenders should be",
+   "options": {
+    "A": "proscribed",
+    "B": "legalized",
+    "C": "subsidized",
+    "D": "heavily taxed"
+   },
+   "answer": "C",
+   "explanation": "The key says traditional money lenders should be subsidised.",
+   "topic": "Financial institutions",
+   "check": "The source key says money lenders should be subsidised (C). That seems an odd way to build a banking habit. Check the original key."
+  },
+  {
+   "number": 31,
+   "text": "All rates of interest in a country are influenced by the",
+   "options": {
+    "A": "bank rate",
+    "B": "population growth rate",
+    "C": "wage rate",
+    "D": "mortgage rate"
+   },
+   "answer": "A",
+   "explanation": "The bank rate (the Central Bank's lending rate) sets the base for other interest rates in the country.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 32,
+   "text": "Exchange control is a weapon used in regulating",
+   "options": {
+    "A": "barter trade",
+    "B": "stock exchange",
+    "C": "foreign trade",
+    "D": "internal trade"
+   },
+   "answer": "C",
+   "explanation": "Exchange control limits the buying and selling of foreign currency, so it is used to regulate foreign trade.",
+   "topic": "International trade"
+  },
+  {
+   "number": 33,
+   "text": "When the marginal product is negative,the total product will be",
+   "options": {
+    "A": "constant",
+    "B": "at a maximum",
+    "C": "increasing",
+    "D": "decreasing"
+   },
+   "answer": "D",
+   "explanation": "Marginal product is the change in total product. If it is negative, adding a worker lowers total output, so total product is decreasing.",
+   "topic": "Theory of production"
+  },
+  {
+   "number": 34,
+   "text": "Physical productivity is affected by all the under listed factors except the",
+   "options": {
+    "A": "state of technology",
+    "B": "quantity of inputs",
+    "C": "quality of inputs",
+    "D": "price of output"
+   },
+   "answer": "D",
+   "explanation": "Physical output depends on technology and on the quantity and quality of inputs. The price the output sells for does not change how much is physically produced.",
+   "topic": "Theory of production"
+  },
+  {
+   "number": 35,
+   "text": "If a commodity has a high marginal utility, its market price will be",
+   "options": {
+    "A": "stable",
+    "B": "high",
+    "C": "zero",
+    "D": "constant"
+   },
+   "answer": "C",
+   "explanation": "The key gives C, zero.",
+   "topic": "Consumer behaviour",
+   "check": "A good with high marginal utility usually has a high price (B). The source key says zero (C). Check the original key."
+  },
+  {
+   "number": 36,
+   "text": "Price fluctuation is a feature of",
+   "options": {
+    "A": "common market",
+    "B": "imperfect market",
+    "C": "supermarkets",
+    "D": "market failure"
+   },
+   "answer": "B",
+   "explanation": "The key says price fluctuation is a feature of an imperfect market.",
+   "topic": "Market structures"
+  },
+  {
+   "number": 37,
+   "text": "Which of the following statements is not a feature of a monopoly?",
+   "options": {
+    "A": "Seller is allowed to fix his own price",
+    "B": "Buyers and sellers are price takers",
+    "C": "New entrances are restricted",
+    "D": "There is only one seller of the commodity"
+   },
+   "answer": "B",
+   "explanation": "A monopolist sets its own price; it is a price maker. Being a price taker is a feature of perfect competition, not monopoly.",
+   "topic": "Market structures"
+  },
+  {
+   "number": 38,
+   "text": "The following are advantages of sole proprietorship except",
+   "options": {
+    "A": "quick and easy decision-making",
+    "B": "keeping its business affairs private",
+    "C": "assurance of raising huge capital for expansion",
+    "D": "high level of commitment"
+   },
+   "answer": "C",
+   "explanation": "A sole proprietor has only personal savings and small loans, so raising large capital is hard. Quick decisions, privacy and commitment are its advantages.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 39,
+   "text": "Which of the following controls a limited liability company?",
+   "options": {
+    "A": "the general manager",
+    "B": "the managing director",
+    "C": "tax payers",
+    "D": "the board of directors"
+   },
+   "answer": "B",
+   "explanation": "The key gives B, the managing director.",
+   "topic": "Business organisations",
+   "check": "A limited company is controlled by its board of directors (D). The source key says the managing director (B). Check the original key."
+  },
+  {
+   "number": 40,
+   "text": "Given that Qd = 80 - 2p where Qd is quantity demanded and P is the price, what quantity would be demanded when the price (P) is \\$3?",
+   "options": {
+    "A": "86 units",
+    "B": "80 units",
+    "C": "76 units",
+    "D": "74 units"
+   },
+   "answer": "D",
+   "explanation": "Qd = 80 - 2P = 80 - 2(3) = 80 - 6 = 74 units.",
+   "topic": "Demand"
+  },
+  {
+   "number": 41,
+   "text": "The main advantage of large scale production is that",
+   "options": {
+    "A": "unit cost of production falls",
+    "B": "decision -making is quick",
+    "C": "worker-managemnet relationship is improved",
+    "D": "the quality of the product increases"
+   },
+   "answer": "A",
+   "explanation": "Large-scale production gives economies of scale, so the cost of producing each unit falls.",
+   "topic": "Theory of production"
+  },
+  {
+   "number": 42,
+   "text": "Which of the following items is not included in measuring national income by the income approach?",
+   "options": {
+    "A": "Profits of companies",
+    "B": "Rents on property",
+    "C": "Student's grants and scholarships",
+    "D": "Wages and salaries of public servants"
+   },
+   "answer": "C",
+   "explanation": "Student grants and scholarships are transfer payments: no goods or services are produced in return. They are left out of national income.",
+   "topic": "National income"
+  },
+  {
+   "number": 43,
+   "text": "Gold, diamond, iron ore and limestone are collectively referred to as",
+   "options": {
+    "A": "human resources",
+    "B": "mineral resources",
+    "C": "artificial resources",
+    "D": "forest resources"
+   },
+   "answer": "B",
+   "explanation": "Gold, diamond, iron ore and limestone are dug from the ground, so they are mineral resources.",
+   "topic": "Natural resources"
+  },
+  {
+   "number": 44,
+   "text": "Points outside a production possibility curve indicate",
+   "options": {
+    "A": "unattainable production levels",
+    "B": "attainable production levels",
+    "C": "inefficient, but attainable production levels",
+    "D": "optimum production levels"
+   },
+   "answer": "A",
+   "explanation": "Points outside the production possibility curve need more resources than the economy has, so they cannot be reached with current resources and technology.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 45,
+   "text": "The International Bank for Reconstruction and Development (IBRD) is important to developing nations because it",
+   "options": {
+    "A": "gives aid for defence",
+    "B": "offers loans for public projects",
+    "C": "offers aid to finance private projects",
+    "D": "gives loans for legal proceedings"
+   },
+   "answer": "B",
+   "explanation": "The IBRD (World Bank) lends to governments of developing countries for projects such as roads, power and water.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 46,
+   "text": "Which of the following can be used to calculate the price elasticity of demand?",
+   "options": {
+    "A": "$\\frac{\\text{percentage change in quatity demand}}{\\text{percentage change in price}}$",
+    "B": "$\\frac{\\text{percentage change in price}}{\\text{percentage change inquantity demand}}$",
+    "C": "$\\frac{\\text{percentage change in quality demand}}{\\text{percentage change in income}}$",
+    "D": "$\\frac{\\text{percentage change in income}}{\\text{percentage change in quantity demand}}$"
+   },
+   "answer": "A",
+   "explanation": "Price elasticity of demand = percentage change in quantity demanded divided by percentage change in price.",
+   "topic": "Demand"
+  }
+ ]
+}

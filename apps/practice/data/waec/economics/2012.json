@@ -1,0 +1,652 @@
+{
+ "exam": "waec",
+ "subject": "Economics",
+ "year": 2012,
+ "source": "myschool.ng WAEC Economics",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Which of the following problems arises where there are more than one technically possible methods of production",
+   "options": {
+    "A": "Where to produce",
+    "B": "for whom to produce",
+    "C": "how to produce",
+    "D": "what to produce"
+   },
+   "answer": "C",
+   "explanation": "\"How to produce\" is the problem of choosing the method of production, for example labour-intensive or capital-intensive, when more than one method is possible.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 2,
+   "text": "Visible balance is also known as",
+   "options": {
+    "A": "terms of trade",
+    "B": "balance of payments",
+    "C": "balance of trade",
+    "D": "capital balance"
+   },
+   "answer": "C",
+   "explanation": "The visible balance compares exports and imports of goods only. It is also called the balance of trade.",
+   "topic": "International trade"
+  },
+  {
+   "number": 3,
+   "text": "A shift in the demand curve indicates",
+   "options": {
+    "A": "exceptional demand",
+    "B": "change in demand",
+    "C": "change in quantity demanded",
+    "D": "elasticity of demand"
+   },
+   "answer": "B",
+   "explanation": "A shift of the whole demand curve is a change in demand, caused by something other than the good's own price, such as income. A move along the curve is a change in quantity demanded.",
+   "topic": "Demand"
+  },
+  {
+   "number": 4,
+   "text": "If a 6% decrease in price results in more than 6% decrease in quantity supplied, supply can be regarded as",
+   "options": {
+    "A": "elastic",
+    "B": "unitary elastic",
+    "C": "perfectly inelastic",
+    "D": "perfectly elastic"
+   },
+   "answer": "A",
+   "explanation": "Quantity changed by more than 6% when price changed by 6%. The percentage change in quantity is bigger than the change in price, so supply is elastic.",
+   "topic": "Supply"
+  },
+  {
+   "number": 5,
+   "text": "A condition for consumer utility maximization is",
+   "options": {
+    "A": "equality of the ratio of marginal utilities and the ratio of prices",
+    "B": "equality of the ratio of average utilities and the ratio of prices",
+    "C": "equality of the marginal utility to total utility ratio for both commodities",
+    "D": "total utility and marginal utility must be zero"
+   },
+   "answer": "A",
+   "explanation": "With two goods, satisfaction is greatest when MUx / MUy = Px / Py, that is, the ratio of marginal utilities equals the ratio of prices.",
+   "topic": "Consumer behaviour"
+  },
+  {
+   "number": 6,
+   "text": "Which of the following best describes the mode? the",
+   "options": {
+    "A": "observation with the highest frequency",
+    "B": "average of two middle numbers",
+    "C": "item that occupies the middle position",
+    "D": "difference of two extreme values"
+   },
+   "answer": "A",
+   "explanation": "The mode is the value that appears most often, the one with the highest frequency.",
+   "topic": "Tools of economic analysis"
+  },
+  {
+   "number": 7,
+   "text": "Where a commodity takes an insignificant proportion of the consumer's income, demand for it will be",
+   "options": {
+    "A": "unitary elastic",
+    "B": "price inelastic",
+    "C": "fairly elatic",
+    "D": "income inelastic"
+   },
+   "answer": "D",
+   "explanation": "The key says demand will be income inelastic: a small item's demand hardly changes when income changes.",
+   "topic": "Demand",
+   "check": "A good that takes a tiny share of income usually has price-inelastic demand (B). The source key says D (income inelastic). Check the original key."
+  },
+  {
+   "number": 8,
+   "text": "A demand schedule shows the quantities of goods that are",
+   "options": {
+    "A": "bought at given price at a time",
+    "B": "supplied at given prices at a time",
+    "C": "produced at given prices at a time",
+    "D": "reserved for future consumption"
+   },
+   "answer": "A",
+   "explanation": "A demand schedule is a table showing the quantities buyers will buy at different prices at a given time.",
+   "topic": "Demand"
+  },
+  {
+   "number": 9,
+   "text": "The demand curve for a commodity is downward sloping because the consumer will pay",
+   "options": {
+    "A": "less as the marginal utility falls",
+    "B": "more as the marginal utility falls",
+    "C": "less as the total utility falls",
+    "D": "more as the average utility falls"
+   },
+   "answer": "C",
+   "explanation": "The key ties the downward slope to falling utility: as utility falls with each extra unit, the consumer will pay less for more.",
+   "topic": "Demand",
+   "check": "The usual reason is that the consumer pays less as marginal utility falls (A). The source key says C (total utility falls). Check the original key."
+  },
+  {
+   "number": 10,
+   "text": "A decrease in the demand for a product X resulted in a decrease in the demand for another product Y. The demand for X and Y is",
+   "options": {
+    "A": "derived",
+    "B": "composite",
+    "C": "joint",
+    "D": "competitive"
+   },
+   "answer": "C",
+   "explanation": "When less of X is wanted, less of Y is wanted too, because they are used together (like cars and petrol). That is joint (complementary) demand.",
+   "topic": "Demand"
+  },
+  {
+   "number": 11,
+   "text": "Any price below the equilibrium price will lead to",
+   "options": {
+    "A": "increase in supply",
+    "B": "excess demand",
+    "C": "equality of demand and supply",
+    "D": "decreases in demand"
+   },
+   "answer": "B",
+   "explanation": "Below the equilibrium price, buyers want more than sellers offer, so there is excess demand (a shortage).",
+   "topic": "Price determination"
+  },
+  {
+   "number": 12,
+   "text": "The allocation of goods and services in a free market economy is performed by",
+   "options": {
+    "A": "the price system",
+    "B": "the banking system",
+    "C": "the central planning body",
+    "D": "government budgets"
+   },
+   "answer": "A",
+   "explanation": "In a free market economy the price system (market forces of demand and supply) decides what is produced and who gets it.",
+   "topic": "Economic systems"
+  },
+  {
+   "number": 13,
+   "text": "Given the demand function Qd = 20 - ½P, what is Qd when P is \\$12?",
+   "options": {
+    "A": "6 units",
+    "B": "10 units",
+    "C": "12 units",
+    "D": "14 units"
+   },
+   "answer": "D",
+   "explanation": "Qd = 20 - ½P = 20 - ½(12) = 20 - 6 = 14 units.",
+   "topic": "Demand"
+  },
+  {
+   "number": 14,
+   "text": "If a particular consumer derives total utility of 22 utils having consumed 4 units of a given product, his average utility will be",
+   "options": {
+    "A": "88 utils",
+    "B": "18 utils",
+    "C": "5.5 utils",
+    "D": "3.5 utils"
+   },
+   "answer": "C",
+   "explanation": "Average utility = total utility / number of units = 22 / 4 = 5.5 utils.",
+   "topic": "Consumer behaviour"
+  },
+  {
+   "number": 15,
+   "text": "The law of diminishing marginal utility applies to a",
+   "options": {
+    "A": "firm which minimizes cost",
+    "B": "consumer who maximizes satisfaction",
+    "C": "producer who maximizes marginal product",
+    "D": "consumer who minimizes total utility"
+   },
+   "answer": "B",
+   "explanation": "Diminishing marginal utility is about a consumer: each extra unit gives less extra satisfaction. It explains how a consumer maximises satisfaction.",
+   "topic": "Consumer behaviour"
+  },
+  {
+   "number": 16,
+   "text": "why is the law of diminishing returns a short run phenomenon?",
+   "options": {
+    "A": "all inputs are fixed",
+    "B": "all inputs are variable",
+    "C": "some outputs are variable",
+    "D": "some inputs are variable"
+   },
+   "answer": "A",
+   "explanation": "The key links diminishing returns to the short run, when not all inputs can change.",
+   "topic": "Theory of production",
+   "check": "Diminishing returns is short run because some inputs are fixed. The source key says A (\"all inputs are fixed\"), which is not right. Check the original options and key."
+  },
+  {
+   "number": 17,
+   "text": "Which of the following is capable of increasing the population of a country?",
+   "options": {
+    "A": "increase in birth rate",
+    "B": "increase in death rate",
+    "C": "poor medical facilities",
+    "D": "decrease in birth rate"
+   },
+   "answer": "A",
+   "explanation": "More births than before add more people, so a rise in the birth rate increases the population.",
+   "topic": "Population"
+  },
+  {
+   "number": 18,
+   "text": "In the firm's production process, marginal cost",
+   "options": {
+    "A": "falls continuously throughout",
+    "B": "falls and later rises",
+    "C": "remains unchanged throughout",
+    "D": "rises and later falls"
+   },
+   "answer": "D",
+   "explanation": "The key says marginal cost rises and later falls.",
+   "topic": "Cost and revenue",
+   "check": "Marginal cost normally falls and then rises (B, the U shape). The source key says D. Check the original key."
+  },
+  {
+   "number": 19,
+   "text": "If a firm's price is less than average cost but more than part of variable cost, the firm is covering",
+   "options": {
+    "A": "all of its fixed cost and variable cost",
+    "B": "all of its fixed cost and part of variable cost",
+    "C": "all of its variable cost and part of fixed cost",
+    "D": "part of its fixed cost and part of varible cost"
+   },
+   "answer": "A",
+   "explanation": "The key says the firm covers all of its fixed and variable cost.",
+   "topic": "Market structures",
+   "check": "If price is below average cost but above average variable cost, the firm covers all variable cost and part of fixed cost (C). The source key says A. Check the original question and key."
+  },
+  {
+   "number": 20,
+   "text": "An arrangement in which the debts of a company can only be paid from its own assets implies",
+   "options": {
+    "A": "unlimited liability",
+    "B": "transferred liability",
+    "C": "limited liability",
+    "D": "capital liability"
+   },
+   "answer": "C",
+   "explanation": "Limited liability means the company's debts can be paid only from its own assets; shareholders lose at most what they put in.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 21,
+   "text": "One reason why small scale businesses are very common in West Africa is that",
+   "options": {
+    "A": "they can easily float shares",
+    "B": "their management boards are easily formed",
+    "C": "their initial capital is easy to rise",
+    "D": "their dividened payments are very regular"
+   },
+   "answer": "C",
+   "explanation": "Small businesses need little money to start, so the starting capital is easy to raise. That is why they are common.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 22,
+   "text": "A public limited company could finance its operations through",
+   "options": {
+    "A": "government taxes",
+    "B": "equity shares",
+    "C": "dividend payments",
+    "D": "import duties"
+   },
+   "answer": "B",
+   "explanation": "A public limited company raises money by selling shares (equity) to the public. Taxes and import duties are government revenue, and dividends are payments out, not income.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 23,
+   "text": "The factor of production which takes the initiative in combining resources for production is known as",
+   "options": {
+    "A": "capital",
+    "B": "land",
+    "C": "entrepreneur",
+    "D": "labour"
+   },
+   "answer": "C",
+   "explanation": "The entrepreneur organises land, labour and capital, takes the risks and makes the decisions.",
+   "topic": "Factors of production"
+  },
+  {
+   "number": 24,
+   "text": "The type of monopoly that develops as a result of granting patent right is known as",
+   "options": {
+    "A": "natural monopoly",
+    "B": "state monopoly",
+    "C": "legal monopoly",
+    "D": "discriminating monopoly"
+   },
+   "answer": "C",
+   "explanation": "A patent is a legal right to be the only producer of an invention for a time, so it creates a legal monopoly.",
+   "topic": "Market structures"
+  },
+  {
+   "number": 25,
+   "text": "Which of the following is a function of a retailer?",
+   "options": {
+    "A": "Banking services",
+    "B": "Hoarding services",
+    "C": "Storage services",
+    "D": "Sales services"
+   },
+   "answer": "D",
+   "explanation": "Retailers sell goods to final consumers in small quantities, so sales services are their main function.",
+   "topic": "Distributive trade"
+  },
+  {
+   "number": 26,
+   "text": "`The difference between the number of immigrants and emigrants is",
+   "options": {
+    "A": "natural growth rate",
+    "B": "natural increase",
+    "C": "net migration",
+    "D": "census"
+   },
+   "answer": "C",
+   "explanation": "Net migration is the number of people coming into a country (immigrants) minus those leaving (emigrants).",
+   "topic": "Population"
+  },
+  {
+   "number": 27,
+   "text": "All of the following is the features of optimum population except",
+   "options": {
+    "A": "full employment of available resources",
+    "B": "unlimited amount of unexploited resources",
+    "C": "maximum per capita production and income",
+    "D": "high standard of living"
+   },
+   "answer": "B",
+   "explanation": "At the optimum population, resources are fully used and output per head is highest. Having lots of unused resources describes under-population.",
+   "topic": "Population"
+  },
+  {
+   "number": 28,
+   "text": "The financial institution that specializes in risk spreading is called",
+   "options": {
+    "A": "an investment bank",
+    "B": "a development bank",
+    "C": "an insurance company",
+    "D": "the stockexchange"
+   },
+   "answer": "C",
+   "explanation": "Insurance companies collect small premiums from many people and pay the few who suffer losses. This spreads risk.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 29,
+   "text": "The following are means of reducing the population of a country except encouraging",
+   "options": {
+    "A": "emigration",
+    "B": "family planning",
+    "C": "early marriage",
+    "D": "sex education"
+   },
+   "answer": "C",
+   "explanation": "Early marriage gives women more years to have children, so it raises population. Emigration, family planning and sex education reduce it.",
+   "topic": "Population"
+  },
+  {
+   "number": 30,
+   "text": "Which of the following features best describes peasant agriculture in West Africa? It",
+   "options": {
+    "A": "specializes in the production of one crop",
+    "B": "involves the use of small farm holdings",
+    "C": "is a capital-intensive system of farming",
+    "D": "is mostly associated with tree crops"
+   },
+   "answer": "B",
+   "explanation": "Peasant farmers in West Africa work small plots of land with simple tools and little capital.",
+   "topic": "Agriculture"
+  },
+  {
+   "number": 31,
+   "text": "One of the problems facing industrial development in West African countries is",
+   "options": {
+    "A": "inadequate large market",
+    "B": "inadequate infrastructure",
+    "C": "inadequate supply of labour",
+    "D": "unavailability of natural resources"
+   },
+   "answer": "B",
+   "explanation": "Poor roads, power and water (inadequate infrastructure) raise costs and hold back industry in West Africa.",
+   "topic": "Industrialisation"
+  },
+  {
+   "number": 32,
+   "text": "In a situation where the finished product of an industry is fragile, bulky and perishable, such an industry should be located close to its",
+   "options": {
+    "A": "raw materials",
+    "B": "market",
+    "C": "labour supply",
+    "D": "power supply"
+   },
+   "answer": "B",
+   "explanation": "Fragile, bulky or perishable finished goods are costly or risky to move, so the industry is best located near its market.",
+   "topic": "Industrialisation"
+  },
+  {
+   "number": 33,
+   "text": "If Y = income, C = Consumption, I = Investment, X = Export and M = Import, then national income is",
+   "options": {
+    "A": "Y = C - I + (x +m0",
+    "B": "Y = C + I + (x + m)",
+    "C": "Y = C +I +(X - M)",
+    "D": "Y =C + I + (m - x)"
+   },
+   "answer": "C",
+   "explanation": "By the expenditure method, Y = C + I + G + (X - M). Of the options, Y = C + I + (X - M) is correct: net exports are exports minus imports.",
+   "topic": "National income"
+  },
+  {
+   "number": 34,
+   "text": "The national income is the",
+   "options": {
+    "A": "Gross Domestic Product at market prices",
+    "B": "Gross National product at factor cost",
+    "C": "Net National Product at factor cost",
+    "D": "Net National Product at market prices"
+   },
+   "answer": "B",
+   "explanation": "The key gives national income as GNP at factor cost.",
+   "topic": "National income",
+   "check": "National income is usually defined as Net National Product at factor cost (C). The source key says B. Check the original key."
+  },
+  {
+   "number": 35,
+   "text": "When depreciation is deducted from Gross National Product, the result is",
+   "options": {
+    "A": "total national income",
+    "B": "gross domestic product",
+    "C": "net national product",
+    "D": "net domestic product"
+   },
+   "answer": "C",
+   "explanation": "GNP minus depreciation (capital consumption) gives Net National Product (NNP).",
+   "topic": "National income"
+  },
+  {
+   "number": 36,
+   "text": "Mr Akpoti has meat and wants maize, while Mr, Adama has maize and wants meat.transation is possible because of",
+   "options": {
+    "A": "bank deposit",
+    "B": "joint demand",
+    "C": "scale of preference",
+    "D": "double coincidence of wants"
+   },
+   "answer": "D",
+   "explanation": "Each man has what the other wants, so the swap can happen. This is a double coincidence of wants, which barter needs.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 37,
+   "text": "Which of the following is not a form of money?",
+   "options": {
+    "A": "coins",
+    "B": "bank notes",
+    "C": "bank balance",
+    "D": "bank deposit"
+   },
+   "answer": "C",
+   "explanation": "The key treats a bank balance as not a form of money in itself, unlike coins, notes and deposits.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 38,
+   "text": "A price index as a statistic, measures",
+   "options": {
+    "A": "how the value of money changes over time",
+    "B": "the volume of currency in the economy",
+    "C": "the exchange rate of a country's currency",
+    "D": "the composition of goods and services"
+   },
+   "answer": "A",
+   "explanation": "A price index measures changes in the general price level, so it shows how the value of money changes over time.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 39,
+   "text": "The different between birth rate and death rate is known as",
+   "options": {
+    "A": "demographic transition",
+    "B": "natural growth rate",
+    "C": "migration rate",
+    "D": "fertility rate"
+   },
+   "answer": "B",
+   "explanation": "Birth rate minus death rate is the natural growth rate of the population.",
+   "topic": "Population"
+  },
+  {
+   "number": 40,
+   "text": "In open market operations, what the Central Banks sells or buys are",
+   "options": {
+    "A": "shares",
+    "B": "debentures",
+    "C": "securities",
+    "D": "equities"
+   },
+   "answer": "C",
+   "explanation": "In open market operations the Central Bank buys or sells government securities to change the money supply.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 41,
+   "text": "The following are reasons for failure of agricultural policies in West Africa except",
+   "options": {
+    "A": "vague policy statements",
+    "B": "negation of polices",
+    "C": "creation of agro-service stations",
+    "D": "provision of obsolete implements"
+   },
+   "answer": "C",
+   "explanation": "Vague policies, policies not carried out and obsolete tools all make agricultural policies fail. Creating agro-service centres helps farmers, so it is not a reason for failure.",
+   "topic": "Agriculture"
+  },
+  {
+   "number": 42,
+   "text": "A situation in which the estimated government revenue is less than the proposed expenditure for a given year can be described as",
+   "options": {
+    "A": "surplus budgeting",
+    "B": "supplementary budgeting",
+    "C": "balanced budgeting",
+    "D": "deficit budgeting"
+   },
+   "answer": "D",
+   "explanation": "A deficit budget is when planned spending is greater than expected revenue.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 43,
+   "text": "An excise tax is imposed on goods",
+   "options": {
+    "A": "smuggled into the country",
+    "B": "manufactured locally",
+    "C": "imported into the coutry",
+    "D": "seized by custom officials"
+   },
+   "answer": "B",
+   "explanation": "Excise tax is charged on goods manufactured locally. Import duties are on goods coming in.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 44,
+   "text": "Which of the following will not retard economic development in West Africa?",
+   "options": {
+    "A": "dependence on imports",
+    "B": "population control",
+    "C": "high level of illiteracy",
+    "D": "low level of savings"
+   },
+   "answer": "B",
+   "explanation": "Heavy imports, illiteracy and low savings slow development. Controlling population growth helps development, so it does not retard it.",
+   "topic": "Development and planning"
+  },
+  {
+   "number": 45,
+   "text": "When there is improvement in a country's terms of trade, it means that the country's",
+   "options": {
+    "A": "exports are cheaper relative to imports",
+    "B": "imports are cheaper relative to exports",
+    "C": "volume of imports has declined",
+    "D": "volume of exports has declined"
+   },
+   "answer": "B",
+   "explanation": "Terms of trade improve when export prices rise relative to import prices. Each unit of exports then buys more imports, so imports become cheaper relative to exports.",
+   "topic": "International trade"
+  },
+  {
+   "number": 46,
+   "text": "Which of the following is true about import substitution? it",
+   "options": {
+    "A": "helps in increasing exportation",
+    "B": "is meant to reduce exportation",
+    "C": "enables a country to curtail importation",
+    "D": "enables a country to improve on importation"
+   },
+   "answer": "C",
+   "explanation": "Import substitution means producing at home the goods that were imported, so the country can cut down on imports.",
+   "topic": "Industrialisation"
+  },
+  {
+   "number": 47,
+   "text": "Balance of payments problem can be corrected through",
+   "options": {
+    "A": "increasing foreign reserves",
+    "B": "increasing domestic borrowing",
+    "C": "import promotion strategies",
+    "D": "export promotion strategies"
+   },
+   "answer": "D",
+   "explanation": "Promoting exports earns more foreign exchange, which helps correct a balance of payments deficit.",
+   "topic": "International trade"
+  },
+  {
+   "number": 48,
+   "text": "One of the reasons why government may erect a trade barrier is to",
+   "options": {
+    "A": "control foreign currencies",
+    "B": "protect infant industries",
+    "C": "promote importation",
+    "D": "diverisify the economy"
+   },
+   "answer": "B",
+   "explanation": "Tariffs and quotas protect young (infant) home industries from foreign competition until they can compete.",
+   "topic": "International trade"
+  },
+  {
+   "number": 49,
+   "text": "Which of the following is not a function of the West African Development Bank?",
+   "options": {
+    "A": "Promotion of both private and public investments in member states",
+    "B": "Financing and executing projects in member states",
+    "C": "Promotion of social development of member states",
+    "D": "harmonization of oil prices to the advantage of member states"
+   },
+   "answer": "B",
+   "explanation": "The key gives B as the odd one out.",
+   "topic": "International organisations",
+   "check": "Harmonising oil prices (D) is not a function of the West African Development Bank; financing projects (B) is. The source key says B. Check the original key."
+  }
+ ]
+}

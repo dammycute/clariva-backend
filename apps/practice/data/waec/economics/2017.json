@@ -1,0 +1,625 @@
+{
+ "exam": "waec",
+ "subject": "Economics",
+ "year": 2017,
+ "source": "myschool.ng WAEC Economics",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Economics is regarded as a science because?",
+   "options": {
+    "A": "its issues can be easily verified by reference to facts",
+    "B": "it adopts scientific methods in making its analysis",
+    "C": "its issues are relevant for national development",
+    "D": "its subject matter studies human behaviour"
+   },
+   "answer": "B",
+   "explanation": "Economics is called a science because it uses scientific methods: observing, forming theories and testing them.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 2,
+   "text": "the opportunity cost of a worker going to the university is",
+   "options": {
+    "A": "tuition, fees and books",
+    "B": "boarding and lodging",
+    "C": "the wages given up to attend the university",
+    "D": "transportation and entertainment"
+   },
+   "answer": "C",
+   "explanation": "Opportunity cost is the next best thing given up. By going to university the worker gives up the wages he would have earned.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 3,
+   "text": "which of the following items is not an example of circulating capital",
+   "options": {
+    "A": "raw material",
+    "B": "money",
+    "C": "fuel",
+    "D": "machinery"
+   },
+   "answer": "D",
+   "explanation": "Circulating (working) capital is used up in one round of production, like raw materials, fuel and money. Machinery is fixed capital; it is used again and again.",
+   "topic": "Factors of production"
+  },
+  {
+   "number": 4,
+   "text": "in a market economy, the problem of what goods to produced is solved primarily by",
+   "options": {
+    "A": "directives of the government",
+    "B": "the pattern of consumers spending",
+    "C": "producers of consumer goods",
+    "D": "people producing what they want"
+   },
+   "answer": "B",
+   "explanation": "In a market economy consumers \"vote\" with their spending. What they buy tells producers what to make.",
+   "topic": "Economic systems"
+  },
+  {
+   "number": 5,
+   "text": "if the weight of five puppies in kilograms are 3.5, 3.0, 4.2, 5.0 and 4.3, then mean weight of the puppies is?",
+   "options": {
+    "A": "3.5 kg",
+    "B": "4.0 kg",
+    "C": "4.2 kg",
+    "D": "5.0 kg"
+   },
+   "answer": "B",
+   "explanation": "Total = 3.5 + 3.0 + 4.2 + 5.0 + 4.3 = 20.0 kg. Mean = 20.0 / 5 = 4.0 kg.",
+   "topic": "Tools of economic analysis"
+  },
+  {
+   "number": 6,
+   "text": "if the coefficient of cross elasticity of demand for goods Y and Z is positive, the two goods are?",
+   "options": {
+    "A": "complements",
+    "B": "substitutes",
+    "C": "luxurious",
+    "D": "inferior"
+   },
+   "answer": "B",
+   "explanation": "Positive cross elasticity means when the price of one rises, demand for the other rises too. People switch, so the goods are substitutes.",
+   "topic": "Demand"
+  },
+  {
+   "number": 7,
+   "text": "The difference between demand and wants is in the",
+   "options": {
+    "A": "desire for the commodity",
+    "B": "significance of the commodity",
+    "C": "ability to pay for the commodity",
+    "D": "economic value of the commodity"
+   },
+   "answer": "C",
+   "explanation": "A want is just a desire. Demand is a want backed by the ability (and willingness) to pay.",
+   "topic": "Demand"
+  },
+  {
+   "number": 8,
+   "text": "A demand curve parallel to the Y-axis indicates",
+   "options": {
+    "A": "fairly elastic demand",
+    "B": "perfectly elastic demand",
+    "C": "perfectly inelastic",
+    "D": "fairly inelastic demand"
+   },
+   "answer": "C",
+   "explanation": "A demand curve parallel to the Y-axis is vertical: quantity stays the same at every price. That is perfectly inelastic demand.",
+   "topic": "Demand"
+  },
+  {
+   "number": 9,
+   "text": "which of the following is an example of derived demand",
+   "options": {
+    "A": "textbook",
+    "B": "labour",
+    "C": "staple food",
+    "D": "mobile phone"
+   },
+   "answer": "B",
+   "explanation": "Labour is not wanted for itself but for the goods it helps produce. So the demand for labour is derived demand.",
+   "topic": "Labour market"
+  },
+  {
+   "number": 10,
+   "text": "A rightward shift in the supply curve of a commodity is brought about by an increase in?",
+   "options": {
+    "A": "the level of technology",
+    "B": "the price of the commodity",
+    "C": "cost of production",
+    "D": "taxation"
+   },
+   "answer": "B",
+   "explanation": "The key gives B.",
+   "topic": "Supply",
+   "check": "Better technology (A) shifts supply right; a change in the good's own price (B, the source key) only moves along the curve. Check the original key."
+  },
+  {
+   "number": 11,
+   "text": "Effective supply is the total amount of a commodity",
+   "options": {
+    "A": "from a single producer",
+    "B": "in the warehouse of producers",
+    "C": "offered for sale at a market place",
+    "D": "produced for the market"
+   },
+   "answer": "C",
+   "explanation": "Effective supply is the amount actually offered for sale in the market at a given price, not just what is produced or stored.",
+   "topic": "Supply"
+  },
+  {
+   "number": 12,
+   "text": "price elasticity of supply can be influenced by the following factors except?",
+   "options": {
+    "A": "time period",
+    "B": "cost of production",
+    "C": "size of consumer income",
+    "D": "nature of the product"
+   },
+   "answer": "D",
+   "explanation": "The key gives D.",
+   "topic": "Supply",
+   "check": "Consumer income (C) does not affect elasticity of supply; the nature of the product (D, the source key) does. Check the original key."
+  },
+  {
+   "number": 13,
+   "text": "increase in the supply of a product can be caused by?",
+   "options": {
+    "A": "change and taste and fashion of consumers",
+    "B": "increase in the income of consumers",
+    "C": "a fall in the cost of production",
+    "D": "increase in the price of a product"
+   },
+   "answer": "C",
+   "explanation": "If the cost of production falls, producers can supply more at every price, so supply increases (the curve shifts right).",
+   "topic": "Supply"
+  },
+  {
+   "number": 14,
+   "text": "a rational consumer will purchase a product whose price is?",
+   "options": {
+    "A": "greater than his marginal utility",
+    "B": "less than his marginal utility",
+    "C": "equal to his marginal utility",
+    "D": "equal to his total utility"
+   },
+   "answer": "C",
+   "explanation": "A rational consumer buys up to the point where the price equals the marginal utility of the last unit.",
+   "topic": "Consumer behaviour"
+  },
+  {
+   "number": 15,
+   "text": "parallel markets are usually the results of",
+   "options": {
+    "A": "excess supply",
+    "B": "the activities of rich individuals",
+    "C": "price legislation",
+    "D": "inadequate information"
+   },
+   "answer": "C",
+   "explanation": "When government fixes prices below equilibrium by law, shortages appear and goods are sold secretly at higher prices. This creates parallel (black) markets.",
+   "topic": "Price determination"
+  },
+  {
+   "number": 16,
+   "text": "Another term for equilibrium price is?",
+   "options": {
+    "A": "price floor",
+    "B": "demand price",
+    "C": "market clearing price",
+    "D": "satisfactory price"
+   },
+   "answer": "C",
+   "explanation": "At the equilibrium price all that is supplied is bought, so it is also called the market-clearing price.",
+   "topic": "Price determination"
+  },
+  {
+   "number": 17,
+   "text": "when a firm is enjoying internal economies of scale, its?",
+   "options": {
+    "A": "total cost of production is increasing",
+    "B": "average fixed cost is rising continuously",
+    "C": "average cost of production decreases as output increases",
+    "D": "average revenue and marginal revenue are decreasing"
+   },
+   "answer": "C",
+   "explanation": "Internal economies of scale mean the firm gets cheaper per unit as it grows, so average cost falls as output rises.",
+   "topic": "Theory of production"
+  },
+  {
+   "number": 18,
+   "text": "The specialization of labour enhances production because people?",
+   "options": {
+    "A": "can concentrate on all goods",
+    "B": "can efficiently produce their own needs",
+    "C": "can save time and produce more",
+    "D": "become experts in all areas of production"
+   },
+   "answer": "D",
+   "explanation": "The key gives D.",
+   "topic": "Theory of production",
+   "check": "Specialisation helps because people save time and produce more (C). Becoming experts \"in all areas\" (D, the source key) is wrong. Check the original key."
+  },
+  {
+   "number": 19,
+   "text": "which of the following can be added to a firm's profit to obtain total revenue",
+   "options": {
+    "A": "total variable cost",
+    "B": "total fixed cost",
+    "C": "marginal cost",
+    "D": "total revenue"
+   },
+   "answer": "D",
+   "explanation": "The key gives D.",
+   "topic": "Cost and revenue",
+   "check": "Profit + total cost = total revenue, but \"total cost\" is not an option in the source, and the key (D) is \"total revenue\" itself. Check the original options."
+  },
+  {
+   "number": 20,
+   "text": "The amount of money that a firm recieves from the sales of its output is called",
+   "options": {
+    "A": "total profit",
+    "B": "total revenue",
+    "C": "total cost",
+    "D": "average revenue"
+   },
+   "answer": "B",
+   "explanation": "Total revenue is all the money a firm receives from selling its output (price x quantity sold).",
+   "topic": "Cost and revenue"
+  },
+  {
+   "number": 21,
+   "text": "which of the following is trueof the monopolist",
+   "options": {
+    "A": "his average revenue curve is horizontal",
+    "B": "He determines both price and output",
+    "C": "his demand and marginal revenue curve are the same",
+    "D": "he determines either price or output"
+   },
+   "answer": "B",
+   "explanation": "A monopolist is a price maker. The key says he determines both price and output.",
+   "topic": "Market structures"
+  },
+  {
+   "number": 22,
+   "text": "Equity shares form the bulk of the capital of a?",
+   "options": {
+    "A": "private firm",
+    "B": "public company",
+    "C": "statutory company",
+    "D": "limited partnership"
+   },
+   "answer": "B",
+   "explanation": "A public company raises most of its capital by selling equity (ordinary) shares to the public.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 23,
+   "text": "if a state owned firm is sold through the stock market, the organisation becomes?",
+   "options": {
+    "A": "partnership",
+    "B": "private company",
+    "C": "public limited company",
+    "D": "public corporation"
+   },
+   "answer": "C",
+   "explanation": "Selling a state firm's shares to the public on the stock market turns it into a public limited company owned by shareholders.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 24,
+   "text": "The total number of people of working age who are willing and prepared to work at a given wage rate is the",
+   "options": {
+    "A": "labour force",
+    "B": "supply of labour",
+    "C": "demand of labour",
+    "D": "occupational demand for labour"
+   },
+   "answer": "A",
+   "explanation": "The labour force is all people of working age who are willing and able to work.",
+   "topic": "Labour market"
+  },
+  {
+   "number": 25,
+   "text": "A civil engineer who accepts to teach elementary science in a primary school because he cannot get a paid engineering job is an example of?",
+   "options": {
+    "A": "structural unemployment",
+    "B": "disguised unemployment",
+    "C": "residual unemployment",
+    "D": "frictional unemployment"
+   },
+   "answer": "A",
+   "explanation": "The key gives A, structural unemployment.",
+   "topic": "Labour market",
+   "check": "An engineer teaching primary science because he cannot find engineering work is disguised unemployment / under-employment (B). The source key says A. Check the original key."
+  },
+  {
+   "number": 26,
+   "text": "which of the following is an implication of a large population",
+   "options": {
+    "A": "decrease in crime rate",
+    "B": "increase in food supply",
+    "C": "decrease in standard of living",
+    "D": "decrease in cost of living"
+   },
+   "answer": "C",
+   "explanation": "If population grows faster than output, there is less to go round for each person, so the standard of living falls.",
+   "topic": "Population"
+  },
+  {
+   "number": 27,
+   "text": "The system of agriculture which involves the cultivation of crops and rearing of animals for family consumption only is termed?",
+   "options": {
+    "A": "peasant farming",
+    "B": "plantation agriculture",
+    "C": "commercial farming",
+    "D": "subsistent farming"
+   },
+   "answer": "D",
+   "explanation": "Subsistence farming produces crops and animals only for the family's own use, not for sale.",
+   "topic": "Agriculture"
+  },
+  {
+   "number": 28,
+   "text": "which of the following is a threat to the existence of middlemen",
+   "options": {
+    "A": "consumers cooperative society",
+    "B": "producers cooperative society",
+    "C": "sales agents",
+    "D": "large scale producers"
+   },
+   "answer": "A",
+   "explanation": "A consumers' co-operative buys directly from producers or wholesalers and sells to its members, which cuts out middlemen.",
+   "topic": "Distributive trade"
+  },
+  {
+   "number": 30,
+   "text": "in an industrial area, the location of industries is particularly influenced by ?",
+   "options": {
+    "A": "extent of the division of labour",
+    "B": "external economies",
+    "C": "internal economies",
+    "D": "nearness to financial institution"
+   },
+   "answer": "B",
+   "explanation": "In an industrial area firms gain from shared roads, skilled workers and support services. These external economies attract more industries.",
+   "topic": "Industrialisation"
+  },
+  {
+   "number": 31,
+   "text": "which of the following is a transfer income",
+   "options": {
+    "A": "dividends",
+    "B": "rent",
+    "C": "pensions",
+    "D": "interest"
+   },
+   "answer": "C",
+   "explanation": "A transfer income is paid without any current work or output in return. Pensions are transfers; dividends, rent and interest are factor incomes.",
+   "topic": "National income"
+  },
+  {
+   "number": 32,
+   "text": "the value added method used in measuring national income is to",
+   "options": {
+    "A": "measure output at factor cost",
+    "B": "avoid multiple counting of output",
+    "C": "deduct depreciation of capital assets",
+    "D": "add net factor income from abroad"
+   },
+   "answer": "D",
+   "explanation": "The key gives D.",
+   "topic": "National income",
+   "check": "The value added method is used to avoid counting the same output more than once (B). The source key says D. Check the original key."
+  },
+  {
+   "number": 33,
+   "text": "which of the following is most likely to be of benefit to a debtor",
+   "options": {
+    "A": "inflation",
+    "B": "deflation",
+    "C": "revaluation",
+    "D": "monetization"
+   },
+   "answer": "A",
+   "explanation": "During inflation money loses value, so a debtor repays with money that is worth less than what he borrowed.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 34,
+   "text": "A measure of the value of money in an economy is the",
+   "options": {
+    "A": "size of workers",
+    "B": "general price",
+    "C": "total level of savings",
+    "D": "total amount of loans granted by the banks"
+   },
+   "answer": "B",
+   "explanation": "The value of money is measured by the general price level: the higher prices are, the less money is worth.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 35,
+   "text": "one of the major functions of money is?",
+   "options": {
+    "A": "medium of exchange",
+    "B": "stable in value",
+    "C": "store of value",
+    "D": "acceptance by the central bank"
+   },
+   "answer": "A",
+   "explanation": "The main function of money is to act as a medium of exchange, accepted in payment for goods and services.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 36,
+   "text": "The function that distinguishes commercial banks from the central bank is that the former",
+   "options": {
+    "A": "is a lender of last resort",
+    "B": "accepts deposits from the public",
+    "C": "services the public debt",
+    "D": "regulates foreign exchange"
+   },
+   "answer": "B",
+   "explanation": "Commercial banks accept deposits from the general public. The Central Bank does not; it is the bankers' bank and lender of last resort.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 37,
+   "text": "Direct taxes include?",
+   "options": {
+    "A": "excise duty",
+    "B": "ad valorem tax",
+    "C": "specific tax",
+    "D": "capital gain tax"
+   },
+   "answer": "D",
+   "explanation": "Capital gains tax is charged directly on a person's gain, so it is a direct tax. Excise, ad valorem and specific taxes are on goods, so they are indirect.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 38,
+   "text": "The control of aggregate demand through changes in government spending and tax rates is referred to as?",
+   "options": {
+    "A": "monetary policy",
+    "B": "government policy",
+    "C": "income policy",
+    "D": "fiscal policy"
+   },
+   "answer": "D",
+   "explanation": "Fiscal policy uses government spending and taxes to control total demand in the economy.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 39,
+   "text": "which of the following is not a feature of economic underdevelopment",
+   "options": {
+    "A": "monocultural economy",
+    "B": "high productivity",
+    "C": "low life expectancy",
+    "D": "income inequality"
+   },
+   "answer": "B",
+   "explanation": "Under-developed economies have low, not high, productivity. Reliance on one crop, short life expectancy and income inequality are typical features.",
+   "topic": "Development and planning"
+  },
+  {
+   "number": 40,
+   "text": "one way of speeding up the economic development of a country is by encouraging",
+   "options": {
+    "A": "the consumption of consumer goods",
+    "B": "early marriage",
+    "C": "the importation of more consumer goods",
+    "D": "savings and investment"
+   },
+   "answer": "D",
+   "explanation": "Savings fund investment in machines, roads and factories, which raises output. So encouraging savings and investment speeds development.",
+   "topic": "Development and planning"
+  },
+  {
+   "number": 41,
+   "text": "Dumping in international occurs when a foreign firm sells",
+   "options": {
+    "A": "above its cost of production at home and abroad",
+    "B": "below its cost of production at home and abroad",
+    "C": "more goods to a country than the country has need of",
+    "D": "below its cost of production in a foreign market"
+   },
+   "answer": "D",
+   "explanation": "Dumping is selling goods in a foreign market below their cost of production (or below the home price).",
+   "topic": "International trade"
+  },
+  {
+   "number": 42,
+   "text": "Infant industries can be described as?",
+   "options": {
+    "A": "newly established industries",
+    "B": "industries enjoying tax holidays",
+    "C": "industries producing baby products",
+    "D": "newly commercialized industries"
+   },
+   "answer": "A",
+   "explanation": "Infant industries are newly established industries that cannot yet compete with older foreign firms.",
+   "topic": "International trade"
+  },
+  {
+   "number": 43,
+   "text": "Modern international trade is based on the principle of?",
+   "options": {
+    "A": "absolute cost advantage",
+    "B": "comparative advantage",
+    "C": "terms of trade",
+    "D": "balance of trade"
+   },
+   "answer": "B",
+   "explanation": "Modern international trade rests on comparative advantage: each country specialises in what it produces at a lower opportunity cost.",
+   "topic": "International trade"
+  },
+  {
+   "number": 44,
+   "text": "which of the following terms of trade is recorded in a country's current account section of the balance of payments",
+   "options": {
+    "A": "investment income",
+    "B": "foreign direct investment",
+    "C": "longterm capital flows",
+    "D": "long-term loans"
+   },
+   "answer": "A",
+   "explanation": "Investment income (interest, profits, dividends) is recorded in the current account. Direct investment and loans go in the capital account.",
+   "topic": "International trade"
+  },
+  {
+   "number": 45,
+   "text": "one problem facing the economic integration of countries in west Africa is the",
+   "options": {
+    "A": "presence of large and developed market",
+    "B": "uneven development among west African countries",
+    "C": "existence of different central banks in the countries",
+    "D": "fairly of labour to move freely in the country"
+   },
+   "answer": "B",
+   "explanation": "West African countries are at different levels of development, so the richer ones gain more from integration. This uneven development causes problems.",
+   "topic": "Economic integration"
+  },
+  {
+   "number": 46,
+   "text": "one objective of organisation of patroleum exporting countries (OPEC) is to?",
+   "options": {
+    "A": "harmonize and stabilize oil prizes",
+    "B": "ensure excess supply of oil to consuming countries",
+    "C": "subsidize oil prices in member countries",
+    "D": "assist member countries to exploit oil resources"
+   },
+   "answer": "A",
+   "explanation": "OPEC aims to harmonise its members' oil policies and keep oil prices stable.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 47,
+   "text": "Which of the following resources is renewable",
+   "options": {
+    "A": "coal",
+    "B": "iron ore",
+    "C": "rice",
+    "D": "limestone"
+   },
+   "answer": "C",
+   "explanation": "Rice can be grown again every season, so it is renewable. Coal, iron ore and limestone are minerals that run out.",
+   "topic": "Natural resources"
+  },
+  {
+   "number": 48,
+   "text": "the negative effects of mining in wast A frica does not include?",
+   "options": {
+    "A": "Reafforestation in rural communities",
+    "B": "land degradation",
+    "C": "destruction of farm lands",
+    "D": "pollution of water bodies"
+   },
+   "answer": "A",
+   "explanation": "Mining causes land damage, loss of farmland and water pollution. Re-afforestation (replanting trees) is a remedy, not a negative effect.",
+   "topic": "Natural resources"
+  }
+ ]
+}

@@ -1,0 +1,583 @@
+{
+ "exam": "waec",
+ "subject": "Economics",
+ "year": 2011,
+ "source": "myschool.ng WAEC Economics",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Human wants are",
+   "options": {
+    "A": "limited",
+    "B": "scarce",
+    "C": "unlimited",
+    "D": "in grades"
+   },
+   "answer": "C",
+   "explanation": "Human wants have no end: once one want is satisfied, another appears. So wants are unlimited, while the resources to meet them are scarce.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 2,
+   "text": "The difference between the money cost and the real cost of any item is that",
+   "options": {
+    "A": "real cost is the alternative forgone while the money cost is the actual amount paid for buying the item",
+    "B": "the real cost is the opportunity cost, while the money cost is the marginal cost",
+    "C": "money cost is the opportunity cost, while the real cost is the actual cost in monetary terms",
+    "D": "money cost is always greater than the real cost"
+   },
+   "answer": "A",
+   "explanation": "Real cost (opportunity cost) is the next best thing you give up. Money cost is the amount you actually pay for the item.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 3,
+   "text": "The production possibility curve (PPC) indicates that as more of one good is produced.",
+   "options": {
+    "A": "less of the other goods is produced",
+    "B": "the same quantity of the other good is produced",
+    "C": "more of the other good is produced",
+    "D": "none of the other good is produced"
+   },
+   "answer": "A",
+   "explanation": "Along a production possibility curve resources are fully used, so producing more of one good means producing less of the other. This shows opportunity cost.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 4,
+   "text": "An arrangement of data in rows and columns is referred to as",
+   "options": {
+    "A": "graph",
+    "B": "bar chart",
+    "C": "pie chart",
+    "D": "table"
+   },
+   "answer": "D",
+   "explanation": "Data set out in rows and columns is a table. Graphs, bar charts and pie charts are pictures of data.",
+   "topic": "Tools of economic analysis"
+  },
+  {
+   "number": 5,
+   "text": "A normal demand curve slopes",
+   "options": {
+    "A": "downward from left to right",
+    "B": "upwards from right to left",
+    "C": "downwards from right to left",
+    "D": "upwards from left to right"
+   },
+   "answer": "A",
+   "explanation": "People buy more when the price falls, so a normal demand curve slopes downward from left to right.",
+   "topic": "Demand"
+  },
+  {
+   "number": 6,
+   "text": "The co-efficient of income elasticity of demand for inferior goods is",
+   "options": {
+    "A": "positive",
+    "B": "equal to one",
+    "C": "less than one",
+    "D": "negative"
+   },
+   "answer": "D",
+   "explanation": "For an inferior good, demand falls as income rises. Income and quantity move in opposite directions, so income elasticity is negative.",
+   "topic": "Demand"
+  },
+  {
+   "number": 7,
+   "text": "If a 20% rise in price of Whiskey leads to a 30% increase in quantity demanded of Schnapps, the cross elasticity of demand is",
+   "options": {
+    "A": "3.0",
+    "B": "2.5",
+    "C": "2.3",
+    "D": "1.5"
+   },
+   "answer": "D",
+   "explanation": "Cross elasticity = % change in quantity of Schnapps / % change in price of Whiskey = 30 / 20 = 1.5. It is positive, so the two drinks are substitutes.",
+   "topic": "Demand"
+  },
+  {
+   "number": 8,
+   "text": "Palm oil and palm kernel have",
+   "options": {
+    "A": "competitive supply",
+    "B": "excess supply",
+    "C": "joint supply",
+    "D": "composite supply"
+   },
+   "answer": "C",
+   "explanation": "Palm oil and palm kernel come from the same palm fruit, so producing one gives the other as well. That is joint supply.",
+   "topic": "Supply"
+  },
+  {
+   "number": 9,
+   "text": "A supply curve which is vertical has an elasticity co-efficient of",
+   "options": {
+    "A": "0.0",
+    "B": "0.5",
+    "C": "1.5",
+    "D": "2"
+   },
+   "answer": "A",
+   "explanation": "A vertical supply curve means quantity does not change whatever the price. Supply is perfectly inelastic and the elasticity is 0.",
+   "topic": "Supply"
+  },
+  {
+   "number": 10,
+   "text": "if the current price of an apple is twice that of last year, it implies that the value of money is",
+   "options": {
+    "A": "stable",
+    "B": "falling",
+    "C": "rising",
+    "D": "getting stronger"
+   },
+   "answer": "B",
+   "explanation": "If prices double, the same money buys only half as much. The value (purchasing power) of money is falling.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 11,
+   "text": "price fixed above the equilibrium is to",
+   "options": {
+    "A": "protect agricultural producers",
+    "B": "discourage agricultural producers",
+    "C": "lower the price of agricultural producers",
+    "D": "favour consumers"
+   },
+   "answer": "A",
+   "explanation": "A minimum price set above equilibrium gives farmers a guaranteed higher price, so it protects agricultural producers.",
+   "topic": "Price determination"
+  },
+  {
+   "number": 12,
+   "text": "A consumer purchasing a commodity X will maximize his satisfaction if",
+   "options": {
+    "A": "Px = MUx",
+    "B": "Px ≥ MUx",
+    "C": "Px > MUx",
+    "D": "Px < MUx"
+   },
+   "answer": "A",
+   "explanation": "A consumer is in equilibrium when the price paid equals the marginal utility of the last unit: Px = MUx. Buying more or less would lower satisfaction.",
+   "topic": "Consumer behaviour"
+  },
+  {
+   "number": 13,
+   "text": "When total utility is constant, it means marginal utility is",
+   "options": {
+    "A": "increasing",
+    "B": "zero",
+    "C": "decreasing",
+    "D": "one"
+   },
+   "answer": "B",
+   "explanation": "Marginal utility is the change in total utility from one more unit. If total utility does not change, marginal utility is zero.",
+   "topic": "Consumer behaviour"
+  },
+  {
+   "number": 14,
+   "text": "A rational consumer is one who",
+   "options": {
+    "A": "spends his income to maximize satisfaction",
+    "B": "is not influenced by advertisemment",
+    "C": "behaves in a particular way all the time",
+    "D": "knows the price of all goods and buys the cheapest"
+   },
+   "answer": "A",
+   "explanation": "A rational consumer uses a limited income in the way that gives the greatest total satisfaction.",
+   "topic": "Consumer behaviour"
+  },
+  {
+   "number": 15,
+   "text": "which of the following is not true about land?",
+   "options": {
+    "A": "the supply is fixed",
+    "B": "land is mobile",
+    "C": "it is subject to diminishing returns",
+    "D": "land is heterogeneous"
+   },
+   "answer": "B",
+   "explanation": "Land cannot be moved from one place to another, so it is geographically immobile. Its supply is fixed, it suffers diminishing returns and it varies in quality.",
+   "topic": "Factors of production"
+  },
+  {
+   "number": 16,
+   "text": "The type of production that involve the tapping and harnessing of natural resources is",
+   "options": {
+    "A": "primary production",
+    "B": "secondary production",
+    "C": "tertiary production",
+    "D": "industrial production"
+   },
+   "answer": "A",
+   "explanation": "Primary production takes resources directly from nature: farming, fishing, mining and forestry.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 17,
+   "text": "which of the following does not change in the short run?",
+   "options": {
+    "A": "Variable cost",
+    "B": "marginal cost",
+    "C": "total cost",
+    "D": "fixed cost"
+   },
+   "answer": "D",
+   "explanation": "Fixed costs, like rent, stay the same in the short run whatever the output. Variable, marginal and total costs change with output.",
+   "topic": "Cost and revenue"
+  },
+  {
+   "number": 18,
+   "text": "The resource used in production are called",
+   "options": {
+    "A": "variable inputs",
+    "B": "factors of production",
+    "C": "capital for production",
+    "D": "fixed inputs"
+   },
+   "answer": "B",
+   "explanation": "The resources used to produce goods and services (land, labour, capital and entrepreneur) are called factors of production.",
+   "topic": "Factors of production"
+  },
+  {
+   "number": 19,
+   "text": "A firm will shut down in the long run if its earning is",
+   "options": {
+    "A": "less than normal profit",
+    "B": "greater than normal profit",
+    "C": "equal to super normal profit",
+    "D": "less than super normal profit"
+   },
+   "answer": "A",
+   "explanation": "Normal profit is the least a firm needs to stay in business. If it earns less than normal profit in the long run, it leaves the industry.",
+   "topic": "Market structures"
+  },
+  {
+   "number": 20,
+   "text": "A market structure where profit is maximized when marginal revenue, marginal cost and price are equal is known as",
+   "options": {
+    "A": "perfect competition",
+    "B": "monopoly",
+    "C": "oligopoly",
+    "D": "imperfect competition"
+   },
+   "answer": "A",
+   "explanation": "Under perfect competition price equals marginal revenue, and profit is greatest where MR = MC, so P = MR = MC.",
+   "topic": "Market structures"
+  },
+  {
+   "number": 21,
+   "text": "In which of the following markets does a firm have power to make super normal profits both in the short run and long run?",
+   "options": {
+    "A": "Monopoly",
+    "B": "Duopoly",
+    "C": "Oligopoly",
+    "D": "Monopsony"
+   },
+   "answer": "A",
+   "explanation": "A monopolist is the only seller and other firms cannot enter, so it can keep super-normal (abnormal) profit in both the short run and the long run.",
+   "topic": "Market structures"
+  },
+  {
+   "number": 22,
+   "text": "If there are no barriers to entering a market, it means that",
+   "options": {
+    "A": "anyone can become a buyer or a seller",
+    "B": "unwanted goods can always enter the market",
+    "C": "the market becomes a dumping ground",
+    "D": "the goods are not inspected"
+   },
+   "answer": "A",
+   "explanation": "With no barriers to entry, any buyer or seller is free to come into the market.",
+   "topic": "Market structures"
+  },
+  {
+   "number": 23,
+   "text": "A firm's main aim is to",
+   "options": {
+    "A": "survive the business",
+    "B": "maximize profits",
+    "C": "increase its market share",
+    "D": "satisfy the ambition of its managers"
+   },
+   "answer": "B",
+   "explanation": "In economic theory the main aim of a firm is to maximise profit.",
+   "topic": "Market structures"
+  },
+  {
+   "number": 24,
+   "text": "One good reason for the elimination of middle men is that they",
+   "options": {
+    "A": "cause increase in price",
+    "B": "help in price stability",
+    "C": "grade and blend goods",
+    "D": "are too many"
+   },
+   "answer": "A",
+   "explanation": "Each middleman adds a profit margin to the price, so goods cost more by the time they reach the consumer. Cutting out middlemen can lower prices.",
+   "topic": "Distributive trade"
+  },
+  {
+   "number": 25,
+   "text": "The increase in population growth in big cities is referred to as",
+   "options": {
+    "A": "settlement",
+    "B": "migration",
+    "C": "industrialization",
+    "D": "urbanization"
+   },
+   "answer": "D",
+   "explanation": "Urbanisation is the growth of towns and cities as more people come to live in them.",
+   "topic": "Population"
+  },
+  {
+   "number": 26,
+   "text": "Frictional unemployment can be reduced by",
+   "options": {
+    "A": "encouraging the use of retaining schemes",
+    "B": "removing barriers to labour mobility",
+    "C": "restricting the introduction of new technology",
+    "D": "lowering the level of wages paid to young people"
+   },
+   "answer": "A",
+   "explanation": "The key says retraining schemes help workers move into new jobs faster, which shortens the time between jobs.",
+   "topic": "Labour market",
+   "check": "Frictional unemployment (people between jobs) is usually cut by better job information and removing barriers to mobility (B). Retraining (A, the source key) mainly fixes structural unemployment. Check the original key."
+  },
+  {
+   "number": 27,
+   "text": "If the labour force of a country is 2.5 million and 2 million are employed , what is the unemployment rate?",
+   "options": {
+    "A": "0.2%",
+    "B": "20%",
+    "C": "200%",
+    "D": "250%"
+   },
+   "answer": "B",
+   "explanation": "Unemployed = 2.5 m - 2 m = 0.5 m. Unemployment rate = 0.5 / 2.5 x 100 = 20%.",
+   "topic": "Labour market"
+  },
+  {
+   "number": 28,
+   "text": "The grouping of the population according to the economic activities people engage in is",
+   "options": {
+    "A": "age distribution",
+    "B": "sex distribution",
+    "C": "geographical distribution",
+    "D": "occupational distribution"
+   },
+   "answer": "D",
+   "explanation": "Occupational distribution groups people by the kind of work they do, such as farming, trading or manufacturing.",
+   "topic": "Population"
+  },
+  {
+   "number": 29,
+   "text": "Natural growth rate of population can be defined as the",
+   "options": {
+    "A": "difference between birth rate and death rate",
+    "B": "number of births in a year",
+    "C": "increase in the population growth in a year",
+    "D": "difference between the total population and the death rate"
+   },
+   "answer": "A",
+   "explanation": "Natural growth rate is the birth rate minus the death rate. It leaves out migration.",
+   "topic": "Population"
+  },
+  {
+   "number": 30,
+   "text": "which of the following is not a consequence of increased unemployment?",
+   "options": {
+    "A": "a fall in tax revenue for the government",
+    "B": "a reduction in trade union's influence",
+    "C": "a fall in death rate",
+    "D": "an increase in the labour force"
+   },
+   "answer": "C",
+   "explanation": "More unemployment lowers tax revenue and weakens trade unions. It does not lower the death rate.",
+   "topic": "Labour market"
+  },
+  {
+   "number": 31,
+   "text": "The following are features of subsistence agriculture except",
+   "options": {
+    "A": "little capital",
+    "B": "processing of raw materials",
+    "C": "small allotments of land",
+    "D": "use of crude oil"
+   },
+   "answer": "D",
+   "explanation": "The key treats \"use of crude oil\" as the odd one out. Subsistence farming uses little capital, small plots and simple tools.",
+   "topic": "Agriculture",
+   "check": "Option D probably reads \"use of crude tools\" in the original, which is a feature of subsistence farming. Then the answer would be B (processing of raw materials). Check the original paper."
+  },
+  {
+   "number": 32,
+   "text": "Which of the following is not true of small companies ? they",
+   "options": {
+    "A": "Cannot benefit from economies of scale",
+    "B": "Are a good source of new jobs",
+    "C": "Can satisfy demand in specialist markets",
+    "D": "Have a good record of technical innovation"
+   },
+   "answer": "D",
+   "explanation": "Small firms create jobs and serve small specialist markets, but they usually lack the money for research, so they do not have a strong record of technical innovation.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 33,
+   "text": "The effect of privatization on the industrial sector of a country is that it",
+   "options": {
+    "A": "ensures efficiency",
+    "B": "discourages efficiency",
+    "C": "leads to decrease in output",
+    "D": "leads to liquidation"
+   },
+   "answer": "A",
+   "explanation": "Private owners want profit, so privatisation is meant to make firms run more efficiently than many state-run firms.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 34,
+   "text": "The production strategy used in an over-populated country is",
+   "options": {
+    "A": "import substitution",
+    "B": "capital intensive",
+    "C": "labour intensive",
+    "D": "first come first employed"
+   },
+   "answer": "C",
+   "explanation": "An over-populated country has plenty of labour, so it should use labour-intensive methods that employ many people.",
+   "topic": "Industrialisation"
+  },
+  {
+   "number": 35,
+   "text": "National income is used to measure",
+   "options": {
+    "A": "a country's population size",
+    "B": "a country's economic growth",
+    "C": "the human level of development",
+    "D": "the flow of imports to a country"
+   },
+   "answer": "B",
+   "explanation": "Changes in national income over time show whether a country's economy is growing.",
+   "topic": "National income"
+  },
+  {
+   "number": 36,
+   "text": "A tax is regressive if the",
+   "options": {
+    "A": "rate of tax is constant at all income levels",
+    "B": "rate of tax decrease as income increases",
+    "C": "rate of tax increases as income increases",
+    "D": "tax is direct rather than indirect"
+   },
+   "answer": "B",
+   "explanation": "A regressive tax takes a smaller percentage of income as income rises, so it falls harder on the poor.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 37,
+   "text": "When a country's net income from abroad is added to its total output, the result is",
+   "options": {
+    "A": "gross domestic product",
+    "B": "net national product",
+    "C": "gross national product",
+    "D": "net domestic product"
+   },
+   "answer": "C",
+   "explanation": "GDP plus net income from abroad gives Gross National Product (GNP).",
+   "topic": "National income"
+  },
+  {
+   "number": 38,
+   "text": "A fall in national output will necessitate",
+   "options": {
+    "A": "a rise in expenditure on imports",
+    "B": "a rise in the level of savings",
+    "C": "an increase in the consumption of expenditure",
+    "D": "a rise in the standard of living"
+   },
+   "answer": "B",
+   "explanation": "The key links a fall in output with a rise in saving.",
+   "topic": "National income",
+   "check": "It is not clear why a fall in national output would \"necessitate\" a rise in savings (the source key, B). Check the original question and key."
+  },
+  {
+   "number": 39,
+   "text": "The demand for money to take advantage of changes in bond prices is the",
+   "options": {
+    "A": "unforeseen motive",
+    "B": "transaction motive",
+    "C": "speculative motive",
+    "D": "precautionary motive"
+   },
+   "answer": "C",
+   "explanation": "The speculative motive is holding money to buy bonds when their prices change and make a gain.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 40,
+   "text": "Cost push inflation is caused by a",
+   "options": {
+    "A": "rise in the cost of production",
+    "B": "decrease in the transportation cost",
+    "C": "rise in demand for goods",
+    "D": "decrease in the cost of production"
+   },
+   "answer": "A",
+   "explanation": "Cost-push inflation happens when production costs (wages, raw materials, fuel) rise and firms pass them on as higher prices.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 41,
+   "text": "Deposit held in a commercial bank are part of",
+   "options": {
+    "A": "money supply",
+    "B": "transfer payments",
+    "C": "ordinary shares",
+    "D": "treasury bills"
+   },
+   "answer": "A",
+   "explanation": "Money supply includes currency and the deposits people hold in commercial banks.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 42,
+   "text": "One profitable form of business undertaken by the commercial banks is",
+   "options": {
+    "A": "the issuing of cheques",
+    "B": "the payment of standing order",
+    "C": "lending money to borrowers",
+    "D": "accepting cheques from customers"
+   },
+   "answer": "C",
+   "explanation": "Commercial banks earn most of their income from interest on loans and overdrafts to customers.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 43,
+   "text": "When governments wants to discourage consumption, they tax goods whose demand is",
+   "options": {
+    "A": "price inelastic",
+    "B": "abnormal in nature",
+    "C": "price elastic",
+    "D": "normal in nature"
+   },
+   "answer": "C",
+   "explanation": "If demand is price elastic, a tax that raises the price makes people buy much less. So taxing such goods cuts consumption.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 44,
+   "text": "A rise in government expenditure can lead to",
+   "options": {
+    "A": "higher inflation",
+    "B": "higher unemployment",
+    "C": "lower profits for industries",
+    "D": "lower importation of raw materials by industries"
+   },
+   "answer": "A",
+   "explanation": "More government spending adds to total demand. If output cannot rise as fast, prices go up, causing inflation.",
+   "topic": "Public finance"
+  }
+ ]
+}

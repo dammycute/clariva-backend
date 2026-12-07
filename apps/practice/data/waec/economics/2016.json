@@ -1,0 +1,653 @@
+{
+ "exam": "waec",
+ "subject": "Economics",
+ "year": 2016,
+ "source": "myschool.ng WAEC Economics",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Human wants are insatiable because wants are",
+   "options": {
+    "A": "limited while means are scarce",
+    "B": "unlimited and means are also unlimited",
+    "C": "limited and means are also limited",
+    "D": "unlimited while means are scarce"
+   },
+   "answer": "D",
+   "explanation": "Wants can never be fully satisfied because they are unlimited, while the means (resources) to satisfy them are scarce.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 2,
+   "text": "Scale of preference is important for the following reasons except in",
+   "options": {
+    "A": "satisfying wants",
+    "B": "making rational",
+    "C": "making optinum allocation of resources",
+    "D": "using scarce resources efficiently"
+   },
+   "answer": "A",
+   "explanation": "A scale of preference helps people make rational choices and use scarce resources well. It ranks wants; it does not itself satisfy them.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 3,
+   "text": "In a socialist economy, prices of commodities are determined by",
+   "options": {
+    "A": "forces of demand and supply",
+    "B": "producers of the commodities",
+    "C": "the central planning authority",
+    "D": "consumers who are sovereign"
+   },
+   "answer": "C",
+   "explanation": "In a socialist economy the central planning authority sets prices, not market forces or consumers.",
+   "topic": "Economic systems"
+  },
+  {
+   "number": 4,
+   "text": "Which of the following cannot be classified as land in economics",
+   "options": {
+    "A": "Bauxite deposit in the ground",
+    "B": "A lake used for irrigation",
+    "C": "A bulldozer for clearing farm land",
+    "D": "Grazing field for cattle"
+   },
+   "answer": "C",
+   "explanation": "Land means all natural resources: minerals, lakes and fields. A bulldozer is man-made equipment, so it is capital, not land.",
+   "topic": "Factors of production"
+  },
+  {
+   "number": 5,
+   "text": "A country's budget allocation to various sectors of the economy is shown in the pie chart. If the budget of the country was \\$7,200, how much is allocated to Education?",
+   "options": {
+    "A": "\\$2,400.00",
+    "B": "\\$2,000.00",
+    "C": "\\$1,200.00",
+    "D": "\\$1,000.00"
+   },
+   "answer": "A",
+   "explanation": "Education has 120° of the 360° circle. Its share = 120 / 360 x 7,200 = 2,400, so \\$2,400.00.",
+   "topic": "Tools of economic analysis",
+   "figure": "/practice/waec/economics/2016-5.png"
+  },
+  {
+   "number": 6,
+   "text": "A country's budget allocation to various sectors of the economy is shown in the pie chart. What is the ratio of expenditure on health to agriculture?",
+   "options": {
+    "A": "2:3",
+    "B": "3:4",
+    "C": "4:3",
+    "D": "5:4"
+   },
+   "answer": "B",
+   "explanation": "Health has 60° and agriculture 80°. Ratio = 60 : 80 = 3 : 4.",
+   "topic": "Tools of economic analysis",
+   "figure": "/practice/waec/economics/2016-6.png"
+  },
+  {
+   "number": 7,
+   "text": "The demand curve for neccessity is usually",
+   "options": {
+    "A": "vertical",
+    "B": "backward bending",
+    "C": "horizontal",
+    "D": "negatively sloped"
+   },
+   "answer": "A",
+   "explanation": "People buy roughly the same amount of a necessity whatever its price, so its demand is perfectly inelastic. That gives a vertical demand curve.",
+   "topic": "Demand"
+  },
+  {
+   "number": 8,
+   "text": "What effect will an increase in price have on the total revenue of a firm whose product has inelastic demand? total revenue will",
+   "options": {
+    "A": "increase",
+    "B": "fall",
+    "C": "fluctuate",
+    "D": "remain unchanged"
+   },
+   "answer": "A",
+   "explanation": "With inelastic demand, quantity falls by a smaller percentage than price rises, so total revenue increases.",
+   "topic": "Demand"
+  },
+  {
+   "number": 9,
+   "text": "If the quantity of men's hats demanded per week is represented by the function Qd = 20 - ⅓P, where P is price, how many hats are demanded when the price is \\$9.00?",
+   "options": {
+    "A": "11",
+    "B": "17",
+    "C": "23",
+    "D": "47"
+   },
+   "answer": "B",
+   "explanation": "Qd = 20 - ⅓P = 20 - 9/3 = 20 - 3 = 17 hats.",
+   "topic": "Demand"
+  },
+  {
+   "number": 10,
+   "text": "The demand for torch and batteries is an example of",
+   "options": {
+    "A": "competitive demand",
+    "B": "composite demand",
+    "C": "complementary demand",
+    "D": "derived demand"
+   },
+   "answer": "C",
+   "explanation": "A torch is useless without batteries, so they are demanded together. That is complementary (joint) demand.",
+   "topic": "Demand"
+  },
+  {
+   "number": 11,
+   "text": "Price elasticity of demand or supply measures how responsive",
+   "options": {
+    "A": "consumers are to a change in price",
+    "B": "sellers are to a change in price",
+    "C": "sellers are to a change in price",
+    "D": "buyers are to a change in income"
+   },
+   "answer": "C",
+   "explanation": "The key gives C.",
+   "topic": "Demand",
+   "check": "Options B and C are the same in the source, and the question covers both demand and supply. Check the original options."
+  },
+  {
+   "number": 12,
+   "text": "The tendency for workers to value their leisure hours more than hours of work as wage rate increases gives rise to",
+   "options": {
+    "A": "positively sloping supply curve",
+    "B": "perfectly elastic supply curve",
+    "C": "backward bending supply curve",
+    "D": "perfectly inelastic"
+   },
+   "answer": "A",
+   "explanation": "The key gives A.",
+   "topic": "Labour market",
+   "check": "Workers valuing leisure more as wages rise gives a backward-bending supply curve of labour (C). The source key says A. Check the original key."
+  },
+  {
+   "number": 13,
+   "text": "The supply of rice in tons is given by the equation:\nQs -80 - 0.7P = 0.\nWhere Qs = Quantity supplied\nP = price in naira.\nFind Qs, when P = N40",
+   "options": {
+    "A": "108ton",
+    "B": "52tons",
+    "C": "-52tons",
+    "D": "-108tons"
+   },
+   "answer": "A",
+   "explanation": "Qs - 80 - 0.7P = 0, so Qs = 80 + 0.7P = 80 + 0.7(40) = 80 + 28 = 108 tons.",
+   "topic": "Supply"
+  },
+  {
+   "number": 14,
+   "text": "How does producers expectation of a price fall affect the supply curve of a product? There will be",
+   "options": {
+    "A": "a moment along the curve",
+    "B": "a leftward shift",
+    "C": "no shift of the supply curve",
+    "D": "a shift to the right"
+   },
+   "answer": "D",
+   "explanation": "If producers expect prices to fall, they sell more now before the fall. Supply increases now, so the curve shifts to the right.",
+   "topic": "Supply"
+  },
+  {
+   "number": 15,
+   "text": "A price floor results in",
+   "options": {
+    "A": "excess demand",
+    "B": "excess supply",
+    "C": "parallel market",
+    "D": "hoarding of goods"
+   },
+   "answer": "B",
+   "explanation": "A price floor (minimum price) set above equilibrium makes sellers offer more than buyers want, so there is excess supply (a surplus).",
+   "topic": "Price determination"
+  },
+  {
+   "number": 16,
+   "text": "An entrepreneur is encouraged to adopt division of labour in production because it",
+   "options": {
+    "A": "provide more employment opportuinities",
+    "B": "leads to increased output and lower cost of production",
+    "C": "brings about equal cost and employment opportuinities",
+    "D": "leads to increased cost of production and lower output"
+   },
+   "answer": "B",
+   "explanation": "Division of labour makes workers faster and more skilled at their tasks, so output rises and the cost of each unit falls.",
+   "topic": "Theory of production"
+  },
+  {
+   "number": 17,
+   "text": "The long run is a period when",
+   "options": {
+    "A": "only the variable factors can be altered",
+    "B": "all factors become variable",
+    "C": "the firm will cease to exist",
+    "D": "only the fixed factors can be altered"
+   },
+   "answer": "B",
+   "explanation": "The long run is a period long enough for the firm to change all its factors of production.",
+   "topic": "Theory of production"
+  },
+  {
+   "number": 18,
+   "text": "The necessary condition for a firm to be in equilibrium is that marginal revenue is",
+   "options": {
+    "A": "greater than marginal",
+    "B": "equal to marginal",
+    "C": "less than average revenue",
+    "D": "equal to average"
+   },
+   "answer": "B",
+   "explanation": "A firm is in equilibrium (making the most profit) when marginal revenue equals marginal cost.",
+   "topic": "Market structures"
+  },
+  {
+   "number": 19,
+   "text": "At which stage of production should a firm shut down? when",
+   "options": {
+    "A": "AVC=ATC",
+    "B": "AVC",
+    "C": "AVC>price",
+    "D": "AVC=MC"
+   },
+   "answer": "C",
+   "explanation": "If the price does not even cover average variable cost, the firm loses less by closing. So it shuts down when AVC is greater than price.",
+   "topic": "Market structures"
+  },
+  {
+   "number": 20,
+   "text": "Charging different prices for the same commodity is a feature of a",
+   "options": {
+    "A": "perfect competition",
+    "B": "commodity market",
+    "C": "monopolistic competition",
+    "D": "monopoly market"
+   },
+   "answer": "A",
+   "explanation": "The key gives A, perfect competition.",
+   "topic": "Market structures",
+   "check": "Charging different prices for the same good (price discrimination) is a feature of monopoly (D). The source key says A. Check the original key."
+  },
+  {
+   "number": 21,
+   "text": "In a partnership, the conduct of members is guided by",
+   "options": {
+    "A": "a memorandum of understanding",
+    "B": "the article of partnership",
+    "C": "an article of association",
+    "D": "a partnership constitution"
+   },
+   "answer": "B",
+   "explanation": "Partners agree on rules for sharing profits, duties and capital in a partnership agreement (deed or articles of partnership).",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 22,
+   "text": "Indigenization policy is a measure aimed at",
+   "options": {
+    "A": "privating the existing business owned by the state",
+    "B": "commercializing state owned businesses",
+    "C": "reducing foreign economic domination",
+    "D": "making the indegenes managing directors of businesses"
+   },
+   "answer": "C",
+   "explanation": "Indigenisation transfers ownership of businesses from foreigners to citizens, to reduce foreign control of the economy.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 23,
+   "text": "Which of the following measures will hinder efficient distribution of goods in West Africa",
+   "options": {
+    "A": "Improving roads networks",
+    "B": "provision of adequate storage facilities",
+    "C": "instituting price control",
+    "D": "formation of producers' co-operative societies"
+   },
+   "answer": "C",
+   "explanation": "Good roads, storage and co-operatives help distribution. Price control often leads to shortages, hoarding and black markets, which hinder distribution.",
+   "topic": "Distributive trade"
+  },
+  {
+   "number": 24,
+   "text": "The type of unemployment that occurs as a result physical or mental disability of labour is known as",
+   "options": {
+    "A": "frictional unemployment",
+    "B": "structural unemployment",
+    "C": "cyclical unemployment",
+    "D": "residual unemployment"
+   },
+   "answer": "D",
+   "explanation": "Residual unemployment affects people who cannot work, or cannot easily get work, because of physical or mental disability.",
+   "topic": "Labour market"
+  },
+  {
+   "number": 25,
+   "text": "One relationship between marginal utility and total utility. When total is",
+   "options": {
+    "A": "rising, marginal utility is rising",
+    "B": "falling, marginal utility is negative",
+    "C": "maximum, marginal utility is maximum",
+    "D": "falling, marginal utility is rising"
+   },
+   "answer": "B",
+   "explanation": "When total utility falls, each extra unit is reducing satisfaction, so marginal utility is negative.",
+   "topic": "Consumer behaviour"
+  },
+  {
+   "number": 26,
+   "text": "One feature of a growing population",
+   "options": {
+    "A": "increase in the number of young people",
+    "B": "increase in the number of old people",
+    "C": "decrease in the dependent population",
+    "D": "decrease in the life expectancy"
+   },
+   "answer": "A",
+   "explanation": "A growing population usually has a high birth rate, so the number of young people increases.",
+   "topic": "Population"
+  },
+  {
+   "number": 27,
+   "text": "Efficiency of labour in a country is determined by the following factor except the",
+   "options": {
+    "A": "social attitude to work",
+    "B": "education and training",
+    "C": "working conditions of workers",
+    "D": "total polulation"
+   },
+   "answer": "D",
+   "explanation": "Efficiency depends on attitude to work, education and working conditions. The size of the total population does not decide how efficient each worker is.",
+   "topic": "Labour market"
+  },
+  {
+   "number": 28,
+   "text": "Which of the following will encourage capital intensive farming",
+   "options": {
+    "A": "encouraging communal system of land ownership",
+    "B": "adopting policies that will encourage rural-urban migration",
+    "C": "provision of subsidies on equipment",
+    "D": "Restrictive lending policies by banks"
+   },
+   "answer": "C",
+   "explanation": "Subsidies on equipment make machines cheaper for farmers, which encourages capital-intensive farming.",
+   "topic": "Agriculture"
+  },
+  {
+   "number": 29,
+   "text": "Which of the following best explains why more foreign investments are not attracted to West Africa",
+   "options": {
+    "A": "Small population size",
+    "B": "small sizes of market places",
+    "C": "instability in political and industrial policies",
+    "D": "lack of manpower needed to work in industries"
+   },
+   "answer": "C",
+   "explanation": "Investors fear losing their money when governments and policies keep changing. Political and policy instability keeps foreign investment away.",
+   "topic": "Development and planning"
+  },
+  {
+   "number": 30,
+   "text": "Location of firm in rural areas may",
+   "options": {
+    "A": "enable the firm to enjoy existing infrastructural facilities",
+    "B": "make finance readily avalaible",
+    "C": "enhance even or balanced development",
+    "D": "make such firm enjoy external economics of scale"
+   },
+   "answer": "C",
+   "explanation": "Putting firms in rural areas spreads jobs and development away from the cities, giving more even (balanced) development.",
+   "topic": "Industrialisation"
+  },
+  {
+   "number": 31,
+   "text": "International income accounting, double counting occurs when",
+   "options": {
+    "A": "intermediate goods are counted twice",
+    "B": "intermediate goods are counted with the final goods",
+    "C": "final goods are counted more than twice",
+    "D": "different people count the products"
+   },
+   "answer": "B",
+   "explanation": "Double counting happens when intermediate goods are counted and then counted again inside the value of the final goods made from them.",
+   "topic": "National income"
+  },
+  {
+   "number": 32,
+   "text": "The difference between GDP and GNP",
+   "options": {
+    "A": "consumption of fixed capital",
+    "B": "indirect business tax",
+    "C": "net factor income from abroad",
+    "D": "public transfer payment"
+   },
+   "answer": "C",
+   "explanation": "GNP = GDP + net factor income from abroad. So the difference is net factor income from abroad.",
+   "topic": "National income"
+  },
+  {
+   "number": 34,
+   "text": "Which of the following items is not included in the measurement of the national income using the income approach",
+   "options": {
+    "A": "wages and salary",
+    "B": "government purchases",
+    "C": "interest",
+    "D": "divedend"
+   },
+   "answer": "B",
+   "explanation": "The income approach adds up factor incomes: wages, rent, interest and profits (dividends). Government purchases belong to the expenditure approach.",
+   "topic": "National income"
+  },
+  {
+   "number": 35,
+   "text": "A bank note is said to be a legal tender because it is",
+   "options": {
+    "A": "printed by government",
+    "B": "a store of value",
+    "C": "signed by the head of state",
+    "D": "backed by law"
+   },
+   "answer": "D",
+   "explanation": "Legal tender must be accepted in payment because the law says so.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 36,
+   "text": "During Inflation, interest rate will",
+   "options": {
+    "A": "rise",
+    "B": "flunctuate",
+    "C": "remain constant",
+    "D": "fall"
+   },
+   "answer": "D",
+   "explanation": "The key gives D, fall.",
+   "topic": "Money and inflation",
+   "check": "Interest rates usually rise during inflation (A). The source key says D (fall). Check the original key."
+  },
+  {
+   "number": 37,
+   "text": "Cost push inflation is likely to arise when",
+   "options": {
+    "A": "there is an increase in banking lending",
+    "B": "there is an increase in subsidies",
+    "C": "stock exchange",
+    "D": "rise in the cost of production."
+   },
+   "answer": "D",
+   "explanation": "Cost-push inflation arises when the cost of production rises and firms pass it on as higher prices.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 38,
+   "text": "Which of the following financial institutions cannot be found on the capital market of a country",
+   "options": {
+    "A": "commercial bank",
+    "B": "mortgage bank",
+    "C": "stock exchange",
+    "D": "Agricultural bank"
+   },
+   "answer": "D",
+   "explanation": "The key gives D, agricultural bank.",
+   "topic": "Financial institutions",
+   "check": "Commercial banks (A) mainly work in the money market, so A is the usual answer. The source key says D. Check the original key."
+  },
+  {
+   "number": 39,
+   "text": "The stock market is a market for",
+   "options": {
+    "A": "new and second hand shares",
+    "B": "debentures",
+    "C": "goods and services",
+    "D": "short terms securities"
+   },
+   "answer": "A",
+   "explanation": "The stock market deals in both new shares and second-hand (existing) shares.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 40,
+   "text": "Indirect taxes are generally",
+   "options": {
+    "A": "progressive",
+    "B": "regressive",
+    "C": "equitable",
+    "D": "proportionate"
+   },
+   "answer": "B",
+   "explanation": "Indirect taxes take the same amount from rich and poor on each item bought, so they take a bigger share of a poor person's income. They are regressive.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 41,
+   "text": "Fiscal policy that can control inflation will include the use of",
+   "options": {
+    "A": "balanced budgeting",
+    "B": "tax holidays",
+    "C": "budget deficit",
+    "D": "budget surplus"
+   },
+   "answer": "D",
+   "explanation": "A budget surplus means the government takes in more than it spends, which reduces total spending in the economy and helps control inflation.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 42,
+   "text": "Which is following is a cause of under-development in West Africa",
+   "options": {
+    "A": "Availability of manpower",
+    "B": "increasing population",
+    "C": "high rate of capital formation",
+    "D": "large size of market places"
+   },
+   "answer": "B",
+   "explanation": "Fast population growth uses up resources and savings that could be invested, so it is a cause of under-development.",
+   "topic": "Development and planning"
+  },
+  {
+   "number": 43,
+   "text": "Which of the following is not a major problem of development",
+   "options": {
+    "A": "shortage of skilled manpower",
+    "B": "inadequate data for planning",
+    "C": "political instability",
+    "D": "poor identification of projects"
+   },
+   "answer": "D",
+   "explanation": "The key gives D, poor identification of projects.",
+   "topic": "Development and planning"
+  },
+  {
+   "number": 44,
+   "text": "The principle of comparative cost advantage was propounded by",
+   "options": {
+    "A": "David Ricardo",
+    "B": "Alfred Marshal",
+    "C": "J. S Mill",
+    "D": "Adam Smith"
+   },
+   "answer": "A",
+   "explanation": "David Ricardo developed the principle of comparative cost advantage. Adam Smith wrote about absolute advantage.",
+   "topic": "International trade"
+  },
+  {
+   "number": 45,
+   "text": "The rate at which a country's export is exchanged for her imports is",
+   "options": {
+    "A": "trade balance",
+    "B": "balance of payment",
+    "C": "term of trade",
+    "D": "balance on current account"
+   },
+   "answer": "C",
+   "explanation": "The terms of trade are the rate at which a country's exports exchange for its imports, measured by export prices over import prices.",
+   "topic": "International trade"
+  },
+  {
+   "number": 46,
+   "text": "Balance of payment surplus implies that receipts for exports are",
+   "options": {
+    "A": "at par with payments for imports",
+    "B": "greater than payment for imports",
+    "C": "less than payment for imports",
+    "D": "proportional to payments for imports"
+   },
+   "answer": "B",
+   "explanation": "A surplus means receipts from exports are greater than payments for imports.",
+   "topic": "International trade"
+  },
+  {
+   "number": 47,
+   "text": "When the international value of a country's currency rises, other things being equal, the country's",
+   "options": {
+    "A": "net exports tend to increase",
+    "B": "imports tend to increase",
+    "C": "net exports tend to decrease",
+    "D": "export tend to be stable"
+   },
+   "answer": "A",
+   "explanation": "The key gives A.",
+   "topic": "International trade",
+   "check": "When a currency rises in value, exports get dearer and imports cheaper, so net exports fall (C). The source key says A. Check the original key."
+  },
+  {
+   "number": 48,
+   "text": "One of the physical measures that can be used to reduce the volume of imports is the",
+   "options": {
+    "A": "reduction of personnel income tax",
+    "B": "removal of imports duties",
+    "C": "use of foreign exchange control",
+    "D": "liberalization of credit for importers"
+   },
+   "answer": "C",
+   "explanation": "Foreign exchange control limits the foreign currency available for imports, so it directly cuts the volume of imports.",
+   "topic": "International trade"
+  },
+  {
+   "number": 49,
+   "text": "When a number of countries agree to remove all trade barriers among themselves and at the same time charge a common tariff against non member countries, it known as",
+   "options": {
+    "A": "free trade area",
+    "B": "common market",
+    "C": "custom union",
+    "D": "economic community"
+   },
+   "answer": "C",
+   "explanation": "Free trade among members plus a common external tariff against non-members is a customs union.",
+   "topic": "Economic integration"
+  },
+  {
+   "number": 50,
+   "text": "Which of the following international organizations is concerned with the stabilization of the balance of payments? the",
+   "options": {
+    "A": "International Monetary Fund (IMF)",
+    "B": "World Bank (IBRD)",
+    "C": "United Nations Organization (UNO)",
+    "D": "Economic Commission for Africa (ECA)"
+   },
+   "answer": "A",
+   "explanation": "The IMF helps member countries keep their balance of payments stable, including with short-term loans.",
+   "topic": "International organisations"
+  }
+ ]
+}

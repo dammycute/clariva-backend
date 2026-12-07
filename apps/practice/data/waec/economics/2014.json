@@ -1,0 +1,626 @@
+{
+ "exam": "waec",
+ "subject": "Economics",
+ "year": 2014,
+ "source": "myschool.ng WAEC Economics",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Human want are unlimited because",
+   "options": {
+    "A": "production is inadequate",
+    "B": "resources have alternative uses",
+    "C": "new wants always rise",
+    "D": "resources are limited"
+   },
+   "answer": "C",
+   "explanation": "As soon as one want is satisfied, new wants appear. That is why human wants are unlimited.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 2,
+   "text": "A basic economic problem of any society is",
+   "options": {
+    "A": "high level of illiteracy",
+    "B": "irregular power supply",
+    "C": "population growth",
+    "D": "resource allocation"
+   },
+   "answer": "D",
+   "explanation": "Every society has limited resources and must decide how to use them. Resource allocation (what, how and for whom to produce) is the basic economic problem.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 3,
+   "text": "In a centrally planned economy, what to produce is",
+   "options": {
+    "A": "determined by the forces of demand and spply",
+    "B": "driven by profit motive",
+    "C": "determined by consumers",
+    "D": "the responsibility of state's bureaucrats"
+   },
+   "answer": "D",
+   "explanation": "In a centrally planned economy the state and its officials decide what to produce, not market prices or consumers.",
+   "topic": "Economic systems"
+  },
+  {
+   "number": 4,
+   "text": "Which of following is not a feature of socialism?",
+   "options": {
+    "A": "Collective ownership of productive resources",
+    "B": "Freedom of enterprise",
+    "C": "production is not based on the profit motive",
+    "D": "Maximization of public welfare"
+   },
+   "answer": "A",
+   "explanation": "The key gives A, collective ownership of resources.",
+   "topic": "Economic systems",
+   "check": "Freedom of enterprise (B) is a feature of capitalism, not socialism. The source key says A (collective ownership), which is a feature of socialism. Check the original key."
+  },
+  {
+   "number": 5,
+   "text": "Households make economic decisions because they want to",
+   "options": {
+    "A": "make more profit",
+    "B": "increase their salaries and wages",
+    "C": "increase their purchases",
+    "D": "maximize their satisfaction"
+   },
+   "answer": "D",
+   "explanation": "Households spend their income to get the greatest satisfaction (utility) they can.",
+   "topic": "Consumer behaviour"
+  },
+  {
+   "number": 6,
+   "text": "A normal supply curve has a positive slope which indicates that",
+   "options": {
+    "A": "sellers are willing to sell more at a lower price",
+    "B": "sellers are indifferent to prices",
+    "C": "sellers are willing to sell more at a higher price",
+    "D": "there is always a fixed supply"
+   },
+   "answer": "C",
+   "explanation": "A positive slope means price and quantity supplied rise together: sellers offer more at higher prices.",
+   "topic": "Supply"
+  },
+  {
+   "number": 7,
+   "text": "To control inflation, the central bank of a country may adopt",
+   "options": {
+    "A": "an expansionary monetary policy",
+    "B": "a restrictive monetary policy",
+    "C": "an increased wage policy",
+    "D": "a deficit financing policy"
+   },
+   "answer": "B",
+   "explanation": "A restrictive (tight) monetary policy, such as raising interest rates or reserve requirements, cuts the money supply and reduces spending, which slows inflation.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 8,
+   "text": "Disposable income is the income earned",
+   "options": {
+    "A": "by the nationals of a country resident within the country",
+    "B": "from prouctive activities of nationals of a country both at home and abroad",
+    "C": "when personal income tax is deducted from personal income",
+    "D": "when the gross income of an individual is added to person income tax"
+   },
+   "answer": "C",
+   "explanation": "Disposable income is what a person has left to spend or save after personal income tax is taken from personal income.",
+   "topic": "National income"
+  },
+  {
+   "number": 9,
+   "text": "Livestock production in West Africa is hindered mainly by",
+   "options": {
+    "A": "inadequate demand",
+    "B": "use of traditional implements",
+    "C": "land tenure system",
+    "D": "pests and diseases"
+   },
+   "answer": "D",
+   "explanation": "Pests and diseases, such as the tsetse fly, kill many animals and are the main problem for livestock farming in West Africa.",
+   "topic": "Agriculture"
+  },
+  {
+   "number": 10,
+   "text": "The components of a three-sector economy are",
+   "options": {
+    "A": "banks, schools and hospitals",
+    "B": "workers, producers and marketers",
+    "C": "households, firms and the government",
+    "D": "producers, retailers and wholesalers"
+   },
+   "answer": "C",
+   "explanation": "A three-sector economy has households, firms and the government. Adding foreign trade makes it four sectors.",
+   "topic": "National income"
+  },
+  {
+   "number": 11,
+   "text": "A declining population is one in which the population is",
+   "options": {
+    "A": "experiencing a high rate of emigration",
+    "B": "made up of large number of old people",
+    "C": "not producing enough goods",
+    "D": "not contributing enough to the national income"
+   },
+   "answer": "A",
+   "explanation": "The key says a declining population is one with a high rate of emigration, as people leave faster than they are replaced.",
+   "topic": "Population"
+  },
+  {
+   "number": 12,
+   "text": "Which of the following agencies help to stabilize farmers' income?",
+   "options": {
+    "A": "Local government authorities",
+    "B": "Trade unions",
+    "C": "Marketing boards",
+    "D": "Co-operative organizations"
+   },
+   "answer": "C",
+   "explanation": "Marketing boards bought farmers' crops at fixed prices and kept reserves, so farmers' incomes stayed steadier when world prices changed.",
+   "topic": "Agriculture"
+  },
+  {
+   "number": 13,
+   "text": "Other things being equal, an increase in supply will lead to",
+   "options": {
+    "A": "a fall in price and an increase in quantity bought and sold",
+    "B": "an increase in price and increase in quantity bought and sold",
+    "C": "a fall in price and a fall in quantity bought and sold",
+    "D": "an increase in quantity supplied and demanded only"
+   },
+   "answer": "A",
+   "explanation": "An increase in supply shifts the supply curve right. With demand unchanged, price falls and more is bought and sold.",
+   "topic": "Price determination"
+  },
+  {
+   "number": 14,
+   "text": "Examples of joint stock banks are",
+   "options": {
+    "A": "commercial banks",
+    "B": "co-operative credit societies",
+    "C": "central banks",
+    "D": "development banks"
+   },
+   "answer": "A",
+   "explanation": "Commercial banks are owned by shareholders as joint stock companies, so they are called joint stock banks.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 15,
+   "text": "Which of the following is not a characteristic of a developing country? High",
+   "options": {
+    "A": "real per capita income",
+    "B": "level of primary production",
+    "C": "population growth rate",
+    "D": "level of illiteracy"
+   },
+   "answer": "A",
+   "explanation": "Developing countries have low (not high) real income per head. High primary production, fast population growth and illiteracy are their features.",
+   "topic": "Development and planning"
+  },
+  {
+   "number": 16,
+   "text": "Goods consumed out of habit have",
+   "options": {
+    "A": "elastic demand",
+    "B": "perfectly elastic demand",
+    "C": "inelastic demand",
+    "D": "unitary elastic demand"
+   },
+   "answer": "C",
+   "explanation": "People keep buying habit-forming goods like cigarettes even when the price rises, so demand is inelastic.",
+   "topic": "Demand"
+  },
+  {
+   "number": 17,
+   "text": "If the coefficient of price elasticity of demand is 0.1, demand is",
+   "options": {
+    "A": "elastic",
+    "B": "inelastic",
+    "C": "zero elastic",
+    "D": "unitary elastic"
+   },
+   "answer": "B",
+   "explanation": "Elasticity of 0.1 is less than 1, so quantity changes much less than price. Demand is inelastic.",
+   "topic": "Demand"
+  },
+  {
+   "number": 18,
+   "text": "The profit of a producer is the difference between",
+   "options": {
+    "A": "total cost and marginal cost",
+    "B": "total revenue and total cost",
+    "C": "average cost and total cost",
+    "D": "price and total cost"
+   },
+   "answer": "B",
+   "explanation": "Profit = total revenue - total cost.",
+   "topic": "Cost and revenue"
+  },
+  {
+   "number": 19,
+   "text": "The rate of increase in utility is",
+   "options": {
+    "A": "average utility",
+    "B": "increasing utility",
+    "C": "total utility",
+    "D": "marginal utility"
+   },
+   "answer": "D",
+   "explanation": "Marginal utility is the extra satisfaction from one more unit, that is, the rate at which total utility increases.",
+   "topic": "Consumer behaviour"
+  },
+  {
+   "number": 20,
+   "text": "The supply of tea is linearly presented as p = 0 . 2Q, where P is the price and Q is the quantity. What is P when Q = 25?",
+   "options": {
+    "A": "\\$ 0.08",
+    "B": "\\$ 5.00",
+    "C": "\\$ 25.02",
+    "D": "\\$ 125"
+   },
+   "answer": "D",
+   "explanation": "The key gives D.",
+   "topic": "Supply",
+   "check": "With P = 0.2Q and Q = 25, P = 5 (B). The source key says D (125), which would need P = 5Q. Check the original question."
+  },
+  {
+   "number": 21,
+   "text": "Increase in supply due to changes in plant size will take place only in the",
+   "options": {
+    "A": "normal time",
+    "B": "long run",
+    "C": "market period",
+    "D": "short run"
+   },
+   "answer": "B",
+   "explanation": "Changing the size of a plant takes time, so it can only happen in the long run, when all factors are variable.",
+   "topic": "Theory of production"
+  },
+  {
+   "number": 22,
+   "text": "The long - run average cost curve is made up of several short-run",
+   "options": {
+    "A": "marginal and average cost curves",
+    "B": "average cost curves",
+    "C": "average variable cost curves",
+    "D": "average variable and total cost curves"
+   },
+   "answer": "C",
+   "explanation": "The key gives C.",
+   "topic": "Cost and revenue",
+   "check": "The long-run average cost curve is the envelope of short-run average cost curves (B). The source key says C. Check the original key."
+  },
+  {
+   "number": 23,
+   "text": "Co-operative societies formed to market the output of their members are called",
+   "options": {
+    "A": "Consumers' co-operative societies",
+    "B": "marketing co-operative societies",
+    "C": "Credit and thrift co-operative societies",
+    "D": "Producers' co-operative societies"
+   },
+   "answer": "B",
+   "explanation": "Co-operatives formed to sell their members' produce, such as cocoa farmers' co-operatives, are marketing co-operatives.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 24,
+   "text": "Money will serve as a standard of deferred payment if it is",
+   "options": {
+    "A": "homogeneous",
+    "B": "durable",
+    "C": "easily recognized",
+    "D": "stable in value"
+   },
+   "answer": "D",
+   "explanation": "Money can be used to settle debts in the future only if its value stays stable, so lenders are not cheated by falling value.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 25,
+   "text": "Due to an increase in price, a seller increases the quantity offered for sale from 400 units to 450units. What is the percentage change in quantity supplied?",
+   "options": {
+    "A": "1 %",
+    "B": "7.5%",
+    "C": "12.5%",
+    "D": "20%"
+   },
+   "answer": "C",
+   "explanation": "Change in quantity = 450 - 400 = 50. Percentage change = 50 / 400 x 100 = 12.5%.",
+   "topic": "Supply"
+  },
+  {
+   "number": 26,
+   "text": "Which of the following will increase the nominal value of national income?",
+   "options": {
+    "A": "High rate of inflation",
+    "B": "increase in the value of money",
+    "C": "Increase in import",
+    "D": "High rate of subsistence production"
+   },
+   "answer": "D",
+   "explanation": "The key gives D.",
+   "topic": "National income",
+   "check": "Inflation raises the money (nominal) value of national income (A). The source key says D. Check the original key."
+  },
+  {
+   "number": 27,
+   "text": "Cyclical unemployment is one associated with",
+   "options": {
+    "A": "inadequate information",
+    "B": "trade fluctuations",
+    "C": "structural changes",
+    "D": "seasonal changes"
+   },
+   "answer": "B",
+   "explanation": "Cyclical unemployment comes from the ups and downs of the trade (business) cycle. In a slump, demand falls and workers are laid off.",
+   "topic": "Labour market"
+  },
+  {
+   "number": 28,
+   "text": "Which of the following best defines inflation?",
+   "options": {
+    "A": "Cyclical increase in prices",
+    "B": "Periodic increase in prices",
+    "C": "Persistent increase in prices",
+    "D": "Occasional increase in prices"
+   },
+   "answer": "C",
+   "explanation": "Inflation is a persistent (continuing) rise in the general price level, not a one-off or occasional rise.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 29,
+   "text": "Perfect knowledge of events in a perfect market will be made possible by the existence of",
+   "options": {
+    "A": "many buyers and sellers",
+    "B": "homogeneous products",
+    "C": "means of communication",
+    "D": "large number of traders"
+   },
+   "answer": "A",
+   "explanation": "The key gives A, many buyers and sellers.",
+   "topic": "Market structures",
+   "check": "Perfect knowledge comes from good means of communication (C). The source key says A. Check the original key."
+  },
+  {
+   "number": 30,
+   "text": "An increase in the price of a commodity from \\$10 to \\$ 15 leads to an increase in the quantity supplied from 10 units to 15 units. The price elasticity of supply is",
+   "options": {
+    "A": "0.",
+    "B": "0.5.",
+    "C": "1.",
+    "D": "5."
+   },
+   "answer": "C",
+   "explanation": "Price rises from 10 to 15: 50%. Quantity rises from 10 to 15: 50%. Elasticity = 50% / 50% = 1.",
+   "topic": "Supply"
+  },
+  {
+   "number": 31,
+   "text": "Economic development may be hindered if there is",
+   "options": {
+    "A": "a high pool of skilled labour",
+    "B": "a high rate of economic growth",
+    "C": "political stability",
+    "D": "rapid population growth"
+   },
+   "answer": "D",
+   "explanation": "Rapid population growth eats up savings and resources needed for investment, so it can hold back development.",
+   "topic": "Development and planning"
+  },
+  {
+   "number": 32,
+   "text": "Which of the following types of unemployment results from changes in the pattern of aggregate demand ?",
+   "options": {
+    "A": "Technological unemploment",
+    "B": "Stuctural unemployment",
+    "C": "Frictional unemployment",
+    "D": "Seasonal unemployment"
+   },
+   "answer": "D",
+   "explanation": "The key gives D, seasonal unemployment.",
+   "topic": "Labour market",
+   "check": "A change in the pattern of demand causes structural unemployment (B). The source key says D (seasonal). Check the original key."
+  },
+  {
+   "number": 33,
+   "text": "Which of the following is not a reason countries import goods?",
+   "options": {
+    "A": "Differences in natural endowments",
+    "B": "the law of absolute advantage",
+    "C": "Differences in tastes",
+    "D": "The love for other nations"
+   },
+   "answer": "D",
+   "explanation": "Countries import because of differences in resources, cost advantages and tastes. \"Love for other nations\" is not an economic reason.",
+   "topic": "International trade"
+  },
+  {
+   "number": 34,
+   "text": "Provision of short-term loans to solve balance of payments problems is done by the",
+   "options": {
+    "A": "International Finance Corporation",
+    "B": "International Monetary Fund",
+    "C": "Iternational Bank for Reconstruction and Development",
+    "D": "African Development Bank"
+   },
+   "answer": "B",
+   "explanation": "The IMF gives short-term loans to member countries to help them fix balance of payments problems.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 35,
+   "text": "West African countries are experiencing worsening terms of trade because",
+   "options": {
+    "A": "they are primary producers",
+    "B": "their currencies are overvalued",
+    "C": "they import less machines",
+    "D": "they are tertiary producers"
+   },
+   "answer": "A",
+   "explanation": "West African countries mainly export primary products, whose prices are low and unstable, and import manufactured goods whose prices keep rising. So their terms of trade worsen.",
+   "topic": "International trade"
+  },
+  {
+   "number": 36,
+   "text": "Which of the following statements is correct?",
+   "options": {
+    "A": "As total utility increases, the marginal utility also increases",
+    "B": "The marginal utility is a always zero whenever the total utility reaches the maximum",
+    "C": "The total utility is at maximum whenever marginal utility is at it's maximum",
+    "D": "There is no relationship between total utility and the marginal utility"
+   },
+   "answer": "B",
+   "explanation": "When total utility is at its highest, one more unit adds nothing, so marginal utility is zero.",
+   "topic": "Consumer behaviour"
+  },
+  {
+   "number": 37,
+   "text": "A change in the quantity demanded of a given commodity is determined by the",
+   "options": {
+    "A": "size of the population",
+    "B": "income of the consumer",
+    "C": "price of the commodity",
+    "D": "taste and fashion"
+   },
+   "answer": "C",
+   "explanation": "A change in quantity demanded (a move along the demand curve) is caused only by a change in the good's own price.",
+   "topic": "Demand"
+  },
+  {
+   "number": 38,
+   "text": "The likely implication of the devaluation of a country's currency is that",
+   "options": {
+    "A": "exports of such a country become cheaper",
+    "B": "importation of goods into such a country becomes cheaper",
+    "C": "the value of such a country's currency rises",
+    "D": "foreign goods are attracted into the country"
+   },
+   "answer": "A",
+   "explanation": "After devaluation, the country's currency buys less foreign currency, so its exports become cheaper to foreigners and its imports dearer.",
+   "topic": "International trade"
+  },
+  {
+   "number": 39,
+   "text": "International trade is desirable because it",
+   "options": {
+    "A": "may lead to overproduction",
+    "B": "brings about over-dependence of countries on one another",
+    "C": "provides foreign market for local goods",
+    "D": "brings about unhealthy competition and rivalries"
+   },
+   "answer": "C",
+   "explanation": "International trade gives local producers a foreign market for their goods, so they can sell more.",
+   "topic": "International trade"
+  },
+  {
+   "number": 40,
+   "text": "A financial institution established for the purpose of providing specialzed services like acceptance of bills of exchange and equipment leasing is known as",
+   "options": {
+    "A": "Merchant Bank",
+    "B": "Development Bank",
+    "C": "Central Bank",
+    "D": "Insurance Company"
+   },
+   "answer": "A",
+   "explanation": "Merchant banks offer specialised services to businesses, such as accepting bills of exchange, leasing equipment and issuing shares.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 41,
+   "text": "Which of the following functions of money is mostly affected during inflation?",
+   "options": {
+    "A": "Medium of exchange",
+    "B": "Unit of Account",
+    "C": "Store of value",
+    "D": "Standard of deferred payment"
+   },
+   "answer": "C",
+   "explanation": "Inflation makes money lose value over time, so it is a poor store of value.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 42,
+   "text": "Precautionary motive for holding money is to",
+   "options": {
+    "A": "meet daily and regular transactions",
+    "B": "take advantage of changes in the prices of goods and services",
+    "C": "cover unforeseen events",
+    "D": "cover expenses on house rent"
+   },
+   "answer": "C",
+   "explanation": "The precautionary motive is holding money for emergencies and unexpected events, like illness.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 43,
+   "text": "Which of the following measures will not encourage industrialization in West Africa?",
+   "options": {
+    "A": "Taking over of all forms of industries by the government",
+    "B": "provision of social infrastructure",
+    "C": "Giving tax incentives, especially to infant indudustries",
+    "D": "Using tariffs to discourage the use of imported items"
+   },
+   "answer": "A",
+   "explanation": "Tax incentives, infrastructure and tariffs help industry grow. Government taking over all industries discourages private investment.",
+   "topic": "Industrialisation"
+  },
+  {
+   "number": 44,
+   "text": "The concentration of many firms of a particular industry in a particular area is known as",
+   "options": {
+    "A": "loccation of industry",
+    "B": "amalgamation of industries",
+    "C": "localization of industries",
+    "D": "nationalization of industry"
+   },
+   "answer": "C",
+   "explanation": "Localisation of industry is when many firms of the same industry gather in one area.",
+   "topic": "Industrialisation"
+  },
+  {
+   "number": 45,
+   "text": "Which of the following is not an effect of the discovery of mineral resources in an area?",
+   "options": {
+    "A": "increase in wealth",
+    "B": "overcrowding",
+    "C": "increase in crime rate",
+    "D": "under population"
+   },
+   "answer": "D",
+   "explanation": "A mineral discovery draws people to the area, bringing wealth, crowding and crime. It does not cause under-population.",
+   "topic": "Natural resources"
+  },
+  {
+   "number": 46,
+   "text": "Use the table to answer this question.\n$\\begin{array}{l|l|l|l|l} \\text{X} & 2 & 3 & 4 & 5 \\\\ \\hline \\text{Y (frequency)} & 2 & 5 & 2 & 1 \\end{array}$\nWhat is the mean of the distribution?",
+   "options": {
+    "A": "2.2",
+    "B": "2.5",
+    "C": "3",
+    "D": "4.5"
+   },
+   "answer": "C",
+   "explanation": "The key gives C (3). Using the table: mean = (2x2 + 3x5 + 4x2 + 5x1) / (2 + 5 + 2 + 1) = 32 / 10 = 3.2.",
+   "topic": "Tools of economic analysis",
+   "check": "From the table the mean is 3.2, which is not an option. The source key says C (3). Check the original table and options."
+  },
+  {
+   "number": 47,
+   "text": "Use the table to answer this question.\n$\\begin{array}{l|l|l|l|l} \\text{X} & 2 & 3 & 4 & 5 \\\\ \\hline \\text{Y (frequency)} & 2 & 5 & 2 & 1 \\end{array}$\nWhat is the median of the distribution?",
+   "options": {
+    "A": "5",
+    "B": "4",
+    "C": "3",
+    "D": "2"
+   },
+   "answer": "C",
+   "explanation": "There are 10 values: 2, 2, 3, 3, 3, 3, 3, 4, 4, 5. The median is the average of the 5th and 6th values, both 3, so the median is 3.",
+   "topic": "Tools of economic analysis"
+  }
+ ]
+}

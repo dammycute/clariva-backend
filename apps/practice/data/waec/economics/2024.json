@@ -1,0 +1,665 @@
+{
+ "exam": "waec",
+ "subject": "Economics",
+ "year": 2024,
+ "source": "myschool.ng WAEC Economics",
+ "questions": [
+  {
+   "number": 1,
+   "text": "There is scarcity when",
+   "options": {
+    "A": "the means exceed society's wants.",
+    "B": "demand for resources is greater than its supply.",
+    "C": "productive resources are in excess.",
+    "D": "supply of resources is greater than its demand."
+   },
+   "answer": "B",
+   "explanation": "Scarcity means the demand for resources is greater than the resources available.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 2,
+   "text": "Points within a Production Possibilities Curve (PPC) indicate",
+   "options": {
+    "A": "optimum production levels.",
+    "B": "attainable but inefficient production levels.",
+    "C": "unattainable production levels.",
+    "D": "attainable and efficient production levels."
+   },
+   "answer": "B",
+   "explanation": "A point inside the production possibility curve can be reached, but some resources are idle or wasted, so it is inefficient.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 3,
+   "text": "Which of the following is not a feature of labour?",
+   "options": {
+    "A": "It is an active factor",
+    "B": "It is highly mobile",
+    "C": "Its reward is wages or salaries",
+    "D": "Its efficiency depends on its size"
+   },
+   "answer": "D",
+   "explanation": "Labour is active, fairly mobile and earns wages. Its efficiency depends on skills, health and training, not on its size.",
+   "topic": "Factors of production"
+  },
+  {
+   "number": 4,
+   "text": "The pursuit of private profits is a feature of",
+   "options": {
+    "A": "command economies.",
+    "B": "Socialist economies.",
+    "C": "capitalist economies.",
+    "D": "statutory corporations."
+   },
+   "answer": "C",
+   "explanation": "Private profit is the main driving force of a capitalist economy.",
+   "topic": "Economic systems"
+  },
+  {
+   "number": 5,
+   "text": "A major feature of the socialist economic system is",
+   "options": {
+    "A": "setting of production targets by public authorities.",
+    "B": "freedom of choice for consumers.",
+    "C": "determination of price by market forces.",
+    "D": "private ownership of productive inputs."
+   },
+   "answer": "A",
+   "explanation": "Under socialism, public authorities plan the economy and set production targets.",
+   "topic": "Economic systems"
+  },
+  {
+   "number": 6,
+   "text": "If the budget on education is \\$50 m out of an annual national budget of \\$300 m. The sector of a pie chart representing education is",
+   "options": {
+    "A": "16.6°",
+    "B": "60°",
+    "C": "150°",
+    "D": "300°"
+   },
+   "answer": "B",
+   "explanation": "Angle = 50 / 300 x 360° = 60°.",
+   "topic": "Tools of economic analysis"
+  },
+  {
+   "number": 7,
+   "text": "Price elasticity of demand is the responsiveness of quantity demanded to a change in",
+   "options": {
+    "A": "demand for the product.",
+    "B": "price of another product.",
+    "C": "income of the buyer.",
+    "D": "price of the product."
+   },
+   "answer": "D",
+   "explanation": "Price elasticity of demand measures how much quantity demanded responds to a change in the product's own price.",
+   "topic": "Demand"
+  },
+  {
+   "number": 8,
+   "text": "When total revenue increases as price falls, the coefficient of price elasticity of demand is",
+   "options": {
+    "A": "greater than one.",
+    "B": "one",
+    "C": "less than one",
+    "D": "zero"
+   },
+   "answer": "A",
+   "explanation": "If a fall in price raises total revenue, quantity rose by a bigger percentage than price fell, so demand is elastic (greater than one).",
+   "topic": "Demand"
+  },
+  {
+   "number": 9,
+   "text": "If the quantity demanded of rice de- creased from 150 bags to 100 bags, the percentage change in quantity demanded is",
+   "options": {
+    "A": "30.0 %",
+    "B": "33.3 %",
+    "C": "50.0%",
+    "D": "66.7%"
+   },
+   "answer": "B",
+   "explanation": "Change = 150 - 100 = 50 bags. Percentage change = 50 / 150 x 100 = 33.3%.",
+   "topic": "Demand"
+  },
+  {
+   "number": 10,
+   "text": "The law of demand will not hold when",
+   "options": {
+    "A": "normal goods are involved.",
+    "B": "size of the population changes.",
+    "C": "rare commodities are involved.",
+    "D": "incomes of consumers increase."
+   },
+   "answer": "C",
+   "explanation": "Rare goods are valued for being scarce, so people may buy more as they get dearer. The law of demand does not hold for them.",
+   "topic": "Demand"
+  },
+  {
+   "number": 11,
+   "text": "The diagram shows the demand for milk. The movement from point x to z might have been caused by",
+   "options": {
+    "A": "a change in taste in favour of milk.",
+    "B": "a decrease in price of milk.",
+    "C": "an increase in income of consumers.",
+    "D": "a favourable weather condition."
+   },
+   "answer": "B",
+   "explanation": "x and z are on the same demand curve D₀D₀. Moving along a demand curve is caused only by a change in the good's own price; moving down to z means the price of milk fell.",
+   "topic": "Demand",
+   "figure": "/practice/waec/economics/2024-11.png"
+  },
+  {
+   "number": 12,
+   "text": "If demand for postal services declines as a result of increased use of e-mails, then the two services are in",
+   "options": {
+    "A": "composite demand.",
+    "B": "derived demand.",
+    "C": "competitive demand.",
+    "D": "complementary demand."
+   },
+   "answer": "C",
+   "explanation": "E-mails replace letters, so the two services compete for the same users. That is competitive demand.",
+   "topic": "Demand"
+  },
+  {
+   "number": 13,
+   "text": "Other things being equal, an increase in the demand for land in the short-run will cause an increase in the",
+   "options": {
+    "A": "price only.",
+    "B": "price and supply.",
+    "C": "quantity supplied only.",
+    "D": "supply only."
+   },
+   "answer": "B",
+   "explanation": "The key gives B.",
+   "topic": "Factors of production",
+   "check": "In the short run the supply of land is fixed, so more demand raises only the price (A). The source key says B. Check the original key."
+  },
+  {
+   "number": 14,
+   "text": "If the coefficient of price elasticity of supply of a commodity is 0.8, then supply is",
+   "options": {
+    "A": "perfectly elastic.",
+    "B": "fairly inelastic.",
+    "C": "perfectly inelastic.",
+    "D": "fairly elastic."
+   },
+   "answer": "B",
+   "explanation": "An elasticity of 0.8 is less than 1 but more than 0, so supply is fairly inelastic.",
+   "topic": "Supply"
+  },
+  {
+   "number": 15,
+   "text": "The negative slope of the demand curve is best explained by",
+   "options": {
+    "A": "consumer's choice.",
+    "B": "increasing returns to scale",
+    "C": "diminishing returns to scale",
+    "D": "diminishing marginal utility."
+   },
+   "answer": "D",
+   "explanation": "Each extra unit gives less satisfaction (diminishing marginal utility), so consumers will buy more only at lower prices. This gives the demand curve its negative slope.",
+   "topic": "Demand"
+  },
+  {
+   "number": 16,
+   "text": "Minimum price legislation is used to protect the interests of",
+   "options": {
+    "A": "Small scale producers.",
+    "B": "foreign companies.",
+    "C": "government.",
+    "D": "consumers."
+   },
+   "answer": "A",
+   "explanation": "A minimum price guarantees producers, often small farmers, a price that covers their costs.",
+   "topic": "Price determination"
+  },
+  {
+   "number": 17,
+   "text": "The table below shows the supply and demand schedule for apples. Use it to answer question 17\n$\\begin{array}{l|l|l} \\text{Price (\\$)} & \\text{Quantity demanded} & \\text{Quantity supplied} \\\\ \\hline \\text{10} & \\text{50} & \\text{25} \\\\ \\hline \\text{20} & \\text{35} & \\text{35} \\\\ \\hline \\text{30} & \\text{20} & \\text{45} \\\\ \\hline \\text{40} & \\text{5} & \\text{55} \\end{array}$\nAt what price is excess supply equal to 25?",
+   "options": {
+    "A": "\\$10",
+    "B": "\\$20",
+    "C": "\\$30",
+    "D": "\\$40"
+   },
+   "answer": "C",
+   "explanation": "Excess supply = quantity supplied - quantity demanded. At \\$30: 45 - 20 = 25.",
+   "topic": "Price determination"
+  },
+  {
+   "number": 18,
+   "text": "Which of the following best explains diseconomies of scale? Increase in output causes the",
+   "options": {
+    "A": "average cost to rise.",
+    "B": "marginal revenue to fall.",
+    "C": "marginal cost to fall.",
+    "D": "firm to be de- stabilized."
+   },
+   "answer": "A",
+   "explanation": "Diseconomies of scale happen when a firm grows so large that its average cost starts to rise.",
+   "topic": "Theory of production"
+  },
+  {
+   "number": 19,
+   "text": "In the short-run, a firm can increase output by",
+   "options": {
+    "A": "increasing the size of its machines.",
+    "B": "purchasing more equipment.",
+    "C": "changing its organizational structure.",
+    "D": "increasing the quantity of raw materials."
+   },
+   "answer": "D",
+   "explanation": "In the short run machines and buildings are fixed. The firm can raise output only by using more variable inputs, such as raw materials.",
+   "topic": "Theory of production"
+  },
+  {
+   "number": 20,
+   "text": "The fixed cost of producing 100 units of a good is \\$600. If the variable cost is \\$400. the average total cost of one unit of the good is",
+   "options": {
+    "A": "\\$4",
+    "B": "\\$6",
+    "C": "\\$8",
+    "D": "\\$10"
+   },
+   "answer": "D",
+   "explanation": "Total cost = 600 + 400 = 1,000. Average total cost = 1,000 / 100 = \\$10.",
+   "topic": "Cost and revenue"
+  },
+  {
+   "number": 21,
+   "text": "Firms in perfect competition break even in the long-run because",
+   "options": {
+    "A": "new firms can not enter the market due to copyright laws.",
+    "B": "more firms can enter the industry due to attractive prof its.",
+    "C": "marginal revenue is greater than marginal cost at all levels.",
+    "D": "profits are not enough to repay traders' loans."
+   },
+   "answer": "A",
+   "explanation": "The key gives A.",
+   "topic": "Market structures",
+   "check": "Firms break even in the long run because new firms can enter when there are profits (B). The source key says A, which describes a monopoly. Check the original key."
+  },
+  {
+   "number": 22,
+   "text": "The government policy that encourages public corporations to operate profitably is",
+   "options": {
+    "A": "liberalization",
+    "B": "nationalization",
+    "C": "commercialization",
+    "D": "indigenization"
+   },
+   "answer": "C",
+   "explanation": "Commercialisation makes public corporations run on business lines and cover their costs, so they operate profitably.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 23,
+   "text": "Separation of ownership from control is more pronounced in a",
+   "options": {
+    "A": "partnership",
+    "B": "joint-stock company",
+    "C": "sole proprietorship",
+    "D": "constimer co- operative society"
+   },
+   "answer": "B",
+   "explanation": "In a joint-stock company shareholders own the business, but directors and managers control it.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 24,
+   "text": "Warehousing of goods in the process of distribution is the function of",
+   "options": {
+    "A": "Supermarkets",
+    "B": "departmental stores",
+    "C": "retailers",
+    "D": "wholesalers"
+   },
+   "answer": "D",
+   "explanation": "Wholesalers buy in bulk and store (warehouse) goods until retailers need them.",
+   "topic": "Distributive trade"
+  },
+  {
+   "number": 25,
+   "text": "The supply of labour to an occupation will tend to rise when",
+   "options": {
+    "A": "there are less monetary benefits.",
+    "B": "holiday entitlement is cut.",
+    "C": "welfare packages improve.",
+    "D": "unemployment benefit rises."
+   },
+   "answer": "C",
+   "explanation": "Better welfare packages make a job more attractive, so more workers offer themselves for it.",
+   "topic": "Labour market"
+  },
+  {
+   "number": 26,
+   "text": "Malthus predictions did not come to pass mainly because",
+   "options": {
+    "A": "food supply and population grew at the same rate.",
+    "B": "the use of machines in agriculture was discouraged.",
+    "C": "a lot of people died during epidenties.",
+    "D": "many people emigrated to the new lands."
+   },
+   "answer": "D",
+   "explanation": "Malthus's predictions failed partly because many people emigrated to new lands (such as the Americas), easing pressure on food at home.",
+   "topic": "Population"
+  },
+  {
+   "number": 27,
+   "text": "In determining the growth of a country's population, infant mortality is a component of",
+   "options": {
+    "A": "immigration rate.",
+    "B": "fertility rate.",
+    "C": "net migration.",
+    "D": "death rate."
+   },
+   "answer": "D",
+   "explanation": "Infant deaths are counted in the death rate.",
+   "topic": "Population"
+  },
+  {
+   "number": 28,
+   "text": "The low productivity per worker in agriculture experienced in West African countries is due to",
+   "options": {
+    "A": "laziness on the part of farmers.",
+    "B": "the use of simple traditional implements.",
+    "C": "the presence of many extension workers.",
+    "D": "the law of increasing returns to scale."
+   },
+   "answer": "B",
+   "explanation": "West African farmers mostly use simple traditional tools like hoes and cutlasses, so each worker produces little.",
+   "topic": "Agriculture"
+  },
+  {
+   "number": 29,
+   "text": "What will be the likely effect if agriculture is fully mechanized in West Africa?",
+   "options": {
+    "A": "More jobs will be available for farm labourers",
+    "B": "Labour intensive method of farming will still be dominant",
+    "C": "Less labour will be required on the farm",
+    "D": "Governments will no longer be involved in agriculture"
+   },
+   "answer": "C",
+   "explanation": "Machines do work that many labourers used to do, so less labour would be needed on farms.",
+   "topic": "Agriculture"
+  },
+  {
+   "number": 30,
+   "text": "Locating firms in urban areas",
+   "options": {
+    "A": "reduce rural-urban migration.",
+    "B": "ensure balanced development of rural areas.",
+    "C": "make a firm enjoy the bene- fits of the existence of other firms.",
+    "D": "increase urban-rural migration."
+   },
+   "answer": "C",
+   "explanation": "Firms in urban areas gain from being near other firms: shared services, skilled workers and suppliers (external economies).",
+   "topic": "Industrialisation"
+  },
+  {
+   "number": 31,
+   "text": "An advantage a small firm has over a large firm is that the former can better",
+   "options": {
+    "A": "enjoy financial economics of scale",
+    "B": "satisfy individual tastes.",
+    "C": "enjoy internal economics of scale.",
+    "D": "attract huge discounts on inputs."
+   },
+   "answer": "C",
+   "explanation": "The key gives C.",
+   "topic": "Business organisations",
+   "check": "A small firm's advantage is that it can better satisfy individual tastes (B). Economies of scale (C, the source key) favour large firms. Check the original key."
+  },
+  {
+   "number": 32,
+   "text": "National income estimates will be understated as a result of the activities of",
+   "options": {
+    "A": "subsistence farmers.",
+    "B": "musicians.",
+    "C": "laundry women.",
+    "D": "housekeepers."
+   },
+   "answer": "A",
+   "explanation": "Subsistence farmers consume what they grow, so their output is not sold or recorded. National income is understated.",
+   "topic": "National income"
+  },
+  {
+   "number": 33,
+   "text": "Use the table below to answer this question.\n$\\begin{array}{l|l} \\text{Gross National Product} & \\text{\\$400m} \\\\ \\hline \\text{Depreciation} & \\text{\\$100m} \\\\ \\hline \\text{Total Population} & \\text{25m} \\end{array}$\nThe value of Net National Product is",
+   "options": {
+    "A": "\\$100 m",
+    "B": "\\$275 m",
+    "C": "\\$300 m",
+    "D": "\\$500m"
+   },
+   "answer": "C",
+   "explanation": "NNP = GNP - depreciation = 400 - 100 = \\$300m.",
+   "topic": "National income"
+  },
+  {
+   "number": 34,
+   "text": "Use the table below to answer this question.\n$\\begin{array}{l|l} \\text{Gross National Product} & \\text{\\$400m} \\\\ \\hline \\text{Depreciation} & \\text{\\$100m} \\\\ \\hline \\text{Total Population} & \\text{25m} \\end{array}$\nThe value of per capita income is",
+   "options": {
+    "A": "\\$20.",
+    "B": "\\$12.",
+    "C": "\\$16.",
+    "D": "\\$4."
+   },
+   "answer": "C",
+   "explanation": "Per capita income = GNP / population = 400m / 25m = \\$16.",
+   "topic": "National income"
+  },
+  {
+   "number": 35,
+   "text": "One effect of inflation is that",
+   "options": {
+    "A": "money's purchasing power will increase.",
+    "B": "the real incomes of workers will rise.",
+    "C": "both borrowers and lenders benefit from it.",
+    "D": "money's purchasing power will fall."
+   },
+   "answer": "D",
+   "explanation": "Inflation means prices rise, so each unit of money buys less: its purchasing power falls.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 36,
+   "text": "The function of money that enables credit purchases of goods and services is",
+   "options": {
+    "A": "unit of account.",
+    "B": "store of value",
+    "C": "standard for deferred payment.",
+    "D": "D. relative scarcity."
+   },
+   "answer": "C",
+   "explanation": "Money as a standard of deferred payment lets people buy now and pay later, so it makes credit purchases possible.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 37,
+   "text": "Supply of money is best defined as the",
+   "options": {
+    "A": "money in circulation plus bank deposits.",
+    "B": "money given out as loans to members of the public.",
+    "C": "amount of currency printed annually by the government.",
+    "D": "amount of money spent on consumer goods"
+   },
+   "answer": "A",
+   "explanation": "Money supply is currency in circulation plus deposits in banks.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 38,
+   "text": "Capital market operators deal in the",
+   "options": {
+    "A": "supply of and demand for short term loans only.",
+    "B": "supply of and demand for long term loans for investment.",
+    "C": "sales and purchases of treasury bills.",
+    "D": "sales and purchases of capital equipment."
+   },
+   "answer": "B",
+   "explanation": "The capital market deals in long-term funds for investment, such as shares, bonds and long-term loans.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 39,
+   "text": "Money supply will increase when the Central Bank",
+   "options": {
+    "A": "buys securities from the public.",
+    "B": "increases the reserve requirements.",
+    "C": "increases the bank rate.",
+    "D": "sells securities to the public."
+   },
+   "answer": "A",
+   "explanation": "When the Central Bank buys securities, it pays money to the public, so the money supply increases.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 40,
+   "text": "Expansionary fiscal policy implies",
+   "options": {
+    "A": "decreasing bank loans.",
+    "B": "raising tax rates.",
+    "C": "increasing the bank rate.",
+    "D": "decreasing tax rates."
+   },
+   "answer": "D",
+   "explanation": "Expansionary fiscal policy raises demand, for example by cutting tax rates so people have more to spend.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 41,
+   "text": "A commodity with perfectly inelastic demand has the burden of tax borne by",
+   "options": {
+    "A": "both the sellers and the buyers.",
+    "B": "the buyers alone.",
+    "C": "the government alone.",
+    "D": "both the buyers and the government."
+   },
+   "answer": "B",
+   "explanation": "With perfectly inelastic demand, buyers purchase the same amount whatever the price, so they bear the whole tax.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 42,
+   "text": "An increase in a country's production capacity usually leads to economic",
+   "options": {
+    "A": "development.",
+    "B": "stability.",
+    "C": "growth",
+    "D": "efficiency."
+   },
+   "answer": "C",
+   "explanation": "When production capacity grows, the economy can produce more output. That is economic growth.",
+   "topic": "Development and planning"
+  },
+  {
+   "number": 43,
+   "text": "One indicator of the low level of cap ital formation in developing countries is",
+   "options": {
+    "A": "low per capita income.",
+    "B": "high rate of investment.",
+    "C": "low importation of consumer goods.",
+    "D": "high rate of household savings"
+   },
+   "answer": "A",
+   "explanation": "Low income per head leaves little to save, so little capital is formed. Low per capita income goes with low capital formation.",
+   "topic": "Development and planning"
+  },
+  {
+   "number": 44,
+   "text": "Balance of payments is defined as the",
+   "options": {
+    "A": "difference between the values of visible imports and visible exports.",
+    "B": "record of financial transactions between a country and the rest of the world.",
+    "C": "relationship between prices of exports and prices of imports.",
+    "D": "difference between a country's expected revenue and proposed expenditure"
+   },
+   "answer": "B",
+   "explanation": "The balance of payments is a record of all economic and financial transactions between a country and the rest of the world over a period.",
+   "topic": "International trade"
+  },
+  {
+   "number": 45,
+   "text": "Devaluation of currency will help to correct balance of payments deficit if a country's",
+   "options": {
+    "A": "exports have perfectly inelastic demand.",
+    "B": "imports have inelastic demand.",
+    "C": "exports have elastic demand.",
+    "D": "productivity is low."
+   },
+   "answer": "C",
+   "explanation": "Devaluation makes exports cheaper. If demand for exports is elastic, foreigners buy much more, so earnings rise and the deficit falls.",
+   "topic": "International trade"
+  },
+  {
+   "number": 46,
+   "text": "Terms of trade is favourable when the",
+   "options": {
+    "A": "value of visible imports is greater than that of visible exports.",
+    "B": "price on imports is greater than that of exports",
+    "C": "payments on imports is greater than receipts from exports.",
+    "D": "price of exports is rising faster than that of imports."
+   },
+   "answer": "D",
+   "explanation": "Terms of trade are favourable when export prices rise faster than import prices.",
+   "topic": "International trade"
+  },
+  {
+   "number": 47,
+   "text": "Short-term deficits in the current account of the balance of payments can be financed by balancing with the",
+   "options": {
+    "A": "invisible account.",
+    "B": "capital account.",
+    "C": "visible account.",
+    "D": "national income account."
+   },
+   "answer": "C",
+   "explanation": "The key gives C.",
+   "topic": "International trade",
+   "check": "A current account deficit is usually financed through the capital account (B). The source key says C. Check the original key."
+  },
+  {
+   "number": 48,
+   "text": "Harmonised monetary and fiscal policies is a feature of",
+   "options": {
+    "A": "a free trade area.",
+    "B": "an economic union.",
+    "C": "a customs union.",
+    "D": "a common market."
+   },
+   "answer": "A",
+   "explanation": "The key gives A.",
+   "topic": "Economic integration",
+   "check": "Harmonised monetary and fiscal policies are a feature of an economic union (B). The source key says A. Check the original key."
+  },
+  {
+   "number": 49,
+   "text": "One major achievement of the Eco- nomic Commission for Africa (ECA) is the",
+   "options": {
+    "A": "setting up of the African Development Bank (AfDB).",
+    "B": "provision of long-term loans to non-members.",
+    "C": "reduction of balance of payments problems in Africa.",
+    "D": "removing the gap between African countries and the rich nations."
+   },
+   "answer": "A",
+   "explanation": "The ECA helped set up the African Development Bank in 1964, one of its major achievements.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 50,
+   "text": "Exploitation of solid minerals in developing countries can stabilize their revenue base mainly because it helps in",
+   "options": {
+    "A": "promoting a mono-economy.",
+    "B": "the transfer of technology.",
+    "C": "the diversification of the economy.",
+    "D": "the provision of energy."
+   },
+   "answer": "B",
+   "explanation": "The key gives B.",
+   "topic": "Natural resources",
+   "check": "Mining helps stabilise revenue by diversifying the economy (C). The source key says B. Check the original key."
+  }
+ ]
+}

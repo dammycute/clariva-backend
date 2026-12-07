@@ -1,0 +1,658 @@
+{
+ "exam": "waec",
+ "subject": "Economics",
+ "year": 2021,
+ "source": "myschool.ng WAEC Economics",
+ "questions": [
+  {
+   "number": 1,
+   "text": "The study of economics IS Important to every society because it______",
+   "options": {
+    "A": "Enables individuals to satisfy all their wants",
+    "B": "Helps in the utilization of scarce resources.",
+    "C": "Helps producers to know what to produce.",
+    "D": "Restores equilibrium between producers and consumers"
+   },
+   "answer": "B",
+   "explanation": "Economics studies how to use scarce resources well, so it helps every society make good use of what it has.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 2,
+   "text": "A consumer with \\$10 needs a dress, a pair of shoes, a handbag and jewelry costing \\$20, \\$10, \\$7 and \\$3 respectively. The opportunity cost of buying the pair of shoes Is the________",
+   "options": {
+    "A": "Dress.",
+    "B": "Jewelry.",
+    "C": "Handbag and Jewelry.",
+    "D": "Dress and Jewelry"
+   },
+   "answer": "C",
+   "explanation": "With \\$10 she cannot afford the dress. If she buys the shoes (\\$10), she gives up the handbag and jewellery (\\$7 + \\$3 = \\$10), which she could have bought instead. That is the opportunity cost.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 3,
+   "text": "The distinguishing function of an entrepreneur is_______",
+   "options": {
+    "A": "Planning.",
+    "B": "Control.",
+    "C": "Risk-bearing.",
+    "D": "Management."
+   },
+   "answer": "C",
+   "explanation": "Many people plan, control and manage, but only the entrepreneur bears the risk of the business. Risk-bearing is what sets him apart.",
+   "topic": "Factors of production"
+  },
+  {
+   "number": 4,
+   "text": "When a commodity market operates without government interference, commodities are distributed through_______",
+   "options": {
+    "A": "A government distribution agencies.",
+    "B": "The operation of price mechanism.",
+    "C": "A central planning committee",
+    "D": "Retailers only."
+   },
+   "answer": "B",
+   "explanation": "Without government interference, goods are shared out by the price mechanism: those willing and able to pay get them.",
+   "topic": "Economic systems"
+  },
+  {
+   "number": 5,
+   "text": "One way of obtaining the median of a given data is to__________",
+   "options": {
+    "A": "Sum the value and divide by the number of items.",
+    "B": "Arrange the data in ascending order and subtract each item from the mean.",
+    "C": "Arrange the data in descending order and add each item to the least.",
+    "D": "Arrange the data in either ascending or descending order and find what item divides the set in two equal parts."
+   },
+   "answer": "D",
+   "explanation": "To find the median, arrange the data in order (up or down) and pick the item that divides it into two equal halves.",
+   "topic": "Tools of economic analysis"
+  },
+  {
+   "number": 6,
+   "text": "An increase in the rice harvest, all things being equal, may cause____________",
+   "options": {
+    "A": "Price to increase substantially.",
+    "B": "Price to fall substantially.",
+    "C": "Demand to fall substantially.",
+    "D": "Farmer's incomes to be more than doubled"
+   },
+   "answer": "B",
+   "explanation": "A bigger harvest increases supply. With demand unchanged, the price falls.",
+   "topic": "Price determination"
+  },
+  {
+   "number": 7,
+   "text": "The demand for wood and labour is an example of______",
+   "options": {
+    "A": "Effective demand.",
+    "B": "Complementary demand",
+    "C": "Derived demand",
+    "D": "Competitive demand"
+   },
+   "answer": "C",
+   "explanation": "Wood and labour are wanted for the goods they help make, such as furniture, not for themselves. That is derived demand.",
+   "topic": "Labour market"
+  },
+  {
+   "number": 8,
+   "text": "What will be the reaction of consumers in a market if there is a fall in the price of the substitute of commodity X?",
+   "options": {
+    "A": "Price of commodity X will increase",
+    "B": "Demand for the substitute of commodity X will decrease",
+    "C": "Demand for commodity X will decrease",
+    "D": "Supply of both commodity X and its substitute will increase."
+   },
+   "answer": "C",
+   "explanation": "If the substitute gets cheaper, people switch to it, so demand for commodity X decreases.",
+   "topic": "Demand"
+  },
+  {
+   "number": 9,
+   "text": "An increase in market supply is caused by the following factors except_________",
+   "options": {
+    "A": "An improvement in innovation and technology.",
+    "B": "An increase in the price of the commodity",
+    "C": "A reduction in the cost of raw materials.",
+    "D": "A favourable weather condition."
+   },
+   "answer": "B",
+   "explanation": "Technology, cheaper raw materials and good weather increase supply (shift the curve). A rise in the good's own price only increases quantity supplied along the curve.",
+   "topic": "Supply"
+  },
+  {
+   "number": 10,
+   "text": "The coefficient of price elasticity of supply of land is usually____________",
+   "options": {
+    "A": "One",
+    "B": "Greater than one",
+    "C": "Zero",
+    "D": "Less than one."
+   },
+   "answer": "C",
+   "explanation": "The total supply of land cannot be increased whatever its price, so its elasticity of supply is zero.",
+   "topic": "Supply"
+  },
+  {
+   "number": 11,
+   "text": "The price of soap rose from \\$10 to \\$20 causing a trader to increase her supply from 50 to 120 boxes per week. This makes supply_________",
+   "options": {
+    "A": "Unitary elastic.",
+    "B": "Perfectly inelastic.",
+    "C": "Fairly elastic.",
+    "D": "Inelastic."
+   },
+   "answer": "C",
+   "explanation": "Price rose by 100% (10 to 20); quantity rose by 140% (50 to 120). Elasticity = 140 / 100 = 1.4, which is more than 1, so supply is fairly elastic.",
+   "topic": "Supply"
+  },
+  {
+   "number": 12,
+   "text": "The leftward shift in the supply curve for a commodity indicates_________",
+   "options": {
+    "A": "An increase in quantity supplied",
+    "B": "A decrease in supply.",
+    "C": "A reduction in quantity supplied.",
+    "D": "An increase in supply."
+   },
+   "answer": "B",
+   "explanation": "A leftward shift of the supply curve means less is supplied at every price: a decrease in supply.",
+   "topic": "Supply"
+  },
+  {
+   "number": 13,
+   "text": "Market supply may increase if there is an increase in the________",
+   "options": {
+    "A": "Price of the product",
+    "B": "Prices of factors of production.",
+    "C": "Tax paid on raw materials",
+    "D": "Subsidies on raw materials."
+   },
+   "answer": "D",
+   "explanation": "Subsidies on raw materials lower producers' costs, so they supply more at every price. A higher price of the product only raises quantity supplied along the curve.",
+   "topic": "Supply"
+  },
+  {
+   "number": 14,
+   "text": "Government can increase farmers' incomes by__________",
+   "options": {
+    "A": "Fixing maximum prices.",
+    "B": "Fixing minimum prices.",
+    "C": "Encouraging them to produce surplus output.",
+    "D": "Increasing taxes on inputs."
+   },
+   "answer": "B",
+   "explanation": "A minimum price above the market level guarantees farmers a higher price, so their incomes rise.",
+   "topic": "Agriculture"
+  },
+  {
+   "number": 15,
+   "text": "When market supply increases , the equilibrium price_________",
+   "options": {
+    "A": "Rises and quantity falls.",
+    "B": "Falls and quantity rises.",
+    "C": "And quantity increase",
+    "D": "And quantity fall."
+   },
+   "answer": "B",
+   "explanation": "More supply with unchanged demand makes the equilibrium price fall and the quantity bought and sold rise.",
+   "topic": "Price determination"
+  },
+  {
+   "number": 16,
+   "text": "The supply of mangoes is represented as P=0.3Q, where P is the price (\\$) and Q is the quantity. What is P when Q is 50?",
+   "options": {
+    "A": "\\$1.50",
+    "B": "\\$15.00",
+    "C": "\\$150.03",
+    "D": "\\$166.67"
+   },
+   "answer": "B",
+   "explanation": "P = 0.3Q = 0.3 x 50 = \\$15.00.",
+   "topic": "Supply"
+  },
+  {
+   "number": 17,
+   "text": "The output of an extra unit of an input is referred to as________",
+   "options": {
+    "A": "Output of the input.",
+    "B": "Marginal product of the input",
+    "C": "Average product of the input",
+    "D": "Utility of the input employed"
+   },
+   "answer": "B",
+   "explanation": "The extra output from one more unit of an input is its marginal product.",
+   "topic": "Theory of production"
+  },
+  {
+   "number": 18,
+   "text": "The law of diminishing returns is applicable to the__________",
+   "options": {
+    "A": "fixed inputs of production.",
+    "B": "variable factors of production.",
+    "C": "plants and machinery of the firm.",
+    "D": "equipment and other capital."
+   },
+   "answer": "B",
+   "explanation": "Diminishing returns happen when more of a variable factor is added to a fixed factor. It is about the variable factors.",
+   "topic": "Theory of production"
+  },
+  {
+   "number": 19,
+   "text": "A firm incurred the following costs in production. Use the information in the table to answer the question below.\n$\\begin{array}{l|l|l|l|l|l|l|l} \\text{Output (bags of rice} & \\text{0} & \\text{10} & \\text{20} & \\text{30} & \\text{40} & \\text{50} & \\text{60} \\\\ \\hline \\text{Total Cost (\\$)} & \\text{100} & \\text{200} & \\text{300} & \\text{380} & \\text{440} & \\text{520} & \\text{600} \\end{array}$\nThe fixed cost of production is___________",
+   "options": {
+    "A": "\\$100",
+    "B": "\\$200",
+    "C": "\\$300",
+    "D": "\\$600"
+   },
+   "answer": "A",
+   "explanation": "At zero output the firm still pays \\$100. That cost does not depend on output, so the fixed cost is \\$100.",
+   "topic": "Cost and revenue"
+  },
+  {
+   "number": 20,
+   "text": "A firm incurred the following costs in production. Use the information in the table to answer the question below.\n$\\begin{array}{l|l|l|l|l|l|l|l} \\text{Output (bags of rice} & \\text{0} & \\text{10} & \\text{20} & \\text{30} & \\text{40} & \\text{50} & \\text{60} \\\\ \\hline \\text{Total Cost (\\$)} & \\text{100} & \\text{200} & \\text{300} & \\text{380} & \\text{440} & \\text{520} & \\text{600} \\end{array}$\nThe average cost of producing 40 bags of rice is_____",
+   "options": {
+    "A": "\\$10",
+    "B": "\\$11",
+    "C": "\\$60",
+    "D": "\\$80"
+   },
+   "answer": "B",
+   "explanation": "Average cost = total cost / output = 440 / 40 = \\$11.",
+   "topic": "Cost and revenue"
+  },
+  {
+   "number": 21,
+   "text": "The relationship between the marginal revenue (MR) and the average revenue(AR) of a monopolist is that the marginal revenue curve____",
+   "options": {
+    "A": "is above the average revenue curve",
+    "B": "slopes down to the right and is below the AR curve.",
+    "C": "and the AR curve are downward sloping and are identical.",
+    "D": "is vertical while the average revenue curve is horizontal."
+   },
+   "answer": "B",
+   "explanation": "A monopolist must lower price to sell more, so both AR and MR slope down, and MR lies below AR.",
+   "topic": "Market structures"
+  },
+  {
+   "number": 22,
+   "text": "A major source of finance to the Railway Corporation in West African countries is_______",
+   "options": {
+    "A": "sale of shares",
+    "B": "government subvention",
+    "C": "trade credit",
+    "D": "surplus"
+   },
+   "answer": "B",
+   "explanation": "Railway corporations are public corporations, and they get most of their money from government grants (subventions).",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 23,
+   "text": "Separation of ownership of resources and their control is mostly found in a __________",
+   "options": {
+    "A": "sole proprietorship",
+    "B": "partnership",
+    "C": "joint stock company",
+    "D": "consumer co-operative"
+   },
+   "answer": "C",
+   "explanation": "In a joint stock company the shareholders own it, but directors and managers control it, so ownership and control are separate.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 24,
+   "text": "By passing the middlemen in the chain of distribution can lead to _________",
+   "options": {
+    "A": "a problem of unemployment of labour",
+    "B": "the creation of artificial scarcity",
+    "C": "high prices of goods and services",
+    "D": "an increase in government tax revenue"
+   },
+   "answer": "A",
+   "explanation": "Middlemen employ many people. Cutting them out can leave those workers unemployed.",
+   "topic": "Distributive trade"
+  },
+  {
+   "number": 25,
+   "text": "Two factors which can improve the efficiency of labour are_________",
+   "options": {
+    "A": "population size and age of retirement",
+    "B": "school leaving age and number of disabled workers",
+    "C": "work environment and health status of workers",
+    "D": "school leaving age and number of part-time workers"
+   },
+   "answer": "C",
+   "explanation": "A good working environment and good health let workers produce more, so they improve the efficiency of labour.",
+   "topic": "Labour market"
+  },
+  {
+   "number": 26,
+   "text": "The age distribution of a country's population is shown below.\n$\\begin{array}{l|l} \\text{Age group (years)} & \\text{Population} \\\\ \\hline \\text{0 - 15} & 30\\% \\\\ \\text{16 - 40} & 45\\% \\\\ \\text{41 - 60} & 15\\% \\\\ \\text{Over 60} & 10\\% \\end{array}$\nWhat is the percentage of the working population?",
+   "options": {
+    "A": "75%",
+    "B": "60%",
+    "C": "45%",
+    "D": "15%"
+   },
+   "answer": "B",
+   "explanation": "The working population is aged 16 to 60: 45% + 15% = 60%.",
+   "topic": "Population"
+  },
+  {
+   "number": 27,
+   "text": "The age distribution of a country's population is shown below.\n$\\begin{array}{l|l} \\text{Age group (years)} & \\text{Population} \\\\ \\hline \\text{0 - 15} & 30\\% \\\\ \\text{16 - 40} & 45\\% \\\\ \\text{41 - 60} & 15\\% \\\\ \\text{Over 60} & 10\\% \\end{array}$\nWhat is the dependency ratio?",
+   "options": {
+    "A": "2:3",
+    "B": "3:2",
+    "C": "1:2",
+    "D": "6:1"
+   },
+   "answer": "A",
+   "explanation": "Dependants = under 16 + over 60 = 30% + 10% = 40%. Workers = 60%. Dependency ratio = 40 : 60 = 2 : 3.",
+   "topic": "Population"
+  },
+  {
+   "number": 28,
+   "text": "The supply of land for agricultural purpose can be increased through _______",
+   "options": {
+    "A": "The introduction of mechanized farming",
+    "B": "reclamation and irrigation",
+    "C": "increase in prices of land",
+    "D": "conversion of building sites to farmlands"
+   },
+   "answer": "B",
+   "explanation": "Land reclamation (draining swamps, clearing land) and irrigation make more land usable for farming.",
+   "topic": "Agriculture"
+  },
+  {
+   "number": 29,
+   "text": "Non-economic factors that influence the location of firms include ________",
+   "options": {
+    "A": "the existence of required materials for production",
+    "B": "availability of population of buyers",
+    "C": "adequate supply of power, good road and rail network",
+    "D": "the activities of politicians in deciding location of firms"
+   },
+   "answer": "D",
+   "explanation": "Raw materials, buyers and infrastructure are economic factors. Political decisions on where firms go are non-economic.",
+   "topic": "Industrialisation"
+  },
+  {
+   "number": 30,
+   "text": "Which of the following is not an argument for the policy of privatization in West Africa?",
+   "options": {
+    "A": "To make businesses more profitable",
+    "B": "Government is able to participate and control the operation of the privatized businesses",
+    "C": "Members of the public are able to acquire shares",
+    "D": "It encourages the inflow of capital and expertise from local and foreign sources"
+   },
+   "answer": "B",
+   "explanation": "Privatisation transfers businesses to private owners, so government does not keep control. That cannot be an argument for it.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 31,
+   "text": "The following data relates to the national income of a country.\nGross domestic product = \\$2,800\nNet factor income from abroad = \\$250\nDepreciation = \\$700\nIndirect taxes = \\$120\nWhat is the country's Gross National Product (GNP)?",
+   "options": {
+    "A": "\\$3,050",
+    "B": "\\$2,680",
+    "C": "\\$2,350",
+    "D": "\\$2,100"
+   },
+   "answer": "A",
+   "explanation": "GNP = GDP + net factor income from abroad = 2,800 + 250 = \\$3,050.",
+   "topic": "National income"
+  },
+  {
+   "number": 32,
+   "text": "The following data relates to the national income of a country.\nGross domestic product = \\$2,800\nNet factor income from abroad = \\$250\nDepreciation = \\$700\nIndirect taxes = \\$120\nWhat is the country's Net National Product (NNP) at factor cost?",
+   "options": {
+    "A": "\\$3,050",
+    "B": "\\$2,680",
+    "C": "\\$2,230",
+    "D": "\\$2,220"
+   },
+   "answer": "C",
+   "explanation": "GNP = 2,800 + 250 = 3,050. NNP at market price = 3,050 - 700 = 2,350. NNP at factor cost = 2,350 - 120 = \\$2,230.",
+   "topic": "National income"
+  },
+  {
+   "number": 33,
+   "text": "The standard of living in two countries can be compared using the___________",
+   "options": {
+    "A": "number of industries in each country",
+    "B": "size of their arms and ammunition",
+    "C": "size of their national incomes only",
+    "D": "gross national product per head"
+   },
+   "answer": "D",
+   "explanation": "GNP per head (income per person) shows how much each person has on average, so it is used to compare living standards.",
+   "topic": "National income"
+  },
+  {
+   "number": 34,
+   "text": "Government can curb inflation by_________",
+   "options": {
+    "A": "encouraging banks to lend for any purpose.",
+    "B": "increasing her own expenditure.",
+    "C": "buying treasury bills in the open market.",
+    "D": "selling securities in the open market"
+   },
+   "answer": "D",
+   "explanation": "Selling securities takes money out of the economy as buyers pay for them, which reduces spending and inflation.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 35,
+   "text": "Functions of money does not include_______",
+   "options": {
+    "A": "store of value.",
+    "B": "medium of exchange",
+    "C": "standard of deferred payment.",
+    "D": "general acceptability."
+   },
+   "answer": "D",
+   "explanation": "Store of value, medium of exchange and standard of deferred payment are functions of money. General acceptability is a quality (characteristic) of good money.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 36,
+   "text": "Demand-pull inflation can be as a result of___________",
+   "options": {
+    "A": "increase in the cost of production.",
+    "B": "excessive supply of foodstuff",
+    "C": "deficit financing by the government.",
+    "D": "increase in import duties."
+   },
+   "answer": "C",
+   "explanation": "Deficit financing means government spends more than it collects, which raises total demand and can pull prices up.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 37,
+   "text": "An increase in cash ratio by the central bank will_______",
+   "options": {
+    "A": "Increase the supply of money.",
+    "B": "Increase banks lending",
+    "C": "Encourage borrowing.",
+    "D": "Reduce the supply of money."
+   },
+   "answer": "D",
+   "explanation": "A higher cash ratio forces banks to keep more cash and lend less, which reduces the money supply.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 38,
+   "text": "When a government cuts down her expenditure to reduce inflation, she has embarked on___________",
+   "options": {
+    "A": "A restrictive Fiscal policy.",
+    "B": "An expansionary monetary policy.",
+    "C": "Physical policy.",
+    "D": "Implementing budget deficit"
+   },
+   "answer": "A",
+   "explanation": "Cutting government spending to reduce demand is a restrictive (contractionary) fiscal policy.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 39,
+   "text": "In order to enable the government of a country to increase its tax revenue, it will be advisable for it to increase taxes on_______",
+   "options": {
+    "A": "Textile materials with elastic demand",
+    "B": "Alcoholic beverages with inelastic demand",
+    "C": "Agricultural products with inelastic supply",
+    "D": "Luxury goods with elastic supply"
+   },
+   "answer": "B",
+   "explanation": "People keep buying goods with inelastic demand, such as alcoholic drinks, after a tax, so taxing them raises more revenue.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 40,
+   "text": "People who dispose of their assets are expected to pay ______________",
+   "options": {
+    "A": "value added tax",
+    "B": "capital gains tax",
+    "C": "expenditure tax",
+    "D": "sales tax"
+   },
+   "answer": "B",
+   "explanation": "Capital gains tax is charged on the profit made when people sell (dispose of) assets.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 41,
+   "text": "A floating exchange rate means that the exchange rate is fixed by the __________",
+   "options": {
+    "A": "Central bank of the country",
+    "B": "Forces of demand and supply",
+    "C": "International monetary fund (IMF)",
+    "D": "Ministry of Finance"
+   },
+   "answer": "B",
+   "explanation": "Under a floating exchange rate, the rate is set by the demand for and supply of the currency.",
+   "topic": "International trade"
+  },
+  {
+   "number": 42,
+   "text": "A measure that can be adopted to correct a country 's balance of payments deficit is ____________",
+   "options": {
+    "A": "Allow the currency to appreciate to encourage imports.",
+    "B": "Allow the currency to depreciate to encourage imports",
+    "C": "Adopt import substitution strategy",
+    "D": "Restrict trade with all countries"
+   },
+   "answer": "C",
+   "explanation": "Import substitution means producing at home what was imported, which cuts imports and helps fix the deficit.",
+   "topic": "International trade"
+  },
+  {
+   "number": 43,
+   "text": "Records of a country's invisible trade are recorded in her_____________-",
+   "options": {
+    "A": "Trade account.",
+    "B": "Capital account.",
+    "C": "Current account",
+    "D": "Financial account."
+   },
+   "answer": "C",
+   "explanation": "Invisible trade (services such as shipping, tourism and insurance) is recorded in the current account.",
+   "topic": "International trade"
+  },
+  {
+   "number": 44,
+   "text": "If a country's import bill is high, she can encourage exports by___________",
+   "options": {
+    "A": "Allowing her currency to depreciate",
+    "B": "Allowing her currency to appreciate",
+    "C": "Liberalizing importation",
+    "D": "Increasing taxes on all locally produced goods"
+   },
+   "answer": "A",
+   "explanation": "Letting the currency depreciate makes exports cheaper for foreigners, so they buy more.",
+   "topic": "International trade"
+  },
+  {
+   "number": 45,
+   "text": "If a country imposes a barrier on trade, the resultant effect will be _________",
+   "options": {
+    "A": "a halt in buying and selling",
+    "B": "high quality goods from local industries",
+    "C": "an increase in the demand for locally produced goods",
+    "D": "shutdown of infant industries"
+   },
+   "answer": "C",
+   "explanation": "Trade barriers make imports dearer or scarcer, so people buy more locally produced goods.",
+   "topic": "International trade"
+  },
+  {
+   "number": 46,
+   "text": "A country may be able to earn more from exports if she_____________",
+   "options": {
+    "A": "increase her export duty",
+    "B": "devalues her currency",
+    "C": "increases her import duty",
+    "D": "allows her currency to appreciate"
+   },
+   "answer": "B",
+   "explanation": "Devaluing the currency makes exports cheaper abroad, so the country may sell more and earn more.",
+   "topic": "International trade"
+  },
+  {
+   "number": 47,
+   "text": "A customs union is an economic grouping which has___________",
+   "options": {
+    "A": "free movement of factors of production",
+    "B": "common tariffs against non-Members.",
+    "C": "common currency for trading",
+    "D": "common military defence"
+   },
+   "answer": "B",
+   "explanation": "A customs union has free trade among members and common tariffs against non-members.",
+   "topic": "Economic integration"
+  },
+  {
+   "number": 48,
+   "text": "Balance of payments and trade problems that arose after the world wars were resolved by the____________",
+   "options": {
+    "A": "International Bank tor Reconstruction and Development.",
+    "B": "International Monetary Fund.",
+    "C": "African Development Bank.",
+    "D": "Organization of Petroleum Exporting Countries."
+   },
+   "answer": "B",
+   "explanation": "The IMF was set up after the Second World War to deal with balance of payments and exchange problems. The IBRD dealt with rebuilding (reconstruction).",
+   "topic": "International organisations"
+  },
+  {
+   "number": 49,
+   "text": "Examples of land that are non-renewable include___________",
+   "options": {
+    "A": "marshy and water-logged land.",
+    "B": "farmland already used tor many years.",
+    "C": "some natural resources such as natural gas.",
+    "D": "oxygen and carbon dioxide in the atmosphere"
+   },
+   "answer": "C",
+   "explanation": "Natural gas is used up and cannot be replaced, so it is non-renewable.",
+   "topic": "Natural resources"
+  },
+  {
+   "number": 50,
+   "text": "Abundant natural resources do not contribute to economic growth in developing countries because of_________",
+   "options": {
+    "A": "high rate of inflation",
+    "B": "urban congestion.",
+    "C": "over-reliance on multiple commodities.",
+    "D": "mismanagement and corruption."
+   },
+   "answer": "D",
+   "explanation": "Resources do not bring growth when their income is wasted through mismanagement and corruption.",
+   "topic": "Natural resources"
+  }
+ ]
+}

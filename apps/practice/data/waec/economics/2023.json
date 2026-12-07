@@ -1,0 +1,663 @@
+{
+ "exam": "waec",
+ "subject": "Economics",
+ "year": 2023,
+ "source": "myschool.ng WAEC Economics",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Which of the following is a non-renewable natural resources?",
+   "options": {
+    "A": "Rubber",
+    "B": "Oil palm",
+    "C": "Coal",
+    "D": "Cocoa"
+   },
+   "answer": "C",
+   "explanation": "Coal is a mineral that is used up and cannot be replaced, so it is non-renewable. Rubber, oil palm and cocoa can be planted again.",
+   "topic": "Natural resources"
+  },
+  {
+   "number": 2,
+   "text": "The demand for a factor input as a result of the demand for its output is known as",
+   "options": {
+    "A": "market demand",
+    "B": "complementary demand",
+    "C": "competitive demand",
+    "D": "derived demand"
+   },
+   "answer": "D",
+   "explanation": "A factor input is wanted because of the demand for what it helps produce. That is derived demand.",
+   "topic": "Labour market"
+  },
+  {
+   "number": 3,
+   "text": "If the government stops subsidy on cocoa production, the supply curve of cocoa will",
+   "options": {
+    "A": "become vertical",
+    "B": "remain unchanged",
+    "C": "shift to the left",
+    "D": "shift to the right"
+   },
+   "answer": "C",
+   "explanation": "Removing a subsidy raises producers' costs, so they supply less at every price. The supply curve shifts to the left.",
+   "topic": "Supply"
+  },
+  {
+   "number": 4,
+   "text": "A monopolist may enjoy abnormal profit only if its",
+   "options": {
+    "A": "marginal cost exceeds marginal revenue",
+    "B": "demand curve is perfectly elastic",
+    "C": "expenditure on advertisement increases",
+    "D": "price exceeds average total cost"
+   },
+   "answer": "D",
+   "explanation": "Abnormal (super-normal) profit means earning more than all costs, so price must be above average total cost.",
+   "topic": "Market structures"
+  },
+  {
+   "number": 5,
+   "text": "The supply of light could be met using a candle, lantern and gas lamp. This is an example of a",
+   "options": {
+    "A": "complementary supply",
+    "B": "abnormal supply",
+    "C": "joint supply",
+    "D": "composite supply"
+   },
+   "answer": "A",
+   "explanation": "The key gives A.",
+   "topic": "Supply",
+   "check": "Light from a candle, lantern or gas lamp: different sources supply the same want, which is composite supply (D). The source key says A. Check the original key."
+  },
+  {
+   "number": 6,
+   "text": "Industries are sometimes located in areas which are not profitable so as to",
+   "options": {
+    "A": "encourage rural-urban migration",
+    "B": "be able to even-out development",
+    "C": "bring about external economies of scale",
+    "D": "be able to reap internal economies of scale"
+   },
+   "answer": "B",
+   "explanation": "Government sometimes places industries in less profitable areas to spread development evenly across the country.",
+   "topic": "Industrialisation"
+  },
+  {
+   "number": 7,
+   "text": "A government may cause a favourable change in her invisible trade account by",
+   "options": {
+    "A": "developing tourism and other services",
+    "B": "imposing high tariff on exports",
+    "C": "encouraging people to go for medical treatment abroad",
+    "D": "increasing the export of her primary products"
+   },
+   "answer": "A",
+   "explanation": "Tourism and other services bring in foreign money as invisible exports, which improves the invisible trade account.",
+   "topic": "International trade"
+  },
+  {
+   "number": 8,
+   "text": "To overcome the problem of double counting under the expenditure approach,",
+   "options": {
+    "A": "spending on intermediate goods and inputs are considered",
+    "B": "valued added method is used",
+    "C": "proper accounting standards must be used",
+    "D": "only spending on final goods are considered"
+   },
+   "answer": "D",
+   "explanation": "Under the expenditure approach, only spending on final goods and services is counted. Counting intermediate goods too would count the same value twice.",
+   "topic": "National income"
+  },
+  {
+   "number": 9,
+   "text": "At what point on the total product curve shown will marginal product be negative?",
+   "options": {
+    "A": "Q",
+    "B": "S",
+    "C": "R",
+    "D": "P"
+   },
+   "answer": "B",
+   "explanation": "Marginal product is negative where total product is falling. That happens after the peak R, at point S.",
+   "topic": "Theory of production",
+   "figure": "/practice/waec/economics/2023-9.png"
+  },
+  {
+   "number": 10,
+   "text": "National income is calculated mainly to",
+   "options": {
+    "A": "determine how income is to shared",
+    "B": "help firms generate more funds",
+    "C": "determine aid to to be received from other nations",
+    "D": "determine the level of sectoral performance"
+   },
+   "answer": "D",
+   "explanation": "National income figures show how each sector (farming, industry, services) is performing.",
+   "topic": "National income"
+  },
+  {
+   "number": 11,
+   "text": "Assisting members to solve temporary balance of payments problems is the reasons for the establishment of the",
+   "options": {
+    "A": "International Monetary Fund",
+    "B": "Economic Commission for Africa",
+    "C": "World Bank",
+    "D": "African Development Bank"
+   },
+   "answer": "A",
+   "explanation": "The IMF was set up to help members solve temporary balance of payments problems with short-term loans.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 12,
+   "text": "Money is able to function more as a medium of exchange when",
+   "options": {
+    "A": "there is a fall in production",
+    "B": "more prople engage in subsistence production",
+    "C": "individuals and nations are self-sufficient",
+    "D": "there is specialization of labour"
+   },
+   "answer": "D",
+   "explanation": "When people specialise, they must exchange to get what they need, so money is used more as a medium of exchange.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 13,
+   "text": "An economy system is mainly concerned with",
+   "options": {
+    "A": "studying the relationship between ends and means",
+    "B": "the allocation of scarce resources between alternative ends",
+    "C": "handling situations of abudant resources",
+    "D": "the establishment of economic laws"
+   },
+   "answer": "B",
+   "explanation": "Every economic system is about allocating scarce resources among competing (alternative) uses.",
+   "topic": "Economic systems"
+  },
+  {
+   "number": 14,
+   "text": "When the marginal utility from the consumption of commodity X (Mux) is greater than the price commodity X (Px), a rational consumer should",
+   "options": {
+    "A": "strive to remain in disequilibrium",
+    "B": "consume the same quantity of commodity X",
+    "C": "consume more of commodity X",
+    "D": "reduce consumption of commodity X"
+   },
+   "answer": "C",
+   "explanation": "If MUx is greater than Px, the next unit gives more satisfaction than it costs, so the consumer should buy more X until MUx = Px.",
+   "topic": "Consumer behaviour"
+  },
+  {
+   "number": 15,
+   "text": "Which of the following items is not classified as working capital?",
+   "options": {
+    "A": "Fuel",
+    "B": "Money to pay wages",
+    "C": "Semi-finished goods",
+    "D": "Equipment"
+   },
+   "answer": "D",
+   "explanation": "Working capital is used up in production: fuel, wages money and semi-finished goods. Equipment is fixed capital.",
+   "topic": "Factors of production"
+  },
+  {
+   "number": 16,
+   "text": "If the demand for a commodity remains constant as price increases, the commodity is said to be",
+   "options": {
+    "A": "perfectly price inelastic",
+    "B": "unit price elastic",
+    "C": "price elastic",
+    "D": "price inelastic"
+   },
+   "answer": "D",
+   "explanation": "The key gives D.",
+   "topic": "Demand",
+   "check": "Demand that stays the same as price rises is perfectly inelastic (A). The source key says D. Check the original key."
+  },
+  {
+   "number": 17,
+   "text": "Warehousing is an economic activity that falls under",
+   "options": {
+    "A": "secondary production",
+    "B": "primary production",
+    "C": "tertiary production",
+    "D": "intermediate production"
+   },
+   "answer": "D",
+   "explanation": "The key gives D.",
+   "topic": "Scope of economics",
+   "check": "Warehousing is a commercial service, so it is tertiary production (C). The source key says D. Check the original key."
+  },
+  {
+   "number": 18,
+   "text": "The study of economics is mainly concerned with how to",
+   "options": {
+    "A": "rank individuals' wants given the abundant resources",
+    "B": "make choice when resources are inadequate",
+    "C": "satisfy every member of all societies",
+    "D": "produce all the goods needed by everyone"
+   },
+   "answer": "B",
+   "explanation": "Economics is about making choices because resources are not enough for all our wants.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 19,
+   "text": "Use the graph to answer the question. The curve labelled W shows the",
+   "options": {
+    "A": "regressive tax",
+    "B": "proportional tax",
+    "C": "specific tax",
+    "D": "progressive tax"
+   },
+   "answer": "D",
+   "explanation": "Curve W rises as income rises: the tax rate gets higher for higher incomes. That is a progressive tax.",
+   "topic": "Public finance",
+   "figure": "/practice/waec/economics/2023-19.png"
+  },
+  {
+   "number": 20,
+   "text": "Resources are pooled for the mutual benefit of its members mainly in a",
+   "options": {
+    "A": "cooperative society",
+    "B": "joint stock company",
+    "C": "private company",
+    "D": "partnership"
+   },
+   "answer": "A",
+   "explanation": "In a co-operative society members pool their resources for their common benefit.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 21,
+   "text": "The total fixed cost curve is",
+   "options": {
+    "A": "horizontal",
+    "B": "upward sloping",
+    "C": "vertical",
+    "D": "downward sloping"
+   },
+   "answer": "C",
+   "explanation": "The key gives C, vertical.",
+   "topic": "Cost and revenue",
+   "check": "The total fixed cost curve is horizontal (A): it stays the same at every output. The source key says C. Check the original key."
+  },
+  {
+   "number": 22,
+   "text": "A small scale firm located within an industrial estate will enjoy",
+   "options": {
+    "A": "government protection and funding",
+    "B": "technological economies of scale",
+    "C": "financial economies of scale",
+    "D": "external economies of scale"
+   },
+   "answer": "D",
+   "explanation": "A firm in an industrial estate shares roads, power, services and skilled workers with other firms. These are external economies of scale.",
+   "topic": "Theory of production"
+  },
+  {
+   "number": 23,
+   "text": "Country M enjoys absolute advantage over country N in the production of commodities X and Y, if country M",
+   "options": {
+    "A": "is inefficient in the production of both commodities X and Y",
+    "B": "is more efficient than country N in producing both commodities X and Y",
+    "C": "can produce only commodity Y cheaper than country N",
+    "D": "and country N are efficient in the production of both goods"
+   },
+   "answer": "B",
+   "explanation": "Absolute advantage means one country can produce a good more efficiently (cheaper) than another. M has it in both X and Y if it is more efficient in both.",
+   "topic": "International trade"
+  },
+  {
+   "number": 24,
+   "text": "Commericial banks help in economic development mainly by",
+   "options": {
+    "A": "acting as trustees and executors of wills",
+    "B": "acting as intermediaries between government and borowers",
+    "C": "serving as custodians of valuables",
+    "D": "giving financial advice to the government"
+   },
+   "answer": "B",
+   "explanation": "Commercial banks help development mainly by acting as go-betweens: they collect savings and lend them to borrowers for investment.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 25,
+   "text": "When job vacancies are publicized, the government is mainly trying to solve the problem of",
+   "options": {
+    "A": "residual unemployment",
+    "B": "cyclical unemployment",
+    "C": "technological unemployment",
+    "D": "frictional unemployment"
+   },
+   "answer": "D",
+   "explanation": "Advertising job vacancies helps job seekers find work faster, which cuts frictional unemployment.",
+   "topic": "Labour market"
+  },
+  {
+   "number": 26,
+   "text": "An indication that there is inflation in a country is that",
+   "options": {
+    "A": "there is a decrease in the demand for goods and services",
+    "B": "there are too many goods in circulation",
+    "C": "the same amount of money buys lower quantity of goods",
+    "D": "people prefer to lend than to borrow"
+   },
+   "answer": "C",
+   "explanation": "Inflation means prices are rising, so the same amount of money buys fewer goods.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 27,
+   "text": "An example of government's recurrent expenditure is",
+   "options": {
+    "A": "electrification projects in rural areas",
+    "B": "the cost of building a school",
+    "C": "purchase of new vehicles",
+    "D": "paying salaries of workers"
+   },
+   "answer": "D",
+   "explanation": "Recurrent expenditure is regular spending that repeats every year, such as salaries. Building projects and new vehicles are capital expenditure.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 28,
+   "text": "A fall in the price of a normal commodity which has elastic demand will result in",
+   "options": {
+    "A": "a fall in demand",
+    "B": "a fall in quantity demanded",
+    "C": "an increase in revenue",
+    "D": "a decrease in revenue"
+   },
+   "answer": "C",
+   "explanation": "With elastic demand, a price cut raises quantity bought by a bigger percentage, so total revenue increases.",
+   "topic": "Demand"
+  },
+  {
+   "number": 29,
+   "text": "The dependency ratio of a country is the",
+   "options": {
+    "A": "the children and aged who rely on the active population for support",
+    "B": "people who are cared for by their extended families",
+    "C": "total active population who depend on government for survival",
+    "D": "number of children who depend on their parents for survival"
+   },
+   "answer": "A",
+   "explanation": "The dependency ratio compares children and the aged (who depend on others) with the active, working population that supports them.",
+   "topic": "Population"
+  },
+  {
+   "number": 30,
+   "text": "When the demand for a commodity increases while supply remains unchanged, the equilibrium price and quantity will",
+   "options": {
+    "A": "increase",
+    "B": "remain constant",
+    "C": "decrease",
+    "D": "turn negative"
+   },
+   "answer": "A",
+   "explanation": "More demand with the same supply pushes both equilibrium price and quantity up.",
+   "topic": "Price determination"
+  },
+  {
+   "number": 31,
+   "text": "Consumers have access to a variety of goods through the activities of the",
+   "options": {
+    "A": "retailers",
+    "B": "advertising agencies",
+    "C": "mass media",
+    "D": "wholesalers"
+   },
+   "answer": "A",
+   "explanation": "Retailers stock many different goods in one place, so consumers have access to a wide variety.",
+   "topic": "Distributive trade"
+  },
+  {
+   "number": 32,
+   "text": "The malthusian theory of population is best illustrated when",
+   "options": {
+    "A": "the size of the population and available resources are equal",
+    "B": "both population and food supply increase at the same rate",
+    "C": "food supply increases much faster than population growth",
+    "D": "population increases much faster than food supply"
+   },
+   "answer": "D",
+   "explanation": "Malthus said population grows much faster than food supply, leading to hunger unless growth is checked.",
+   "topic": "Population"
+  },
+  {
+   "number": 33,
+   "text": "The Net National Product (NNP) of a country is \\$50m while the depreciation allowance is \\$10m. The Gross National Product (GNP) is",
+   "options": {
+    "A": "\\$40m",
+    "B": "\\$60m",
+    "C": "\\$30m",
+    "D": "\\$500m"
+   },
+   "answer": "B",
+   "explanation": "GNP = NNP + depreciation = 50 + 10 = \\$60m.",
+   "topic": "National income"
+  },
+  {
+   "number": 34,
+   "text": "The rate of growth of population is",
+   "options": {
+    "A": "initial population plus number of births and net migration",
+    "B": "the difference between birth rate and death rate",
+    "C": "birth rate less death rate plus net migration",
+    "D": "the number of immigrants plus number of births"
+   },
+   "answer": "C",
+   "explanation": "Population growth rate = birth rate - death rate + net migration.",
+   "topic": "Population"
+  },
+  {
+   "number": 35,
+   "text": "The price level and the value of money are",
+   "options": {
+    "A": "positively related",
+    "B": "directly related",
+    "C": "not related",
+    "D": "inversely related"
+   },
+   "answer": "D",
+   "explanation": "When the price level rises, the value of money falls. They are inversely related.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 36,
+   "text": "One of the factor that may not promote industrial development is",
+   "options": {
+    "A": "local firms entering into partnerships with foreign firms",
+    "B": "granting capital to firms at reasonable interest rates",
+    "C": "setting up industrial estates with modern amenities",
+    "D": "granting old firms tax exemptions"
+   },
+   "answer": "D",
+   "explanation": "Partnerships, cheap credit and industrial estates help new industry grow. The key gives tax exemptions for old firms as the measure that may not promote development.",
+   "topic": "Industrialisation"
+  },
+  {
+   "number": 37,
+   "text": "If a firm retrenches some of its factory workers its",
+   "options": {
+    "A": "average fixed cost may increase",
+    "B": "variable cost will decline",
+    "C": "marginal cost may increase",
+    "D": "fixed cost is likely to increase"
+   },
+   "answer": "B",
+   "explanation": "Wages of factory workers are a variable cost. Laying off (retrenching) workers reduces variable cost.",
+   "topic": "Cost and revenue"
+  },
+  {
+   "number": 38,
+   "text": "Many workers are employed in the agricultural sector of developing countries because",
+   "options": {
+    "A": "labour intensive method is mostly adopted",
+    "B": "abnormal profits are made",
+    "C": "wages in the sector is high",
+    "D": "they practice mechanized system of farming"
+   },
+   "answer": "A",
+   "explanation": "Farming in developing countries mostly uses labour-intensive methods (hand tools), so it needs many workers.",
+   "topic": "Agriculture"
+  },
+  {
+   "number": 39,
+   "text": "Taxes levied on goods and services by government are called",
+   "options": {
+    "A": "indirect taxes",
+    "B": "direct taxes",
+    "C": "coporate taxes",
+    "D": "poll taxes"
+   },
+   "answer": "A",
+   "explanation": "Taxes on goods and services, such as VAT and excise duty, are indirect taxes.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 40,
+   "text": "The average revenue curve of a firm in a perfect market is the same as the",
+   "options": {
+    "A": "supply curve of the firm",
+    "B": "average cost curve of the firm",
+    "C": "demand curve of the firm",
+    "D": "total revenue curve of the firm"
+   },
+   "answer": "C",
+   "explanation": "In a perfect market the firm sells any amount at the market price, so its average revenue curve is its (horizontal) demand curve.",
+   "topic": "Market structures"
+  },
+  {
+   "number": 41,
+   "text": "The most liquid asset among the following is",
+   "options": {
+    "A": "cheque",
+    "C": "cash",
+    "D": "shares"
+   },
+   "answer": "C",
+   "explanation": "Cash is the most liquid asset: it can be spent at once without any loss of value.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 42,
+   "text": "Petrol and Kerosene are jointly obtained from crude oil. If the supply of petrol increases, the",
+   "options": {
+    "A": "cost of crude oil production has increased",
+    "B": "supply of kerosene will rise",
+    "C": "supply of kerosene will remain unchanged",
+    "D": "supply of kerosene will fall"
+   },
+   "answer": "B",
+   "explanation": "Petrol and kerosene come from the same refining process, so producing more petrol also gives more kerosene.",
+   "topic": "Supply"
+  },
+  {
+   "number": 43,
+   "text": "The fixing of maximum prices by government is mainly on",
+   "options": {
+    "A": "imported capital goods",
+    "B": "inferior goods",
+    "C": "selected essential goods",
+    "D": "luxury goods"
+   },
+   "answer": "C",
+   "explanation": "Governments fix maximum prices mainly on selected essential goods, so that poor people can afford them.",
+   "topic": "Price determination"
+  },
+  {
+   "number": 44,
+   "text": "When more of tax on a product is borne by the buyer than the seller, the commodity involved has",
+   "options": {
+    "A": "perfectly elastic demand",
+    "B": "perfectly inelastic demand",
+    "C": "fairly inelastic demand",
+    "D": "elastic demand"
+   },
+   "answer": "C",
+   "explanation": "When demand is fairly inelastic, buyers keep buying after a tax, so sellers can pass most of the tax on to them.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 45,
+   "text": "The marks obtained by 9 students in a class test are recorded below: 9, 8, 7, 5,7, 6, 8, 9 and 7. What is the median mark?",
+   "options": {
+    "A": "7",
+    "B": "8.5",
+    "C": "8",
+    "D": "7.5"
+   },
+   "answer": "A",
+   "explanation": "In order: 5, 6, 7, 7, 7, 8, 8, 9, 9. With 9 marks, the median is the 5th mark, which is 7.",
+   "topic": "Tools of economic analysis"
+  },
+  {
+   "number": 46,
+   "text": "Tariffs, quotas and embargoes are examples of",
+   "options": {
+    "A": "trade restriction policies",
+    "B": "monetary policies",
+    "C": "fiscal policies",
+    "D": "foreign exchange policies"
+   },
+   "answer": "A",
+   "explanation": "Tariffs, quotas and embargoes all restrict trade, so they are trade restriction (protection) policies.",
+   "topic": "International trade"
+  },
+  {
+   "number": 47,
+   "text": "Trade protection will assit economic growth in developing countries if it can",
+   "options": {
+    "A": "allow the importation of cheaper goods people want",
+    "B": "effectively safeguard newly established firms",
+    "C": "eliminate importation of all commodities",
+    "D": "generate enough revenue through export duties"
+   },
+   "answer": "B",
+   "explanation": "Protection helps growth if it shields newly established (infant) firms until they can compete.",
+   "topic": "International trade"
+  },
+  {
+   "number": 48,
+   "text": "A country is described as developing if",
+   "options": {
+    "A": "the income per head is low",
+    "B": "the contribution of tertiary sector to national income is high",
+    "C": "the population is decreasing",
+    "D": "there is low labour supply"
+   },
+   "answer": "A",
+   "explanation": "A developing country has low income per head.",
+   "topic": "Development and planning"
+  },
+  {
+   "number": 49,
+   "text": "A joint stock company enjoys perpetual existence because",
+   "options": {
+    "A": "there is a higher degree of specialization",
+    "B": "it is a corporate entity",
+    "C": "it is formed by a minimum of seven members",
+    "D": "its shares are easily"
+   },
+   "answer": "B",
+   "explanation": "A joint stock company is a corporate body separate from its owners, so it continues even when shareholders die or sell their shares.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 50,
+   "text": "Which of the following is not a problem facing Economic Community of West African States (ECOWAS)?",
+   "options": {
+    "A": "Language barriers",
+    "B": "Inadequate supply of labour",
+    "C": "Production of the same commodities",
+    "D": "Poor transportation and communication"
+   },
+   "answer": "B",
+   "explanation": "Language barriers, similar products and poor transport are real problems for ECOWAS. There is no shortage of labour in West Africa.",
+   "topic": "Economic integration"
+  }
+ ]
+}

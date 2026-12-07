@@ -1,0 +1,633 @@
+{
+ "exam": "waec",
+ "subject": "Economics",
+ "year": 2010,
+ "source": "myschool.ng WAEC Economics",
+ "questions": [
+  {
+   "number": 1,
+   "text": "The following are examples of economic goods except",
+   "options": {
+    "A": "bottled water",
+    "B": "air",
+    "C": "household utensils",
+    "D": "shelter"
+   },
+   "answer": "B",
+   "explanation": "Economic goods are scarce and have a price. Air is free and unlimited, so it is a free good, not an economic good. Bottled water, utensils and shelter all cost money.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 2,
+   "text": "A tent-making factory offers",
+   "options": {
+    "A": "personal services",
+    "B": "indirect services",
+    "C": "social services",
+    "D": "reflex services"
+   },
+   "answer": "B",
+   "explanation": "Making tents is production that helps other services (like events and shelter) to happen, so it counts as an indirect service. Direct (personal) services go straight to the person, like a barber or doctor.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 3,
+   "text": "In which of the following economic system do we have mostly private ownership of resources and individual decision making?",
+   "options": {
+    "A": "Capitalist system",
+    "B": "Socialist system",
+    "C": "Mixed system",
+    "D": "Traditional system"
+   },
+   "answer": "A",
+   "explanation": "In a capitalist (free market) system most resources are privately owned and individuals decide what to produce. Under socialism the state owns most resources.",
+   "topic": "Economic systems"
+  },
+  {
+   "number": 4,
+   "text": "The sum of items divided by the number of items is the",
+   "options": {
+    "A": "frequency",
+    "B": "mean",
+    "C": "median",
+    "D": "mode"
+   },
+   "answer": "B",
+   "explanation": "The mean (average) is the total of the items divided by how many items there are.",
+   "topic": "Tools of economic analysis"
+  },
+  {
+   "number": 5,
+   "text": "Find the median of the following set of scores 8,9,6,5,10",
+   "options": {
+    "A": "9",
+    "B": "8",
+    "C": "6",
+    "D": "5"
+   },
+   "answer": "B",
+   "explanation": "Arrange the scores in order: 5, 6, 8, 9, 10. The middle value is 8, so the median is 8.",
+   "topic": "Tools of economic analysis"
+  },
+  {
+   "number": 6,
+   "text": "Which of the following causes the demand curve to shift to the right?",
+   "options": {
+    "A": "a reduction in size of population",
+    "B": "an increase in the income of the buyer",
+    "C": "the availability of substitutes",
+    "D": "a decrease in price of goods"
+   },
+   "answer": "B",
+   "explanation": "A rise in buyers' income lets them buy more at every price, so demand shifts to the right. A smaller population and cheaper substitutes shift it left; a change in the good's own price only moves along the curve.",
+   "topic": "Demand"
+  },
+  {
+   "number": 7,
+   "text": "Goods for which demands rises as income rises are",
+   "options": {
+    "A": "complementary goods",
+    "B": "inferior goods",
+    "C": "normal goods",
+    "D": "substitutes"
+   },
+   "answer": "C",
+   "explanation": "Normal goods are those people buy more of when their income rises. Inferior goods are bought less as income rises.",
+   "topic": "Demand"
+  },
+  {
+   "number": 8,
+   "text": "The slope of a supply curve is",
+   "options": {
+    "A": "horizontal",
+    "B": "uniform",
+    "C": "positive",
+    "D": "vertical"
+   },
+   "answer": "C",
+   "explanation": "Producers supply more at higher prices, so the supply curve slopes upward from left to right. That is a positive slope.",
+   "topic": "Supply"
+  },
+  {
+   "number": 9,
+   "text": "Equilibrium price is the price at which quantity",
+   "options": {
+    "A": "demand greater than quantity supplied",
+    "B": "supplied is greater than quantity demanded",
+    "C": "demand is equal to quantity supplied",
+    "D": "supplied equals quantity produced"
+   },
+   "answer": "C",
+   "explanation": "Equilibrium price is where the quantity demanded equals the quantity supplied, so the market clears.",
+   "topic": "Price determination"
+  },
+  {
+   "number": 10,
+   "text": "A decrease in supply with demand remaining unchanged will cause the equilibrium price for a good to",
+   "options": {
+    "A": "be unchanged",
+    "B": "remain elastic",
+    "C": "remain inelastic",
+    "D": "rise"
+   },
+   "answer": "D",
+   "explanation": "If supply falls while demand stays the same, the good becomes scarcer, so the equilibrium price rises.",
+   "topic": "Price determination"
+  },
+  {
+   "number": 11,
+   "text": "At the highest level of total utility, marginal utility is",
+   "options": {
+    "A": "negative",
+    "B": "positive and falling",
+    "C": "positive and rising",
+    "D": "zero"
+   },
+   "answer": "D",
+   "explanation": "Total utility is highest when one more unit adds nothing. That extra satisfaction is marginal utility, so it is zero at that point.",
+   "topic": "Consumer behaviour"
+  },
+  {
+   "number": 12,
+   "text": "The law of diminishing marginal utility state that, the more a commodity is consumed the",
+   "options": {
+    "A": "higher the satisfaction derived from an additional unit",
+    "B": "higher the price to be paid",
+    "C": "lower the quantity supplied",
+    "D": "lower the rate of increase in the total utility derived"
+   },
+   "answer": "D",
+   "explanation": "As you consume more units, each extra unit gives less extra satisfaction. So total utility still rises, but at a slower and slower rate.",
+   "topic": "Consumer behaviour"
+  },
+  {
+   "number": 13,
+   "text": "Greater inter-dependence among workers in production is associated with",
+   "options": {
+    "A": "utility",
+    "B": "manufacturing",
+    "C": "division of labour",
+    "D": "factory workers"
+   },
+   "answer": "C",
+   "explanation": "Division of labour splits work into small tasks done by different people, so each worker depends on the others to finish the product.",
+   "topic": "Theory of production"
+  },
+  {
+   "number": 14,
+   "text": "If TC, FC and VC represent total cost, fixed cost and variable cost respectively, which of the following is correct?",
+   "options": {
+    "A": "TC = FC - VC",
+    "B": "FC = TC + VC",
+    "C": "TC > FC + VC",
+    "D": "TC = FC + VC"
+   },
+   "answer": "D",
+   "explanation": "Total cost is fixed cost plus variable cost: TC = FC + VC.",
+   "topic": "Cost and revenue"
+  },
+  {
+   "number": 15,
+   "text": "The reward to land as a factor of production is",
+   "options": {
+    "A": "profit",
+    "B": "rent",
+    "C": "interest",
+    "D": "wage"
+   },
+   "answer": "B",
+   "explanation": "Each factor has its reward: land earns rent, labour earns wages, capital earns interest and the entrepreneur earns profit.",
+   "topic": "Factors of production"
+  },
+  {
+   "number": 16,
+   "text": "A firm is said to be a public joint stock company when it",
+   "options": {
+    "A": "is owned by the government",
+    "B": "sells its shares to members of the public",
+    "C": "operates as a government corporation",
+    "D": "is not legally recognized as a firm"
+   },
+   "answer": "B",
+   "explanation": "A public joint stock company (public limited company) sells its shares to the general public, often on the stock exchange. It is owned by shareholders, not the government.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 17,
+   "text": "All the following are source of finance to a joint stock company except",
+   "options": {
+    "A": "debentures",
+    "B": "cooperative loans",
+    "C": "shares",
+    "D": "bank loans"
+   },
+   "answer": "B",
+   "explanation": "A joint stock company raises money through shares, debentures and bank loans. Cooperative loans are for members of cooperative societies, not for companies.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 18,
+   "text": "The public sector of an economy includes",
+   "options": {
+    "A": "cooperative societies",
+    "B": "nationalized industries",
+    "C": "joint stock companies",
+    "D": "pressure groups"
+   },
+   "answer": "B",
+   "explanation": "The public sector is the part of the economy owned or run by government. Nationalised industries are owned by the state; the other options are private.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 19,
+   "text": "One advantage of the Sole Proprietorship over other forms of business organization is that it can",
+   "options": {
+    "A": "make very high profits",
+    "B": "employ many workers",
+    "C": "keeps its affair private",
+    "D": "produce on a very large high scale"
+   },
+   "answer": "C",
+   "explanation": "A sole proprietor does not have to publish accounts, so the owner can keep business affairs private. Limited companies must publish their accounts.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 20,
+   "text": "Which of the following is obtainable in a perfect market?",
+   "options": {
+    "A": "P = MR > AR",
+    "B": "MP = MC > P",
+    "C": "MR < P",
+    "D": "P = MR = MC"
+   },
+   "answer": "D",
+   "explanation": "In perfect competition the firm is a price taker, so price equals marginal revenue, and it produces where marginal revenue equals marginal cost: P = MR = MC.",
+   "topic": "Market structures"
+  },
+  {
+   "number": 21,
+   "text": "The wholesaler performs the following function except",
+   "options": {
+    "A": "breaking the bulk",
+    "B": "offering credit facilities to the consumers",
+    "C": "financing manufacturers",
+    "D": "buying in bulk from manufacturers"
+   },
+   "answer": "B",
+   "explanation": "Wholesalers buy in bulk from manufacturers, break bulk and give credit to retailers, and may finance manufacturers. They do not usually sell on credit to final consumers; retailers deal with consumers.",
+   "topic": "Distributive trade"
+  },
+  {
+   "number": 22,
+   "text": "A country whose population size is too small relative to its resource is",
+   "options": {
+    "A": "over populated",
+    "B": "optimally populated",
+    "C": "under populated",
+    "D": "producing the optimum output"
+   },
+   "answer": "C",
+   "explanation": "A country is under-populated when it has too few people to make full use of its resources.",
+   "topic": "Population"
+  },
+  {
+   "number": 23,
+   "text": "An efficient weapon used in resolving dispute between employers and employees is",
+   "options": {
+    "A": "co-operation",
+    "B": "collective bargaining",
+    "C": "display of placards",
+    "D": "legal action"
+   },
+   "answer": "B",
+   "explanation": "Collective bargaining is talks between employers and trade unions to agree on pay and conditions. It settles disputes without strikes or court cases.",
+   "topic": "Labour market"
+  },
+  {
+   "number": 24,
+   "text": "Which of the following does not explain why a school principal earns more salary than a school messenger?",
+   "options": {
+    "A": "lenght of training",
+    "B": "demand and supply",
+    "C": "cost of training",
+    "D": "the messenger is a non-teaching staff"
+   },
+   "answer": "C",
+   "explanation": "Length of training, cost of training and demand and supply all help explain why the principal earns more. Simply being non-teaching staff does not by itself explain a lower wage.",
+   "topic": "Labour market",
+   "check": "The source key says C (cost of training), but cost of training does explain higher pay. D (being non-teaching staff) looks like the better answer. Check the original paper."
+  },
+  {
+   "number": 25,
+   "text": "The role of government in promoting agricultural development includes the following except",
+   "options": {
+    "A": "paying the wages of farmers",
+    "B": "establishing and funding research",
+    "C": "formulation of policies",
+    "D": "provision of rural infrastructures"
+   },
+   "answer": "A",
+   "explanation": "Government helps agriculture through research, policies and rural infrastructure. It does not pay the wages of private farmers.",
+   "topic": "Agriculture"
+  },
+  {
+   "number": 26,
+   "text": "The following are advantages of large scale agriculture except",
+   "options": {
+    "A": "use of simple implements",
+    "B": "use of sophisticated implements",
+    "C": "increase in employment",
+    "D": "integration of crops and animal farming"
+   },
+   "answer": "A",
+   "explanation": "Large-scale farming uses modern machines, employs many people and can combine crops and animals. Simple tools are a feature of small-scale (peasant) farming, not an advantage of large-scale farming.",
+   "topic": "Agriculture"
+  },
+  {
+   "number": 27,
+   "text": "The following are all factors determining the location of industry except",
+   "options": {
+    "A": "minimum wage rate",
+    "B": "availability of labour",
+    "C": "nearness of raw materials",
+    "D": "proximity to the market"
+   },
+   "answer": "A",
+   "explanation": "Industries locate near raw materials, labour and markets. The minimum wage is set for the whole country, so it does not decide where a factory goes.",
+   "topic": "Industrialisation"
+  },
+  {
+   "number": 28,
+   "text": "Which of the following is not a concept in National Income Accounting?",
+   "options": {
+    "A": "Domestic National Products (DNP)",
+    "B": "Gross National Product (GNP)",
+    "C": "Gross Domestic Product (GDP)",
+    "D": "Net Domestic Product (NDP)"
+   },
+   "answer": "A",
+   "explanation": "GNP, GDP and NDP are national income terms. \"Domestic National Product\" is not a real concept.",
+   "topic": "National income"
+  },
+  {
+   "number": 29,
+   "text": "Which of the following equation is appropriate for determining the Net Domestic Product (NDP)?",
+   "options": {
+    "A": "NDP = GNP - depreciation",
+    "B": "NDP = GDP + Net Income from abroad",
+    "C": "NDP = GDP - depreciation",
+    "D": "NDP = GDP * Net Income from abroad"
+   },
+   "answer": "C",
+   "explanation": "Net Domestic Product is Gross Domestic Product minus depreciation (capital consumption): NDP = GDP - depreciation.",
+   "topic": "National income"
+  },
+  {
+   "number": 30,
+   "text": "Which of the following over estimates the value of national income?",
+   "options": {
+    "A": "incomplete statistical data",
+    "B": "Wrong timing of computation",
+    "C": "changes in price of goods within the year",
+    "D": "double counting"
+   },
+   "answer": "D",
+   "explanation": "Double counting means counting the same value more than once, for example counting both raw materials and the finished goods made from them. This makes national income look bigger than it is.",
+   "topic": "National income"
+  },
+  {
+   "number": 31,
+   "text": "The total stock of money available for use in an economy is",
+   "options": {
+    "A": "a function of money",
+    "B": "a characteristics of money",
+    "C": "the demand for money",
+    "D": "the supply of money"
+   },
+   "answer": "D",
+   "explanation": "The supply of money is the total amount of money (currency and bank deposits) available in the economy at a time.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 32,
+   "text": "Which of the following is not a reason for holding money?",
+   "options": {
+    "A": "Ostentation",
+    "B": "Speculations",
+    "C": "Transactions",
+    "D": "Precautionary"
+   },
+   "answer": "A",
+   "explanation": "Keynes gave three motives for holding money: transactions, precautionary and speculative. Showing off (ostentation) is not one of them.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 33,
+   "text": "The best way of combating demand-pull inflation is to",
+   "options": {
+    "A": "increase income taxes",
+    "B": "reduce income taxes",
+    "C": "increase import duties",
+    "D": "increase salaries and wages"
+   },
+   "answer": "A",
+   "explanation": "Demand-pull inflation comes from too much spending. Raising income taxes leaves people with less to spend, which reduces demand and slows price rises.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 34,
+   "text": "In which of the following ways has inflation adversely affected your country’s economy?",
+   "options": {
+    "A": "increase in money supply",
+    "B": "a fall in real income",
+    "C": "appreciation in the value of money",
+    "D": "increased employment"
+   },
+   "answer": "B",
+   "explanation": "Inflation makes money buy less, so the real income of workers falls. Rising prices do not appreciate money or raise employment directly.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 35,
+   "text": "Which of the following is a legal tender?",
+   "options": {
+    "A": "bank notes",
+    "B": "bank overdrafts",
+    "C": "bills of exchange",
+    "D": "money order"
+   },
+   "answer": "A",
+   "explanation": "Legal tender is money that must be accepted in payment by law. Bank notes (and coins) are legal tender; cheques, overdrafts and bills of exchange are not.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 36,
+   "text": "The Central Bank controls money supply through all the following except",
+   "options": {
+    "A": "lending to the publics",
+    "B": "bank rate",
+    "C": "legal reserve requirements",
+    "D": "open market operation"
+   },
+   "answer": "A",
+   "explanation": "The Central Bank controls money supply through bank rate, reserve requirements and open market operations. It does not lend directly to the public.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 37,
+   "text": "One of the functions of the Central Bank is",
+   "options": {
+    "A": "production of goods",
+    "B": "issuing of currency",
+    "C": "presenting budgets",
+    "D": "printing of cheque books"
+   },
+   "answer": "B",
+   "explanation": "The Central Bank issues the national currency. It does not produce goods or present the budget, and commercial banks print their own cheque books.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 38,
+   "text": "The function of the Central Bank as the lender of last resort means that when all other sources fail,",
+   "options": {
+    "A": "the consumer can always borrow money from the Central Bank",
+    "B": "the government can ask the Central Bank to print more money",
+    "C": "commercial banks can raise loans from the Central Bank",
+    "D": "commercial banks can deposit money with the Central Banks"
+   },
+   "answer": "C",
+   "explanation": "As lender of last resort, the Central Bank lends to commercial banks that are short of cash when no one else will.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 39,
+   "text": "One disadvantages of direct taxes is that they",
+   "options": {
+    "A": "allocate scarce resources",
+    "B": "are not rigid",
+    "C": "can be progressive",
+    "D": "can be evaded"
+   },
+   "answer": "D",
+   "explanation": "Direct taxes such as income tax can be evaded by people who hide or under-declare their income.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 40,
+   "text": "Excise duty is levied on",
+   "options": {
+    "A": "the total population",
+    "B": "local products",
+    "C": "luxury goods",
+    "D": "the working population"
+   },
+   "answer": "B",
+   "explanation": "Excise duty is a tax on goods made inside the country (local products). Taxes on imports are import duties.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 41,
+   "text": "A component of the national debt of a country is",
+   "options": {
+    "A": "taxation",
+    "B": "bank saving",
+    "C": "the budget",
+    "D": "treasury bills"
+   },
+   "answer": "D",
+   "explanation": "National debt is what government owes. Treasury bills are short-term government borrowing, so they are part of the national debt.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 42,
+   "text": "When the demand for a good is fairly inelastic, the burden of an indirect tax falls",
+   "options": {
+    "A": "more on the consumers of the goods",
+    "B": "more on the sellers of the goods",
+    "C": "on sellers and consumers equally",
+    "D": "completely on the capital"
+   },
+   "answer": "A",
+   "explanation": "When demand is inelastic, buyers keep buying even if price rises, so sellers can pass most of the tax to consumers.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 43,
+   "text": "Dumping means the selling of a good in a foreign market at a price that is",
+   "options": {
+    "A": "below the home market price",
+    "B": "above the home market price",
+    "C": "equal to the home market price",
+    "D": "able to clear the home market price"
+   },
+   "answer": "A",
+   "explanation": "Dumping is selling goods abroad at a price below what is charged in the home market, often below cost.",
+   "topic": "International trade"
+  },
+  {
+   "number": 44,
+   "text": "Which of the following group of accounts make up the balance of payments?",
+   "options": {
+    "A": "the current account multiple account and capital account",
+    "B": "Monetary movement account;company account and international account",
+    "C": "cash acount; double entry account and current account",
+    "D": "Capital account; current account and monetary movement account"
+   },
+   "answer": "D",
+   "explanation": "The balance of payments is made up of the current account, the capital account and the monetary movements (official financing) account.",
+   "topic": "International trade"
+  },
+  {
+   "number": 45,
+   "text": "A country's balance of payment is deficit when",
+   "options": {
+    "A": "a country's payment for imports of visible goods are greater than her receipts from exports of visible goods",
+    "B": "the total receipts from her exports of visible and invisible goods are greater than her payments for visible and invisible imports",
+    "C": "it can record a surplus on current account of her balance of payment accounts",
+    "D": "the total payment for visible and invisible imports are greater than the total receipts from her exports of visible and invisible goods"
+   },
+   "answer": "D",
+   "explanation": "A deficit means total payments for imports of goods and services (visible and invisible) are greater than total receipts from exports.",
+   "topic": "International trade"
+  },
+  {
+   "number": 46,
+   "text": "In order to stabilize oil price in the world market, there is the need for OPEC members to",
+   "options": {
+    "A": "always have budget deficit",
+    "B": "encourage competition among themselves",
+    "C": "adhere to production quotas",
+    "D": "fix the price of non-oil products"
+   },
+   "answer": "C",
+   "explanation": "OPEC keeps oil prices stable by setting production quotas for members. If members stick to their quotas, supply does not flood the market.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 47,
+   "text": "Which of the following is not a member of the Economic Community of West African State (ECOWAS)?",
+   "options": {
+    "A": "Cape Verde",
+    "B": "Senegal",
+    "C": "Cameroon",
+    "D": "Niger"
+   },
+   "answer": "C",
+   "explanation": "Cameroon is in Central Africa and belongs to ECCAS, not ECOWAS. Cape Verde, Senegal and Niger are ECOWAS members.",
+   "topic": "Economic integration"
+  },
+  {
+   "number": 48,
+   "text": "Which of the following is not an international economic organization?",
+   "options": {
+    "A": "Economic Commission for Africa (ECA)",
+    "B": "African Development Bank (ADB)",
+    "C": "World Health Organization (WHO)",
+    "D": "International Monetary Fund (IMF)"
+   },
+   "answer": "C",
+   "explanation": "The WHO deals with health, not economics. The ECA, ADB and IMF are international economic organisations.",
+   "topic": "International organisations"
+  }
+ ]
+}

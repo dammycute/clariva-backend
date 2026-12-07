@@ -1,0 +1,669 @@
+{
+ "exam": "waec",
+ "subject": "Economics",
+ "year": 2019,
+ "source": "myschool.ng WAEC Economics",
+ "questions": [
+  {
+   "number": 1,
+   "text": "The fundamental economic problem in every society is",
+   "options": {
+    "A": "Limited supply of productive resources",
+    "B": "inadequate supply of money",
+    "C": "corruption and mismanagement"
+   },
+   "answer": "A",
+   "explanation": "The basic economic problem everywhere is scarcity: productive resources are limited compared with wants.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 2,
+   "text": "A point X inside the production possibility curve indicates that",
+   "options": {
+    "A": "resources are fully utilized",
+    "B": "the country is poor",
+    "C": "some resources are idle",
+    "D": "resources are not available"
+   },
+   "answer": "C",
+   "explanation": "A point inside the production possibility curve means the economy could produce more with what it has, so some resources are idle or wasted.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 3,
+   "text": "The major employer of labour in developing countries is the",
+   "options": {
+    "A": "tertiary sector",
+    "B": "secondary sector",
+    "C": "primary sector",
+    "D": "industrial sector"
+   },
+   "answer": "C",
+   "explanation": "In developing countries most people work in the primary sector, mainly farming.",
+   "topic": "Development and planning"
+  },
+  {
+   "number": 4,
+   "text": "The wages of a group of workers in dollars is stated below;\n40, 30, 70, 20, 60, 10, 10, 80, 30, and 10.\nWhat is the mean wage",
+   "options": {
+    "A": "\\$35",
+    "B": "\\$36",
+    "C": "\\$37",
+    "D": "\\$38"
+   },
+   "answer": "B",
+   "explanation": "Total = 40 + 30 + 70 + 20 + 60 + 10 + 10 + 80 + 30 + 10 = 360. Mean = 360 / 10 = \\$36.",
+   "topic": "Tools of economic analysis"
+  },
+  {
+   "number": 5,
+   "text": "The desire for profits is a major feature of",
+   "options": {
+    "A": "traditional economy",
+    "B": "mixed economy",
+    "C": "market economy",
+    "D": "command economy"
+   },
+   "answer": "C",
+   "explanation": "In a market economy, private firms produce mainly to make a profit.",
+   "topic": "Economic systems"
+  },
+  {
+   "number": 6,
+   "text": "If the coefficient of price elasticity of demand of a product is zero, then its demand curve will be",
+   "options": {
+    "A": "parallel to the quantity axis",
+    "B": "parallel to the price axis",
+    "C": "negatively sloped",
+    "D": "positively sloped"
+   },
+   "answer": "B",
+   "explanation": "Zero elasticity means quantity does not change at all when price changes. The demand curve is vertical, parallel to the price axis.",
+   "topic": "Demand"
+  },
+  {
+   "number": 7,
+   "text": "If the demand function is Qd = -0.5P + 20, calculate the quantity demanded when the price is \\$15.00.",
+   "options": {
+    "A": "-12.50",
+    "B": "7.50",
+    "C": "12.50",
+    "D": "-27.50"
+   },
+   "answer": "C",
+   "explanation": "Qd = -0.5P + 20 = -0.5(15) + 20 = -7.5 + 20 = 12.5.",
+   "topic": "Demand",
+   "check": "Option B is missing in the source; \"7.50\" was added as a filler. Check the original options."
+  },
+  {
+   "number": 8,
+   "text": "If less of a good is bought as one's income increases, such a good is",
+   "options": {
+    "A": "a normal good",
+    "B": "a luxury",
+    "C": "a necessity",
+    "D": "an inferior good"
+   },
+   "answer": "D",
+   "explanation": "An inferior good is bought less as income rises, because people switch to better goods.",
+   "topic": "Demand"
+  },
+  {
+   "number": 9,
+   "text": "The demand for coffee and tea is",
+   "options": {
+    "A": "joint",
+    "B": "competitive",
+    "C": "composite",
+    "D": "derived"
+   },
+   "answer": "B",
+   "explanation": "Tea and coffee can replace each other, so they compete for the same buyers. That is competitive demand.",
+   "topic": "Demand"
+  },
+  {
+   "number": 10,
+   "text": "What effect will an increase in the supply of fish have on the meat market",
+   "options": {
+    "A": "a fall in equilibrium price and quantity",
+    "B": "an increase in equilibrium price and quantity",
+    "C": "an increase in equilibrium price and a fall in quantity",
+    "D": "both equilibrium price and quantity will remain unchanged"
+   },
+   "answer": "D",
+   "explanation": "The key gives D.",
+   "topic": "Price determination",
+   "check": "Fish and meat are substitutes. More fish lowers demand for meat, so meat's price and quantity both fall (A). The source key says D. Check the original key."
+  },
+  {
+   "number": 11,
+   "text": "Which of the following factors is not a condition for a change in the supply of a commodity",
+   "options": {
+    "A": "improved technoly",
+    "B": "cost of production",
+    "C": "the price of the commodity",
+    "D": "government tax policies"
+   },
+   "answer": "C",
+   "explanation": "Technology, cost of production and taxes shift the supply curve (a change in supply). A change in the good's own price only moves along the curve (a change in quantity supplied).",
+   "topic": "Supply"
+  },
+  {
+   "number": 12,
+   "text": "Supply of agricultural products is likely to be elastic in the",
+   "options": {
+    "A": "intermediate period",
+    "B": "long-run",
+    "C": "market period",
+    "D": "short-run"
+   },
+   "answer": "B",
+   "explanation": "Farmers need time to plant and harvest more crops. In the long run they can adjust fully, so supply becomes elastic.",
+   "topic": "Supply"
+  },
+  {
+   "number": 13,
+   "text": "Two commodities X and Y are in joint supply when",
+   "options": {
+    "A": "X is a by-product of Y",
+    "B": "X and Y are produced by the same firm",
+    "C": "increase in the quantity of X leads to a decrease in Y",
+    "D": "X and Y cannot be produced in the same process"
+   },
+   "answer": "B",
+   "explanation": "The key gives B.",
+   "topic": "Supply",
+   "check": "Joint supply means one product comes with the other, as a by-product (A). The source key says B. Check the original key."
+  },
+  {
+   "number": 14,
+   "text": "$\\begin{array}{l|l|l} \\text{Units of quantity consumed} & \\text{Total utility} & \\text{Marginal utility} \\\\ \\hline \\text{0} & \\text{-} & \\text{-} \\\\ \\hline \\text{1} & \\text{10} & \\text{10} \\\\ \\hline \\text{2} & \\text{15} & \\text{5} \\\\ \\hline \\text{3} & \\text{17} & \\text{2} \\\\ \\hline \\text{4} & \\text{18} & \\text{1} \\\\ \\hline \\text{5} & \\text{18} & \\text{0} \\end{array}$\nThe table above illustrates the law of?",
+   "options": {
+    "A": "diminishing returns",
+    "B": "diminishing marginal productivity",
+    "C": "diminishing marginal utility",
+    "D": "variable proportion"
+   },
+   "answer": "C",
+   "explanation": "Each extra unit adds less to total utility (10, 5, 2, 1, 0). This shows the law of diminishing marginal utility.",
+   "topic": "Consumer behaviour"
+  },
+  {
+   "number": 15,
+   "text": "When the price of a good is above the equilibrium, there will be",
+   "options": {
+    "A": "a shortage",
+    "B": "a surplus.",
+    "C": "unemployment",
+    "D": "inflation"
+   },
+   "answer": "B",
+   "explanation": "Above the equilibrium price sellers offer more than buyers want, so there is a surplus.",
+   "topic": "Price determination"
+  },
+  {
+   "number": 16,
+   "text": "What happens when a minimum price is imposed in a market?",
+   "options": {
+    "A": "Shortage occurs",
+    "B": "Surplus occurs",
+    "C": "market maintains its equilibrium",
+    "D": "Many firms will close down"
+   },
+   "answer": "B",
+   "explanation": "A minimum price is set above equilibrium, so quantity supplied is more than quantity demanded: a surplus occurs.",
+   "topic": "Price determination"
+  },
+  {
+   "number": 17,
+   "text": "When an increase in inputs leads to a more than proportionate increase in output, there is",
+   "options": {
+    "A": "decreasing returns to scale",
+    "B": "Increase in marginal product",
+    "C": "increasing retums to scale",
+    "D": "constant retums to scale"
+   },
+   "answer": "C",
+   "explanation": "If output rises by a bigger proportion than inputs, there are increasing returns to scale.",
+   "topic": "Theory of production"
+  },
+  {
+   "number": 18,
+   "text": "The short-run in production is the time period when",
+   "options": {
+    "A": "techniques of production can easily be changed",
+    "B": "all factors of production are vaiable",
+    "C": "at least a factor is fixed while others are variable",
+    "D": "variable factors cannot be changed"
+   },
+   "answer": "C",
+   "explanation": "In the short run at least one factor (like the factory building) is fixed while others can change.",
+   "topic": "Theory of production"
+  },
+  {
+   "number": 19,
+   "text": "The table below shows the short-run cost of a firm. Use it to answer the question below\n$\\begin{array}{l|l|l|l|l|l} \\text{Quantity (kg)} & \\text{Fixed cost (\\$)} & \\text{Variable cost (\\$)} & \\text{Total cost (\\$)} & \\text{Marginal cost (\\$)} & \\text{Average cost (\\$)} \\\\ \\hline \\text{1} & \\text{750} & \\text{200} & \\text{950} & \\text{-} & \\text{950} \\\\ \\hline \\text{2} & \\text{750} & \\text{560} & \\text{1310} & \\text{360} & \\text{655} \\\\ \\hline \\text{3} & \\text{750} & \\text{900} & \\text{P} & \\text{Q} & \\text{550} \\end{array}$\nCalculate the value of Q",
+   "options": {
+    "A": "\\$350",
+    "B": "\\$340",
+    "C": "\\$360",
+    "D": "\\$370"
+   },
+   "answer": "B",
+   "explanation": "At 3 kg, total cost P = 750 + 900 = 1,650. Marginal cost Q = 1,650 - 1,310 = \\$340.",
+   "topic": "Cost and revenue"
+  },
+  {
+   "number": 20,
+   "text": "A cost of production that is positively related to output is the",
+   "options": {
+    "A": "total fixed cost",
+    "B": "average fioxed cost",
+    "C": "variable cost",
+    "D": "social cost"
+   },
+   "answer": "C",
+   "explanation": "Variable cost rises as output rises (more raw materials, more labour), so it is positively related to output.",
+   "topic": "Cost and revenue"
+  },
+  {
+   "number": 21,
+   "text": "In perfect competition, the average revenue curve of a firm is",
+   "options": {
+    "A": "below the marginal revenue curve",
+    "B": "downward sloping",
+    "C": "the marginal revenue curve",
+    "D": "convex to the origin"
+   },
+   "answer": "C",
+   "explanation": "In perfect competition price is the same for every unit, so average revenue equals marginal revenue: both are the same horizontal line.",
+   "topic": "Market structures"
+  },
+  {
+   "number": 22,
+   "text": "Which of the following means of funding a business is very reliable and cheap?",
+   "options": {
+    "A": "Bank loans",
+    "B": "Loans from friends",
+    "C": "Plough back profits",
+    "D": "Debentures"
+   },
+   "answer": "C",
+   "explanation": "Ploughed-back profits are the firm's own money, so there is no interest to pay and no need to ask lenders. It is cheap and reliable.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 23,
+   "text": "Govermment in most cases influences the location of firms to",
+   "options": {
+    "A": "discourage private investors",
+    "B": "ensure equitable distribution",
+    "C": "reduce the cost of production",
+    "D": "make the firms enjoy economies of scale"
+   },
+   "answer": "B",
+   "explanation": "Government often directs firms to different areas so that jobs and development are spread fairly across the country.",
+   "topic": "Industrialisation"
+  },
+  {
+   "number": 24,
+   "text": "Middlemen are made up of",
+   "options": {
+    "A": "manufacturers, wholesalers, and consumers",
+    "B": "manufacturers, wholesalers, and retailers",
+    "C": "wholesalers, retailers and hawkers",
+    "D": "wholesalers, retailers, and consumers"
+   },
+   "answer": "C",
+   "explanation": "Middlemen stand between producers and consumers: wholesalers, retailers and hawkers. Manufacturers and consumers are not middlemen.",
+   "topic": "Distributive trade"
+  },
+  {
+   "number": 25,
+   "text": "Malthusian theory of population was proved wrong because",
+   "options": {
+    "A": "the practice of subsistence farming was encouraged",
+    "B": "developing countries adopted birth control method",
+    "C": "new lands and new methods of production were discovered",
+    "D": "Malthus view was seen as an exaggeration"
+   },
+   "answer": "C",
+   "explanation": "Malthus said food could not keep up with population. New land and new farming methods raised food output faster than he expected.",
+   "topic": "Population"
+  },
+  {
+   "number": 26,
+   "text": "Human development can be improved if",
+   "options": {
+    "A": "banks give more loans to businessmen",
+    "B": "large family sizes are encouraged",
+    "C": "general education and training are encouraged",
+    "D": "it is handled by the private sector only"
+   },
+   "answer": "C",
+   "explanation": "Education and training make people more skilled and productive, which improves human development.",
+   "topic": "Development and planning"
+  },
+  {
+   "number": 27,
+   "text": "The use of interest rates to control the money supply is a",
+   "options": {
+    "A": "control policy",
+    "B": "monetary policy",
+    "C": "developmental policy",
+    "D": "fiscal policy"
+   },
+   "answer": "B",
+   "explanation": "Using interest rates to control money supply is monetary policy, carried out by the Central Bank.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 28,
+   "text": "Agricultural productivity may be increased if",
+   "options": {
+    "A": "educational institutions are established in rural areas",
+    "B": "commercial banks are established in rural areas",
+    "C": "more infrastructural facilities are provided in rural areas",
+    "D": "labour intensive method of agriculture is encouraged"
+   },
+   "answer": "D",
+   "explanation": "The key gives D.",
+   "topic": "Agriculture",
+   "check": "Labour-intensive methods (D, the source key) do not usually raise productivity; rural infrastructure (C) does. Check the original key."
+  },
+  {
+   "number": 29,
+   "text": "Which of the following is a major advantage of establishing a tomato-processing factory in a country?",
+   "options": {
+    "A": "Local consumption will decrease",
+    "B": "More unskilled labour will be employed",
+    "C": "Foreign exchange will be conserved",
+    "D": "It will attract more tourists"
+   },
+   "answer": "C",
+   "explanation": "If tomatoes are processed at home, the country need not import tomato paste, so foreign exchange is saved.",
+   "topic": "Industrialisation"
+  },
+  {
+   "number": 30,
+   "text": "A country is described as industrialized if",
+   "options": {
+    "A": "the contributions of industries to national income are high",
+    "B": "traditional and modern sectors coexist",
+    "C": "the country adopts an import promotion strategy",
+    "D": "primary industries dominate the economy"
+   },
+   "answer": "A",
+   "explanation": "A country is industrialised when industry makes a large contribution to its national income.",
+   "topic": "Industrialisation"
+  },
+  {
+   "number": 31,
+   "text": "The total value of goods and services produced within the borders of a country is",
+   "options": {
+    "A": "net national product",
+    "B": "net domestic product",
+    "C": "gross domestic product",
+    "D": "gross national product"
+   },
+   "answer": "C",
+   "explanation": "Gross Domestic Product is the total value of goods and services produced within a country's borders in a year.",
+   "topic": "National income"
+  },
+  {
+   "number": 32,
+   "text": "Which of the following factors will not underestimate the national income?",
+   "options": {
+    "A": "Rapid decrease in prices",
+    "B": "Increased subsistence production",
+    "C": "Practice of specialization of labour",
+    "D": "Increase in value of services not paid for"
+   },
+   "answer": "D",
+   "explanation": "The key gives D.",
+   "topic": "National income",
+   "check": "Unpaid services (D, the source key) do make national income understated. Specialisation (C) does not. Check the original key."
+  },
+  {
+   "number": 33,
+   "text": "Which of the following items is not considered as a transfer payment?",
+   "options": {
+    "A": "Pension pay",
+    "B": "Government subsidy",
+    "C": "Students' grant",
+    "D": "Doctor's salary"
+   },
+   "answer": "D",
+   "explanation": "A doctor's salary is paid for work done, so it is a factor income. Pensions, subsidies and student grants are transfer payments.",
+   "topic": "National income"
+  },
+  {
+   "number": 34,
+   "text": "Which of the following is true of the value of money? It",
+   "options": {
+    "A": "is positively related to the price level",
+    "B": "depends on the value people attach to it",
+    "C": "is determined by the government",
+    "D": "is inversely related to the price level"
+   },
+   "answer": "D",
+   "explanation": "When prices rise, money buys less. The value of money moves opposite to the price level: it is inversely related.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 35,
+   "text": "The motive for holding money to meet unforeseen events is termed",
+   "options": {
+    "A": "precautionary demand",
+    "B": "transactions demand",
+    "C": "liquidity demand",
+    "D": "speculative demand"
+   },
+   "answer": "A",
+   "explanation": "Holding money for unexpected events is the precautionary demand for money.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 36,
+   "text": "An increase in the prices of factor inputs may result in",
+   "options": {
+    "A": "demand-pull inflation",
+    "B": "stagflation",
+    "C": "open inflation",
+    "D": "cost-push inflation"
+   },
+   "answer": "D",
+   "explanation": "Higher costs of inputs push up prices: this is cost-push inflation.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 37,
+   "text": "Citizens are protected from the government's arbitrariness in taxation by the canon of",
+   "options": {
+    "A": "elasticity",
+    "B": "flexibility.",
+    "C": "economy",
+    "D": "certainty"
+   },
+   "answer": "C",
+   "explanation": "The key gives C, economy.",
+   "topic": "Public finance",
+   "check": "The canon of certainty (D) protects taxpayers from arbitrary taxes. The source key says C (economy). Check the original key."
+  },
+  {
+   "number": 38,
+   "text": "What happens when the central bank increases the bank rate?",
+   "options": {
+    "A": "Amount of borrowing increases",
+    "B": "Amount of borrowing decreases",
+    "C": "Supply of money increases",
+    "D": "Commercial banks are not affected"
+   },
+   "answer": "B",
+   "explanation": "A higher bank rate makes loans dearer, so the amount of borrowing decreases.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 39,
+   "text": "Insurance Companies are similar to commercial banks in that they",
+   "options": {
+    "A": "Compensate their customers for losses",
+    "B": "act as lender of last resort",
+    "C": "help in maintaining monetary stability in a nation",
+    "D": "help in mobilizing savings for investment"
+   },
+   "answer": "D",
+   "explanation": "Both insurance companies and commercial banks collect money from many people (premiums or deposits) and channel it into investment.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 40,
+   "text": "In most developing countries, a large percentage of the labour force is engaged in",
+   "options": {
+    "A": "trading",
+    "B": "mining",
+    "C": "agriculture",
+    "D": "manufacturing"
+   },
+   "answer": "C",
+   "explanation": "In most developing countries a large part of the labour force works in agriculture.",
+   "topic": "Development and planning"
+  },
+  {
+   "number": 41,
+   "text": "In most underdeveloped countries, development plans do not achieve their objective due to",
+   "options": {
+    "A": "poor coordination between local and national governments",
+    "B": "exportation of more primary products",
+    "C": "lack of educational institutions in those countries",
+    "D": "urban-rural migration of citizens"
+   },
+   "answer": "B",
+   "explanation": "The key gives B.",
+   "topic": "Development and planning",
+   "check": "Exporting primary products (B, the source key) is not why plans fail; poor coordination (A) is. Check the original key."
+  },
+  {
+   "number": 42,
+   "text": "In a period of unemployment and falling prices, the government should adopt a",
+   "options": {
+    "A": "zero-based budget",
+    "B": "budget deficit",
+    "C": "balanced budget",
+    "D": "surplus budget"
+   },
+   "answer": "C",
+   "explanation": "The key gives C, balanced budget.",
+   "topic": "Public finance",
+   "check": "With unemployment and falling prices, government should run a budget deficit to raise demand (B). The source key says C. Check the original key."
+  },
+  {
+   "number": 43,
+   "text": "Balance of trade involves the exchange of",
+   "options": {
+    "A": "goods only",
+    "B": "services only",
+    "C": "goods and services",
+    "D": "goods and capital"
+   },
+   "answer": "C",
+   "explanation": "The key gives C.",
+   "topic": "International trade",
+   "check": "The balance of trade covers goods only (A). The source key says goods and services (C). Check the original key."
+  },
+  {
+   "number": 44,
+   "text": "Devaluation of currency may not correct a balance of payments deficit if the demand for export is",
+   "options": {
+    "A": "perfectly inelastic",
+    "B": "perfectly elastic",
+    "C": "fairly elastic",
+    "D": "unitary elastic"
+   },
+   "answer": "A",
+   "explanation": "Devaluation makes exports cheaper. If foreign demand for them is perfectly inelastic, buyers do not buy more, so export earnings do not rise and the deficit is not fixed.",
+   "topic": "International trade"
+  },
+  {
+   "number": 45,
+   "text": "An improvement in a country's terms of trade means that the",
+   "options": {
+    "A": "nation can export more services",
+    "B": "nation's receipts on export are equal to payments on imports",
+    "C": "value of her imports is lower than her exports",
+    "D": "visible exports is less than visible imports"
+   },
+   "answer": "C",
+   "explanation": "The key gives C.",
+   "topic": "International trade",
+   "check": "An improvement in terms of trade means export prices rise relative to import prices. None of the options says this exactly; the source key is C. Check the original options."
+  },
+  {
+   "number": 46,
+   "text": "Which of the following institutions is Concerned with expanding developing countries' commodity trade",
+   "options": {
+    "A": "World Trade Organization (WTO)",
+    "B": "United Nations Conference on Trade and Development (UNCTAD)",
+    "C": "Economic Commission for Africa (ECA)",
+    "D": "African Development Bank (AfDB)"
+   },
+   "answer": "D",
+   "explanation": "The key gives D.",
+   "topic": "International organisations",
+   "check": "UNCTAD (B) works to expand developing countries' commodity trade. The source key says D (AfDB). Check the original key."
+  },
+  {
+   "number": 47,
+   "text": "The major achievement of the Economic Community of West African States (ECOWAS) is that it has",
+   "options": {
+    "A": "made capital more mobile",
+    "B": "made possible the use of common currency",
+    "C": "increased members' allegiance to former colonial masters",
+    "D": "wIdened the market for goods produced"
+   },
+   "answer": "D",
+   "explanation": "ECOWAS has widened the market for goods by easing trade among member countries.",
+   "topic": "Economic integration"
+  },
+  {
+   "number": 48,
+   "text": "One measure for financing a country's balance of payments deficit is through",
+   "options": {
+    "A": "export diversification",
+    "B": "import substitution",
+    "C": "short-term borrowing from IMF",
+    "D": "internal borrowing from commercial banks"
+   },
+   "answer": "C",
+   "explanation": "A deficit can be financed in the short term by borrowing from the IMF or using reserves. Export diversification and import substitution are long-term cures, not financing.",
+   "topic": "International trade"
+  },
+  {
+   "number": 49,
+   "text": "Exploitation of forest resources becomes a major problem when",
+   "options": {
+    "A": "communities fight over ownership",
+    "B": "they are not renewed",
+    "C": "they are neglected",
+    "D": "the supply is fixed in the long-run"
+   },
+   "answer": "C",
+   "explanation": "The key gives C.",
+   "topic": "Natural resources",
+   "check": "Forest exploitation becomes a problem when trees are not replaced (B). The source key says C. Check the original key."
+  },
+  {
+   "number": 50,
+   "text": "Natural resources that are renewable are found in the",
+   "options": {
+    "A": "mining sector",
+    "B": "traditional sector",
+    "C": "agricultural sector",
+    "D": "secondary sector"
+   },
+   "answer": "C",
+   "explanation": "Renewable resources such as crops, livestock and forests are found in the agricultural sector.",
+   "topic": "Natural resources"
+  }
+ ]
+}

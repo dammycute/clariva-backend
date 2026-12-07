@@ -28,6 +28,20 @@ SYLLABUS = {
         ('Statistics and probability', ['Statistics', 'Probability']),
         ('Vectors and transformation', ['Vectors in a plane', 'Transformations']),
     ],
+    # WAEC Economics: the syllabus's 25 topics, grouped into six sections.
+    ('waec', 'Economics'): [
+        ('Basic concepts', ['Scope of economics', 'Factors of production', 'Economic systems',
+                            'Tools of economic analysis']),
+        ('Prices and markets', ['Demand', 'Supply', 'Consumer behaviour', 'Price determination']),
+        ('Production and firms', ['Theory of production', 'Cost and revenue', 'Market structures',
+                                  'Business organisations', 'Distributive trade']),
+        ('Population, labour and sectors', ['Population', 'Labour market', 'Agriculture', 'Industrialisation',
+                                            'Natural resources']),
+        ('Money and government', ['National income', 'Money and inflation', 'Financial institutions',
+                                  'Public finance']),
+        ('Development and trade', ['Development and planning', 'International trade', 'Economic integration',
+                                   'International organisations']),
+    ],
 }
 
 

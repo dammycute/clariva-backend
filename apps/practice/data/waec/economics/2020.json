@@ -1,0 +1,639 @@
+{
+ "exam": "waec",
+ "subject": "Economics",
+ "year": 2020,
+ "source": "myschool.ng WAEC Economics",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Which of the following is central to the definition of Economics?",
+   "options": {
+    "A": "resources",
+    "B": "wants",
+    "C": "scarcity",
+    "D": "capital"
+   },
+   "answer": "C",
+   "explanation": "Scarcity is at the heart of economics: limited resources must be used to meet unlimited wants, so choices must be made.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 2,
+   "text": "When the production possibility curve shifts outwards, the economy experiences",
+   "options": {
+    "A": "growth",
+    "B": "over-production",
+    "C": "inefficient use of resources",
+    "D": "under-production"
+   },
+   "answer": "A",
+   "explanation": "An outward shift of the production possibility curve means the economy can now produce more of both goods. That is economic growth.",
+   "topic": "Scope of economics"
+  },
+  {
+   "number": 3,
+   "text": "Land as a factor of production is made useful through the",
+   "options": {
+    "A": "application of human effort",
+    "B": "acts of nature",
+    "C": "application of fertilizer",
+    "D": "use of machines"
+   },
+   "answer": "A",
+   "explanation": "Land on its own produces little. It becomes useful when people work on it, by farming, mining or building.",
+   "topic": "Factors of production"
+  },
+  {
+   "number": 4,
+   "text": "In a free market economy, resources are allocated through the",
+   "options": {
+    "A": "government department",
+    "B": "price mechanisms",
+    "C": "trade union",
+    "D": "state planning committee."
+   },
+   "answer": "B",
+   "explanation": "In a free market economy, prices (the price mechanism) decide how resources are allocated.",
+   "topic": "Economic systems"
+  },
+  {
+   "number": 5,
+   "text": "What does the diagram depict?",
+   "options": {
+    "A": "simple bar chart",
+    "B": "complex bar chart",
+    "C": "component bar chart",
+    "D": "Pictogram bar chart"
+   },
+   "answer": "C",
+   "explanation": "Each bar is split into parts (plain and shaded) that add up to the whole bar. That is a component bar chart.",
+   "topic": "Tools of economic analysis",
+   "figure": "/practice/waec/economics/2020-5.png"
+  },
+  {
+   "number": 6,
+   "text": "The figure shows the change in demand for commodity X, which is a normal good. Which of the following caused the change in demand from D₁D₁ to D₂D₂?",
+   "options": {
+    "A": "Fall in the income of consumers",
+    "B": "Rise in the price of a substitute",
+    "C": "Rise in the price of a complement",
+    "D": "Fall in the supply of commodity X"
+   },
+   "answer": "B",
+   "explanation": "The demand curve moved to the right (more is demanded at every price). For a normal good, a rise in the price of a substitute does this, as buyers switch to X.",
+   "topic": "Demand",
+   "figure": "/practice/waec/economics/2020-6.png"
+  },
+  {
+   "number": 8,
+   "text": "In the figure, YZ represents",
+   "options": {
+    "A": "excess demand",
+    "B": "excess supply",
+    "C": "equilibrium quantity",
+    "D": "equilibrium price"
+   },
+   "answer": "B",
+   "explanation": "At the higher price, sellers would supply up to Z but buyers want only up to Y. The gap YZ is excess supply.",
+   "topic": "Price determination",
+   "figure": "/practice/waec/economics/2020-8.png"
+  },
+  {
+   "number": 9,
+   "text": "Goods are described as inferior if their demand",
+   "options": {
+    "A": "decreases as price falls",
+    "B": "increases as income rises",
+    "C": "decreases as income increases",
+    "D": "increases as price increases"
+   },
+   "answer": "C",
+   "explanation": "An inferior good is one whose demand falls as income rises.",
+   "topic": "Demand"
+  },
+  {
+   "number": 10,
+   "text": "A consumer is in equilibrium when",
+   "options": {
+    "A": "his market Supply is equal to his market demand",
+    "B": "he maximizes his satisfaction from spending his income",
+    "C": "the market is also in equilibrium",
+    "D": "he has consumed all he wants"
+   },
+   "answer": "B",
+   "explanation": "A consumer is in equilibrium when he gets the greatest satisfaction he can from spending his income.",
+   "topic": "Consumer behaviour"
+  },
+  {
+   "number": 11,
+   "text": "Goods that are abundant in supply usually have low",
+   "options": {
+    "A": "total utility",
+    "B": "marginal utility",
+    "C": "average utility",
+    "D": "time utility"
+   },
+   "answer": "B",
+   "explanation": "When a good is plentiful, one more unit adds little satisfaction, so its marginal utility is low (think of water).",
+   "topic": "Consumer behaviour"
+  },
+  {
+   "number": 12,
+   "text": "If an increase in the price of crude oil led to an increase in the prices of kerosene and grease, then kerosene and grease are in",
+   "options": {
+    "A": "joint supply",
+    "B": "competitive supply",
+    "C": "market Supply",
+    "D": "composite supply"
+   },
+   "answer": "A",
+   "explanation": "Kerosene and grease both come from refining crude oil, so they are produced together: joint supply.",
+   "topic": "Supply"
+  },
+  {
+   "number": 13,
+   "text": "If an increase in the supply of beef increased the supply of hides, then beef and hides are in",
+   "options": {
+    "A": "competitive supply",
+    "B": "joint supply.",
+    "C": "composite supply",
+    "D": "joint demand"
+   },
+   "answer": "B",
+   "explanation": "Beef and hides come from the same animal. More beef means more hides, so they are in joint supply.",
+   "topic": "Supply"
+  },
+  {
+   "number": 14,
+   "text": "An increase in supply means that",
+   "options": {
+    "A": "more is sold at different prices",
+    "B": "more is sold at the same price",
+    "C": "there is a leftward shift of the supply\ncurve",
+    "D": "there is a movement along the supply\ncurve"
+   },
+   "answer": "B",
+   "explanation": "An increase in supply shifts the curve to the right: more is offered for sale at the same price.",
+   "topic": "Supply"
+  },
+  {
+   "number": 15,
+   "text": "A seller increased the quantity he offered for sale from 200 units to 250 units when the price of his product increased by 12.5%. What is the price elasticity of the supply of his product?",
+   "options": {
+    "A": "2.00",
+    "B": "1.50",
+    "C": "1.00",
+    "D": "0.50"
+   },
+   "answer": "A",
+   "explanation": "Quantity rose from 200 to 250: 50 / 200 = 25%. Elasticity = 25% / 12.5% = 2.00.",
+   "topic": "Supply"
+  },
+  {
+   "number": 16,
+   "text": "If a beef market is in equilibrium at \\$4.00 per kg, an increase in price to \\$6.00 per kg may cause",
+   "options": {
+    "A": "surplus in the market",
+    "B": "shortage in the in market",
+    "C": "black market to come into operation",
+    "D": "rationing to be introduced"
+   },
+   "answer": "A",
+   "explanation": "Above the equilibrium price sellers offer more than buyers want, so there is a surplus.",
+   "topic": "Price determination"
+  },
+  {
+   "number": 17,
+   "text": "A large firm may experience diseconomies of scale if there is",
+   "options": {
+    "A": "difficulty in coordinating decisions",
+    "B": "division of labor in production",
+    "C": "employment of more specialist",
+    "D": "decrease in the cost of production"
+   },
+   "answer": "A",
+   "explanation": "When a firm becomes very large, managing and coordinating decisions gets harder. This raises average cost: a diseconomy of scale.",
+   "topic": "Theory of production"
+  },
+  {
+   "number": 18,
+   "text": "Increasing returns to scale suggests that",
+   "options": {
+    "A": "a firm can make a profit by reducing output",
+    "B": "a firm can make more profit by increasing output",
+    "C": "as the producer reduces the quantity of raw materials used, the marginal product will double",
+    "D": "as the producer increases the quantity of raw materials used, the marginal product will fall"
+   },
+   "answer": "B",
+   "explanation": "With increasing returns to scale, output rises faster than inputs, so cost per unit falls and the firm can earn more profit by producing more.",
+   "topic": "Theory of production"
+  },
+  {
+   "number": 19,
+   "text": "One feature of the average fixed cost is that it",
+   "options": {
+    "A": "falls continuously but is never equal to zero.",
+    "B": "is U-shaped and intersects the Y-axis",
+    "C": "rises and falls faster than the marginal cost",
+    "D": "is always higher than the average variable cost"
+   },
+   "answer": "A",
+   "explanation": "Average fixed cost = fixed cost / output. It keeps falling as output rises but never reaches zero.",
+   "topic": "Cost and revenue"
+  },
+  {
+   "number": 20,
+   "text": "If the average fixed cost (AFC) of producing 5 bags of rice is \\$20.00, the average fixed cost of producing 10 bags will be",
+   "options": {
+    "A": "\\$2.00",
+    "B": "\\$4.00",
+    "C": "\\$10.00",
+    "D": "\\$20.00"
+   },
+   "answer": "C",
+   "explanation": "Total fixed cost = 20 x 5 = 100. At 10 bags, AFC = 100 / 10 = \\$10.00.",
+   "topic": "Cost and revenue"
+  },
+  {
+   "number": 21,
+   "text": "The table below shows the total revenue schedule of a firm. Use the information to answer the question that follows\n$\\begin{array}{l|l|l|l|l|l} \\text{Output (units)} & \\text{50} & \\text{60} & \\text{70} & \\text{80} & \\text{90} \\\\ \\hline \\text{Total revenue (TR) \\$} & \\text{85} & \\text{102} & \\text{119} & \\text{136} & \\text{153} \\end{array}$\nWhat is the unit price of the firm's output",
+   "options": {
+    "A": "\\$10.00",
+    "B": "\\$2.70",
+    "C": "\\$2.00",
+    "D": "\\$1.70"
+   },
+   "answer": "D",
+   "explanation": "Price = total revenue / output = 85 / 50 = \\$1.70 (the same for every row).",
+   "topic": "Cost and revenue"
+  },
+  {
+   "number": 22,
+   "text": "The table below shows the total revenue schedule of a firm. Use the information to answer the question that follows\n$\\begin{array}{l|l|l|l|l|l} \\text{Output (units)} & \\text{50} & \\text{60} & \\text{70} & \\text{80} & \\text{90} \\\\ \\hline \\text{Total revenue (TR) \\$} & \\text{85} & \\text{102} & \\text{119} & \\text{136} & \\text{153} \\end{array}$\nWhat is the firm's marginal revenue?",
+   "options": {
+    "A": "\\$153.00",
+    "B": "\\$17.00",
+    "C": "\\$1.70",
+    "D": "\\$O.80"
+   },
+   "answer": "C",
+   "explanation": "Marginal revenue = change in TR / change in output = (102 - 85) / (60 - 50) = 17 / 10 = \\$1.70.",
+   "topic": "Cost and revenue"
+  },
+  {
+   "number": 23,
+   "text": "Organization and entrepreneurship are vested in diferrent persons in a",
+   "options": {
+    "A": "cooperative society",
+    "B": "sole proprietorship",
+    "C": "partnership",
+    "D": "public company."
+   },
+   "answer": "D",
+   "explanation": "In a public company the shareholders own and bear the risk, while paid managers run the business. Ownership and management are separate.",
+   "topic": "Business organisations"
+  },
+  {
+   "number": 24,
+   "text": "The public sector in a mixed economy is not always efficient because of",
+   "options": {
+    "A": "bureaucratic practice",
+    "B": "the desire to make huge change",
+    "C": "the activities of shareholders"
+   },
+   "answer": "A",
+   "explanation": "Government-run enterprises often suffer from bureaucracy (slow rules and procedures), so they are not always efficient.",
+   "topic": "Economic systems"
+  },
+  {
+   "number": 25,
+   "text": "Which function of the wholesaler enables him to stabilize prices?",
+   "options": {
+    "A": "Warehousing goods",
+    "B": "Advertising the goods",
+    "C": "Granting credit to retailers",
+    "D": "Transporting goods"
+   },
+   "answer": "A",
+   "explanation": "A wholesaler stores goods when they are plentiful and releases them when they are scarce. This warehousing keeps prices steadier.",
+   "topic": "Distributive trade"
+  },
+  {
+   "number": 26,
+   "text": "In the long run, as individuals receive higher wages, it causes",
+   "options": {
+    "A": "demand for food to decrease",
+    "B": "demand for leisure to decrease",
+    "C": "supply of normal goods to decrease",
+    "D": "supply of labour to decrease"
+   },
+   "answer": "A",
+   "explanation": "The key gives A.",
+   "topic": "Labour market",
+   "check": "It is not clear why higher wages would make demand for food decrease (A, the source key). A backward-bending labour supply (D) is the usual long-run point. Check the original question."
+  },
+  {
+   "number": 27,
+   "text": "Labor productivity is defined as",
+   "options": {
+    "A": "output per man-hour",
+    "B": "average Output",
+    "C": "the maximum number of hours Worked",
+    "D": "total output of labour"
+   },
+   "answer": "A",
+   "explanation": "Labour productivity is output per worker per hour (output per man-hour).",
+   "topic": "Labour market"
+  },
+  {
+   "number": 28,
+   "text": "Which of the following problem has the least effect on agricultural productivity in West Africa?",
+   "options": {
+    "A": "Incidence of pests and diseases",
+    "B": "Unfavourable weather conditions",
+    "C": "Urban-rural migration",
+    "D": "Illiteracy"
+   },
+   "answer": "D",
+   "explanation": "The key gives D, illiteracy.",
+   "topic": "Agriculture",
+   "check": "Illiteracy (D, the source key) does affect productivity; urban-to-rural migration (C) would hurt it least. Check the original key."
+  },
+  {
+   "number": 29,
+   "text": "The location of iron and steel industry at a place is due to",
+   "options": {
+    "A": "easy access to raw materials",
+    "B": "access to cheap labour",
+    "C": "government policy",
+    "D": "good infrastructure"
+   },
+   "answer": "A",
+   "explanation": "Iron and steel need heavy, bulky raw materials (iron ore, coal), so the industry is located near these raw materials to cut transport costs.",
+   "topic": "Industrialisation"
+  },
+  {
+   "number": 30,
+   "text": "Import substitution as a strategy of industrialization is the",
+   "options": {
+    "A": "replacement of locally produced goods with imported ones",
+    "B": "development of locally produced goods with imported ones",
+    "C": "establishment of firms to process imported raw materials",
+    "D": "act of using local inputs to produce goods for export"
+   },
+   "answer": "B",
+   "explanation": "Import substitution means producing at home the goods that used to be imported, so local goods replace imports.",
+   "topic": "Industrialisation"
+  },
+  {
+   "number": 31,
+   "text": "Which of the following are intermediate products?",
+   "options": {
+    "A": "Cement and steel",
+    "B": "Furniture and shirt",
+    "C": "Handkerchief and shoe",
+    "D": "Table and door"
+   },
+   "answer": "A",
+   "explanation": "Cement and steel are used to make other goods (buildings, machines), so they are intermediate products.",
+   "topic": "National income"
+  },
+  {
+   "number": 32,
+   "text": "How is NNP at factor cost derived from GNP at market prices?",
+   "options": {
+    "A": "GNP - Depreciation + Indirect taxes + Subsidies",
+    "B": "GNP - Depreciation - Indirect taxes + Subsidies",
+    "C": "GNP + Depreciation - Indirect taxes - Subsidies",
+    "D": "GNP + Depreciation - Indirect taxes + Subsidies"
+   },
+   "answer": "D",
+   "explanation": "The key gives D.",
+   "topic": "National income",
+   "check": "NNP at factor cost = GNP - depreciation - indirect taxes + subsidies (B). The source key says D. Check the original key."
+  },
+  {
+   "number": 33,
+   "text": "Inflation may occur if",
+   "options": {
+    "A": "rate of productivity is higher than the wage rate",
+    "B": "prices fluctuate during a particular season of the year",
+    "C": "wage increase is granted without an increase in productivity",
+    "D": "the government embarks on restrictive monetary policies"
+   },
+   "answer": "C",
+   "explanation": "If wages rise without more output, firms' costs rise and they raise prices. This leads to (cost-push) inflation.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 34,
+   "text": "Money would cease to be a good store of value when",
+   "options": {
+    "A": "prices of goods and services are falling slowly",
+    "B": "there is a high level of unemployment",
+    "C": "prices of goods and services are rising rapidly",
+    "D": "prices of go0ds and services are rising slowing"
+   },
+   "answer": "C",
+   "explanation": "When prices rise fast, money loses value quickly, so it is a poor store of value.",
+   "topic": "Money and inflation"
+  },
+  {
+   "number": 35,
+   "text": "Which of the following factors may lead to the underestimation of national income figures?",
+   "options": {
+    "A": "Availability of skilled statisticians",
+    "B": "High volume of exports",
+    "C": "Emigration of skilled workers to foreign countries",
+    "D": "Subsistence production"
+   },
+   "answer": "C",
+   "explanation": "The key gives C.",
+   "topic": "National income",
+   "check": "Subsistence production (D) is the classic cause of underestimated national income. The source key says C. Check the original key."
+  },
+  {
+   "number": 36,
+   "text": "Governments in West Africa can curtail inflation by",
+   "options": {
+    "A": "purchasing securities in the open market",
+    "B": "selling securities in the open market",
+    "C": "encouraging importation of goods from all countries",
+    "D": "encouraging banks to lend for"
+   },
+   "answer": "B",
+   "explanation": "When the Central Bank sells securities, people pay with money, which takes money out of circulation and reduces inflation.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 37,
+   "text": "The central bank Can reduce the ability of commercial banks to give out loans by",
+   "options": {
+    "A": "raising the bank rates",
+    "B": "reducing special deposits",
+    "C": "reducing the liquidity ratio",
+    "D": "issuing more currency"
+   },
+   "answer": "A",
+   "explanation": "A higher bank rate makes it dearer for commercial banks to borrow from the Central Bank, so they lend less.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 38,
+   "text": "Tools of monetary policy do not include",
+   "options": {
+    "A": "open market operations",
+    "B": "reserve requirement",
+    "C": "bank rate",
+    "D": "tax and public expenditure"
+   },
+   "answer": "D",
+   "explanation": "Open market operations, reserve requirements and bank rate are monetary tools. Taxes and public spending are fiscal policy tools.",
+   "topic": "Financial institutions"
+  },
+  {
+   "number": 39,
+   "text": "During inflation, the appropriate fiscal measure to adopt is to",
+   "options": {
+    "A": "increase indirect taxes",
+    "B": "increase direct taxes",
+    "C": "reduce personal income tax",
+    "D": "increase government expenditure"
+   },
+   "answer": "B",
+   "explanation": "Raising direct taxes such as income tax leaves people with less to spend, which reduces demand and inflation.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 40,
+   "text": "Mr X and Mrs Y pay \\$500.00 and \\$1,400.00 as taxes on their earnings of \\$5,000.00 and \\$7,000.00 respectively. The system of taxation employed is",
+   "options": {
+    "A": "specific tax",
+    "B": "proportional tax",
+    "C": "regressive tax",
+    "D": "progressive tax"
+   },
+   "answer": "D",
+   "explanation": "Mr X pays 500 / 5,000 = 10%; Mrs Y pays 1,400 / 7,000 = 20%. The rate rises as income rises, so the tax is progressive.",
+   "topic": "Public finance"
+  },
+  {
+   "number": 41,
+   "text": "Expenditure on food takes a large proportion of the incomes of people in",
+   "options": {
+    "A": "industrialized countries",
+    "B": "advanced countries",
+    "C": "developing countries",
+    "D": "capitalist countries"
+   },
+   "answer": "C",
+   "explanation": "In developing countries incomes are low, so people spend a large share of them on food.",
+   "topic": "Development and planning"
+  },
+  {
+   "number": 42,
+   "text": "A country should embark on development planning to ensure that",
+   "options": {
+    "A": "it becomes popular among the comity of nations",
+    "B": "it also does what others are doing",
+    "C": "its scarce productive resources are efficiently utilized",
+    "D": "the nation is able to contribute its own quota to international organizations."
+   },
+   "answer": "C",
+   "explanation": "Development planning helps a country use its scarce resources in the best way to reach its goals.",
+   "topic": "Development and planning"
+  },
+  {
+   "number": 43,
+   "text": "A country is allowed to import just 50,000 tonnes of rice annually. This describes",
+   "options": {
+    "A": "devaluation",
+    "B": "tariff",
+    "C": "embargo",
+    "D": "quota"
+   },
+   "answer": "D",
+   "explanation": "A quota is a limit on the quantity of a good that can be imported, such as 50,000 tonnes a year.",
+   "topic": "International trade"
+  },
+  {
+   "number": 44,
+   "text": "Dumping is selling goods in a foreign market at a price",
+   "options": {
+    "A": "below what is sold at the home market",
+    "B": "above what is sold at the home market.",
+    "C": "equal to what is sold at the home market",
+    "D": "equal to the cost of producing the goods"
+   },
+   "answer": "A",
+   "explanation": "Dumping is selling goods abroad at a price below that charged in the home market.",
+   "topic": "International trade"
+  },
+  {
+   "number": 45,
+   "text": "The principle of comparative advantage encourages a country to",
+   "options": {
+    "A": "produce only consumer goods",
+    "B": "engage in trade if it can produce a commodity at a lower cost",
+    "C": "specializes in the production of all goods",
+    "D": "try as much as possible to be self-sufficient"
+   },
+   "answer": "B",
+   "explanation": "Comparative advantage says a country should specialise in and trade the goods it can produce at a lower (opportunity) cost.",
+   "topic": "International trade"
+  },
+  {
+   "number": 46,
+   "text": "The foremost objective of the International Bank of Reconstruction and Development (IBRD) is to",
+   "options": {
+    "A": "help promote private and public investments",
+    "B": "assist members achieve a balance of payments stability",
+    "C": "grant long term loans for infrastructure",
+    "D": "maintain stabilily of foreign exchange"
+   },
+   "answer": "C",
+   "explanation": "The IBRD's main role is to give long-term loans to member countries for development and infrastructure.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 47,
+   "text": "In order to discourage the importation of manufactured goods, a country should adopt",
+   "options": {
+    "A": "import promotion strategy",
+    "B": "export led strategy",
+    "C": "liberal foreign exchange",
+    "D": "import substitution strategy"
+   },
+   "answer": "D",
+   "explanation": "Import substitution means making at home goods that were imported, which reduces the importation of manufactured goods.",
+   "topic": "Industrialisation"
+  },
+  {
+   "number": 48,
+   "text": "Free trade is one in which",
+   "options": {
+    "A": "each member operates its own barriers against non-members",
+    "B": "factors of production are mobile",
+    "C": "members adopt a common external tariff against non- members",
+    "D": "members adopt common fiscal and economic policies"
+   },
+   "answer": "B",
+   "explanation": "The key gives B.",
+   "topic": "Economic integration",
+   "check": "In a free trade area each member keeps its own barriers against non-members (A). The source key says B. Check the original key."
+  },
+  {
+   "number": 49,
+   "text": "The exploitation of mineral resources constitutes which form of production?",
+   "options": {
+    "A": "Primary production",
+    "B": "Secondary production",
+    "C": "Tertiary production",
+    "D": "Services production"
+   },
+   "answer": "A",
+   "explanation": "Mining takes resources directly from nature, so it is primary production.",
+   "topic": "Scope of economics"
+  }
+ ]
+}
