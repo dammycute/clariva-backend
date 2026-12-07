@@ -1,0 +1,620 @@
+{
+ "exam": "waec",
+ "subject": "Government",
+ "year": 2010,
+ "source": "myschool.ng WAEC Government",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Government as a subject refers to the study of",
+   "options": {
+    "A": "territotrial expansion",
+    "B": "political leaders",
+    "C": "the various nations of the World",
+    "D": "the institutions of the state"
+   },
+   "answer": "D",
+   "explanation": "Government as a subject studies the institutions of the state, such as the legislature, executive and judiciary, and how they work.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 2,
+   "text": "Government is distinguished from the state because it",
+   "options": {
+    "A": "can be changed periodically",
+    "B": "does not operate in any defined territory",
+    "C": "is a loosely organized structure",
+    "D": "enforces its will on the people of the State"
+   },
+   "answer": "A",
+   "explanation": "The state is permanent, but a government can be changed from time to time, for example through elections.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 3,
+   "text": "A government is legitimate if it",
+   "options": {
+    "A": "comes to power through a coup d'etat",
+    "B": "is not oppressive",
+    "C": "provides social services for the people",
+    "D": "has the mandate of the people to rule"
+   },
+   "answer": "D",
+   "explanation": "A government is legitimate when the people accept its right to rule, usually because they gave it a mandate in an election.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 4,
+   "text": "A sovereign power over a number of people in a specific geographical area is called",
+   "options": {
+    "A": "society",
+    "B": "region",
+    "C": "state",
+    "D": "nation"
+   },
+   "answer": "C",
+   "explanation": "A state is a people living in a defined territory under a sovereign government.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 5,
+   "text": "Absence of government in a state is referred to as",
+   "options": {
+    "A": "anarchy",
+    "B": "confusion",
+    "C": "coup détat",
+    "D": "ínstability"
+   },
+   "answer": "A",
+   "explanation": "Anarchy is the absence of government, where there is no authority to keep order.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 6,
+   "text": "A situation where all the citizens meet in an open place to govern the state is called",
+   "options": {
+    "A": "direct democracy",
+    "B": "electoral college",
+    "C": "representative democracy",
+    "D": "guided democracy"
+   },
+   "answer": "A",
+   "explanation": "In direct democracy all citizens meet to make decisions themselves, as in ancient Athens.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 7,
+   "text": "A system of government in which the political power is vested in the elected representatives is known as",
+   "options": {
+    "A": "oligarchy",
+    "B": "democracy",
+    "C": "feudalism",
+    "D": "Fascism"
+   },
+   "answer": "B",
+   "explanation": "In a (representative) democracy, power is exercised by representatives elected by the people.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 8,
+   "text": "Sovereignty implies all the following except",
+   "options": {
+    "A": "the highest authority in a state",
+    "B": "a state of political independence",
+    "C": "unilimited powers of a state to make and enforce laws",
+    "D": "the supremacy of political parties"
+   },
+   "answer": "D",
+   "explanation": "Sovereignty is the supreme and independent power of a state to make and enforce laws. It has nothing to do with political parties.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 9,
+   "text": "Popular Sovereignty is located in the",
+   "options": {
+    "A": "military",
+    "B": "police",
+    "C": "electorate",
+    "D": "opinion leaders"
+   },
+   "answer": "C",
+   "explanation": "Popular sovereignty means final power belongs to the people, expressed by the electorate through voting.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 11,
+   "text": "A system of government in which the leader exercises absolute power and allows no opposition is called",
+   "options": {
+    "A": "totalitariansim",
+    "B": "capitalism",
+    "C": "communism",
+    "D": "socialism"
+   },
+   "answer": "A",
+   "explanation": "In a totalitarian system the leader holds absolute power and controls every part of life, allowing no opposition.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 12,
+   "text": "Which of the following is a basic component of political culture?",
+   "options": {
+    "A": "Cultural development",
+    "B": "Cultural design",
+    "C": "Cultural display",
+    "D": "Cognitive orientation"
+   },
+   "answer": "D",
+   "explanation": "Political culture has three parts: cognitive (knowledge), affective (feelings) and evaluative (judgement) orientations.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 13,
+   "text": "Communism as propounded by Karl Max was later interpreted by",
+   "options": {
+    "A": "Locke",
+    "B": "Dicey",
+    "C": "Bentham",
+    "D": "Lennin"
+   },
+   "answer": "D",
+   "explanation": "Lenin adapted Marx's ideas to Russia; this became Marxism-Leninism.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 14,
+   "text": "According to Karl Marx, those who own and control the means of production in a capitalist society are the",
+   "options": {
+    "A": "colonialists",
+    "B": "workers",
+    "C": "bourgeoisies",
+    "D": "peasants"
+   },
+   "answer": "C",
+   "explanation": "Marx called the owners of the means of production the bourgeoisie, and the workers the proletariat.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 15,
+   "text": "The Rule of law is limited by",
+   "options": {
+    "A": "free press",
+    "B": "diplomatic immunity",
+    "C": "constitutionalism",
+    "D": "separation of powers"
+   },
+   "answer": "B",
+   "explanation": "Diplomatic immunity limits the rule of law, because diplomats cannot be tried in the courts of the host country.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 16,
+   "text": "The institution created for checking abuses by government department is known as the",
+   "options": {
+    "A": "secret service",
+    "B": "judicial commission",
+    "C": "ombudsman",
+    "D": "corps marshall"
+   },
+   "answer": "C",
+   "explanation": "An ombudsman (in Nigeria, the Public Complaints Commission) looks into complaints of abuse by government officials.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 17,
+   "text": "A good example of an absolute monarch is",
+   "options": {
+    "A": "Adolf Hitler of Germany",
+    "B": "Benito Mussohni of Italy",
+    "C": "Haile Salessie of Ethiopia",
+    "D": "Margaret Thatcher of Britain"
+   },
+   "answer": "C",
+   "explanation": "Emperor Haile Selassie ruled Ethiopia as an absolute monarch. Hitler and Mussolini were dictators, not monarchs.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 18,
+   "text": "The power of the central government to dissolve subordinate units at will is a feature of",
+   "options": {
+    "A": "confederal system of government",
+    "B": "unitary system of government",
+    "C": "parlimentary system of government",
+    "D": "federal system of government"
+   },
+   "answer": "B",
+   "explanation": "In a unitary system power is held by the central government, which can create or dissolve the local units at will.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 19,
+   "text": "Which of the following is a feature of federalism ?",
+   "options": {
+    "A": "Unwritten Constitution",
+    "B": "Flexible Constitution",
+    "C": "Unitary Constitution",
+    "D": "Written Constitution"
+   },
+   "answer": "D",
+   "explanation": "Federalism needs a written constitution that shares powers between the centre and the component units.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 20,
+   "text": "The exclusive list in federalism includes all the following except",
+   "options": {
+    "A": "defence",
+    "B": "foreign relation",
+    "C": "currency",
+    "D": "transportation"
+   },
+   "answer": "D",
+   "explanation": "Defence, foreign relations and currency are on the exclusive list, for the central government only. Transport is usually shared.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 21,
+   "text": "The order of mandamus is a",
+   "options": {
+    "A": "form of order by a superior body to perform a function",
+    "B": "mandate from the executive to the public corporations",
+    "C": "plea for man of alibi in court",
+    "D": "writ to produce a detanied person for trial"
+   },
+   "answer": "A",
+   "explanation": "Mandamus is a court order commanding a person or body to perform a public duty.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 22,
+   "text": "In the legislature, a filibuster is one who",
+   "options": {
+    "A": "is in charge of party discipline",
+    "B": "presents partmanifesto during parliamentary system sessions",
+    "C": "does not take part in law making",
+    "D": "prevents the passage of a bill by making long speeches"
+   },
+   "answer": "D",
+   "explanation": "A filibuster delays or blocks the passage of a bill by making very long speeches.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 23,
+   "text": "Which of the following measures will ensure the independence of the judiciary? Judges",
+   "options": {
+    "A": "salaries must be handled by foreign banks",
+    "B": "must be controlled by the president",
+    "C": "salaries must be fixed and not subject to arbitary review",
+    "D": "must not be separated from the executive"
+   },
+   "answer": "C",
+   "explanation": "Judges are more independent if their salaries are fixed and cannot be cut by the government at will.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 24,
+   "text": "The most important function of the Upper House in a federation is to",
+   "options": {
+    "A": "serve as the highest court of the land",
+    "B": "ensure equal representation of the component units",
+    "C": "provide a place for retired politicians in the legislature",
+    "D": "invite politicians for questioning"
+   },
+   "answer": "B",
+   "explanation": "In a federation the upper house (senate) gives the component units equal representation, whatever their population.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 26,
+   "text": "Bi-cameral legislature is the same as",
+   "options": {
+    "A": "legislature with two chambers",
+    "B": "one chamber legislature",
+    "C": "the Upper House in any legislature",
+    "D": "the Lower House in any Legislature"
+   },
+   "answer": "A",
+   "explanation": "A bicameral legislature has two chambers, such as a Senate and a House of Representatives.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 27,
+   "text": "A short break in parliamentary session is referred to as",
+   "options": {
+    "A": "suspension",
+    "B": "recess",
+    "C": "dissolution",
+    "D": "termination"
+   },
+   "answer": "B",
+   "explanation": "A recess is a short break in the sitting of parliament.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 28,
+   "text": "The term guillotine in the legislature refers to",
+   "options": {
+    "A": "allocation of time to a bill",
+    "B": "passing a bill into law",
+    "C": "voting a bill into law",
+    "D": "passing an appropriation bil"
+   },
+   "answer": "A",
+   "explanation": "The guillotine is a rule fixing how much time may be spent debating a bill.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 29,
+   "text": "Th rights of individuals are usually enshrined in the",
+   "options": {
+    "A": "law books",
+    "B": "courts",
+    "C": "constitutions",
+    "D": "journals"
+   },
+   "answer": "C",
+   "explanation": "The fundamental rights of citizens are written into (enshrined in) the constitution.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 30,
+   "text": "A citizen's freedom of movement may be restrained if he",
+   "options": {
+    "A": "has refused to salute the Head of State",
+    "B": "has been convicted by the courts",
+    "C": "refuses to vote at elections",
+    "D": "criticizes the government"
+   },
+   "answer": "B",
+   "explanation": "Freedom of movement can be lawfully restricted when a person has been convicted and jailed by a court.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 31,
+   "text": "A major advantage of a one-party system is that it",
+   "options": {
+    "A": "prevents dictatorship",
+    "B": "promotes unity",
+    "C": "allows opposition",
+    "D": "promotes freedom and liberty"
+   },
+   "answer": "B",
+   "explanation": "A one-party system is said to promote national unity, because everyone works within the same party.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 32,
+   "text": "Which of the following best describes the concept of enfranchisement Right",
+   "options": {
+    "A": "to campaign for candidates during elections",
+    "B": "to sue and be sued",
+    "C": "given to people to vote and be voted for",
+    "D": "to free expression on political issues"
+   },
+   "answer": "C",
+   "explanation": "Enfranchisement is giving people the right to vote and to be voted for.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 33,
+   "text": "The process by which voters may remove a public officer before the end of his term of office is called",
+   "options": {
+    "A": "referendum",
+    "B": "genymandering",
+    "C": "recall",
+    "D": "bye-election"
+   },
+   "answer": "C",
+   "explanation": "A recall lets voters remove an elected officer before his term ends.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 34,
+   "text": "The arrangement by which a country is divided into parts for election purposes is called",
+   "options": {
+    "A": "enfranchisement",
+    "B": "gerrymandering",
+    "C": "delimitation",
+    "D": "democratization"
+   },
+   "answer": "C",
+   "explanation": "Delimitation is dividing a country into constituencies for elections.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 35,
+   "text": "A yes or no vote cast by electorate to decide an important issue in an area is known as",
+   "options": {
+    "A": "franchise",
+    "B": "plebiscite",
+    "C": "electorate college",
+    "D": "public opinion"
+   },
+   "answer": "B",
+   "explanation": "A plebiscite is a yes-or-no vote by the electorate on an important issue.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 36,
+   "text": "The term winner-takes all can be associated with",
+   "options": {
+    "A": "second ballot system",
+    "B": "representative government",
+    "C": "first-past-the post system",
+    "D": "proportinal representation"
+   },
+   "answer": "C",
+   "explanation": "In first-past-the-post, the candidate with the most votes wins the seat: winner takes all.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 37,
+   "text": "Anonymity of the civil servants means that they",
+   "options": {
+    "A": "are free from their political heads",
+    "B": "are to be seen but not be heard",
+    "C": "cannot vote for any political party",
+    "D": "are to execute government policies"
+   },
+   "answer": "B",
+   "explanation": "Anonymity means civil servants stay out of public view: they take no public credit or blame for policies, so they are \"seen but not heard\".",
+   "topic": "Public administration"
+  },
+  {
+   "number": 38,
+   "text": "The Loi-Cadre Reforms of 1956 in the French West Africa were as a result of",
+   "options": {
+    "A": "pressure from the French territories",
+    "B": "change in French Policy of Association",
+    "C": "opposition to Bamako Conference",
+    "D": "British colonial policy of granting internal self-government"
+   },
+   "answer": "A",
+   "explanation": "The Loi-Cadre (enabling law) of 1956 gave the French territories more self-government after pressure from the territories themselves.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 39,
+   "text": "Which of following best describes the status of Governor-General in British West African countries at independence? They",
+   "options": {
+    "A": "were representing the Queen of England",
+    "B": "were above the law",
+    "C": "maintained friendly relations with France",
+    "D": "were the heads of government"
+   },
+   "answer": "A",
+   "explanation": "At independence the Governor-General represented the British monarch as ceremonial head of state.",
+   "topic": "Nationalism and independence"
+  },
+  {
+   "number": 40,
+   "text": "Before the Second World War, the British Colonial Executive Council consisted of",
+   "options": {
+    "A": "only elected Africans",
+    "B": "only White officials",
+    "C": "unofficial members",
+    "D": "official and unofficial members"
+   },
+   "answer": "B",
+   "explanation": "Before the Second World War, the executive councils in British colonies were made up only of white officials.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 41,
+   "text": "The West African Students' Union worked towards",
+   "options": {
+    "A": "the end of colonial rule",
+    "B": "the end of indirect rule",
+    "C": "getting accommodation for West African Students",
+    "D": "the end of the policy of direct rule"
+   },
+   "answer": "C",
+   "explanation": "The key gives the students' welfare (accommodation).",
+   "topic": "Nationalism and independence",
+   "check": "WASU (1925) ran a hostel for West African students in London, but it also campaigned against colonial rule (A). Both A and C are true; check the original key."
+  },
+  {
+   "number": 42,
+   "text": "The policy of Assimilation was abandoned because",
+   "options": {
+    "A": "it was too expensive to maintain",
+    "B": "the French were fed up",
+    "C": "the Africans liked it",
+    "D": "it was less expensive"
+   },
+   "answer": "A",
+   "explanation": "Assimilation was dropped largely because it was too costly to turn all Africans into French citizens; association replaced it.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 43,
+   "text": "The constitutional reforms in West Africa after the Second World War were geared towards",
+   "options": {
+    "A": "the assimilation of the people",
+    "B": "the evaluation of colonialism",
+    "C": "making the colonies independent states",
+    "D": "making the people support their economic interests"
+   },
+   "answer": "C",
+   "explanation": "The post-war constitutions in British West Africa gradually prepared the colonies for self-government and independence.",
+   "topic": "Constitutional development"
+  },
+  {
+   "number": 44,
+   "text": "One of the reasons for military takeover in West Africa is",
+   "options": {
+    "A": "smooth administration",
+    "B": "political stability",
+    "C": "corruption among political leaders",
+    "D": "good governance"
+   },
+   "answer": "C",
+   "explanation": "Soldiers often justified coups by pointing to corruption among civilian politicians.",
+   "topic": "Military rule"
+  },
+  {
+   "number": 45,
+   "text": "Which of the following best describes the foreign policy of West African Countries during the Cold War?",
+   "options": {
+    "A": "Support for the Western bloc",
+    "B": "Support for the Eastern bloc",
+    "C": "Non-alignment with any power bloc",
+    "D": "Allegiance to Nazi government"
+   },
+   "answer": "C",
+   "explanation": "During the Cold War most West African states followed non-alignment, joining neither the Western nor the Eastern bloc.",
+   "topic": "Foreign policy"
+  },
+  {
+   "number": 47,
+   "text": "The Administrative Headquarters of the Economic Community of West African State (ECOWAS) is in",
+   "options": {
+    "A": "Freetown",
+    "B": "Lome",
+    "C": "Banjul",
+    "D": "Abuja"
+   },
+   "answer": "D",
+   "explanation": "The ECOWAS Commission (administrative headquarters) is in Abuja, Nigeria.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 48,
+   "text": "A representative of one country in another within the Commonwealth of Nations is called",
+   "options": {
+    "A": "High Commissioner",
+    "B": "Attache",
+    "C": "Foreigh Minister",
+    "D": "Consul"
+   },
+   "answer": "A",
+   "explanation": "Commonwealth countries exchange High Commissioners instead of ambassadors.",
+   "topic": "Foreign policy"
+  },
+  {
+   "number": 49,
+   "text": "The use of veto power in the United Nations Organization (UNO) is only exercised by the",
+   "options": {
+    "A": "Economic and Social Council",
+    "B": "International Court of Justice",
+    "C": "Trusteeship Council",
+    "D": "Security Council"
+   },
+   "answer": "D",
+   "explanation": "Only the five permanent members of the UN Security Council can use the veto.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 50,
+   "text": "The head of the Commonwealth of Nations is the",
+   "options": {
+    "A": "Colonial Secretary",
+    "B": "Australian Foreign Secretary",
+    "C": "British Monarch",
+    "D": "New Zealand Foreign Minister"
+   },
+   "answer": "C",
+   "explanation": "The British monarch is the head of the Commonwealth.",
+   "topic": "International organisations"
+  }
+ ]
+}

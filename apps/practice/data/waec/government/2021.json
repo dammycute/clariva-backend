@@ -1,0 +1,661 @@
+{
+ "exam": "waec",
+ "subject": "Government",
+ "year": 2021,
+ "source": "myschool.ng WAEC Government",
+ "questions": [
+  {
+   "number": 1,
+   "text": "An undesirable attribute of capitalism is mostly seen in",
+   "options": {
+    "A": "freedom of choice",
+    "B": "exploitation of labour",
+    "C": "efficient production of goods and services",
+    "D": "effective utilization of labour"
+   },
+   "answer": "B",
+   "explanation": "Capitalism is criticised for the exploitation of labour.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 2,
+   "text": "A constitution that requires an absolute majority of members of parliament to amend is a",
+   "options": {
+    "A": "confederal constitution",
+    "B": "federal constitution",
+    "C": "flexible constitution",
+    "D": "rigid constitution"
+   },
+   "answer": "D",
+   "explanation": "A constitution needing a special (absolute) majority to amend is rigid.",
+   "topic": "Constitutions"
+  },
+  {
+   "number": 3,
+   "text": "What is the term given to the action of discontinuing a session of a parliament or other legislative assembly without dissolving",
+   "options": {
+    "A": "Adjournment",
+    "B": "Postponement",
+    "C": "Prorogation",
+    "D": "Recess"
+   },
+   "answer": "C",
+   "explanation": "Prorogation ends a session of parliament without dissolving it.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 4,
+   "text": "In a monocephalous executive system of government, all executive powers are vested in the",
+   "options": {
+    "A": "Chief Justice",
+    "B": "President",
+    "C": "Prime Minister",
+    "D": "Speaker"
+   },
+   "answer": "B",
+   "explanation": "In a single (monocephalous) executive, all executive power is with the President.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 5,
+   "text": "The action programme of a political party intended to be carried out when political power is won is known as",
+   "options": {
+    "A": "code of conduct",
+    "B": "party constitution",
+    "C": "party survey",
+    "D": "manifesto"
+   },
+   "answer": "D",
+   "explanation": "A manifesto is the programme a party plans to carry out when it wins power.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 6,
+   "text": "What does the mass media rely on to gauge public opinion?",
+   "options": {
+    "A": "Influential citizens",
+    "B": "propaganda and interviews",
+    "C": "polls and survey",
+    "D": "Rumors and gossip"
+   },
+   "answer": "C",
+   "explanation": "The media gauge public opinion with polls and surveys.",
+   "topic": "Public opinion and the media"
+  },
+  {
+   "number": 7,
+   "text": "Which of the following options is the role of a newspaper in a state?",
+   "options": {
+    "A": "Determines government appointment",
+    "B": "Disseminates information",
+    "C": "Ensures fairness in newspaper circulation",
+    "D": "Ensures fair distribution of relief items"
+   },
+   "answer": "B",
+   "explanation": "Newspapers spread information.",
+   "topic": "Public opinion and the media"
+  },
+  {
+   "number": 8,
+   "text": "The Civil Services helps the government to",
+   "options": {
+    "A": "recruit personnel for the army",
+    "B": "develop and implement policies effectively",
+    "C": "maintain instability in the state",
+    "D": "stay in power for a long time."
+   },
+   "answer": "B",
+   "explanation": "The civil service helps government develop and implement policies.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 9,
+   "text": "A citizen is barred from active politics when employed as a",
+   "options": {
+    "A": "university lecturer",
+    "B": "priest",
+    "C": "civil servant",
+    "D": "journalist"
+   },
+   "answer": "C",
+   "explanation": "Civil servants must stay out of partisan politics.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 10,
+   "text": "Citizens' political participation is best practised under a",
+   "options": {
+    "A": "militant pressure group",
+    "B": "neighborhood vigilante group",
+    "C": "cooperative society",
+    "D": "political party"
+   },
+   "answer": "D",
+   "explanation": "Joining a political party is the best way to take part in politics.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 11,
+   "text": "The most important function of government is to ensure the",
+   "options": {
+    "A": "building of offices and houses",
+    "B": "judiciary is well resourced",
+    "C": "second arm of government is respected",
+    "D": "security of the citizens"
+   },
+   "answer": "D",
+   "explanation": "The most important function of government is the security of citizens.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 12,
+   "text": "The right to an adequate standard of living falls under",
+   "options": {
+    "A": "civil rights",
+    "B": "economic right",
+    "C": "free market economy",
+    "D": "right to life"
+   },
+   "answer": "B",
+   "explanation": "An adequate standard of living is an economic right.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 13,
+   "text": "People's political values are continuously shaped by the following agents except",
+   "options": {
+    "A": "education",
+    "B": "family",
+    "C": "media",
+    "D": "ombudsman"
+   },
+   "answer": "D",
+   "explanation": "Education, family and media are agents of socialisation; the ombudsman is not.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 14,
+   "text": "In which political system were there two levels of government with considerable devolution?",
+   "options": {
+    "A": "Capitalism",
+    "B": "Federalism",
+    "C": "Fascism",
+    "D": "Unitarism"
+   },
+   "answer": "B",
+   "explanation": "Federalism has two levels of government with real devolution of power.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 15,
+   "text": "A system of government in which people elect their lawmakers and make them accountable for their actions and inactions in government is",
+   "options": {
+    "A": "a representative government",
+    "B": "first-past-the-post government",
+    "C": "an oligarchy government",
+    "D": "checks and balances system of government"
+   },
+   "answer": "A",
+   "explanation": "In representative government people elect lawmakers who are accountable to them.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 16,
+   "text": "Which territories in British West Africa did the colonial government exercise limited jurisdiction?",
+   "options": {
+    "A": "Conquered states",
+    "B": "Mandated territories",
+    "C": "protectorates",
+    "D": "Trust territories"
+   },
+   "answer": "C",
+   "explanation": "Britain had more limited jurisdiction in protectorates than in colonies.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 17,
+   "text": "One of the following French West African colonies was the first to gain independence",
+   "options": {
+    "A": "Benin",
+    "B": "Burkina Faso",
+    "C": "Guinea",
+    "D": "Togo"
+   },
+   "answer": "C",
+   "explanation": "Guinea, under Sekou Toure, became independent in 1958, the first French West African colony to do so.",
+   "topic": "Nationalism and independence"
+  },
+  {
+   "number": 18,
+   "text": "The struggle by the chiefs and people of West Africa against political, social and economic dominance by European powers was referred to as",
+   "options": {
+    "A": "imperialism",
+    "B": "nationalism",
+    "C": "neo-colonialism",
+    "D": "liberation"
+   },
+   "answer": "B",
+   "explanation": "Nationalism was the struggle against European domination.",
+   "topic": "Nationalism and independence"
+  },
+  {
+   "number": 19,
+   "text": "The European imperialist penetration into West Africa was primarily motivated by the following considerations except",
+   "options": {
+    "A": "compassion",
+    "B": "economic",
+    "C": "social",
+    "D": "military"
+   },
+   "answer": "A",
+   "explanation": "Imperialism was driven by economic, social and military motives, not compassion.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 20,
+   "text": "Which policy made the colonised French West African partners with France in her colonial project?",
+   "options": {
+    "A": "Assimilation policy",
+    "B": "Association policy",
+    "C": "Indirect rule policy",
+    "D": "Loi Cadre"
+   },
+   "answer": "B",
+   "explanation": "Association treated colonies as partners of France.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 21,
+   "text": "The British colonial governor in West Africa wielded sweeping powers by virtues of",
+   "options": {
+    "A": "the land tenure system",
+    "B": "drafting laws",
+    "C": "tax collection",
+    "D": "veto power"
+   },
+   "answer": "D",
+   "explanation": "The governor's sweeping power came from his veto.",
+   "topic": "Constitutional development"
+  },
+  {
+   "number": 22,
+   "text": "The action plan by African countries under the New Partnership for Africa's Development (NEPAD) aimed at tackling the following issues except",
+   "options": {
+    "A": "economic",
+    "B": "political",
+    "C": "religious",
+    "D": "social"
+   },
+   "answer": "C",
+   "explanation": "NEPAD deals with economic, political and social issues, not religion.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 23,
+   "text": "What motivated the adoption of the Indirect Rule system by the British in her West African colonies?",
+   "options": {
+    "A": "Effective and efficient tax system was in place",
+    "B": "Chiefs did not have the power to make laws",
+    "C": "Educated elites were in bed with the British government",
+    "D": "The land was fertile for cash crop farming"
+   },
+   "answer": "A",
+   "explanation": "Indirect rule was adopted where a working tax system existed, as in Northern Nigeria.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 24,
+   "text": "The Economic Community for West African States (ECOWAS) was established primarily to",
+   "options": {
+    "A": "create a common currency for member countries",
+    "B": "prevent neo-colonialism",
+    "C": "sideline French West African countries in economic activities",
+    "D": "Promote economic growth and development among member states."
+   },
+   "answer": "D",
+   "explanation": "ECOWAS was set up to promote economic growth among member states.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 25,
+   "text": "The media can best contribute to the democratic process of a country by",
+   "options": {
+    "A": "lobbying ministers to be in their good books",
+    "B": "setting the agenda for good government",
+    "C": "inciting strikes and demonstrations",
+    "D": "recounting the achievements of the government in power"
+   },
+   "answer": "B",
+   "explanation": "The media helps democracy by setting the agenda for good government.",
+   "topic": "Public opinion and the media"
+  },
+  {
+   "number": 26,
+   "text": "Public Corporations can deliver on their mandate if",
+   "options": {
+    "A": "incidence of corporation and mismanagement were dealt with",
+    "B": "loans were secured to pay staff well",
+    "C": "politicians were members of the board",
+    "D": "religious institutions pray for their success"
+   },
+   "answer": "A",
+   "explanation": "Public corporations succeed when corruption and mismanagement are dealt with.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 27,
+   "text": "Citizenship of a state is based on the following requirements except",
+   "options": {
+    "A": "birth",
+    "B": "marriage",
+    "C": "education",
+    "D": "naturalization"
+   },
+   "answer": "C",
+   "explanation": "Citizenship comes by birth, marriage or naturalisation, not education.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 28,
+   "text": "One-party system encourages and often ends up in",
+   "options": {
+    "A": "democracy",
+    "B": "dictatorship",
+    "C": "fair electoral contest",
+    "D": "freedom of expression"
+   },
+   "answer": "B",
+   "explanation": "A one-party system often ends in dictatorship.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 29,
+   "text": "Which of the following tools is not used by pressure groups to achieve with their aim?",
+   "options": {
+    "A": "Boycotts",
+    "B": "Demonstrations",
+    "C": "Elections",
+    "D": "Strikes"
+   },
+   "answer": "C",
+   "explanation": "Pressure groups do not contest elections.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 30,
+   "text": "Frequent military coup d'etats which topple elected governments negatively affect and stall",
+   "options": {
+    "A": "education",
+    "B": "culture and religion",
+    "C": "health",
+    "D": "democratic gains"
+   },
+   "answer": "D",
+   "explanation": "Frequent coups stall democratic gains.",
+   "topic": "Military rule"
+  },
+  {
+   "number": 31,
+   "text": "How beneficial is delegated legislation to the democratic process? It",
+   "options": {
+    "A": "aids lawmakers to become experts in legislation",
+    "B": "cannot be applied during period of crises",
+    "C": "helps to discipline personnel in the civil service",
+    "D": "permits handling of certain aspect of legislation by non-technocrats"
+   },
+   "answer": "D",
+   "explanation": "Delegated legislation lets bodies outside parliament handle detailed aspects of law-making. The key's wording says \"non-technocrats\".",
+   "topic": "Organs of government",
+   "check": "Option D says delegated legislation lets \"non-technocrats\" handle legislation; the usual point is that it lets experts (technocrats) handle technical details. Check the original wording."
+  },
+  {
+   "number": 32,
+   "text": "Local government performs a number of functions on behalf of the central government in the form of",
+   "options": {
+    "A": "employing police officers",
+    "B": "ensuring people attend religious institutions of prayers",
+    "C": "mobilizing of resources of development",
+    "D": "punishing opposition or dissent"
+   },
+   "answer": "C",
+   "explanation": "Local governments mobilise resources for development.",
+   "topic": "Local government"
+  },
+  {
+   "number": 33,
+   "text": "In an environment of press freedom, the media plays the role of",
+   "options": {
+    "A": "articulating views of individuals",
+    "B": "inciting people to be lawless",
+    "C": "projecting individuals above the state",
+    "D": "highlighting only the activities of government"
+   },
+   "answer": "A",
+   "explanation": "A free press gives voice to individuals' views.",
+   "topic": "Public opinion and the media"
+  },
+  {
+   "number": 34,
+   "text": "Chiefs under the Indirect Rule system were used to carry out unpopular tasks, one of which was",
+   "options": {
+    "A": "enforcement of Western education",
+    "B": "establishment of churches",
+    "C": "military conscription",
+    "D": "presiding over native courts"
+   },
+   "answer": "D",
+   "explanation": "The key gives presiding over native courts.",
+   "topic": "Colonial administration",
+   "check": "Among unpopular tasks chiefs carried out, military conscription (C) and forced labour are the usual examples; the key gives presiding over native courts (D)."
+  },
+  {
+   "number": 35,
+   "text": "In restoring peace and security to Liberia and Sierra Leone the Economic Community of West African States (ECOWAS) deployed a military force known as",
+   "options": {
+    "A": "Regional Armed Forces (RAF)",
+    "B": "Peace Keeping Force of West Africa (PKFWA)",
+    "C": "ECOWAS Ceasefire Monitoring Group (ECOMOG)",
+    "D": "ECOWAS heads of State and Government"
+   },
+   "answer": "C",
+   "explanation": "ECOWAS sent ECOMOG to Liberia and Sierra Leone.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 36,
+   "text": "The desire for foreign investments and overseas markets had become the driving force behind many West African countries",
+   "options": {
+    "A": "educational policy",
+    "B": "foreign policy",
+    "C": "campaign tool",
+    "D": "dream ideology"
+   },
+   "answer": "B",
+   "explanation": "The desire for investment and markets drives many countries' foreign policy.",
+   "topic": "Foreign policy"
+  },
+  {
+   "number": 37,
+   "text": "Citizenship does not only go with rights but also the performance of",
+   "options": {
+    "A": "compulsory military service",
+    "B": "compulsory teaching",
+    "C": "certain obligations and duties",
+    "D": "certain religious rites"
+   },
+   "answer": "C",
+   "explanation": "Citizenship brings duties and obligations as well as rights.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 38,
+   "text": "Taking over power, military governments disregard democratic protocols and rule mainly by",
+   "options": {
+    "A": "decrees",
+    "B": "popular acclamation",
+    "C": "jury",
+    "D": "court martial"
+   },
+   "answer": "A",
+   "explanation": "Military governments rule by decree.",
+   "topic": "Military rule"
+  },
+  {
+   "number": 39,
+   "text": "Which electoral system best suits a heterogeneous political environment?",
+   "options": {
+    "A": "Non-transferable votes",
+    "B": "Preferential ballot",
+    "C": "Proportional representation",
+    "D": "Run-off election"
+   },
+   "answer": "C",
+   "explanation": "Proportional representation suits a heterogeneous society.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 40,
+   "text": "Judicial review in a democratic environment is an aspect of",
+   "options": {
+    "A": "checks and balances",
+    "B": "a check on the legislature",
+    "C": "a check on the executive and the media",
+    "D": "ensuring the police assist the judiciary in its work"
+   },
+   "answer": "A",
+   "explanation": "Judicial review is part of checks and balances.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 41,
+   "text": "One advantage of a multi-party system is that, the",
+   "options": {
+    "A": "electorate have wide range of choice",
+    "B": "educated elite represents their people in parliament",
+    "C": "executive is not restrained by law",
+    "D": "party in power creates employment for all sympathizers"
+   },
+   "answer": "A",
+   "explanation": "A multi-party system gives voters a wide range of choice.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 42,
+   "text": "The following factors motivated the formation and growth of political parties in British West African territories except",
+   "options": {
+    "A": "external socio-political factors",
+    "B": "improvement in communication network",
+    "C": "membership of legislative council",
+    "D": "the role of newspapers"
+   },
+   "answer": "B",
+   "explanation": "The key gives improved communication as not a factor.",
+   "topic": "Nationalism and independence",
+   "check": "Better communication networks did help parties grow, so B (the key) is doubtful. Check the original question."
+  },
+  {
+   "number": 43,
+   "text": "Undue political interference in the work of electoral management bodies in West Africa has the potential to",
+   "options": {
+    "A": "ensure fairness and transparency in their operations",
+    "B": "employ qualified returning officers",
+    "C": "erode the independence of the institution",
+    "D": "make all parties accept election result."
+   },
+   "answer": "C",
+   "explanation": "Political interference erodes an electoral body's independence.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 44,
+   "text": "A person who is denied the right to vote is described as",
+   "options": {
+    "A": "uncivilized",
+    "B": "disenfranchised",
+    "C": "civil servant",
+    "D": "non-partisan"
+   },
+   "answer": "B",
+   "explanation": "A person denied the vote is disenfranchised.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 45,
+   "text": "Public corporation is a semi-independent statutory body established by",
+   "options": {
+    "A": "an act of parliament",
+    "B": "a civil service commission",
+    "C": "a private sector initiative",
+    "D": "free zones board"
+   },
+   "answer": "A",
+   "explanation": "A public corporation is set up by an act of parliament.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 46,
+   "text": "One of the objectives of the United Nations Organization (UNO) is to",
+   "options": {
+    "A": "establish a standing army",
+    "B": "give loans to poor countries in the world",
+    "C": "promote and encourage respect for human rights and freedoms",
+    "D": "ensure African leaders are respected"
+   },
+   "answer": "C",
+   "explanation": "The UN promotes respect for human rights and freedoms.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 47,
+   "text": "The West African Youth League (WAYL) was a nationalist movement founded by",
+   "options": {
+    "A": "Bankole-Bright",
+    "B": "ITA Wallace-Johnson",
+    "C": "J.E. Casely Hayford",
+    "D": "Samuel Akisanya"
+   },
+   "answer": "B",
+   "explanation": "I.T.A. Wallace-Johnson founded the West African Youth League in 1935.",
+   "topic": "Nationalism and independence"
+  },
+  {
+   "number": 48,
+   "text": "Commonwealth member states derive the following benefits from the association except",
+   "options": {
+    "A": "assistance to war-torn countries",
+    "B": "promotion of education",
+    "C": "political instability",
+    "D": "promotion of sports"
+   },
+   "answer": "C",
+   "explanation": "Political instability is not a benefit.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 49,
+   "text": "The Economic Community of West African States (ECOWAS) is saddled with many problems, one of which is",
+   "options": {
+    "A": "colonial heritage",
+    "B": "facilitation of movement of people",
+    "C": "inter-state trading",
+    "D": "sports and cultural exchange"
+   },
+   "answer": "A",
+   "explanation": "Different colonial heritages (English and French) are a problem for ECOWAS.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 50,
+   "text": "In which system of government are all the component units sovereign?",
+   "options": {
+    "A": "Confederal",
+    "B": "Federal",
+    "C": "monarchical",
+    "D": "Republican"
+   },
+   "answer": "A",
+   "explanation": "In a confederation the component units are sovereign.",
+   "topic": "Systems of government"
+  }
+ ]
+}

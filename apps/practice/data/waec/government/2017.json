@@ -1,0 +1,646 @@
+{
+ "exam": "waec",
+ "subject": "Government",
+ "year": 2017,
+ "source": "myschool.ng WAEC Government",
+ "questions": [
+  {
+   "number": 1,
+   "text": "According to Karl Max, socialism developed as a consequence of the evils of ________",
+   "options": {
+    "A": "monarhcy",
+    "B": "communalism",
+    "C": "feudalism",
+    "D": "capitalism"
+   },
+   "answer": "D",
+   "explanation": "Marx saw socialism as the answer to the evils of capitalism, such as exploitation of workers.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 2,
+   "text": "In the United States of America, legislature is called the",
+   "options": {
+    "A": "Congress",
+    "B": "National Assembly",
+    "C": "National Security",
+    "D": "Parliament"
+   },
+   "answer": "A",
+   "explanation": "The US legislature is called Congress.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 3,
+   "text": "Which of the following agents can be considered as the most effective agent of political socialisation? The _______",
+   "options": {
+    "A": "family",
+    "B": "peer group",
+    "C": "school",
+    "D": "mass media"
+   },
+   "answer": "A",
+   "explanation": "The family is the first and most effective agent of political socialisation.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 4,
+   "text": "A corrupt judicial system erodes the observance of _______",
+   "options": {
+    "A": "national peace and stability",
+    "B": "the rule of law",
+    "C": "international laws and conventions",
+    "D": "democratic values of the executive"
+   },
+   "answer": "B",
+   "explanation": "A corrupt judiciary destroys the rule of law, because justice is no longer equal.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 5,
+   "text": "The body responsible for the implementation of law is the _____",
+   "options": {
+    "A": "judiciary",
+    "B": "legislature",
+    "C": "executive",
+    "D": "court"
+   },
+   "answer": "C",
+   "explanation": "The executive implements the law.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 6,
+   "text": "In a constitutional monarchy, the king or queen is referred to as",
+   "options": {
+    "A": "ceremonial head",
+    "B": "political head",
+    "C": "constitutional head",
+    "D": "democratic leader"
+   },
+   "answer": "A",
+   "explanation": "In a constitutional monarchy the king or queen is a ceremonial head.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 7,
+   "text": "Military intervention into the politics of a state involves ______",
+   "options": {
+    "A": "an overthrow of a legitimate government by pressure groups",
+    "B": "the seizure of power from a legitimate government by the armed forces",
+    "C": "violent overthrow of a democratic government by the police",
+    "D": "the legitimate seizure of power by the police and civilians"
+   },
+   "answer": "B",
+   "explanation": "Military intervention is the seizure of power from a legitimate government by the armed forces.",
+   "topic": "Military rule"
+  },
+  {
+   "number": 8,
+   "text": "Local government are vital in modern politics as they ________",
+   "options": {
+    "A": "encourage dictatorship",
+    "B": "train the local people in the art of governance",
+    "C": "make laws for the whole country",
+    "D": "execute government policies at all levels"
+   },
+   "answer": "B",
+   "explanation": "Local governments train local people in the art of governance.",
+   "topic": "Local government"
+  },
+  {
+   "number": 9,
+   "text": "Which of the following is a civil/public servant?",
+   "options": {
+    "A": "House majority leader",
+    "B": "Clerk of the House",
+    "C": "Party whip",
+    "D": "Minister of education"
+   },
+   "answer": "D",
+   "explanation": "The key gives the minister of education.",
+   "topic": "Public administration",
+   "check": "The Clerk of the House (B) is a civil servant; a minister (D, the key) is a political appointee. B looks like the answer."
+  },
+  {
+   "number": 10,
+   "text": "In a military regime, the arms of government that are usually fused are _________",
+   "options": {
+    "A": "executive and judiciary",
+    "B": "legislature and local council",
+    "C": "legislature and executive",
+    "D": "judiciary and the press"
+   },
+   "answer": "C",
+   "explanation": "Military regimes fuse the legislature and the executive: the same council makes and carries out laws.",
+   "topic": "Military rule"
+  },
+  {
+   "number": 11,
+   "text": "A constitution is considered to be flexible if it _______?",
+   "options": {
+    "A": "can be amended by a simple majority",
+    "B": "can be altered through special procedure",
+    "C": "requires two third majority",
+    "D": "is difficult to amend"
+   },
+   "answer": "A",
+   "explanation": "A flexible constitution can be amended by a simple majority.",
+   "topic": "Constitutions"
+  },
+  {
+   "number": 12,
+   "text": "The principle of checks and balances is important because it",
+   "options": {
+    "A": "prevents each organ of government from being dictatorial",
+    "B": "frees other organs from judicial control",
+    "C": "makes the organs confront themselves",
+    "D": "makes the government to perform it civic responsibilities"
+   },
+   "answer": "A",
+   "explanation": "Checks and balances stop any organ of government from becoming dictatorial.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 13,
+   "text": "Which of the following is a fundamental right? Right to",
+   "options": {
+    "A": "life",
+    "B": "education",
+    "C": "criticize government",
+    "D": "public office"
+   },
+   "answer": "A",
+   "explanation": "The right to life is a fundamental right.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 14,
+   "text": "Government maintains law and order through the following except ________?",
+   "options": {
+    "A": "police",
+    "B": "immigration",
+    "C": "the legislature",
+    "D": "prison service"
+   },
+   "answer": "C",
+   "explanation": "The police, immigration and prison services keep law and order. The legislature makes laws.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 16,
+   "text": "Which of the following statements about public corporation is not true?",
+   "options": {
+    "A": "It is managed by a board of directors",
+    "B": "It is established by an act of parliament",
+    "C": "A huge capital is needed for its establishment",
+    "D": "It is financed mainly by private individuals"
+   },
+   "answer": "D",
+   "explanation": "Public corporations are financed mainly by government, not by private individuals.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 17,
+   "text": "Acceptability of the government in power by the governed is known as",
+   "options": {
+    "A": "legitimacy",
+    "B": "sovereignty",
+    "C": "democracy",
+    "D": "authority"
+   },
+   "answer": "A",
+   "explanation": "Legitimacy is the acceptance of a government by the governed.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 18,
+   "text": "Which of the following countries practiced totalitarianism?",
+   "options": {
+    "A": "Germany, Russia and Japan",
+    "B": "Italy, Russia and Germany",
+    "C": "Italy, Germany and Japan",
+    "D": "Russia, Italy and England"
+   },
+   "answer": "B",
+   "explanation": "Fascist Italy, Nazi Germany and Stalin's Soviet Russia were totalitarian.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 19,
+   "text": "A function of government is _________",
+   "options": {
+    "A": "controlling electoral commission",
+    "B": "organizing pressure groups",
+    "C": "making of laws",
+    "D": "forming political parties"
+   },
+   "answer": "C",
+   "explanation": "Making laws is a function of government.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 20,
+   "text": "The excessive power of the traditional rulers in the pre-colonial era could checked by ________",
+   "options": {
+    "A": "the hunters",
+    "B": "the priests",
+    "C": "children of the chiefs",
+    "D": "the farmers"
+   },
+   "answer": "B",
+   "explanation": "Priests and religious bodies could check rulers, for example by declaring the gods' displeasure.",
+   "topic": "Pre-colonial political systems"
+  },
+  {
+   "number": 21,
+   "text": "The post-Second World War Nationalism in West Africa was characterised by",
+   "options": {
+    "A": "disorganization",
+    "B": "lukewarm demands",
+    "C": "disorientation",
+    "D": "increased agitation"
+   },
+   "answer": "D",
+   "explanation": "After the Second World War nationalists made stronger, more organised demands for independence.",
+   "topic": "Nationalism and independence"
+  },
+  {
+   "number": 22,
+   "text": "The rights of citizens to benefit from public utility is classified as",
+   "options": {
+    "A": "social rights",
+    "B": "natural rights",
+    "C": "religious rights",
+    "D": "political rights"
+   },
+   "answer": "A",
+   "explanation": "The right to benefit from public utilities is a social right.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 23,
+   "text": "Which of the following strengthen the power of the Supreme Court against the executive and the legislature?",
+   "options": {
+    "A": "Judicial precedent",
+    "B": "Judicial review",
+    "C": "Court injunction",
+    "D": "Oath swearing"
+   },
+   "answer": "B",
+   "explanation": "Judicial review lets the court strike down acts of the executive and legislature that break the constitution.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 24,
+   "text": "Policy of assimilation was successfully operated by the French in",
+   "options": {
+    "A": "Lome",
+    "B": "Goree",
+    "C": "Bamako",
+    "D": "Abidjan"
+   },
+   "answer": "B",
+   "explanation": "Assimilation was applied in the four communes of Senegal, including Goree.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 25,
+   "text": "The theory of separation of powers was propounded by ________",
+   "options": {
+    "A": "A. V Decay",
+    "B": "Max Weber",
+    "C": "Charles Montesquieu",
+    "D": "Gabriel Almond"
+   },
+   "answer": "C",
+   "explanation": "Baron de Montesquieu propounded the separation of powers.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 26,
+   "text": "Which of the following is not a method used by pressure groups to achieve their objectives?",
+   "options": {
+    "A": "Employing lobbyists",
+    "B": "Embarking on demonstrations",
+    "C": "Embarking on strikes and boycotts",
+    "D": "Contesting for political positions"
+   },
+   "answer": "D",
+   "explanation": "Pressure groups lobby, demonstrate and strike, but they do not contest elections.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 27,
+   "text": "Government is defined as an agency established to manage the affairs of _________",
+   "options": {
+    "A": "rulers",
+    "B": "foreigners",
+    "C": "the state",
+    "D": "all workers"
+   },
+   "answer": "C",
+   "explanation": "Government is the agency that manages the affairs of the state.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 28,
+   "text": "Provision of political education through rallies and newspapers is a function of _________",
+   "options": {
+    "A": "political parties",
+    "B": "pressure groups",
+    "C": "educated elite",
+    "D": "the clergy"
+   },
+   "answer": "A",
+   "explanation": "Political parties educate people politically through rallies and newspapers.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 29,
+   "text": "Which system of government has fusion of ceremonial and executive functions as a feature ________",
+   "options": {
+    "A": "Presidential",
+    "B": "Cabinet",
+    "C": "Confederal",
+    "D": "Republican"
+   },
+   "answer": "A",
+   "explanation": "In the presidential system the president is both ceremonial and executive head.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 30,
+   "text": "An agreed set of regulations, conventions and customs by which a country or an organisation is governed is the ________",
+   "options": {
+    "A": "constitution",
+    "B": "sovereignty",
+    "C": "suffrage",
+    "D": "culture"
+   },
+   "answer": "A",
+   "explanation": "A constitution is the set of rules and conventions by which a country or organisation is governed.",
+   "topic": "Constitutions"
+  },
+  {
+   "number": 31,
+   "text": "A system of government which is based on public ownership of means of production and distribution is called",
+   "options": {
+    "A": "socialism",
+    "B": "capitalism",
+    "C": "feudalism",
+    "D": "oligarchy"
+   },
+   "answer": "A",
+   "explanation": "Socialism is based on public ownership of the means of production and distribution.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 32,
+   "text": "In the pre-colonial era, the breaking of an oath by a chief could _________",
+   "options": {
+    "A": "lead to a war with his neighbours",
+    "B": "lead to ritual cleansing",
+    "C": "make his state come under a curse",
+    "D": "lead to his destoolment"
+   },
+   "answer": "D",
+   "explanation": "A chief who broke his oath could be destooled (removed).",
+   "topic": "Pre-colonial political systems"
+  },
+  {
+   "number": 33,
+   "text": "Which of the following is not a feature of a state?",
+   "options": {
+    "A": "sovereignty",
+    "B": "Government",
+    "C": "Mass Media",
+    "D": "Territory"
+   },
+   "answer": "C",
+   "explanation": "Sovereignty, government and territory are features of a state; the mass media is not.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 34,
+   "text": "One feature of pre-independence constitutions in West Africa is the",
+   "options": {
+    "A": "judicial and executive councils",
+    "B": "executive and legislative councils",
+    "C": "judicial and legislative councils",
+    "D": "consultative and judicial councils"
+   },
+   "answer": "B",
+   "explanation": "Pre-independence constitutions set up executive and legislative councils.",
+   "topic": "Constitutional development"
+  },
+  {
+   "number": 35,
+   "text": "The guiding principle of communism is from each according to his/her",
+   "options": {
+    "A": "ability and to each according to his/her need'",
+    "B": "qualification and to each according to his/her need'",
+    "C": "race and to each according to his/her ability'",
+    "D": "age and to each according to his/ her status"
+   },
+   "answer": "A",
+   "explanation": "Communism: \"from each according to his ability, to each according to his needs\".",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 36,
+   "text": "The political party whose membership comprises people of high social status is called",
+   "options": {
+    "A": "religious party",
+    "B": "broker party",
+    "C": "elite party",
+    "D": "mass party"
+   },
+   "answer": "C",
+   "explanation": "An elite party is made up of people of high social status.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 37,
+   "text": "For democracy to be sustained in a country it needs a",
+   "options": {
+    "A": "rich political leader",
+    "B": "well - informed electorate",
+    "C": "partial electoral commission",
+    "D": "large police force"
+   },
+   "answer": "B",
+   "explanation": "Democracy is sustained by a well-informed electorate.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 38,
+   "text": "The electoral system in which the winner should have more than all the votes of all the other contestants put together is called",
+   "options": {
+    "A": "simple majority system",
+    "B": "referendum",
+    "C": "second ballot system",
+    "D": "absolute majority system"
+   },
+   "answer": "D",
+   "explanation": "An absolute majority means more votes than all other candidates together (over half).",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 39,
+   "text": "Colonial administration in West Africa was a result of",
+   "options": {
+    "A": "a need for a new environment",
+    "B": "the desire to underdevelop West Africa",
+    "C": "a need for raw materials and markets",
+    "D": "the urge to introduce western education"
+   },
+   "answer": "C",
+   "explanation": "Colonial rule was driven by the need for raw materials and markets.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 40,
+   "text": "The Secretary of State for the colonies was responsible for",
+   "options": {
+    "A": "democratization of local governments",
+    "B": "initiating colonial policies",
+    "C": "fighting for the interest of the people",
+    "D": "working with traditional rulers"
+   },
+   "answer": "B",
+   "explanation": "The Secretary of State for the Colonies in London initiated colonial policy.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 41,
+   "text": "A political party is significant because it _____?",
+   "options": {
+    "A": "stimulates political rancour",
+    "B": "encourages electoral malpractices",
+    "C": "seeks political power",
+    "D": "settles disputes"
+   },
+   "answer": "C",
+   "explanation": "A political party seeks political power.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 42,
+   "text": "One primary objective of the New Partnership for African Development (NEPAD) is to",
+   "options": {
+    "A": "settle disputes among African nations",
+    "B": "eradicate poverty",
+    "C": "betray corrupt African leaders",
+    "D": "protect African citizens"
+   },
+   "answer": "B",
+   "explanation": "NEPAD aims mainly to eradicate poverty in Africa.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 43,
+   "text": "The crown colonies in the British West Africa were administered through _________",
+   "options": {
+    "A": "assimilation",
+    "B": "decentralization",
+    "C": "association",
+    "D": "direct rule"
+   },
+   "answer": "D",
+   "explanation": "Crown colonies were ruled directly by British officials.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 44,
+   "text": "One duty of a good citizen is __________",
+   "options": {
+    "A": "building schools and hospitals",
+    "B": "respect of the dignity and rights of others",
+    "C": "loyalty to other nations",
+    "D": "defending a suspect"
+   },
+   "answer": "B",
+   "explanation": "A good citizen respects the dignity and rights of others.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 45,
+   "text": "One of the defects associated with most pre-independence constitutions in British West Africa was ________",
+   "options": {
+    "A": "veto power of the Governor",
+    "B": "all inclusive franchise",
+    "C": "African domination of the executive council",
+    "D": "African domination of the legislative council"
+   },
+   "answer": "A",
+   "explanation": "The Governor's veto let him override the councils.",
+   "topic": "Constitutional development"
+  },
+  {
+   "number": 46,
+   "text": "An effective way of strengthening societal institutions is through the expression of ____________",
+   "options": {
+    "A": "person opinion",
+    "B": "group opinion",
+    "C": "elite opinion",
+    "D": "public opinion"
+   },
+   "answer": "D",
+   "explanation": "Public opinion helps strengthen institutions by showing what people want.",
+   "topic": "Public opinion and the media"
+  },
+  {
+   "number": 47,
+   "text": "A \"Yes\" or No\" vote on a specific political issue in a country is called ________",
+   "options": {
+    "A": "referendum",
+    "B": "public opinion",
+    "C": "gerrymandering",
+    "D": "suffrage"
+   },
+   "answer": "A",
+   "explanation": "A referendum is a \"yes\" or \"no\" vote on a specific issue.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 48,
+   "text": "Bicameralism is necessary in a federal state to demonstrate that __________",
+   "options": {
+    "A": "the executive is adequately represented",
+    "B": "localized interests receive adequate representation",
+    "C": "representation in the upper house is base on population",
+    "D": "representation of the rich in society is taken care of"
+   },
+   "answer": "B",
+   "explanation": "An upper house in a federation represents the interests of the component units.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 49,
+   "text": "The Economic Community of West African States (ECOWAS) was formally established in Lagos on _________",
+   "options": {
+    "A": "December 20, 1945",
+    "B": "June 20. 1963",
+    "C": "March 15, 1971",
+    "D": "May 28, 1975"
+   },
+   "answer": "D",
+   "explanation": "The ECOWAS treaty was signed in Lagos on 28 May 1975.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 50,
+   "text": "A political system in which there is only one legalized political party is called a ________",
+   "options": {
+    "A": "de jure one-party system",
+    "B": "de facto one-party system",
+    "C": "totalitarian single party system",
+    "D": "mass party system"
+   },
+   "answer": "A",
+   "explanation": "A de jure one-party state has only one party allowed by law.",
+   "topic": "Political parties and pressure groups"
+  }
+ ]
+}

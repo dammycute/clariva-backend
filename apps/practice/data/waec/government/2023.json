@@ -1,0 +1,659 @@
+{
+ "exam": "waec",
+ "subject": "Government",
+ "year": 2023,
+ "source": "myschool.ng WAEC Government",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Apart from globalization, what other factor to a large extent affects the sovereignty of a state?",
+   "options": {
+    "A": "Right of a franchise",
+    "B": "System of government",
+    "C": "International laws",
+    "D": "Inalienability"
+   },
+   "answer": "C",
+   "explanation": "Globalisation and international law both limit sovereignty.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 2,
+   "text": "A public declaration of policy and aims especially one issued before an election by a political party or candidate is commonly called",
+   "options": {
+    "A": "steps to govern",
+    "B": "Policy paper",
+    "C": "guide to government",
+    "D": "manifesto"
+   },
+   "answer": "D",
+   "explanation": "A manifesto is a party's public declaration of its policies.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 3,
+   "text": "The media, commonly referred to as the fourth estate of the realm , monitors the activities of government on behalf of the",
+   "options": {
+    "A": "people",
+    "B": "executive",
+    "C": "civil society",
+    "D": "media organisation"
+   },
+   "answer": "A",
+   "explanation": "The media, the fourth estate, watches government on behalf of the people.",
+   "topic": "Public opinion and the media"
+  },
+  {
+   "number": 4,
+   "text": "Bicameral legislature contributes to the democratic process by",
+   "options": {
+    "A": "recommending the use of force on policy",
+    "B": "suppressing minority rights",
+    "C": "imposing programmes and policies on the executive",
+    "D": "widening the scope of political participation"
+   },
+   "answer": "D",
+   "explanation": "Two chambers widen political participation and representation.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 5,
+   "text": "Maintenance of law and order in a state is the function of the",
+   "options": {
+    "A": "citizens of the state",
+    "B": "executive arm of government",
+    "C": "legislative arm of government",
+    "D": "judicial service"
+   },
+   "answer": "B",
+   "explanation": "The executive maintains law and order.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 6,
+   "text": "The official routine observed in carrying out functions in the civil service is commonly known as",
+   "options": {
+    "A": "official order",
+    "B": "bureaucracy",
+    "C": "standard order",
+    "D": "command"
+   },
+   "answer": "B",
+   "explanation": "The official routine of the civil service is bureaucracy.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 7,
+   "text": "The Economic Community of West African State (ECOWAS) is now confronted with a new security threat which is",
+   "options": {
+    "A": "extremism",
+    "B": "smuggling of illegal goods across states",
+    "C": "weak national armies",
+    "D": "proportional representation"
+   },
+   "answer": "A",
+   "explanation": "Violent extremism is a new security threat to ECOWAS.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 8,
+   "text": "The art of maintaining peaceful relationships between states, groups or individuals mostly comes about as a result of the activities and functions of",
+   "options": {
+    "A": "the legislature",
+    "B": "security agencies",
+    "C": "diplomats",
+    "D": "the media"
+   },
+   "answer": "C",
+   "explanation": "Diplomats maintain peaceful relations between states.",
+   "topic": "Foreign policy"
+  },
+  {
+   "number": 9,
+   "text": "The following issues are some of the challenges the United Nations (UN) addresses except",
+   "options": {
+    "A": "oligarchical regimes",
+    "B": "humanitarian aids",
+    "C": "human rights",
+    "D": "climate change"
+   },
+   "answer": "A",
+   "explanation": "The UN deals with aid, human rights and climate change, not \"oligarchical regimes\".",
+   "topic": "International organisations"
+  },
+  {
+   "number": 10,
+   "text": "Which system of government allows for and guarantees maximum competition?",
+   "options": {
+    "A": "Feudalism",
+    "B": "Capitalism",
+    "C": "Communism",
+    "D": "Social Democracy"
+   },
+   "answer": "B",
+   "explanation": "Capitalism encourages free competition.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 11,
+   "text": "The overriding consideration for the creation of the New Partnership for Africa's Development (NEPAD) was to place Africa on the path to",
+   "options": {
+    "A": "capitalist government",
+    "B": "non-alignment",
+    "C": "growth and development",
+    "D": "military might"
+   },
+   "answer": "C",
+   "explanation": "NEPAD aims to put Africa on the path of growth and development.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 12,
+   "text": "The French Colonial policies in her West African colonies were different from the British in many ways except in",
+   "options": {
+    "A": "discriminatory laws",
+    "B": "citizenship",
+    "C": "imperialism",
+    "D": "cultural imposition"
+   },
+   "answer": "C",
+   "explanation": "British and French policies differed in many ways, but both were imperialist.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 13,
+   "text": "The reason for which the government should take a key interest in the activities of pressure groups is that, they",
+   "options": {
+    "A": "provide valuable feedback on government policies and programmes",
+    "B": "force coalition among political parties for election",
+    "C": "blackmail political leaders",
+    "D": "dictate the path and direction for government programmes"
+   },
+   "answer": "A",
+   "explanation": "Pressure groups give government valuable feedback on its policies.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 14,
+   "text": "The rigid nature of a constitution makes it",
+   "options": {
+    "A": "accessible to all",
+    "B": "infallible and standard",
+    "C": "easy for quick review",
+    "D": "complicated for amendment"
+   },
+   "answer": "D",
+   "explanation": "A rigid constitution is complicated to amend.",
+   "topic": "Constitutions"
+  },
+  {
+   "number": 15,
+   "text": "The Fundamental Human Rights and Liberties must be entrenched in a constitution to",
+   "options": {
+    "A": "serve majority interest",
+    "B": "show concern for the people",
+    "C": "make it difficult to tamper with",
+    "D": "espouse love for the country"
+   },
+   "answer": "C",
+   "explanation": "Entrenching rights makes them difficult to tamper with.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 16,
+   "text": "Unitary system of government is adopted by some states because",
+   "options": {
+    "A": "of homogeneity",
+    "B": "it guarnatees democracy",
+    "C": "it builds the capacity of citizens in good time",
+    "D": "of mineral resources"
+   },
+   "answer": "A",
+   "explanation": "Homogeneous states often adopt a unitary system.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 17,
+   "text": "The public Service Commission performs the following functions except",
+   "options": {
+    "A": "advisory body",
+    "B": "imposition of income tax",
+    "C": "welfare of personnel",
+    "D": "discipline of personnel"
+   },
+   "answer": "B",
+   "explanation": "The Public Service Commission advises, looks after welfare and disciplines staff. It does not impose income tax.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 18,
+   "text": "What type of right enables citizens to participate in state affairs?",
+   "options": {
+    "A": "judicial right",
+    "B": "social right",
+    "C": "habeas corpus",
+    "D": "political right"
+   },
+   "answer": "D",
+   "explanation": "Political rights let citizens take part in state affairs.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 19,
+   "text": "What is commonly referred to as the association of the government and the governed?",
+   "options": {
+    "A": "confederation",
+    "B": "state",
+    "C": "federation",
+    "D": "monarchy"
+   },
+   "answer": "B",
+   "explanation": "The state is the association of government and the governed.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 20,
+   "text": "The local government system assists best in mentoring and grooming people for",
+   "options": {
+    "A": "military oprations",
+    "B": "leadership positions",
+    "C": "citizenship and justice",
+    "D": "large-scale farming"
+   },
+   "answer": "B",
+   "explanation": "Local government grooms people for leadership.",
+   "topic": "Local government"
+  },
+  {
+   "number": 21,
+   "text": "Which of the following systems of government does not practice collective responsibility?",
+   "options": {
+    "A": "Communalism system",
+    "B": "Non-centralised system",
+    "C": "Executive system",
+    "D": "Cabinet system"
+   },
+   "answer": "B",
+   "explanation": "The key gives the \"non-centralised system\".",
+   "topic": "Systems of government",
+   "check": "Collective responsibility belongs to the cabinet system; the presidential (executive) system (C) does not practise it. The key gives \"non-centralised system\" (B)."
+  },
+  {
+   "number": 22,
+   "text": "One of the formidable challenges the New Partnership for Africa's Development (NEPAD) is confronted with is the",
+   "options": {
+    "A": "absence of a common platform for debate",
+    "B": "over reliance on foreign aid",
+    "C": "absence of technology transfer",
+    "D": "arms race among member states"
+   },
+   "answer": "B",
+   "explanation": "NEPAD relies too much on foreign aid.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 23,
+   "text": "The biggest obstacle which also slowed down nationalist activities in French West African Colonies was the",
+   "options": {
+    "A": "assimilation policy",
+    "B": "constitutional reforms and entrenchment of human rights",
+    "C": "assassination of chiefs",
+    "D": "deportation of Africans to France"
+   },
+   "answer": "A",
+   "explanation": "Assimilation slowed nationalism in French West Africa.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 24,
+   "text": "A state that has two levels of government is commonly referred to as",
+   "options": {
+    "A": "concurrent states",
+    "B": "cooperative government",
+    "C": "federal state",
+    "D": "coalition government"
+   },
+   "answer": "C",
+   "explanation": "A state with two levels of government is a federal state.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 25,
+   "text": "One of the major criticisms levelled against the United Nations (UN) is its inability to",
+   "options": {
+    "A": "ensure fair permanent representation",
+    "B": "enforce affirmative action and equal wealth",
+    "C": "adopt a universal language for its operation",
+    "D": "ensure universal access to education"
+   },
+   "answer": "A",
+   "explanation": "The UN is criticised for unfair permanent representation on the Security Council.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 26,
+   "text": "One of the function of the electoral management body is to",
+   "options": {
+    "A": "conduct training programmes for presidential candidates",
+    "B": "look for external sources besides the government to fund its operations",
+    "C": "interpret the electoral laws fairly",
+    "D": "engage in business to increase its financial capacity"
+   },
+   "answer": "C",
+   "explanation": "Electoral bodies apply and interpret electoral laws fairly.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 27,
+   "text": "The civil service is different from the public service in terms of",
+   "options": {
+    "A": "educational qualification",
+    "B": "political affiliation",
+    "C": "conditions of service",
+    "D": "personality and stature"
+   },
+   "answer": "C",
+   "explanation": "The civil service and the wider public service differ in conditions of service.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 28,
+   "text": "The judiciary occupies an important place in every state because it is",
+   "options": {
+    "A": "mandated to supervise the functions of the executive",
+    "B": "a unique profession of intellectuals",
+    "C": "protector of the rights of the people",
+    "D": "a body of upright and just people in society"
+   },
+   "answer": "C",
+   "explanation": "The judiciary protects the rights of the people.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 29,
+   "text": "An executive president is one who wields the powers of a",
+   "options": {
+    "A": "head of state and government",
+    "B": "ceremonial president only",
+    "C": "leader of government business only",
+    "D": "despot and benevolent dictator"
+   },
+   "answer": "A",
+   "explanation": "An executive president is head of state and head of government.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 30,
+   "text": "There are two types of committee system in the House of parliament as part of their operations and one of such is",
+   "options": {
+    "A": "parliamentary service board",
+    "B": "expert committee",
+    "C": "Committee of the Whole House",
+    "D": "Leadership Committee"
+   },
+   "answer": "C",
+   "explanation": "The Committee of the Whole House is one type of parliamentary committee.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 31,
+   "text": "A democratic country is one in which the people have the right to",
+   "options": {
+    "A": "participate in decision making",
+    "B": "disregard laws they abhor",
+    "C": "violently overthrow a government",
+    "D": "punish government by not honouring tax obligation"
+   },
+   "answer": "A",
+   "explanation": "In a democracy people take part in decision making.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 32,
+   "text": "The best way to keep the military at bay from interfering in politics is by ensuring",
+   "options": {
+    "A": "high pay rise every year",
+    "B": "their inclusion in government",
+    "C": "good governance",
+    "D": "effective control of their day to day operations"
+   },
+   "answer": "C",
+   "explanation": "Good governance keeps the military out of politics.",
+   "topic": "Military rule"
+  },
+  {
+   "number": 33,
+   "text": "The African Union (AU) is saddled with one of these challenges and that is",
+   "options": {
+    "A": "absence of rich natural resources",
+    "B": "tensions and political discord among member states",
+    "C": "inter-ethnic extinction and poor social cohesion",
+    "D": "weak labour force"
+   },
+   "answer": "B",
+   "explanation": "Tensions and discord among members trouble the AU.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 34,
+   "text": "The reluctance of military regimes to hand over power to civilian administration is because they",
+   "options": {
+    "A": "negotiate better loan terms for the country than the civilian government",
+    "B": "have the backing of traditional rulers, their subjects and the clergy",
+    "C": "feel a sense of entitlement",
+    "D": "perceive civilians and politicians as evil doers and backward"
+   },
+   "answer": "C",
+   "explanation": "Military rulers often feel entitled to stay in power.",
+   "topic": "Military rule"
+  },
+  {
+   "number": 35,
+   "text": "The exercise of power can arise from any of the following sources except",
+   "options": {
+    "A": "ideological power",
+    "B": "legitimate power",
+    "C": "expert power",
+    "D": "charismatic power"
+   },
+   "answer": "A",
+   "explanation": "Power can be legitimate, expert or charismatic; \"ideological power\" is not one of the usual sources.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 36,
+   "text": "A social, political and economic arrangement in which landed property and other natural resources are collectively owned is referred to as",
+   "options": {
+    "A": "Federalism",
+    "B": "Liberalism",
+    "C": "Communalism",
+    "D": "Feudalism"
+   },
+   "answer": "C",
+   "explanation": "Communalism is collective ownership of land and resources.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 37,
+   "text": "Public opinion is formed through the following channels except",
+   "options": {
+    "A": "Cabinet",
+    "B": "Elections",
+    "C": "Mass media",
+    "D": "Political parties"
+   },
+   "answer": "A",
+   "explanation": "Public opinion forms through elections, media and parties, not the cabinet.",
+   "topic": "Public opinion and the media"
+  },
+  {
+   "number": 38,
+   "text": "The function of the Diplomatic Missions include the following except",
+   "options": {
+    "A": "project the culture of the people",
+    "B": "woo investors",
+    "C": "pay salaries of workers of the mission",
+    "D": "gather intelligence information"
+   },
+   "answer": "C",
+   "explanation": "Missions promote culture, attract investors and gather information. Paying staff is not a diplomatic function.",
+   "topic": "Foreign policy"
+  },
+  {
+   "number": 39,
+   "text": "One of the factors that influences decentralization of power in a state is",
+   "options": {
+    "A": "weak central authority",
+    "B": "widening political participation",
+    "C": "maximum allegiance to the state",
+    "D": "maximum loyalty"
+   },
+   "answer": "B",
+   "explanation": "Decentralisation widens political participation.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 40,
+   "text": "One of the high points of the activities of the National Congress of British West Africa (NCBWA) led to the",
+   "options": {
+    "A": "proposal for African unity",
+    "B": "creation of the African High Command",
+    "C": "Africanization of the Executive Council",
+    "D": "introduction of the elective principles"
+   },
+   "answer": "D",
+   "explanation": "NCBWA agitation led to the elective principle (1922 in Nigeria).",
+   "topic": "Constitutional development"
+  },
+  {
+   "number": 41,
+   "text": "The pattern of rule by the French in her West African colonies was highly",
+   "options": {
+    "A": "decentralized",
+    "B": "proportional",
+    "C": "consultative",
+    "D": "centralized"
+   },
+   "answer": "D",
+   "explanation": "French rule was highly centralised.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 42,
+   "text": "The Commonwealth of Nations is committed to one of the following principles",
+   "options": {
+    "A": "human rights and democracy",
+    "B": "supervise political activities of member states",
+    "C": "draft constitution for member states",
+    "D": "finance budget of member states"
+   },
+   "answer": "A",
+   "explanation": "The Commonwealth is committed to human rights and democracy.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 43,
+   "text": "The cornerstone of a functioning democracy is the",
+   "options": {
+    "A": "foreign policy and military alliances",
+    "B": "appropriation bill",
+    "C": "free and fair elections",
+    "D": "expenditure pattern of the executive"
+   },
+   "answer": "C",
+   "explanation": "Free and fair elections are the cornerstone of democracy.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 44,
+   "text": "The issues that are at the core of a country's foreign policy are referred to as",
+   "options": {
+    "A": "globalisation",
+    "B": "state area",
+    "C": "national interest",
+    "D": "diplomacy"
+   },
+   "answer": "C",
+   "explanation": "The core issues of foreign policy are the national interest.",
+   "topic": "Foreign policy"
+  },
+  {
+   "number": 45,
+   "text": "The underlying principle of the concept of seperation of powers is mainly to",
+   "options": {
+    "A": "educate people on their rights",
+    "B": "tame the executive",
+    "C": "prevent arbitrariness",
+    "D": "ensure constitutional review"
+   },
+   "answer": "C",
+   "explanation": "Separation of powers aims to prevent arbitrary rule.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 46,
+   "text": "Secret voting assists the voter in making a decision without",
+   "options": {
+    "A": "coercion",
+    "B": "pondering over issues",
+    "C": "national interest",
+    "D": "public good"
+   },
+   "answer": "A",
+   "explanation": "A secret vote frees the voter from coercion.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 47,
+   "text": "Elections plays a major role in the democratic process because, it",
+   "options": {
+    "A": "ensures only good people rule",
+    "B": "manipulates the electoral process",
+    "C": "confers legitimacy",
+    "D": "projects the class system"
+   },
+   "answer": "C",
+   "explanation": "Elections confer legitimacy on government.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 48,
+   "text": "Which one among the following is a significant factor that influences the foreign policy of a country?",
+   "options": {
+    "A": "Gender of the political leader",
+    "B": "Educational system",
+    "C": "Recruitment policy",
+    "D": "political system"
+   },
+   "answer": "D",
+   "explanation": "A country's political system shapes its foreign policy.",
+   "topic": "Foreign policy"
+  },
+  {
+   "number": 49,
+   "text": "One of the negative effects of colonial rule on West African states was the",
+   "options": {
+    "A": "building of roads and rail network",
+    "B": "social interventions",
+    "C": "western education",
+    "D": "dependency syndrome"
+   },
+   "answer": "D",
+   "explanation": "Colonial rule left a dependency syndrome.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 50,
+   "text": "One of the low points in the cabinet system of government is that, the",
+   "options": {
+    "A": "divided loyalty of the cabinet ministers is strong",
+    "B": "centre of power in the system is stable",
+    "C": "Prime Minister does not regard the Head of State",
+    "D": "tenure of government is always not stable"
+   },
+   "answer": "D",
+   "explanation": "A cabinet government can fall at any time on a vote of no confidence, so its tenure is unstable.",
+   "topic": "Systems of government"
+  }
+ ]
+}

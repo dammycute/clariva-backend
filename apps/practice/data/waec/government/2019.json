@@ -1,0 +1,662 @@
+{
+ "exam": "waec",
+ "subject": "Government",
+ "year": 2019,
+ "source": "myschool.ng WAEC Government",
+ "questions": [
+  {
+   "number": 1,
+   "text": "The constitutional power given to the judiciary to interpret legislative acts, executive and administrative actions and to declare its constitutionality or otherwise is _____",
+   "options": {
+    "A": "judicial power",
+    "B": "separation of power",
+    "C": "judicial review",
+    "D": "administrative processes"
+   },
+   "answer": "C",
+   "explanation": "Judicial review is the courts' power to declare laws and executive actions constitutional or not.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 2,
+   "text": "The ultimate duty of a citizen is to demonstrate his/her __________",
+   "options": {
+    "A": "allegiance to the sovereign",
+    "B": "loyalty to the state",
+    "C": "respect for the national flag",
+    "D": "contribution to government expenditure"
+   },
+   "answer": "B",
+   "explanation": "A citizen's highest duty is loyalty to the state.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 3,
+   "text": "Conventions and usages are rules based on ________",
+   "options": {
+    "A": "traditions and customs",
+    "B": "previous constitutions",
+    "C": "legal documents",
+    "D": "decisions of commoners"
+   },
+   "answer": "A",
+   "explanation": "Conventions and usages are based on traditions and customs.",
+   "topic": "Constitutions"
+  },
+  {
+   "number": 4,
+   "text": "The body responsible for the execution of the policies of government is the ______",
+   "options": {
+    "A": "Pressure group",
+    "B": "Civil service",
+    "C": "Constitutional Conference",
+    "D": "Electoral Commission"
+   },
+   "answer": "B",
+   "explanation": "The civil service executes government policies.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 5,
+   "text": "The Electorate is defined as ________",
+   "options": {
+    "A": "intended candidates for voting",
+    "B": "elected party members",
+    "C": "elected civil society group",
+    "D": "citizens that are qualified to vote"
+   },
+   "answer": "D",
+   "explanation": "The electorate is the citizens qualified to vote.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 6,
+   "text": "The right to govern and administer the affairs of the people of a country is ________",
+   "options": {
+    "A": "power",
+    "B": "diplomacy",
+    "C": "authority",
+    "D": "influence"
+   },
+   "answer": "C",
+   "explanation": "Authority is the right to govern.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 7,
+   "text": "One of the following is a characteristic of a unitary system",
+   "options": {
+    "A": "Heterogeneous society",
+    "B": "Homogeneous society",
+    "C": "Communal society",
+    "D": "Feudal society"
+   },
+   "answer": "B",
+   "explanation": "A unitary system suits a homogeneous society.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 8,
+   "text": "The mass type of party is ________",
+   "options": {
+    "A": "broad-based",
+    "B": "capitalist",
+    "C": "feudalist",
+    "D": "conservative"
+   },
+   "answer": "A",
+   "explanation": "A mass party has a broad base of members from all classes.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 9,
+   "text": "Who among the following provided the detailed work on sovereignty?",
+   "options": {
+    "A": "Jean Bodin",
+    "B": "Fredrick Englels",
+    "C": "Bolaji Akinyemi",
+    "D": "Thomas Hobbes"
+   },
+   "answer": "A",
+   "explanation": "Jean Bodin gave the first detailed work on sovereignty.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 10,
+   "text": "The family and peer groups are important agents of _________",
+   "options": {
+    "A": "political culture",
+    "B": "political socialization",
+    "C": "charismatic authority",
+    "D": "traditional authority"
+   },
+   "answer": "B",
+   "explanation": "Family and peer groups are agents of political socialisation.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 11,
+   "text": "The confederal system of government is unpopular because ___________",
+   "options": {
+    "A": "the government operates oligarchy system",
+    "B": "it does not follow due process",
+    "C": "it discourages rapid development",
+    "D": "all the component units are sovereign"
+   },
+   "answer": "D",
+   "explanation": "In a confederation every member unit stays sovereign, which makes the centre weak.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 12,
+   "text": "Local government is relevant because it provides political ______",
+   "options": {
+    "A": "discussion among electorate",
+    "B": "discipline among party members",
+    "C": "representation in the judiciary",
+    "D": "participation at the grassroots"
+   },
+   "answer": "D",
+   "explanation": "Local government allows political participation at the grassroots.",
+   "topic": "Local government"
+  },
+  {
+   "number": 13,
+   "text": "Pressure groups provide _______",
+   "options": {
+    "A": "manifestoes for political parties",
+    "B": "sponsorship of candidates",
+    "C": "aims and objectives for a wider appeal to the electorates.",
+    "D": "means by which government ascertain public reactions to their policies"
+   },
+   "answer": "D",
+   "explanation": "Pressure groups show government how people react to its policies.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 14,
+   "text": "The authority of the state is collectively exercised by the _______",
+   "options": {
+    "A": "executive, legislative, judiciary",
+    "B": "president, governor and chairman",
+    "C": "police, army and navy",
+    "D": "government, people and civil servants"
+   },
+   "answer": "A",
+   "explanation": "State authority is exercised by the executive, legislature and judiciary.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 15,
+   "text": "In a presidential system of government, legislative approval is not necessary for the ________",
+   "options": {
+    "A": "appointment of supreme court judges",
+    "B": "rectification of treaties",
+    "C": "granting of pardons",
+    "D": "appointments of civil servants"
+   },
+   "answer": "D",
+   "explanation": "The key gives the appointment of civil servants.",
+   "topic": "Systems of government",
+   "check": "Granting pardons (C) is the classic power a president uses without legislative approval; the key gives appointing civil servants (D), which is also true."
+  },
+  {
+   "number": 16,
+   "text": "The following are the reasons widely espoused for military intervention and rules in West Africa except ______",
+   "options": {
+    "A": "Tribalism and Nepotism",
+    "B": "inordinate ambition of soldiers",
+    "C": "maladministration",
+    "D": "religion"
+   },
+   "answer": "D",
+   "explanation": "Tribalism, soldiers' ambition and maladministration are reasons given for coups. Religion is not usually one.",
+   "topic": "Military rule"
+  },
+  {
+   "number": 17,
+   "text": "Which of the following electoral systems is ideal for a heterogeneous society?",
+   "options": {
+    "A": "simple majority",
+    "B": "preferential ballot",
+    "C": "non-transferable vote",
+    "D": "proportional representation"
+   },
+   "answer": "D",
+   "explanation": "Proportional representation gives seats to many groups, which suits a heterogeneous society.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 18,
+   "text": "A constitution performs the role of ________",
+   "options": {
+    "A": "law making",
+    "B": "law enforcement",
+    "C": "communicating the ideals of leaders",
+    "D": "stating the functions and limitations of leaders"
+   },
+   "answer": "D",
+   "explanation": "A constitution states the functions and limits of leaders.",
+   "topic": "Constitutions"
+  },
+  {
+   "number": 19,
+   "text": "The impeachment process is a unique feature of the ______",
+   "options": {
+    "A": "parliamentary system",
+    "B": "presidential system",
+    "C": "federal system",
+    "D": "unitary system"
+   },
+   "answer": "B",
+   "explanation": "Impeachment is a feature of the presidential system.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 20,
+   "text": "Which of the following is a function of the party whip?",
+   "options": {
+    "A": "flogging erring party members",
+    "B": "ensuring that the members tow the party position",
+    "C": "ensuring the safety of the speaker",
+    "D": "assessing the performance of the law makers"
+   },
+   "answer": "B",
+   "explanation": "The whip makes sure members vote with the party.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 21,
+   "text": "Labour groups mostly come under the umbrella of the ________",
+   "options": {
+    "A": "industrial workers' union",
+    "B": "trades union congress",
+    "C": "anomic group",
+    "D": "civil defence"
+   },
+   "answer": "B",
+   "explanation": "Labour unions come under the Trades Union Congress.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 22,
+   "text": "The major problem facing electoral management bodies in West Africa is _______",
+   "options": {
+    "A": "Lack of qualified personnel",
+    "B": "poor communication network",
+    "C": "foreign interference",
+    "D": "electoral malpractice"
+   },
+   "answer": "D",
+   "explanation": "Electoral malpractice is the biggest problem facing electoral bodies in West Africa.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 23,
+   "text": "The features of a state include all the following except _______",
+   "options": {
+    "A": "government",
+    "B": "territory",
+    "C": "society",
+    "D": "population"
+   },
+   "answer": "C",
+   "explanation": "A state has government, territory and population. \"Society\" is not a separate feature.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 24,
+   "text": "To facilitate the movement of people from one member to another the Economic Community of West African States (ECOWAS) has _________",
+   "options": {
+    "A": "created several border posts within member states",
+    "B": "waived visa requirements for citizens of member countries",
+    "C": "created one currency for all member countries",
+    "D": "maintained regional peace and security through deployment of forces"
+   },
+   "answer": "B",
+   "explanation": "ECOWAS waived visas for citizens of member states.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 25,
+   "text": "Public Corporations are referred to as statutory bodies because they are established by _________",
+   "options": {
+    "A": "a legislative instrument",
+    "B": "Acts of parliament",
+    "C": "an executive instrument",
+    "D": "Bye-laws"
+   },
+   "answer": "B",
+   "explanation": "Public corporations are statutory because they are set up by Acts of parliament.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 26,
+   "text": "Which state institution serves as a link between the government and the people?",
+   "options": {
+    "A": "Office of the president",
+    "B": "The civil service",
+    "C": "the judiciary",
+    "D": "the church"
+   },
+   "answer": "B",
+   "explanation": "The civil service links the government and the people.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 27,
+   "text": "The media play a vital role in the political environment in that, it ________",
+   "options": {
+    "A": "articulates the views of individuals",
+    "B": "incites people to be lawless",
+    "C": "projects individuals above the state",
+    "D": "articulates the views of the ruling party"
+   },
+   "answer": "A",
+   "explanation": "The media gives voice to individuals' views.",
+   "topic": "Public opinion and the media"
+  },
+  {
+   "number": 28,
+   "text": "Military might is a major determinant of a country's _______",
+   "options": {
+    "A": "independence",
+    "B": "democracy",
+    "C": "foreign policy",
+    "D": "wealth"
+   },
+   "answer": "C",
+   "explanation": "Military strength shapes a country's foreign policy.",
+   "topic": "Foreign policy"
+  },
+  {
+   "number": 29,
+   "text": "The major role of minority parties in parliament is to _______",
+   "options": {
+    "A": "criticize every government policy",
+    "B": "ensure democratic governance",
+    "C": "monitor the activities of the president",
+    "D": "supervise the passage of bills"
+   },
+   "answer": "B",
+   "explanation": "Minority (opposition) parties help ensure democratic governance by checking the ruling party.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 30,
+   "text": "The political parties established in West Africa in the 1950's were aimed at ________",
+   "options": {
+    "A": "securing independence for their people",
+    "B": "Participating in the colonial administration",
+    "C": "introducing guerilla warfare against Europeans",
+    "D": "representing their people in the British parliament"
+   },
+   "answer": "A",
+   "explanation": "Parties of the 1950s aimed to win independence.",
+   "topic": "Nationalism and independence"
+  },
+  {
+   "number": 31,
+   "text": "The Commonwealth Secretariat is located in _________",
+   "options": {
+    "A": "Los Angeles",
+    "B": "Kuala-Lumpur",
+    "C": "London",
+    "D": "Glasgow"
+   },
+   "answer": "C",
+   "explanation": "The Commonwealth Secretariat is in London (Marlborough House).",
+   "topic": "International organisations"
+  },
+  {
+   "number": 32,
+   "text": "Which colonial administration in West Africa sought to integrate her colonies with their home country?",
+   "options": {
+    "A": "British",
+    "B": "Dutch",
+    "C": "French",
+    "D": "Danes"
+   },
+   "answer": "C",
+   "explanation": "France sought to integrate its colonies with France (assimilation).",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 33,
+   "text": "The following are benefits member countries derive from the Economic Community of West African State (ECOWAS) except _______",
+   "options": {
+    "A": "economic cooperation",
+    "B": "Larger market",
+    "C": "military assistance",
+    "D": "free ports"
+   },
+   "answer": "D",
+   "explanation": "ECOWAS brings economic cooperation, a larger market and military help (ECOMOG). Free ports are not a benefit it gives.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 34,
+   "text": "Which of the following is not an obligation of a citizen?",
+   "options": {
+    "A": "payment of taxes",
+    "B": "voting in an election",
+    "C": "protecting public property",
+    "D": "attending religious gathering"
+   },
+   "answer": "D",
+   "explanation": "Attending religious gatherings is a personal choice, not a civic obligation.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 35,
+   "text": "The implementation of indirect rule was supervised by the __________",
+   "options": {
+    "A": "Chiefs and Councils of elders",
+    "B": "British officials",
+    "C": "spiritual leaders of the land",
+    "D": "educated elite"
+   },
+   "answer": "B",
+   "explanation": "British officials (residents and district officers) supervised indirect rule.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 36,
+   "text": "The electronic and print media makes their views heard on national issues through_______",
+   "options": {
+    "A": "public notice",
+    "B": "adverisement",
+    "C": "documentary",
+    "D": "editorial commentary"
+   },
+   "answer": "C",
+   "explanation": "The key gives documentaries.",
+   "topic": "Public opinion and the media",
+   "check": "The media make their views known mainly through editorial commentary (D); the key gives documentaries (C)."
+  },
+  {
+   "number": 37,
+   "text": "Any type of restricted franchise is a violation of the principle of ________",
+   "options": {
+    "A": "constitutionalism",
+    "B": "soveriegnty",
+    "C": "political equality",
+    "D": "editorial commentary"
+   },
+   "answer": "C",
+   "explanation": "Restricted franchise violates political equality.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 38,
+   "text": "Public corporation can operate in a more efficient manner if they are ________",
+   "options": {
+    "A": "free from political interference",
+    "B": "controlled by the judicial service commission",
+    "C": "under the head of the civil service",
+    "D": "controlled by the military"
+   },
+   "answer": "A",
+   "explanation": "Public corporations work better free from political interference.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 39,
+   "text": "The agency responsible for fulfilling the purpose of the state is ________",
+   "options": {
+    "A": "government",
+    "B": "pressure group",
+    "C": "public corporation",
+    "D": "media"
+   },
+   "answer": "A",
+   "explanation": "Government is the agency through which the state fulfils its purpose.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 40,
+   "text": "The power of the electorate signifies _________",
+   "options": {
+    "A": "political sovereignty",
+    "B": "legal sovereignty",
+    "C": "external sovereignty",
+    "D": "internal sovereignty"
+   },
+   "answer": "A",
+   "explanation": "The power of the electorate is political sovereignty.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 41,
+   "text": "The removal of government direct control and monopoly in manufacturing and service sectors is called __________",
+   "options": {
+    "A": "privatization",
+    "B": "specialization",
+    "C": "commercialization",
+    "D": "decentralization"
+   },
+   "answer": "A",
+   "explanation": "Privatisation removes government ownership and monopoly.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 42,
+   "text": "ECOWAS monitoring group (ECOMOG) was established to ________",
+   "options": {
+    "A": "recruit able-bodied men to defend West Africa",
+    "B": "restore peace to war-torn West African countries",
+    "C": "change bad government in West Africa",
+    "D": "corporation of the ex-servicemen with the governor"
+   },
+   "answer": "B",
+   "explanation": "ECOMOG was set up to restore peace in war-torn West African countries such as Liberia.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 43,
+   "text": "The major concern of the United Nations Organization (UNO) is world ________",
+   "options": {
+    "A": "trade",
+    "B": "peace",
+    "C": "health",
+    "D": "cooperation"
+   },
+   "answer": "B",
+   "explanation": "The UN's major concern is world peace.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 44,
+   "text": "Nationalist agitation in British West Africa after the World War II led to the ________",
+   "options": {
+    "A": "disregard for traditional rulers who supported the British",
+    "B": "formation of political parties",
+    "C": "killing of British administrative officials",
+    "D": "cooperation of the ex-servicemen with the governor"
+   },
+   "answer": "B",
+   "explanation": "Post-war nationalism led to the formation of political parties.",
+   "topic": "Nationalism and independence"
+  },
+  {
+   "number": 45,
+   "text": "An African- American who contributed greatly to the growth of nationalism in West Africa was _______",
+   "options": {
+    "A": "Martin Luther King",
+    "B": "Jesse Jackson",
+    "C": "Nelson Mandela",
+    "D": "William Du Bois"
+   },
+   "answer": "D",
+   "explanation": "W.E.B. Du Bois, an African-American, organised the Pan-African Congresses.",
+   "topic": "Nationalism and independence"
+  },
+  {
+   "number": 46,
+   "text": "Which of the following is not a component of political culture?",
+   "options": {
+    "A": "Norms",
+    "B": "Age",
+    "C": "Beliefs",
+    "D": "Attitudes"
+   },
+   "answer": "B",
+   "explanation": "Political culture is made of norms, beliefs and attitudes, not age.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 47,
+   "text": "The following were checks on the powers of chiefs during the pre-colonial era except the __________",
+   "options": {
+    "A": "British Officials",
+    "B": "Kingsmakers",
+    "C": "Council of Elders",
+    "D": "Age grades"
+   },
+   "answer": "A",
+   "explanation": "In pre-colonial times chiefs were checked by kingmakers, councils of elders and age grades. British officials came later.",
+   "topic": "Pre-colonial political systems"
+  },
+  {
+   "number": 48,
+   "text": "A common feature of pre-independence constitutions of British West African colonies was the _________",
+   "options": {
+    "A": "existence of separation of power",
+    "B": "governor's membership of both the legislative and executive councils",
+    "C": "adoption of federalism",
+    "D": "establishment of council of elders"
+   },
+   "answer": "B",
+   "explanation": "The Governor sat in, and headed, both the executive and legislative councils.",
+   "topic": "Constitutional development"
+  },
+  {
+   "number": 49,
+   "text": "Which of the following features of indirect rule contributed immensely to Nationalism in British West Africa",
+   "options": {
+    "A": "Establishment of native courts",
+    "B": "the appointment of resident district commissioners",
+    "C": "establishment of the native courts",
+    "D": "exclusion of the educated elites"
+   },
+   "answer": "C",
+   "explanation": "The key gives native courts.",
+   "topic": "Nationalism and independence",
+   "check": "Options A and C are the same (native courts). The usual answer is the exclusion of the educated elite (D), which angered them and fed nationalism."
+  },
+  {
+   "number": 50,
+   "text": "The first inter-territorial association organised by some educated African elite in the Gold Coast as the ________",
+   "options": {
+    "A": "Aborigine's Rights Protection Society (ARFS)",
+    "B": "National Congress of British West Africa (NCBWA)",
+    "C": "Movement of Educated Elites in West Africa (MEEWA)",
+    "D": "West Africa Frontier Forces(WAFF)"
+   },
+   "answer": "A",
+   "explanation": "The key gives the Aborigines' Rights Protection Society.",
+   "topic": "Nationalism and independence",
+   "check": "The ARPS (1897) was a Gold Coast body; the first inter-territorial body formed by educated elites was the NCBWA (B), founded in the Gold Coast in 1920. The key gives A."
+  }
+ ]
+}

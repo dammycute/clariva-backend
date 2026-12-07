@@ -1,0 +1,620 @@
+{
+ "exam": "waec",
+ "subject": "Government",
+ "year": 2012,
+ "source": "myschool.ng WAEC Government",
+ "questions": [
+  {
+   "number": 1,
+   "text": "The study of government is important because it",
+   "options": {
+    "A": "directs people's attention to development of non-state institutions",
+    "B": "enables citizens to understand the processes for managing state affairs",
+    "C": "encourages individuals to take decisions that satisfy their aspirations",
+    "D": "encourages the elite to remain in power"
+   },
+   "answer": "B",
+   "explanation": "Studying government helps citizens understand how the affairs of the state are managed.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 2,
+   "text": "A system of government where political powers are inherited is called",
+   "options": {
+    "A": "monarchy",
+    "B": "diarchy",
+    "C": "democracy",
+    "D": "aristocracy"
+   },
+   "answer": "A",
+   "explanation": "In a monarchy power is inherited, passing from the ruler to an heir.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 3,
+   "text": "Democracy can be promoted through",
+   "options": {
+    "A": "genymandering",
+    "B": "slander",
+    "C": "accountability",
+    "D": "lobbying"
+   },
+   "answer": "C",
+   "explanation": "Accountability, where leaders answer to the people, promotes democracy.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 4,
+   "text": "The ability to command obedience is called",
+   "options": {
+    "A": "authority",
+    "B": "influence",
+    "C": "legitimacy",
+    "D": "mobilization"
+   },
+   "answer": "A",
+   "explanation": "Authority is the recognised right to command obedience.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 5,
+   "text": "Legitimacy is determined mainly by",
+   "options": {
+    "A": "charisma",
+    "B": "influence",
+    "C": "acceptance",
+    "D": "desire"
+   },
+   "answer": "C",
+   "explanation": "Legitimacy depends mainly on the people's acceptance of the government.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 6,
+   "text": "Which of the following is a feature of democracy?",
+   "options": {
+    "A": "Majority rule",
+    "B": "Election by selected adults",
+    "C": "Quick decision making",
+    "D": "Rule by wealth men"
+   },
+   "answer": "A",
+   "explanation": "Majority rule is a feature of democracy.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 7,
+   "text": "Which of the following is a source of political power?",
+   "options": {
+    "A": "Gerrymandering",
+    "B": "Election",
+    "C": "filibuster",
+    "D": "Immunity"
+   },
+   "answer": "B",
+   "explanation": "Winning an election gives political power in a democracy.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 8,
+   "text": "Laws made by the legislative bodies are called",
+   "options": {
+    "A": "judiciary review",
+    "B": "statutory laws",
+    "C": "criminal laws",
+    "D": "case law"
+   },
+   "answer": "B",
+   "explanation": "Laws made by the legislature are statutes (statutory laws).",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 9,
+   "text": "Delegated legislation is unpopular because it",
+   "options": {
+    "A": "quickens the lawmaking process",
+    "B": "receives wide publicity",
+    "C": "is not made by the legislature",
+    "D": "calters for emergency situations"
+   },
+   "answer": "C",
+   "explanation": "Delegated legislation is criticised because it is made by bodies other than the elected legislature.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 10,
+   "text": "Political socialization begins from",
+   "options": {
+    "A": "adulthood",
+    "B": "childhood",
+    "C": "old age",
+    "D": "manhood"
+   },
+   "answer": "B",
+   "explanation": "Political socialisation begins in childhood, mainly through the family.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 11,
+   "text": "A.V.Dicey popularized the principle of",
+   "options": {
+    "A": "rule of law",
+    "B": "democracy",
+    "C": "political culture",
+    "D": "separation of powers"
+   },
+   "answer": "A",
+   "explanation": "A.V. Dicey popularised the rule of law in his book on the English constitution (1885).",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 12,
+   "text": "Which of the following is the lowest in the hierarchy of feudal system?",
+   "options": {
+    "A": "Kinights",
+    "B": "Serfs",
+    "C": "Nobles",
+    "D": "Lords"
+   },
+   "answer": "B",
+   "explanation": "Serfs were at the bottom of the feudal hierarchy.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 13,
+   "text": "The ratification of major executive decisions by the legislature is in line with the application of",
+   "options": {
+    "A": "separation of powers",
+    "B": "rule of law",
+    "C": "checks and balances",
+    "D": "fusion of powers"
+   },
+   "answer": "C",
+   "explanation": "When the legislature must approve major executive decisions, each organ checks the other: checks and balances.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 14,
+   "text": "In which of the following political systems is rule of law most enhanced?",
+   "options": {
+    "A": "Cabinet system",
+    "B": "Feudal system",
+    "C": "Fascist system",
+    "D": "Communist system"
+   },
+   "answer": "A",
+   "explanation": "The rule of law is strongest in democratic systems such as the cabinet (parliamentary) system.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 15,
+   "text": "A constitution is the",
+   "options": {
+    "A": "written document of traditional practices",
+    "B": "functional aspect of government activities",
+    "C": "supreme document of the government",
+    "D": "fundamental laws of the land"
+   },
+   "answer": "D",
+   "explanation": "A constitution is the body of fundamental laws by which a country is governed.",
+   "topic": "Constitutions"
+  },
+  {
+   "number": 16,
+   "text": "A constitution is important because it",
+   "options": {
+    "A": "teaches moral values of the society",
+    "B": "prescribes rules for those who govern",
+    "C": "serves as a source of conflict in society",
+    "D": "describes the laws and admonishes obedience"
+   },
+   "answer": "D",
+   "explanation": "The key says a constitution sets out the laws and calls for obedience to them.",
+   "topic": "Constitutions",
+   "check": "A constitution matters mainly because it sets rules and limits for those who govern (B). The key gives D."
+  },
+  {
+   "number": 17,
+   "text": "Which of the following cannot be found in a constitution?",
+   "options": {
+    "A": "Fundamental Human Rights",
+    "B": "Manifestoes of political parties",
+    "C": "Organs of government",
+    "D": "Duties and obligations of citizens"
+   },
+   "answer": "B",
+   "explanation": "Party manifestoes are not part of a constitution.",
+   "topic": "Constitutions"
+  },
+  {
+   "number": 18,
+   "text": "A rigid constitution is a feature of",
+   "options": {
+    "A": "unitary system",
+    "B": "monarchical system",
+    "C": "confederal system",
+    "D": "federal system"
+   },
+   "answer": "D",
+   "explanation": "A federation needs a rigid constitution so that neither level of government can change the sharing of power alone.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 19,
+   "text": "In a parliamentary system the executive is weak because it is",
+   "options": {
+    "A": "accountable to parliament",
+    "B": "responsible for its own actions",
+    "C": "headed by a prime minister",
+    "D": "the head of state that controls the government"
+   },
+   "answer": "A",
+   "explanation": "In a parliamentary system the executive (cabinet) is accountable to parliament, which can remove it.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 20,
+   "text": "An advantage of a confederation over a federation is that the component units",
+   "options": {
+    "A": "have the right to secede",
+    "B": "share resources equally",
+    "C": "are politically stable",
+    "D": "co-operate fully with the centre"
+   },
+   "answer": "A",
+   "explanation": "In a confederation the member units keep the right to leave (secede).",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 21,
+   "text": "Confederalism was once practised in",
+   "options": {
+    "A": "Nigeria and Ghana",
+    "B": "Senegal and The Gambia",
+    "C": "Mali and Cole d'lvoire",
+    "D": "Ghana and Benin"
+   },
+   "answer": "B",
+   "explanation": "Senegal and The Gambia formed the Senegambia Confederation (1982 to 1989).",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 22,
+   "text": "Which of the following acts as a check on the Executive in the control of the finances of a state? The",
+   "options": {
+    "A": "judiciary",
+    "B": "civil service",
+    "C": "press",
+    "D": "legislature"
+   },
+   "answer": "D",
+   "explanation": "The legislature controls public finance by approving the budget and checking spending.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 24,
+   "text": "The responsibility of the judiciary is to",
+   "options": {
+    "A": "make rules",
+    "B": "formulate decisions",
+    "C": "arrest offenders",
+    "D": "adjudicate cases"
+   },
+   "answer": "D",
+   "explanation": "The judiciary adjudicates: it settles cases and interprets the law.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 25,
+   "text": "One of the limitations on freedom of speech is",
+   "options": {
+    "A": "libel",
+    "B": "trespassing",
+    "C": "bye-laws",
+    "D": "unlawful defention"
+   },
+   "answer": "A",
+   "explanation": "Freedom of speech does not cover libel, which is publishing false statements that damage a person.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 26,
+   "text": "A citizen's duties do not include",
+   "options": {
+    "A": "defending the nation",
+    "B": "obeying the laws",
+    "C": "paying taxes",
+    "D": "giving alms to the poor"
+   },
+   "answer": "D",
+   "explanation": "Giving alms is good, but it is not a civic duty like defending the nation, obeying laws and paying taxes.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 27,
+   "text": "One-party system leads to",
+   "options": {
+    "A": "dictatorship",
+    "B": "democracy",
+    "C": "diarchy",
+    "D": "theocracy"
+   },
+   "answer": "A",
+   "explanation": "A one-party system can lead to dictatorship because there is no opposition.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 28,
+   "text": "In a democratic state the party system that usually operates is",
+   "options": {
+    "A": "Mass pathy",
+    "B": "multi-party",
+    "C": "one-party",
+    "D": "elite party"
+   },
+   "answer": "B",
+   "explanation": "Democracies usually have a multi-party system.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 29,
+   "text": "The coming together of two or more political parties to form a government is",
+   "options": {
+    "A": "coalition",
+    "B": "merger",
+    "C": "unification",
+    "D": "co-operation"
+   },
+   "answer": "A",
+   "explanation": "A coalition is formed when two or more parties join to form a government.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 30,
+   "text": "Universal Adult Suffrage is associated with a",
+   "options": {
+    "A": "democratic governmnet",
+    "B": "political culture",
+    "C": "public accountabilty",
+    "D": "political socialization"
+   },
+   "answer": "A",
+   "explanation": "Universal adult suffrage, a vote for every adult, is a mark of democratic government.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 31,
+   "text": "A major advantage of the Secret Ballot System of voting is that",
+   "options": {
+    "A": "it is faster than other systems",
+    "B": "it ensures the anonymity of the voter",
+    "C": "it extends the franchise to all adults",
+    "D": "nobody can be prevented from voting"
+   },
+   "answer": "B",
+   "explanation": "The secret ballot keeps each voter's choice secret, so no one can be punished for how they voted.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 32,
+   "text": "The 'first-past-the-post system of voting is also called",
+   "options": {
+    "A": "second ballot system",
+    "B": "proportional representation",
+    "C": "simple majority system",
+    "D": "alternative vote system"
+   },
+   "answer": "C",
+   "explanation": "First-past-the-post is the simple majority system.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 33,
+   "text": "Restricted franchise violates the idea of",
+   "options": {
+    "A": "political equality",
+    "B": "political culture",
+    "C": "public accountability",
+    "D": "political socialization"
+   },
+   "answer": "A",
+   "explanation": "Restricted franchise denies some adults the vote, which goes against political equality.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 34,
+   "text": "Which of the following can aid in the formation of public opinion?",
+   "options": {
+    "A": "Order-in-council",
+    "B": "free press",
+    "C": "Existence of one party system",
+    "D": "Existence of pree censorship"
+   },
+   "answer": "B",
+   "explanation": "A free press helps people form and share public opinion.",
+   "topic": "Public opinion and the media"
+  },
+  {
+   "number": 35,
+   "text": "The civil service is an institution for",
+   "options": {
+    "A": "carrying out private organization goals",
+    "B": "effecting civil society policies",
+    "C": "formulating and executing public policies",
+    "D": "intiating bureaucratic private agenda"
+   },
+   "answer": "C",
+   "explanation": "The civil service helps formulate and carries out public policies.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 36,
+   "text": "The recruitment of personnel into civil service by the public/civil service commission prevents",
+   "options": {
+    "A": "political patronage",
+    "B": "bribery and corruption",
+    "C": "overstaffing",
+    "D": "bureaucracy"
+   },
+   "answer": "A",
+   "explanation": "Recruiting through a civil service commission, on merit, prevents jobs being given as political favours (patronage).",
+   "topic": "Public administration"
+  },
+  {
+   "number": 37,
+   "text": "Which of following manages a public corporation?",
+   "options": {
+    "A": "Chambers of Commerce",
+    "B": "Board of Directors",
+    "C": "An Accountant-General",
+    "D": "An Auditor-General"
+   },
+   "answer": "B",
+   "explanation": "A public corporation is managed by a board of directors.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 38,
+   "text": "Local governments are essential because they",
+   "options": {
+    "A": "encourage division in a country",
+    "B": "implement government policies at national levels",
+    "C": "make laws for a nation",
+    "D": "train local people in the art of governing"
+   },
+   "answer": "D",
+   "explanation": "Local governments train local people in the art of governing.",
+   "topic": "Local government"
+  },
+  {
+   "number": 39,
+   "text": "Which of the following delayed nationalist movements in French West Africa?",
+   "options": {
+    "A": "Presence of educated elite",
+    "B": "The policy of Assimilation",
+    "C": "The use of local chiefs",
+    "D": "Granting of freedom to Africans"
+   },
+   "answer": "B",
+   "explanation": "Assimilation made educated Africans see themselves as French, which delayed nationalism.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 40,
+   "text": "The National Congress of British West Africa (NCBWA) was founded in",
+   "options": {
+    "A": "Sierra Leone",
+    "B": "Liberia",
+    "C": "Ghana",
+    "D": "Nigeria"
+   },
+   "answer": "C",
+   "explanation": "The NCBWA was founded in Accra, Gold Coast (Ghana), in 1920.",
+   "topic": "Nationalism and independence"
+  },
+  {
+   "number": 41,
+   "text": "The west Africa Students Union (WASU) was formed by",
+   "options": {
+    "A": "Siaka Stevents",
+    "B": "B.KA Gbedemah",
+    "C": "E.F.Smail",
+    "D": "Oladipo Solanke"
+   },
+   "answer": "D",
+   "explanation": "Ladipo Solanke founded the West African Students' Union in London in 1925.",
+   "topic": "Nationalism and independence"
+  },
+  {
+   "number": 42,
+   "text": "Military government usually rule through",
+   "options": {
+    "A": "bye-laws",
+    "B": "decrees",
+    "C": "parliament",
+    "D": "statutes"
+   },
+   "answer": "B",
+   "explanation": "Military governments rule by decrees.",
+   "topic": "Military rule"
+  },
+  {
+   "number": 43,
+   "text": "A military coup détat is followed by",
+   "options": {
+    "A": "enforcement of fundamental human rights",
+    "B": "suspension of the constitution",
+    "C": "breaking of diplomatic relations with foreign countries",
+    "D": "mass importation of fire arms"
+   },
+   "answer": "B",
+   "explanation": "After a coup the constitution is usually suspended.",
+   "topic": "Military rule"
+  },
+  {
+   "number": 44,
+   "text": "Which of the following factors influences a country's foreign policy?",
+   "options": {
+    "A": "Size of the country's civil service",
+    "B": "Overall national interest of the country",
+    "C": "Capacity of the police force",
+    "D": "Type of traditional rulers in the country"
+   },
+   "answer": "B",
+   "explanation": "A country's foreign policy is shaped mainly by its national interest.",
+   "topic": "Foreign policy"
+  },
+  {
+   "number": 45,
+   "text": "The Organization of African Unity (OAU) was set up in",
+   "options": {
+    "A": "Accra",
+    "B": "Harare",
+    "C": "Cairo",
+    "D": "Addis Ababa"
+   },
+   "answer": "D",
+   "explanation": "The OAU was founded in Addis Ababa, Ethiopia, in 1963.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 46,
+   "text": "The organ of the Organization of African Unity (OAU)established for peaceful settlement of disputes is the",
+   "options": {
+    "A": "Commission of Mediation Conciliation and Arbitration",
+    "B": "Council of Ministers",
+    "C": "Secretariat",
+    "D": "Assembly of Heads of State and Government"
+   },
+   "answer": "A",
+   "explanation": "The OAU Commission of Mediation, Conciliation and Arbitration was set up to settle disputes peacefully.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 47,
+   "text": "The head of the Commonwealth of Nations is the",
+   "options": {
+    "A": "Prime Minister",
+    "B": "High Commissioner",
+    "C": "British Foreign Secretary",
+    "D": "British Monarch"
+   },
+   "answer": "D",
+   "explanation": "The British monarch is head of the Commonwealth.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 48,
+   "text": "Which of the following organs of the United Nations Organization has outlived its usefulness? The",
+   "options": {
+    "A": "General Assembly",
+    "B": "Trusteeship Council",
+    "C": "International Court of Justice",
+    "D": "Economic and Social Council"
+   },
+   "answer": "B",
+   "explanation": "The Trusteeship Council finished its work when the last trust territory became independent in 1994.",
+   "topic": "International organisations"
+  }
+ ]
+}

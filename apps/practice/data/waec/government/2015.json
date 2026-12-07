@@ -1,0 +1,636 @@
+{
+ "exam": "waec",
+ "subject": "Government",
+ "year": 2015,
+ "source": "myschool.ng WAEC Government",
+ "questions": [
+  {
+   "number": 1,
+   "text": "The most visible feature of a state is",
+   "options": {
+    "A": "compulsory membership",
+    "B": "defined geographical territory",
+    "C": "written constitution",
+    "D": "sovereign power"
+   },
+   "answer": "D",
+   "explanation": "The key gives sovereign power as the main feature of a state.",
+   "topic": "Basic concepts",
+   "check": "The most visible feature of a state is its defined territory (B); sovereignty (D, the key) is not something you can see."
+  },
+  {
+   "number": 2,
+   "text": "Representative democracy is characterized by",
+   "options": {
+    "A": "free election and proper register of voters",
+    "B": "a politically educated elite",
+    "C": "representation of the poor only",
+    "D": "rule of the interest groups"
+   },
+   "answer": "A",
+   "explanation": "Representative democracy needs free elections and a proper register of voters.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 3,
+   "text": "The set of attitudes and beliefs that determine the behaviour of citizens in a political system is called",
+   "options": {
+    "A": "socialization",
+    "B": "political culture",
+    "C": "representative government",
+    "D": "devolution"
+   },
+   "answer": "B",
+   "explanation": "Political culture is the set of attitudes and beliefs that shape how citizens behave in politics.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 5,
+   "text": "Fundamental Human Rights are entrenched in constitutions purposely to",
+   "options": {
+    "A": "ensure freedom of speech",
+    "B": "guarantee the liberty of citizens",
+    "C": "promote good governance",
+    "D": "promote trade"
+   },
+   "answer": "B",
+   "explanation": "Fundamental rights are entrenched in the constitution to guarantee citizens' liberty.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 6,
+   "text": "Diplomatic and parliamentary immunities put limitations on",
+   "options": {
+    "A": "the rule of law",
+    "B": "separation of powers",
+    "C": "checks and balances",
+    "D": "foreign policies"
+   },
+   "answer": "A",
+   "explanation": "Immunities mean some people cannot be tried, which limits the rule of law.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 7,
+   "text": "Montesquieu's political theory of separation of powers was meant to",
+   "options": {
+    "A": "promote unity in government",
+    "B": "prevent dictatorial rule",
+    "C": "ensure social justice",
+    "D": "enhance state security"
+   },
+   "answer": "B",
+   "explanation": "Montesquieu proposed separation of powers to prevent dictatorial rule.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 8,
+   "text": "Which of the following countries practices a centralized system of government?",
+   "options": {
+    "A": "Nigeria",
+    "B": "Ghana",
+    "C": "USA",
+    "D": "India"
+   },
+   "answer": "B",
+   "explanation": "Ghana has a unitary (centralised) system; Nigeria, the USA and India are federations.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 9,
+   "text": "Which of the following countries operates unwritten constitution?",
+   "options": {
+    "A": "Britain",
+    "B": "USA",
+    "C": "Japan",
+    "D": "Canada"
+   },
+   "answer": "A",
+   "explanation": "Britain has an unwritten constitution.",
+   "topic": "Constitutions"
+  },
+  {
+   "number": 10,
+   "text": "A constitution that can be amended through ordinary law making process is said to be",
+   "options": {
+    "A": "written",
+    "B": "unwritten",
+    "C": "rigid",
+    "D": "flexible"
+   },
+   "answer": "D",
+   "explanation": "A flexible constitution can be amended like an ordinary law.",
+   "topic": "Constitutions"
+  },
+  {
+   "number": 11,
+   "text": "Which of the following systems of government operates on the checks and balances?",
+   "options": {
+    "A": "Theocracy",
+    "B": "Presidential",
+    "C": "Parliamentary",
+    "D": "Monarchical"
+   },
+   "answer": "B",
+   "explanation": "The presidential system, with separate organs, operates checks and balances.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 12,
+   "text": "Confederal systems of government means",
+   "options": {
+    "A": "powerful centre and weak component units",
+    "B": "weak centre and powerful component units",
+    "C": "powerful centre and powerful component units",
+    "D": "weak component units and weak centre"
+   },
+   "answer": "B",
+   "explanation": "A confederation has a weak centre and strong component units.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 13,
+   "text": "In a federal system of government, the power shared between the Centre and state governments is known as",
+   "options": {
+    "A": "legislative power",
+    "B": "exclusive power",
+    "C": "concurrent power",
+    "D": "judicial power"
+   },
+   "answer": "C",
+   "explanation": "Powers shared by the centre and the states are concurrent powers.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 14,
+   "text": "The prerogative power resides with the",
+   "options": {
+    "A": "ombudsman",
+    "B": "executive",
+    "C": "national assembly",
+    "D": "civil organization"
+   },
+   "answer": "B",
+   "explanation": "Prerogative powers, such as pardon, belong to the executive.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 15,
+   "text": "Quick decision making is an advantage of",
+   "options": {
+    "A": "unicameralism",
+    "B": "constitutionalism",
+    "C": "federalism",
+    "D": "republicanism"
+   },
+   "answer": "A",
+   "explanation": "A one-chamber legislature makes decisions quickly.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 16,
+   "text": "The organ of government responsible for implementation of polices in a state is the",
+   "options": {
+    "A": "legislature",
+    "B": "judiciary",
+    "C": "executive",
+    "D": "public bureau"
+   },
+   "answer": "C",
+   "explanation": "The executive implements policies.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 17,
+   "text": "A citizen is an individual who",
+   "options": {
+    "A": "has the legal and political rights in a country",
+    "B": "has lived in a country for sometime",
+    "C": "enjoys only economic rights",
+    "D": "enjoys immunity in the country"
+   },
+   "answer": "A",
+   "explanation": "A citizen is a person with full legal and political rights in a country.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 18,
+   "text": "Which of the following is a condition for granting citizenship to a foreigner?",
+   "options": {
+    "A": "Swearing an oath of allegiance",
+    "B": "Possession of a university degree",
+    "C": "A registered member of a political party",
+    "D": "Possession of an international passport"
+   },
+   "answer": "A",
+   "explanation": "A foreigner becomes a citizen after swearing an oath of allegiance.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 19,
+   "text": "Citizenship can be acquired through all of the following methods except",
+   "options": {
+    "A": "birth",
+    "B": "nationalization",
+    "C": "naturalization",
+    "D": "marriage"
+   },
+   "answer": "B",
+   "explanation": "Citizenship comes by birth, naturalisation, registration or marriage. Nationalisation is taking businesses into state ownership.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 20,
+   "text": "The conferment of citizenship on a distinguished personality of another country is called",
+   "options": {
+    "A": "citizenship by birth",
+    "B": "honorary citizenship",
+    "C": "adoption",
+    "D": "citizenship by registration"
+   },
+   "answer": "B",
+   "explanation": "Honorary citizenship is given to distinguished people from other countries.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 21,
+   "text": "The primary aim of any political party is to",
+   "options": {
+    "A": "pressurize the government",
+    "B": "remain in the opposition",
+    "C": "control the government",
+    "D": "ensure fair play in business"
+   },
+   "answer": "C",
+   "explanation": "The main aim of a political party is to win and control the government.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 22,
+   "text": "A manifesto can be defined as the",
+   "options": {
+    "A": "opportunity to form a political party",
+    "B": "proposed programmes of a political party",
+    "C": "policy of a political party in power",
+    "D": "power to rule the masses"
+   },
+   "answer": "B",
+   "explanation": "A manifesto sets out a party's proposed programmes.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 23,
+   "text": "Which of the following exists in a one - party state?",
+   "options": {
+    "A": "Only the workers party is allowed to exist",
+    "B": "Only the students' party is allowed to exist",
+    "C": "Elections to the legislature are held at the party's conference",
+    "D": "The ruling party is the only legal party"
+   },
+   "answer": "D",
+   "explanation": "In a one-party state the ruling party is the only legal party.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 24,
+   "text": "Which of the following party systems best represents all shades of opinions?",
+   "options": {
+    "A": "Multi-party",
+    "B": "Two -party",
+    "C": "One- party",
+    "D": "Elite- party"
+   },
+   "answer": "A",
+   "explanation": "A multi-party system gives room for all shades of opinion.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 25,
+   "text": "The practice of multi - party system in West Africa tends to promote",
+   "options": {
+    "A": "sectionalism and factionalism",
+    "B": "national integration",
+    "C": "social discrimination",
+    "D": "economic integration"
+   },
+   "answer": "B",
+   "explanation": "The key says a multi-party system promotes national integration.",
+   "topic": "Political parties and pressure groups",
+   "check": "Multi-party politics in West Africa has more often encouraged sectionalism and factionalism (A); the key gives national integration (B)."
+  },
+  {
+   "number": 26,
+   "text": "Franchise is the right to",
+   "options": {
+    "A": "express political views",
+    "B": "control the government",
+    "C": "vote and be voted for",
+    "D": "ensure good governance"
+   },
+   "answer": "C",
+   "explanation": "Franchise is the right to vote and be voted for.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 27,
+   "text": "The following are the aims of an election except that",
+   "options": {
+    "A": "a group sticks on to power",
+    "B": "there is accountability of the leaders",
+    "C": "there is a smooth change of government",
+    "D": "the people determine who rules"
+   },
+   "answer": "A",
+   "explanation": "Elections give accountability and peaceful change of government. Helping one group stay in power is not an aim.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 28,
+   "text": "Politics is practically demonstrated during",
+   "options": {
+    "A": "electioneering campaigns",
+    "B": "parliamentary debates",
+    "C": "formation of political parties",
+    "D": "inter-party consultative meetings"
+   },
+   "answer": "A",
+   "explanation": "Politics is seen most clearly during election campaigns.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 29,
+   "text": "An election held to fill a vacant post in the legislature due to the death or resignation of a member is called",
+   "options": {
+    "A": "run-off election",
+    "B": "electoral college",
+    "C": "by-election",
+    "D": "primary elections"
+   },
+   "answer": "C",
+   "explanation": "A by-election fills a seat left vacant by death or resignation.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 30,
+   "text": "Which of the following is a function of pressure groups?",
+   "options": {
+    "A": "Represent and protect the rich",
+    "B": "Protect the interest of government",
+    "C": "Serve as avenue for political victimization",
+    "D": "Provide forum for the ventilation of grievances"
+   },
+   "answer": "D",
+   "explanation": "Pressure groups give people a forum to air their grievances.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 31,
+   "text": "Public opinion is defined as the",
+   "options": {
+    "A": "aggregate views of the people",
+    "B": "sentiments of opposition parties",
+    "C": "consensus of the mass media",
+    "D": "reaction of pressure groups"
+   },
+   "answer": "A",
+   "explanation": "Public opinion is the combined views of the people on an issue.",
+   "topic": "Public opinion and the media"
+  },
+  {
+   "number": 32,
+   "text": "Public opinion on the performance of a government is best measured by",
+   "options": {
+    "A": "military strength",
+    "B": "general elections",
+    "C": "the mass media",
+    "D": "parliamentary debates"
+   },
+   "answer": "C",
+   "explanation": "The key gives the mass media as the best measure of public opinion.",
+   "topic": "Public opinion and the media",
+   "check": "Elections (B) are usually seen as the best measure of public opinion on a government's performance; the key gives the mass media (C)."
+  },
+  {
+   "number": 33,
+   "text": "The method in which a group of people are interviewed on a specific political issue is called",
+   "options": {
+    "A": "referendum",
+    "B": "individual speech",
+    "C": "individual writing",
+    "D": "opinion sampling"
+   },
+   "answer": "D",
+   "explanation": "Interviewing a sample of people on an issue is opinion sampling (an opinion poll).",
+   "topic": "Public opinion and the media"
+  },
+  {
+   "number": 34,
+   "text": "The Civil Service is an administrative institution of",
+   "options": {
+    "A": "the executive arm of government",
+    "B": "Public corporations",
+    "C": "Para - military organization",
+    "D": "a business enterprise"
+   },
+   "answer": "A",
+   "explanation": "The civil service is the administrative arm of the executive.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 35,
+   "text": "Which of the following is a feature of the civil service?",
+   "options": {
+    "A": "Disloloyalty",
+    "B": "Impartiality",
+    "C": "Political activism",
+    "D": "Temporary tenure"
+   },
+   "answer": "B",
+   "explanation": "Civil servants are impartial: they serve every government without favour.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 36,
+   "text": "The major source of local government revenue is",
+   "options": {
+    "A": "donations",
+    "B": "income from investments",
+    "C": "loans from finance institutions",
+    "D": "grants from the central authority"
+   },
+   "answer": "D",
+   "explanation": "Grants from the central government are the main source of local government revenue.",
+   "topic": "Local government"
+  },
+  {
+   "number": 37,
+   "text": "In the pre -colonial African political system, the functions of the kingmakers were performed by",
+   "options": {
+    "A": "Age grades",
+    "B": "Woman",
+    "C": "Council of elders",
+    "D": "Special people"
+   },
+   "answer": "A",
+   "explanation": "The key gives age grades.",
+   "topic": "Pre-colonial political systems",
+   "check": "Kingmaking was usually done by a council of elders or chiefs (C), such as the Oyomesi of Oyo; the key gives age grades (A)."
+  },
+  {
+   "number": 38,
+   "text": "Colonialism is defined as the",
+   "options": {
+    "A": "struggle against foreign domination",
+    "B": "political struggle for independence",
+    "C": "economic dependence on developed nations",
+    "D": "imposition of foreign rule on a territory"
+   },
+   "answer": "D",
+   "explanation": "Colonialism is the imposition of foreign rule on a territory.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 39,
+   "text": "'Casting vote' was one of the ways the Governor in British West Africa controlled the",
+   "options": {
+    "A": "Colonial treasurer",
+    "B": "Colonial secretary",
+    "C": "Native authority",
+    "D": "Legislative council"
+   },
+   "answer": "D",
+   "explanation": "The Governor presided over the legislative council and used his casting vote to control it.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 40,
+   "text": "The French policy of assimilation was based on the assumption that African culture was",
+   "options": {
+    "A": "expensive",
+    "B": "inferror",
+    "C": "unpopular",
+    "D": "superior"
+   },
+   "answer": "B",
+   "explanation": "Assimilation assumed African culture was inferior to French culture.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 41,
+   "text": "The administrative structure adopted in the French colonial territories was",
+   "options": {
+    "A": "more of a centralized administration",
+    "B": "focused mainly on traditional rulers",
+    "C": "favourable to the African age grades",
+    "D": "for the development of African culture"
+   },
+   "answer": "A",
+   "explanation": "French colonies were run through a centralised administration.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 42,
+   "text": "The Pan -African Movements emerged as a result of",
+   "options": {
+    "A": "African cultural heritage",
+    "B": "European racial domination",
+    "C": "the formation of the African Union",
+    "D": "the growth of socialism in Europe"
+   },
+   "answer": "B",
+   "explanation": "Pan-Africanism grew as a reaction to European racial domination.",
+   "topic": "Nationalism and independence"
+  },
+  {
+   "number": 43,
+   "text": "Which of the following was the first print media used by nationalists to oppose colonialism in the British West Africa?",
+   "options": {
+    "A": "Daily News",
+    "B": "Daily Times",
+    "C": "West African pilot",
+    "D": "Guardian newspaper"
+   },
+   "answer": "C",
+   "explanation": "Nnamdi Azikiwe's West African Pilot (1937) was a leading nationalist paper against colonialism.",
+   "topic": "Nationalism and independence"
+  },
+  {
+   "number": 44,
+   "text": "One of the prominent West African nationalist leaders was",
+   "options": {
+    "A": "Kwane Nkrumah",
+    "B": "Jomo Kenyatta",
+    "C": "S. L. Akintola",
+    "D": "Sekou Tource"
+   },
+   "answer": "A",
+   "explanation": "Kwame Nkrumah led Ghana to independence. Kenyatta was East African.",
+   "topic": "Nationalism and independence"
+  },
+  {
+   "number": 45,
+   "text": "Which of the following cannot be altered by a military coup d'etat? The",
+   "options": {
+    "A": "constitution",
+    "B": "legal system",
+    "C": "legislature",
+    "D": "state"
+   },
+   "answer": "D",
+   "explanation": "A coup changes the government but not the state itself.",
+   "topic": "Military rule"
+  },
+  {
+   "number": 46,
+   "text": "Laws promulgated by a military government are called",
+   "options": {
+    "A": "bills",
+    "B": "acts",
+    "C": "decress",
+    "D": "proclamations"
+   },
+   "answer": "C",
+   "explanation": "Military governments make laws by decree.",
+   "topic": "Military rule"
+  },
+  {
+   "number": 47,
+   "text": "The origin of the Commonwealth of Nations can be traced to",
+   "options": {
+    "A": "colonial ties",
+    "B": "world economic order",
+    "C": "equality of states",
+    "D": "sovereignty of states"
+   },
+   "answer": "A",
+   "explanation": "The Commonwealth grew out of colonial ties with Britain.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 49,
+   "text": "The first black African to hold the position of UN Secretary-General was",
+   "options": {
+    "A": "Salim Ahmed Salirn",
+    "B": "Kofi Annan",
+    "C": "Emeka Anyaoku",
+    "D": "Nelson Mandela"
+   },
+   "answer": "B",
+   "explanation": "Kofi Annan of Ghana was the first black African UN Secretary-General (1997).",
+   "topic": "International organisations"
+  },
+  {
+   "number": 50,
+   "text": "The Secretary-General of the United Nations Organization (UNO) is appointed for a period of",
+   "options": {
+    "A": "there years",
+    "B": "five years",
+    "C": "Seven years",
+    "D": "nine years"
+   },
+   "answer": "B",
+   "explanation": "The UN Secretary-General serves a five-year term.",
+   "topic": "International organisations"
+  }
+ ]
+}

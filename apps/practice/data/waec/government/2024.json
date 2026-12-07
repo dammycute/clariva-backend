@@ -1,0 +1,659 @@
+{
+ "exam": "waec",
+ "subject": "Government",
+ "year": 2024,
+ "source": "myschool.ng WAEC Government",
+ "questions": [
+  {
+   "number": 1,
+   "text": "The ultimate source of power and authority which sets the state apart from other forms of political organisations is referred to as",
+   "options": {
+    "A": "constitutionalism",
+    "B": "checks and balances",
+    "C": "rule of law",
+    "D": "sovereignty"
+   },
+   "answer": "D",
+   "explanation": "Sovereignty is the supreme power that sets the state apart from other organisations.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 2,
+   "text": "The institution through which leaders exercise power to make and enforce laws is the",
+   "options": {
+    "A": "government",
+    "B": "judiciary",
+    "C": "political party",
+    "D": "security agency"
+   },
+   "answer": "A",
+   "explanation": "Leaders make and enforce laws through government.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 3,
+   "text": "The fundamental principles by which a state is ordered and governed are usually outlined in a",
+   "options": {
+    "A": "bill",
+    "B": "constitution",
+    "C": "parliamentary proceedings",
+    "D": "state manual"
+   },
+   "answer": "B",
+   "explanation": "A constitution sets out the fundamental principles of a state.",
+   "topic": "Constitutions"
+  },
+  {
+   "number": 4,
+   "text": "Which one among the following factors greatly restrains the government in a democratic society?",
+   "options": {
+    "A": "Consent of the governed",
+    "B": "Consent of the civil society organisation",
+    "C": "Ideology of the party",
+    "D": "Parliamentary debates"
+   },
+   "answer": "A",
+   "explanation": "In a democracy, government is restrained by the consent of the governed.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 5,
+   "text": "The following factors are challenges faced by the judiciary under the doctrine of Separation of Powers except",
+   "options": {
+    "A": "appointment of judges",
+    "B": "financial autonomy",
+    "C": "removal of judges from office",
+    "D": "poor legal infrastructure"
+   },
+   "answer": "D",
+   "explanation": "Appointment, removal and funding affect judicial independence. Poor legal infrastructure is not a separation-of-powers issue.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 6,
+   "text": "Accountability in constitutional democracy is best enforced through a system of",
+   "options": {
+    "A": "checks and balances",
+    "B": "civil society organisations",
+    "C": "subversion of the law",
+    "D": "selection of the right leaders"
+   },
+   "answer": "A",
+   "explanation": "Checks and balances enforce accountability.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 7,
+   "text": "The application of the common principles that are important to improve decision-making processes and ultimately strengthen democracy and improve social and economic development is best described as",
+   "options": {
+    "A": "fundamental human rights",
+    "B": "good governance",
+    "C": "separation of powers",
+    "D": "social democracy"
+   },
+   "answer": "B",
+   "explanation": "Good governance applies principles that improve decision making and development.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 8,
+   "text": "One of the reasons for having two legislative chambers in the governance structure of a country is to ensure the",
+   "options": {
+    "A": "executive is kept under check and control",
+    "B": "powers of the lower chamber is suppressed",
+    "C": "strict control of the affairs of the state",
+    "D": "thorough scrutiny of legislation"
+   },
+   "answer": "D",
+   "explanation": "A second chamber ensures thorough scrutiny of laws.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 9,
+   "text": "Which one of the following factors has contributed largely to the weakened and poor performance of state institutions in most West African States?",
+   "options": {
+    "A": "corruption",
+    "B": "globalisation",
+    "C": "low remuneration and wages",
+    "D": "weak institutional memory"
+   },
+   "answer": "A",
+   "explanation": "Corruption has weakened state institutions most.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 10,
+   "text": "One of the paramount roles to play as a citizen in sustaining the democratic system of governance is to",
+   "options": {
+    "A": "avoid criticism of government",
+    "B": "play the partisan card",
+    "C": "pray for a good leader",
+    "D": "register and vote in elections"
+   },
+   "answer": "D",
+   "explanation": "Citizens sustain democracy by registering and voting.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 11,
+   "text": "The responsibility of citizens towards nation-building is to",
+   "options": {
+    "A": "encourage civil disobedience in the face of hardship",
+    "B": "participate and contribute to decision making",
+    "C": "stampede government policies and programmes",
+    "D": "boycott and withdraw services to the state"
+   },
+   "answer": "B",
+   "explanation": "Citizens build the nation by taking part in decision making.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 12,
+   "text": "By competing in general elections, political parties ultimately offer citizens",
+   "options": {
+    "A": "a choice in government",
+    "B": "automatic membership of a party",
+    "C": "opportunity to be extremely to one party",
+    "D": "opportunity to vilify the government"
+   },
+   "answer": "A",
+   "explanation": "Parties competing in elections give citizens a choice of government.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 13,
+   "text": "Public opinion is an essential element in a democracy because it can act as a",
+   "options": {
+    "A": "check on leadership and government activities",
+    "B": "mouthpiece for the opposition only",
+    "C": "news outlet for the media and government only",
+    "D": "propaganda tool for the government at all material times"
+   },
+   "answer": "A",
+   "explanation": "Public opinion checks leaders and government.",
+   "topic": "Public opinion and the media"
+  },
+  {
+   "number": 14,
+   "text": "The media serve a useful purpose in a democracy by",
+   "options": {
+    "A": "connecting the government and the people",
+    "B": "ensuring government plays to their dictates",
+    "C": "assisting in the formation of political parties",
+    "D": "manipulating political leaders in government"
+   },
+   "answer": "A",
+   "explanation": "The media connects government and people.",
+   "topic": "Public opinion and the media"
+  },
+  {
+   "number": 15,
+   "text": "One of the pivotal roles played by pressure groups in a functioning democracy is the",
+   "options": {
+    "A": "implementation of public policy by them",
+    "B": "influence on public policy decisions",
+    "C": "trumpeting of good deeds of a government always",
+    "D": "blackmailing of the government to act in their favour"
+   },
+   "answer": "B",
+   "explanation": "Pressure groups influence public policy.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 16,
+   "text": "Promoting electoral integrity is the crucial function of which institution of state?",
+   "options": {
+    "A": "the civil society organisations",
+    "B": "executive arm of government",
+    "C": "electoral management body",
+    "D": "security services"
+   },
+   "answer": "C",
+   "explanation": "The electoral management body promotes electoral integrity.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 17,
+   "text": "These rights which are explicitly protected by the Constitution are referred to as",
+   "options": {
+    "A": "checks and balances",
+    "B": "constitutional clauses",
+    "C": "entrenched clauses",
+    "D": "separation of powers"
+   },
+   "answer": "C",
+   "explanation": "Rights protected by special amendment rules are entrenched clauses.",
+   "topic": "Constitutions"
+  },
+  {
+   "number": 18,
+   "text": "Constitutionally, the local government administration is controlled by the state through",
+   "options": {
+    "A": "administrators",
+    "B": "legislation",
+    "C": "native laws",
+    "D": "state bureau"
+   },
+   "answer": "B",
+   "explanation": "The state controls local government through legislation.",
+   "topic": "Local government"
+  },
+  {
+   "number": 19,
+   "text": "Which state institution is referred to as the bureaucratic wing responsible for the running of government offices, agencies and departments?",
+   "options": {
+    "A": "Bureau of National Affairs",
+    "B": "Civil Service",
+    "C": "Controller of state services",
+    "D": "Public services board"
+   },
+   "answer": "B",
+   "explanation": "The civil service runs government offices and agencies.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 20,
+   "text": "The local government administration in many West African countries is faced with a myriad of problems one of which is",
+   "options": {
+    "A": "employment retention",
+    "B": "illiterate traditional authorities",
+    "C": "unavailability of land",
+    "D": "weak institution"
+   },
+   "answer": "A",
+   "explanation": "The key gives employment retention.",
+   "topic": "Local government",
+   "check": "A weak institution (D) is the usual problem named for local government; the key gives \"employment retention\" (A)."
+  },
+  {
+   "number": 21,
+   "text": "One of the following options does not pass as a means of ensuring the independence of the judiciary which is",
+   "options": {
+    "A": "immunity from prosecution",
+    "B": "promotion on merit",
+    "C": "security of tenure",
+    "D": "salary determined by the executive"
+   },
+   "answer": "D",
+   "explanation": "Salaries fixed by the executive would weaken judicial independence.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 22,
+   "text": "As part of its constitutional mandate, the Public Service Commission operates to",
+   "options": {
+    "A": "appoint the head of the commission",
+    "B": "carry out the order of the presidency only",
+    "C": "recruit high ranking personnel for the civil service",
+    "D": "review salaries and allowances of staff of the executive only"
+   },
+   "answer": "C",
+   "explanation": "The Public Service Commission recruits senior civil servants.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 23,
+   "text": "The impartiality of the civil servants is important to the governance structure because they work for the interest of the",
+   "options": {
+    "A": "bureaucrat",
+    "B": "executive",
+    "C": "presidency",
+    "D": "state"
+   },
+   "answer": "D",
+   "explanation": "Civil servants work for the state, not a party.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 24,
+   "text": "Which one of the following cannot be considered as a factor that influences the delimitation of a country into constituencies?",
+   "options": {
+    "A": "administrative convenience",
+    "B": "geographical proximity",
+    "C": "historical experience",
+    "D": "political socialisation"
+   },
+   "answer": "D",
+   "explanation": "Delimitation considers convenience, geography and history, not political socialisation.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 25,
+   "text": "A type of constitution suitable for the governance of a federal state is a",
+   "options": {
+    "A": "flexible constitution",
+    "B": "rigid constitution",
+    "C": "republican constitution",
+    "D": "parliamentary constitution"
+   },
+   "answer": "B",
+   "explanation": "A federation needs a rigid constitution.",
+   "topic": "Constitutions"
+  },
+  {
+   "number": 26,
+   "text": "A set of principles enshrined in a constitution that guide the government in making laws and policies for the welfare of the people is referred to as",
+   "options": {
+    "A": "directive principle of state policy",
+    "B": "constitutional provisions",
+    "C": "Human Rights and Administrative Justice",
+    "D": "edicts, customs and traditions"
+   },
+   "answer": "A",
+   "explanation": "Directive principles of state policy guide government in making laws for the people's welfare.",
+   "topic": "Constitutions"
+  },
+  {
+   "number": 27,
+   "text": "Which situation in a democratic state can create an environment where military intervention is perceived as the only option to restore order, protect the population or address grievances?",
+   "options": {
+    "A": "boycott of elections",
+    "B": "economic crises",
+    "C": "political crises",
+    "D": "youth unemployent"
+   },
+   "answer": "C",
+   "explanation": "Political crises are often used to justify military intervention.",
+   "topic": "Military rule"
+  },
+  {
+   "number": 28,
+   "text": "Despite the many challenges bedevilling the Economic Community of West African States (ECOWAS), it has managed over the years in promoting",
+   "options": {
+    "A": "collective will against globalisation",
+    "B": "trade tariffs and self-reliance",
+    "C": "regional integration and cooperation"
+   },
+   "answer": "C",
+   "explanation": "ECOWAS has promoted regional integration and cooperation.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 29,
+   "text": "One of the reasons for which the United Nations (UN) is considered as the only influential world body is the fact that it",
+   "options": {
+    "A": "plays a crucial role in international diplomacy",
+    "B": "supports the war mission of member countries",
+    "C": "influences regime change by supporting the opposition",
+    "D": "withholds humanitarian support to military regimes"
+   },
+   "answer": "A",
+   "explanation": "The UN plays a central role in international diplomacy.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 30,
+   "text": "The African Union (AU) aims at ensuring the following developments in member countries except for",
+   "options": {
+    "A": "equal distribution of wealth",
+    "B": "governance and democracy",
+    "C": "peace and security",
+    "D": "social development"
+   },
+   "answer": "B",
+   "explanation": "The key gives governance and democracy as not an AU aim.",
+   "topic": "International organisations",
+   "check": "Governance and democracy are AU aims; equal distribution of wealth (A) is not. The key gives B."
+  },
+  {
+   "number": 31,
+   "text": "The Commonwealth of Nations concerns itself with one of the following activities in member countries which is",
+   "options": {
+    "A": "assisting in the overthrow of unpopular government",
+    "B": "conducting elections in member countries",
+    "C": "operating the financial sector of poor countries",
+    "D": "promotion of peace and security"
+   },
+   "answer": "D",
+   "explanation": "The Commonwealth promotes peace and security.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 32,
+   "text": "The African Union (AU) aims to promote gender equality and women's empowerment through the strategic framework organ of the",
+   "options": {
+    "A": "African Peer Review Mechanism (APRM)",
+    "B": "African Development Bank (ADB)",
+    "C": "New Partnership for Africa's Development (NEPAD)",
+    "D": "Specialised Commission of Women Empowerment (SCWE)"
+   },
+   "answer": "D",
+   "explanation": "The key gives a specialised commission on women's empowerment.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 33,
+   "text": "What encompasses a range of diplomatic, political, economic and security decisions and actions that a state embarks on to protect and promote sovereignty on the global stage?",
+   "options": {
+    "A": "Alliances",
+    "B": "Foreign policy",
+    "C": "National interest",
+    "D": "constitutionalism"
+   },
+   "answer": "B",
+   "explanation": "Foreign policy covers the decisions a state takes to protect itself abroad.",
+   "topic": "Foreign policy"
+  },
+  {
+   "number": 34,
+   "text": "What colonial policy worked against the sovereign power and authority and the traditional political authority and institutions?",
+   "options": {
+    "A": "Crown Colony Edict",
+    "B": "Expatriate Edict",
+    "C": "Indirect Rule",
+    "D": "Protectorate Colony Edict"
+   },
+   "answer": "A",
+   "explanation": "Under the crown colony system Britain ruled directly, setting aside the authority of traditional rulers. Indirect rule worked through them.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 35,
+   "text": "The surge in nationalism and its related activities was fueled by oppressive colonial experiences and",
+   "options": {
+    "A": "partition of West African territories",
+    "B": "the strong desire for civilisation",
+    "C": "ideology and activities of Pan-Africanism",
+    "D": "monopoly of mineral resources and land degradation"
+   },
+   "answer": "C",
+   "explanation": "Pan-Africanism fuelled nationalism.",
+   "topic": "Nationalism and independence"
+  },
+  {
+   "number": 36,
+   "text": "Which institution of state enables different groups and interests to be represented as well as actively participate in the political space?",
+   "options": {
+    "A": "Advocate Groups",
+    "B": "Democracy",
+    "C": "Judiciary",
+    "D": "Political party"
+   },
+   "answer": "D",
+   "explanation": "Political parties let groups take part in politics.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 37,
+   "text": "Nationalism played a crucial role in the struggle for independence in West Africa by way of fostering a sense of community among the people and",
+   "options": {
+    "A": "abhorrence of the Western style of governance",
+    "B": "civil disobedience and the killings of white officials",
+    "C": "dismantling of artificial borders",
+    "D": "political consciousness"
+   },
+   "answer": "D",
+   "explanation": "Nationalism raised political consciousness.",
+   "topic": "Nationalism and independence"
+  },
+  {
+   "number": 38,
+   "text": "The Crown Colony policy introduced some progressive institutions of governance in West Africa such as the",
+   "options": {
+    "A": "creation of the rigid class system",
+    "B": "education of the traditional rulers",
+    "C": "introduction of the Western legal system",
+    "D": "introduction of military academy"
+   },
+   "answer": "C",
+   "explanation": "Crown colony rule introduced the Western legal system.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 39,
+   "text": "The following influential nationalist leaders contributed significantly to shaping the political destiny and nation-states of West Africa except",
+   "options": {
+    "A": "Dawda Kairaba Jawara",
+    "B": "Kwame Nkrumah",
+    "C": "Nnamdi Azikwe",
+    "D": "Oliver Tambo"
+   },
+   "answer": "D",
+   "explanation": "Oliver Tambo was a South African leader, not West African.",
+   "topic": "Nationalism and independence"
+  },
+  {
+   "number": 40,
+   "text": "Diplomacy plays a vital role in shaping the interactions between states and by extension maintaining",
+   "options": {
+    "A": "bipolar world",
+    "B": "global stability",
+    "C": "power blocks",
+    "D": "unipolar world"
+   },
+   "answer": "B",
+   "explanation": "Diplomacy helps maintain global stability.",
+   "topic": "Foreign policy"
+  },
+  {
+   "number": 41,
+   "text": "Military rule does not only pose a threat to democracy but also to",
+   "options": {
+    "A": "fundamental human rights",
+    "B": "national borders",
+    "C": "nationalism and patriotism",
+    "D": "state sovereignty"
+   },
+   "answer": "A",
+   "explanation": "Military rule threatens fundamental human rights.",
+   "topic": "Military rule"
+  },
+  {
+   "number": 42,
+   "text": "The following constitute the key features of most independent constitutions in West African States except",
+   "options": {
+    "A": "nationalist leaders became army commanders",
+    "B": "democratic principles of governance",
+    "C": "national unity and diversity",
+    "D": "socio-economic rights and development"
+   },
+   "answer": "A",
+   "explanation": "Independence constitutions did not make nationalist leaders army commanders.",
+   "topic": "Constitutional development"
+  },
+  {
+   "number": 43,
+   "text": "The grave effect of the French Colonial Policy of Assimilation in her West African Colonies was the",
+   "options": {
+    "A": "aggressive development of nationalism",
+    "B": "shortfall in the essential needs of the colonies",
+    "C": "slow pace in their political fortunes",
+    "D": "waging war on neighbouring colonial territories"
+   },
+   "answer": "C",
+   "explanation": "Assimilation slowed political progress in French colonies.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 44,
+   "text": "The British Colonial policy in her West African territories was marked by the following strategies and structures except",
+   "options": {
+    "A": "divide and rule",
+    "B": "economic exploitation",
+    "C": "indirect rule",
+    "D": "investments in the colonies"
+   },
+   "answer": "D",
+   "explanation": "British policy used divide and rule, exploitation and indirect rule, with little investment.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 45,
+   "text": "Globalisation impacts the development and progress of West African States by way of",
+   "options": {
+    "A": "manipulation of economics of states",
+    "B": "propping of regimes",
+    "C": "protecting state sovereignty",
+    "D": "technology transfer"
+   },
+   "answer": "D",
+   "explanation": "Globalisation brings technology transfer.",
+   "topic": "Foreign policy"
+  },
+  {
+   "number": 46,
+   "text": "Power, authority, legitimacy and sovereignty are described in the study of government as what?",
+   "options": {
+    "A": "Basic Concepts and Principles",
+    "B": "Constitutionalism and Meanings",
+    "C": "Principles and Structures",
+    "D": "Structure of Governance"
+   },
+   "answer": "A",
+   "explanation": "Power, authority, legitimacy and sovereignty are basic concepts of government.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 47,
+   "text": "A government with corrupt rulers who use their power to exploit the people and natural resources of their own territory to extend their personal wealth and political power is described as",
+   "options": {
+    "A": "autocracy",
+    "B": "capitalism",
+    "C": "kleptocracy",
+    "D": "oligarchy"
+   },
+   "answer": "C",
+   "explanation": "Kleptocracy is rule by thieves who loot the state.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 48,
+   "text": "In what way can the local government system assist in national development? By",
+   "options": {
+    "A": "aligning local efforts with broader national goals",
+    "B": "depending on the central government for basic needs and development",
+    "C": "encouraging youth movement to the industrial centres",
+    "D": "ensuring only top-bottom policies of government are supported"
+   },
+   "answer": "A",
+   "explanation": "Local government aligns local efforts with national goals.",
+   "topic": "Local government"
+  },
+  {
+   "number": 49,
+   "text": "The perceived perennial problem of the United Nations (UN) since its inception is the",
+   "options": {
+    "A": "Directive Principles of State Policy",
+    "B": "deep-seated diversity among member states",
+    "C": "nature of political leaders and their ages",
+    "D": "poor constitutional provisions of member states"
+   },
+   "answer": "B",
+   "explanation": "Deep diversity among members has troubled the UN.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 50,
+   "text": "For the executive to enjoy the goodwill of the people in a democratic state, it must adhere to the tenets of",
+   "options": {
+    "A": "the Council of State",
+    "B": "exercise of unrestrained power",
+    "C": "laissez-faire government",
+    "D": "political equality"
+   },
+   "answer": "D",
+   "explanation": "The executive keeps goodwill by respecting political equality.",
+   "topic": "Basic concepts"
+  }
+ ]
+}

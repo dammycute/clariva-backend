@@ -1,0 +1,646 @@
+{
+ "exam": "waec",
+ "subject": "Government",
+ "year": 2016,
+ "source": "myschool.ng WAEC Government",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Government refers to all the following except",
+   "options": {
+    "A": "an academic field of study",
+    "B": "an organized group of people that formulate policies",
+    "C": "a process of making and enforcing laws",
+    "D": "an institution made up of people with common interest"
+   },
+   "answer": "D",
+   "explanation": "Government means a field of study, a group that makes policy, and the process of ruling. A group with common interests is a pressure group or association, not government.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 2,
+   "text": "All the following are experienced by a community without government except",
+   "options": {
+    "A": "insecurity",
+    "B": "planned development",
+    "C": "lawlessness",
+    "D": "political anarchy"
+   },
+   "answer": "B",
+   "explanation": "A community without government suffers insecurity, lawlessness and anarchy. Planned development needs a government.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 3,
+   "text": "As an academic field the study of government does not include",
+   "options": {
+    "A": "Political economy",
+    "B": "Comparative politics",
+    "C": "Public administration",
+    "D": "Ecological interaction"
+   },
+   "answer": "D",
+   "explanation": "Ecological interaction belongs to biology and geography, not to the study of government.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 4,
+   "text": "Which of the following systems of government is authoritarian in nature?",
+   "options": {
+    "A": "Capitalist system",
+    "B": "Fascism",
+    "C": "Republicanism",
+    "D": "Constitutional monarchy"
+   },
+   "answer": "B",
+   "explanation": "Fascism is authoritarian: one leader and one party control the state.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 5,
+   "text": "The system that allows the opposition to participate in governance is",
+   "options": {
+    "A": "dictatorial",
+    "B": "collectivism",
+    "C": "aristocratic",
+    "D": "democratic"
+   },
+   "answer": "D",
+   "explanation": "Democracy allows the opposition to take part in governance.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 6,
+   "text": "Which of the following hinders the establishment of a representative government in a state?",
+   "options": {
+    "A": "Mass illiteracy",
+    "B": "Existence of pressure groups",
+    "C": "Vibrant political culture",
+    "D": "Independent electoral commission"
+   },
+   "answer": "A",
+   "explanation": "Mass illiteracy makes it hard for people to take part in representative government.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 7,
+   "text": "Which of the following is not an attribute of a state?",
+   "options": {
+    "A": "Definite territory",
+    "B": "Population",
+    "C": "Government",
+    "D": "Common language"
+   },
+   "answer": "D",
+   "explanation": "A state needs territory, population, government and sovereignty. A common language is not required.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 8,
+   "text": "In a democracy political sovereignty is vested in the",
+   "options": {
+    "A": "judges",
+    "B": "people",
+    "C": "legislature",
+    "D": "executive"
+   },
+   "answer": "B",
+   "explanation": "In a democracy political sovereignty belongs to the people.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 9,
+   "text": "According to Charles Montesquieu, the theory of separation of powers is to prevent",
+   "options": {
+    "A": "influence",
+    "B": "authority",
+    "C": "power",
+    "D": "arbitrariness"
+   },
+   "answer": "D",
+   "explanation": "Montesquieu's separation of powers aims to prevent arbitrary rule.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 10,
+   "text": "Decentralisation is a common feature of",
+   "options": {
+    "A": "totalitarian system of government",
+    "B": "federal system of government",
+    "C": "unitary system of government",
+    "D": "fascist system"
+   },
+   "answer": "B",
+   "explanation": "Federal systems decentralise power to the component units.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 11,
+   "text": "Bye-laws are made through",
+   "options": {
+    "A": "delegated legislation",
+    "B": "executive instrument",
+    "C": "presidential order",
+    "D": "emergency power"
+   },
+   "answer": "A",
+   "explanation": "Bye-laws are made by local authorities under powers delegated to them: delegated legislation.",
+   "topic": "Local government"
+  },
+  {
+   "number": 12,
+   "text": "Power is transformed into legal authority through",
+   "options": {
+    "A": "force",
+    "B": "prayers",
+    "C": "influence",
+    "D": "legitimacy"
+   },
+   "answer": "D",
+   "explanation": "Power becomes lawful authority through legitimacy.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 13,
+   "text": "Conventions are mostly used by states that have",
+   "options": {
+    "A": "a large number of illiterates",
+    "B": "a lot of people not interested in political activities",
+    "C": "unwritten constitution",
+    "D": "rigid constitution"
+   },
+   "answer": "C",
+   "explanation": "Countries with unwritten constitutions, such as Britain, rely heavily on conventions.",
+   "topic": "Constitutions"
+  },
+  {
+   "number": 14,
+   "text": "One advantage of a flexible constitution is that it",
+   "options": {
+    "A": "can lead to dictatorship",
+    "B": "can easily be manipulated",
+    "C": "is best suited for a federation",
+    "D": "can be amended by a simple majority"
+   },
+   "answer": "D",
+   "explanation": "A flexible constitution can be amended by a simple majority, which makes change easy when needed.",
+   "topic": "Constitutions"
+  },
+  {
+   "number": 15,
+   "text": "A constitution that requires complicated procedure for its amendment is",
+   "options": {
+    "A": "rigid",
+    "B": "flexible",
+    "C": "written",
+    "D": "unwritten"
+   },
+   "answer": "A",
+   "explanation": "A rigid constitution needs a special, complicated procedure to amend.",
+   "topic": "Constitutions"
+  },
+  {
+   "number": 16,
+   "text": "The official who enforces discipline among members of his party in parliament is the",
+   "options": {
+    "A": "majority leader",
+    "B": "minority leader",
+    "C": "clerk of the House",
+    "D": "chief whip"
+   },
+   "answer": "D",
+   "explanation": "The chief whip enforces party discipline in parliament.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 17,
+   "text": "When an action of the executive is declared ultra-vires, it is a control exercised by the",
+   "options": {
+    "A": "public",
+    "B": "minister",
+    "C": "judiciary",
+    "D": "parliament"
+   },
+   "answer": "C",
+   "explanation": "The courts declare executive actions ultra vires: judicial control.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 18,
+   "text": "In a presidential system of government, the president can constitutionally be removed from the office through",
+   "options": {
+    "A": "persuasion",
+    "B": "impeachment",
+    "C": "coup d' etat",
+    "D": "vote -of-no- confidence"
+   },
+   "answer": "B",
+   "explanation": "A president can be lawfully removed through impeachment.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 19,
+   "text": "One of the features of an absolute monarch is that the ruler",
+   "options": {
+    "A": "is elected by the electorate",
+    "B": "has a definite tenure of office",
+    "C": "is elected by the representatives of the people",
+    "D": "wields the supreme power in a state"
+   },
+   "answer": "D",
+   "explanation": "An absolute monarch holds supreme power in the state.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 20,
+   "text": "A notable feature of cabinet system of government is",
+   "options": {
+    "A": "collective responsibility",
+    "B": "the separation of powers",
+    "C": "violation of human rights",
+    "D": "impeachment of the executive"
+   },
+   "answer": "A",
+   "explanation": "Collective responsibility of the cabinet is a feature of the cabinet (parliamentary) system.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 21,
+   "text": "All the following are the conditions for the adoption of federalism except",
+   "options": {
+    "A": "size",
+    "B": "defence",
+    "C": "population",
+    "D": "homogeneity"
+   },
+   "answer": "D",
+   "explanation": "Federalism suits large, diverse countries. Homogeneity, being alike, is a reason for a unitary system instead.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 22,
+   "text": "The privileged citizens enjoyed in a country irrespective of sex, tribe or creed is",
+   "options": {
+    "A": "right",
+    "B": "constitution",
+    "C": "manifesto",
+    "D": "franchise"
+   },
+   "answer": "A",
+   "explanation": "Rights are privileges every citizen enjoys whatever their sex, tribe or creed.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 23,
+   "text": "The judicial order requiring a detained person to be brought before a judge is the writ of",
+   "options": {
+    "A": "Habeas corpus",
+    "B": "Mandamus",
+    "C": "Prohibition",
+    "D": "Certiorari"
+   },
+   "answer": "A",
+   "explanation": "Habeas corpus orders that a detained person be brought before a judge.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 24,
+   "text": "A political party can contest and win a widely accepted election if it has",
+   "options": {
+    "A": "the ability to rig election",
+    "B": "intolerant attitude to oppositions",
+    "C": "a broad-based membership",
+    "D": "the support of very wealthy politicians"
+   },
+   "answer": "C",
+   "explanation": "A party with a broad-based membership can win a widely accepted election.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 25,
+   "text": "Political parties aim at all the following except",
+   "options": {
+    "A": "contesting elections",
+    "B": "forming a government",
+    "C": "organizing general elections",
+    "D": "educating the electorate politically"
+   },
+   "answer": "C",
+   "explanation": "Elections are organised by the electoral commission, not by political parties.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 26,
+   "text": "Which of the following is not a means through which political parties reach the populace?",
+   "options": {
+    "A": "Posters",
+    "B": "newspapers",
+    "C": "schools",
+    "D": "the internet"
+   },
+   "answer": "C",
+   "explanation": "Parties use posters, newspapers and the internet. Schools are not used for party campaigns.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 27,
+   "text": "An association whose ultimate aim is to influence government policies is known as",
+   "options": {
+    "A": "civil service",
+    "B": "pressure group",
+    "C": "political party",
+    "D": "public corporation"
+   },
+   "answer": "B",
+   "explanation": "A pressure group aims to influence government policy.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 28,
+   "text": "Membership of pressure groups is usually limited because they",
+   "options": {
+    "A": "pursue specific and narrow objectives",
+    "B": "promote other people's interests",
+    "C": "do not have dynamic leadership",
+    "D": "promote the interest of the government"
+   },
+   "answer": "A",
+   "explanation": "Pressure groups pursue narrow, specific aims, so their membership is limited.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 29,
+   "text": "Elections are conducted to",
+   "options": {
+    "A": "provide permanent employment for the people",
+    "B": "make the people choose their leaders",
+    "C": "known the number of people in a country",
+    "D": "know the social amenities in the community"
+   },
+   "answer": "B",
+   "explanation": "Elections let people choose their leaders.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 30,
+   "text": "Suffrage is also known as",
+   "options": {
+    "A": "franchise",
+    "B": "plebiscite",
+    "C": "public opinion",
+    "D": "electoral college"
+   },
+   "answer": "A",
+   "explanation": "Suffrage is another word for franchise, the right to vote.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 31,
+   "text": "For an election to be fair and free Electoral Commission must be",
+   "options": {
+    "A": "ready to manipulate results",
+    "B": "ready to reject criticisms",
+    "C": "headed by a minister in the executive",
+    "D": "independent of other institutions of government"
+   },
+   "answer": "D",
+   "explanation": "A free and fair election needs an independent electoral commission.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 32,
+   "text": "Which of the following categories of people can vote in periodic elections?",
+   "options": {
+    "A": "Minors",
+    "B": "Aliens",
+    "C": "Lunatics",
+    "D": "Citizens"
+   },
+   "answer": "D",
+   "explanation": "Qualified citizens vote in elections; minors, aliens and lunatics cannot.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 33,
+   "text": "The anonymity of a civil servant means that he",
+   "options": {
+    "A": "is above the law of the land",
+    "B": "should take part in partisan politics",
+    "C": "receives neither praise nor blame publicly",
+    "D": "should be prosecuted for professional misconduct"
+   },
+   "answer": "C",
+   "explanation": "Anonymity means a civil servant receives neither public praise nor blame.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 34,
+   "text": "Which of the following functions is performed by the civil service?",
+   "options": {
+    "A": "Enactment of laws",
+    "B": "Settlement of disputes",
+    "C": "Appointment of ministers",
+    "D": "Implementation of policies"
+   },
+   "answer": "D",
+   "explanation": "The civil service implements government policies.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 35,
+   "text": "Public corporations are established to",
+   "options": {
+    "A": "make maximum profits",
+    "B": "help businessmen",
+    "C": "provide employment for defeated politicians",
+    "D": "provide utility services to the public at minimal cost"
+   },
+   "answer": "D",
+   "explanation": "Public corporations provide utility services to the public at low cost.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 36,
+   "text": "A minister controls public corporation by",
+   "options": {
+    "A": "provide the corporation's finances",
+    "B": "auditing the accounts of the corporation personally",
+    "C": "criticizing the corporation through the mass media",
+    "D": "ensuring the effective administration of the corporation"
+   },
+   "answer": "D",
+   "explanation": "The minister oversees a public corporation to ensure it is run effectively.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 37,
+   "text": "An institution of government that makes bye-laws is the",
+   "options": {
+    "A": "judiciary",
+    "B": "executive",
+    "C": "legislature",
+    "D": "local authorities"
+   },
+   "answer": "D",
+   "explanation": "Local authorities make bye-laws.",
+   "topic": "Local government"
+  },
+  {
+   "number": 38,
+   "text": "Local governments are created to",
+   "options": {
+    "A": "give more powers to the traditional rulers",
+    "B": "bring the government closer to the people",
+    "C": "make the people obey more of the local laws",
+    "D": "take over the functions of the central government"
+   },
+   "answer": "B",
+   "explanation": "Local governments bring government closer to the people.",
+   "topic": "Local government"
+  },
+  {
+   "number": 39,
+   "text": "Some pre-colonial West African governments were democratic because of the existence of",
+   "options": {
+    "A": "powerful traditional rulers",
+    "B": "age grades",
+    "C": "religious institutions",
+    "D": "checks and balances"
+   },
+   "answer": "D",
+   "explanation": "Systems like the Oyo empire were democratic because of checks and balances on the ruler.",
+   "topic": "Pre-colonial political systems"
+  },
+  {
+   "number": 40,
+   "text": "One of the measures introduced by indirect rule was",
+   "options": {
+    "A": "collection and keeping of taxes by the chiefs only",
+    "B": "not recognizing traditional institutions",
+    "C": "fixing and collection of taxes by British officials themselves",
+    "D": "exclusion of the educated elite from the colonial administration"
+   },
+   "answer": "D",
+   "explanation": "Indirect rule worked through chiefs and kept the educated elite out of the administration.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 41,
+   "text": "Which of the following policies was replaced by the French Policy of Association?",
+   "options": {
+    "A": "Apartheid",
+    "B": "Assimilation",
+    "C": "Indirect rule",
+    "D": "Frenchification"
+   },
+   "answer": "B",
+   "explanation": "The French replaced assimilation with association.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 42,
+   "text": "The appointment and deposition of chiefs by their people was a demand of the",
+   "options": {
+    "A": "Pan African Movements",
+    "B": "National Congress of British West Africa",
+    "C": "West African Students' Union",
+    "D": "West African Youth League"
+   },
+   "answer": "A",
+   "explanation": "The key gives the Pan-African movements.",
+   "topic": "Nationalism and independence",
+   "check": "The demand that chiefs be appointed and deposed by their own people was one of the 1920 demands of the National Congress of British West Africa (B). The key gives A."
+  },
+  {
+   "number": 43,
+   "text": "The desire for constitutional development in British West African Colonies was as a result of the",
+   "options": {
+    "A": "rigidity of the constitution",
+    "B": "desire of the British to review the constitution",
+    "C": "power of traditional rulers in British West Africa",
+    "D": "growing agitation of the people for political independence"
+   },
+   "answer": "D",
+   "explanation": "Growing agitation for independence pushed constitutional development in British West Africa.",
+   "topic": "Constitutional development"
+  },
+  {
+   "number": 44,
+   "text": "The following are features of military regimes except",
+   "options": {
+    "A": "respect for human rights",
+    "B": "suspension of the constitution",
+    "C": "rules by decrees and edicts",
+    "D": "curtailment of human rights"
+   },
+   "answer": "A",
+   "explanation": "Military regimes suspend the constitution, rule by decree and curtail rights; they do not respect human rights.",
+   "topic": "Military rule"
+  },
+  {
+   "number": 45,
+   "text": "Military regimes in West Africa have often made use of civilians because",
+   "options": {
+    "A": "only civilians can make decrees",
+    "B": "the soldiers are democratic",
+    "C": "civilians are part of the armed forces",
+    "D": "they need the experience of civilians in government"
+   },
+   "answer": "D",
+   "explanation": "Military regimes use civilians for their experience in government.",
+   "topic": "Military rule"
+  },
+  {
+   "number": 46,
+   "text": "One criticism levelled against the pre-independence political parties in West Africa was that some of them",
+   "options": {
+    "A": "did not possess credible programmes",
+    "B": "did not contribute to political development",
+    "C": "were not national in outlook",
+    "D": "were instruments of the colonial administration"
+   },
+   "answer": "C",
+   "explanation": "Many pre-independence parties were regional or ethnic, not national in outlook.",
+   "topic": "Nationalism and independence"
+  },
+  {
+   "number": 47,
+   "text": "Foreign policy is the",
+   "options": {
+    "A": "general principles that guide foreigners in a country",
+    "B": "policy made by a country during war",
+    "C": "policy made by a country in peace time",
+    "D": "general principles of a country in the conduct of international relations"
+   },
+   "answer": "D",
+   "explanation": "Foreign policy is the general principles a country follows in international relations.",
+   "topic": "Foreign policy"
+  },
+  {
+   "number": 48,
+   "text": "The Commonwealth of Nations was originally made up of",
+   "options": {
+    "A": "former Portuguese colonies in Africa",
+    "B": "former Spanish colonies in Africa",
+    "C": "independent nations formerly under British Empire",
+    "D": "France and her former colonies in West Africa"
+   },
+   "answer": "C",
+   "explanation": "The Commonwealth began with independent nations formerly in the British Empire.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 49,
+   "text": "Which of the following countries was not instrumental to the formation of the United Nations Organization (UNO)?",
+   "options": {
+    "A": "United States of America",
+    "B": "Britain",
+    "C": "Germany",
+    "D": "USSR"
+   },
+   "answer": "C",
+   "explanation": "The USA, Britain and the USSR led the founding of the UN; Germany was a defeated enemy.",
+   "topic": "International organisations"
+  }
+ ]
+}

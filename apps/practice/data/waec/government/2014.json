@@ -1,0 +1,646 @@
+{
+ "exam": "waec",
+ "subject": "Government",
+ "year": 2014,
+ "source": "myschool.ng WAEC Government",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Government protects the lives and property of the citizens of a state through the",
+   "options": {
+    "A": "courts and the police",
+    "B": "legislature and priseons",
+    "C": "ministers and the police",
+    "D": "customs and the police"
+   },
+   "answer": "A",
+   "explanation": "Government protects lives and property through the courts and the police.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 2,
+   "text": "Political power could be acquired through",
+   "options": {
+    "A": "persuaasion",
+    "B": "election",
+    "C": "sanction",
+    "D": "nomination"
+   },
+   "answer": "B",
+   "explanation": "In a democracy, political power is acquired through elections.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 3,
+   "text": "Which of the following countries in Africa practised socialism?",
+   "options": {
+    "A": "Nigeria",
+    "B": "Togo",
+    "C": "Tanzania",
+    "D": "Kenya"
+   },
+   "answer": "C",
+   "explanation": "Tanzania under Julius Nyerere practised African socialism (Ujamaa).",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 4,
+   "text": "Nazism was introduced by",
+   "options": {
+    "A": "Adolf Hitler",
+    "B": "Tsar Nichilas ll",
+    "C": "Karl Marx",
+    "D": "Mao-Tse-Tung"
+   },
+   "answer": "A",
+   "explanation": "Nazism was the ideology of Adolf Hitler in Germany.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 5,
+   "text": "The following are merits of separation of powers except",
+   "options": {
+    "A": "abuse of power",
+    "B": "freedom and liberty",
+    "C": "stable political system",
+    "D": "absence of dominance"
+   },
+   "answer": "A",
+   "explanation": "Separation of powers protects liberty and prevents abuse of power, so abuse of power is not one of its merits.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 6,
+   "text": "Which of the following is not a merits of checks and balances it?",
+   "options": {
+    "A": "prevents excessive use of power",
+    "B": "has respect for human rights",
+    "C": "encourages the use of veto power",
+    "D": "prevents dictatorship"
+   },
+   "answer": "C",
+   "explanation": "Checks and balances prevent excess power and dictatorship. Encouraging the use of the veto is not a merit.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 7,
+   "text": "Representative government is alternatively called",
+   "options": {
+    "A": "rule of law",
+    "B": "indirect democracy",
+    "C": "separation of powers",
+    "D": "classical democracy"
+   },
+   "answer": "B",
+   "explanation": "Representative government is indirect democracy: people rule through elected representatives.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 8,
+   "text": "A constitution is a",
+   "options": {
+    "A": "set of regulations and customs",
+    "B": "body of doctrine and principles",
+    "C": "set of principles and customs",
+    "D": "body of rules, regulations and conventions"
+   },
+   "answer": "D",
+   "explanation": "A constitution is a body of rules, regulations and conventions by which a state is governed.",
+   "topic": "Constitutions"
+  },
+  {
+   "number": 9,
+   "text": "A feature of rigid constitution is that it requires",
+   "options": {
+    "A": "amendment by the judiciary",
+    "B": "one-third majority for its amendment",
+    "C": "special amendment procedures",
+    "D": "the votes of electorate for its amendment"
+   },
+   "answer": "C",
+   "explanation": "A rigid constitution can only be amended through special procedures.",
+   "topic": "Constitutions"
+  },
+  {
+   "number": 10,
+   "text": "A characteristic of a federal system of government is that power is",
+   "options": {
+    "A": "shared between the central and unit governments",
+    "B": "shared between the component units of government",
+    "C": "held by the national government",
+    "D": "held by the state government"
+   },
+   "answer": "A",
+   "explanation": "In a federal system power is shared between the central and the unit governments.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 11,
+   "text": "In a federal system of government, education and health are examples of",
+   "options": {
+    "A": "separation of powers",
+    "B": "reserved powers",
+    "C": "concurrent powers",
+    "D": "exclusive powers"
+   },
+   "answer": "C",
+   "explanation": "Matters that both levels of government can handle, such as education and health, are concurrent powers.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 12,
+   "text": "Which of the following is not a function of judiciary?",
+   "options": {
+    "A": "settlement of disputes",
+    "B": "maintenance of law and order",
+    "C": "interpretation of law",
+    "D": "protection of right"
+   },
+   "answer": "B",
+   "explanation": "Maintaining law and order is the work of the executive and the police, not the judiciary.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 13,
+   "text": "Statutes are",
+   "options": {
+    "A": "bills passed by local governments",
+    "B": "laws passed by the judiciary",
+    "C": "bills passed by the executive",
+    "D": "laws passed by the parliament"
+   },
+   "answer": "D",
+   "explanation": "Statutes are laws passed by parliament.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 14,
+   "text": "Slander limits a citizen's freedom of",
+   "options": {
+    "A": "expression",
+    "B": "movement",
+    "C": "association",
+    "D": "religion"
+   },
+   "answer": "A",
+   "explanation": "Slander, false spoken statements, limits freedom of expression.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 15,
+   "text": "Which of the following bodies has the right to change the laws of the country? The",
+   "options": {
+    "A": "Judiciary",
+    "B": "Ombudsman",
+    "C": "Legislature",
+    "D": "Executive"
+   },
+   "answer": "C",
+   "explanation": "The legislature makes and changes the laws.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 16,
+   "text": "All the following are sources of revenue of a political party except",
+   "options": {
+    "A": "payment of dues",
+    "B": "donations",
+    "C": "custom duties",
+    "D": "fund raising"
+   },
+   "answer": "C",
+   "explanation": "Parties raise money from dues, donations and fund-raising. Customs duties go to the state.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 17,
+   "text": "Party manifesto is important in the following ways except to",
+   "options": {
+    "A": "evaluate the party",
+    "B": "limit choice",
+    "C": "attract people",
+    "D": "guide the party"
+   },
+   "answer": "B",
+   "explanation": "A manifesto attracts voters, guides the party and helps people judge it. It does not limit choice.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 18,
+   "text": "Coalition government can be defined as parties coming together",
+   "options": {
+    "A": "to appoint a leader",
+    "B": "to form a government",
+    "C": "with a common manifesto",
+    "D": "to oppose the government"
+   },
+   "answer": "B",
+   "explanation": "A coalition is formed when parties come together to form a government.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 19,
+   "text": "Which of the following West African countries practised a one-party system?",
+   "options": {
+    "A": "Benin",
+    "B": "Nigeria",
+    "C": "Ghana",
+    "D": "Liberia"
+   },
+   "answer": "C",
+   "explanation": "Ghana became a one-party state under Kwame Nkrumah in 1964.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 20,
+   "text": "In limited franchise, restriction on voting can be based on",
+   "options": {
+    "A": "height",
+    "B": "property",
+    "C": "strength",
+    "D": "exposure"
+   },
+   "answer": "B",
+   "explanation": "Limited franchise often restricted the vote to people who owned property.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 21,
+   "text": "Which of the following is a limitation to Universal Adult Suffrage?",
+   "options": {
+    "A": "Wealth",
+    "B": "Age",
+    "C": "Race",
+    "D": "Sex"
+   },
+   "answer": "B",
+   "explanation": "Even universal adult suffrage has an age limit: only adults can vote.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 22,
+   "text": "Which of the following is an example of a general election?",
+   "options": {
+    "A": "Bye-election",
+    "B": "Presidential election",
+    "C": "Local election",
+    "D": "Student union election"
+   },
+   "answer": "B",
+   "explanation": "A presidential election held across the whole country is a general election.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 23,
+   "text": "The purpose of an election is to",
+   "options": {
+    "A": "allow people to participate in choosing their leaders",
+    "B": "provide social amenities for the electorate",
+    "C": "give political education to the rich",
+    "D": "allow the counting of votes in public"
+   },
+   "answer": "A",
+   "explanation": "Elections let people take part in choosing their leaders.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 24,
+   "text": "Universal Adult Suffrage is popular because it",
+   "options": {
+    "A": "allows for equal political representation",
+    "B": "allows for greater political participation",
+    "C": "encourages a multi-party system",
+    "D": "ensures equal performance of all poltical parties"
+   },
+   "answer": "B",
+   "explanation": "Universal adult suffrage allows more people to take part in politics.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 25,
+   "text": "Which of the following is not a factor that promotes democratic electoral system?",
+   "options": {
+    "A": "poltical consciousness",
+    "B": "periodic election",
+    "C": "up-to-date electoral register",
+    "D": "popularity of the governor"
+   },
+   "answer": "D",
+   "explanation": "Political awareness, regular elections and an up-to-date register promote democratic elections. A governor's popularity does not.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 27,
+   "text": "A factor that could make elections to be free and fair is the",
+   "options": {
+    "A": "existence of dependent electoral commission",
+    "B": "adoption of a flexible consitution",
+    "C": "opportunity for people to vote twice",
+    "D": "registration of eligible voters"
+   },
+   "answer": "D",
+   "explanation": "Registering all eligible voters helps make elections free and fair.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 28,
+   "text": "The body responsible for conducting and supervising elections in West African countries is called",
+   "options": {
+    "A": "embudsman",
+    "B": "electoral commission",
+    "C": "election observers",
+    "D": "constituent assembly"
+   },
+   "answer": "B",
+   "explanation": "Elections are conducted by an electoral commission.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 29,
+   "text": "Which of the following is not an aim of pressure groups?",
+   "options": {
+    "A": "Contesting election",
+    "B": "Agitating for interests",
+    "C": "Influencing government decision",
+    "D": "Educating their members"
+   },
+   "answer": "A",
+   "explanation": "Pressure groups do not contest elections; political parties do.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 30,
+   "text": "Which of the following is not a problem of an electoral commission in West Africa?",
+   "options": {
+    "A": "Electoral malpractices",
+    "B": "Inadequate personnel",
+    "C": "Inadquate funds",
+    "D": "Registration of voters"
+   },
+   "answer": "B",
+   "explanation": "The key gives inadequate personnel.",
+   "topic": "Elections and electoral systems",
+   "check": "Registering voters (D) is a duty of an electoral commission, not a problem; inadequate personnel (B, the key) is a real problem. D looks like the answer."
+  },
+  {
+   "number": 31,
+   "text": "A pressure group formed only by teachers is",
+   "options": {
+    "A": "a promotional group",
+    "B": "an occupational group",
+    "C": "a religious group",
+    "D": "an economic group"
+   },
+   "answer": "B",
+   "explanation": "A group made up of one profession, such as teachers, is an occupational group.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 32,
+   "text": "Neutrality in the civil service means that",
+   "options": {
+    "A": "the government can seek or replace top civil servants",
+    "B": "officials can only be removed from office due to ill-health",
+    "C": "civil servants should be loyal to the governement and non-partisan",
+    "D": "officials need to defend the budget in parliament"
+   },
+   "answer": "C",
+   "explanation": "Neutrality means civil servants serve any government loyally and do not take part in party politics.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 33,
+   "text": "Red-tapism in the civil service is a product of",
+   "options": {
+    "A": "democracy",
+    "B": "autocracy",
+    "C": "bureaucracy",
+    "D": "theocracy"
+   },
+   "answer": "C",
+   "explanation": "Red tape comes from bureaucracy, with its many rules and procedures.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 34,
+   "text": "The central government can reduce annual subventions to public corporations through",
+   "options": {
+    "A": "parliamentary control",
+    "B": "ministrial control",
+    "C": "judicial control",
+    "D": "public control"
+   },
+   "answer": "A",
+   "explanation": "Parliament controls public corporations through the money it votes (appropriates) for them.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 35,
+   "text": "Collection of rates is a source of revenue to",
+   "options": {
+    "A": "civil servants",
+    "B": "public corporation",
+    "C": "local authorities",
+    "D": "central government"
+   },
+   "answer": "C",
+   "explanation": "Rates are collected by local authorities.",
+   "topic": "Local government"
+  },
+  {
+   "number": 36,
+   "text": "The money given by the central government to local authorities is known as",
+   "options": {
+    "A": "block grants",
+    "B": "capital expenditure",
+    "C": "loans",
+    "D": "royalities"
+   },
+   "answer": "A",
+   "explanation": "Money given by the central government to local authorities is a grant, often a block grant.",
+   "topic": "Local government"
+  },
+  {
+   "number": 37,
+   "text": "The laws of the pre-colonial African system were",
+   "options": {
+    "A": "written",
+    "B": "codified",
+    "C": "unwritten",
+    "D": "rigid"
+   },
+   "answer": "C",
+   "explanation": "Pre-colonial laws were unwritten customs.",
+   "topic": "Pre-colonial political systems"
+  },
+  {
+   "number": 38,
+   "text": "Auditing the accounts of public corporations amounts to",
+   "options": {
+    "A": "media control",
+    "B": "judicial control",
+    "C": "public control",
+    "D": "financial control"
+   },
+   "answer": "D",
+   "explanation": "Auditing accounts is a form of financial control.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 39,
+   "text": "The following were features of the French policy of Assimilation except",
+   "options": {
+    "A": "centralized administration",
+    "B": "recognition of chieftaincy institution",
+    "C": "limited education",
+    "D": "indigent policy"
+   },
+   "answer": "B",
+   "explanation": "Assimilation ignored chiefs; recognising chieftaincy was a feature of British indirect rule.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 40,
+   "text": "The recurrent coups in West African countries resulted in",
+   "options": {
+    "A": "dictatorship",
+    "B": "POLITICAL INSTABILITY",
+    "C": "nepotism",
+    "D": "poor conditions in the army"
+   },
+   "answer": "B",
+   "explanation": "Repeated coups caused political instability.",
+   "topic": "Military rule"
+  },
+  {
+   "number": 41,
+   "text": "Foreign policy refers to the",
+   "options": {
+    "A": "policy made by a foreign country",
+    "B": "policy made by a country for forigners",
+    "C": "principles that govern a country when it is at war",
+    "D": "principle that govern a state's international behaviour"
+   },
+   "answer": "D",
+   "explanation": "Foreign policy is the set of principles that guide a state's relations with other states.",
+   "topic": "Foreign policy"
+  },
+  {
+   "number": 42,
+   "text": "Which of the following is a factor for the adoption of a unitary system of government in some West African countries?",
+   "options": {
+    "A": "Vast territores",
+    "B": "small territories",
+    "C": "Abundant resources",
+    "D": "Heterogeneous culture"
+   },
+   "answer": "B",
+   "explanation": "A small territory with one people is easy to govern from one centre, so many small West African states chose unitary systems.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 43,
+   "text": "Which of the following countries ia a permanent member of the Security Council of the United Nations Organization (UNO)?",
+   "options": {
+    "A": "Germany",
+    "B": "Japan",
+    "C": "Canada",
+    "D": "Russia"
+   },
+   "answer": "D",
+   "explanation": "Russia is one of the five permanent members, with the USA, UK, France and China.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 44,
+   "text": "The United Nations Organization (UNO)came into existence in",
+   "options": {
+    "A": "1945",
+    "B": "1948",
+    "C": "1950",
+    "D": "1953"
+   },
+   "answer": "A",
+   "explanation": "The United Nations was founded in 1945.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 45,
+   "text": "The Commonwealth is",
+   "options": {
+    "A": "an economic organization for the Carribeans",
+    "B": "a political organization formed during the First World War",
+    "C": "made up of all independent ex-colonies of Britain",
+    "D": "made up of independent European Countries"
+   },
+   "answer": "C",
+   "explanation": "The Commonwealth is mainly made up of independent former British colonies.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 46,
+   "text": "The head of the Commonwealth of Nations is",
+   "options": {
+    "A": "German Chancellor",
+    "B": "President of America",
+    "C": "Queen of England",
+    "D": "British Prime Minister"
+   },
+   "answer": "C",
+   "explanation": "The British monarch heads the Commonwealth.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 47,
+   "text": "A Commonwealth member that has no colonial link with the United Kingdom is",
+   "options": {
+    "A": "Nigeria",
+    "B": "Kenya",
+    "C": "Ghana",
+    "D": "Mozambique"
+   },
+   "answer": "D",
+   "explanation": "Mozambique, a former Portuguese colony, joined the Commonwealth in 1995 without a British colonial link.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 48,
+   "text": "The meetings of the Commonwealth of Nations are held once every",
+   "options": {
+    "A": "six years",
+    "B": "five years",
+    "C": "three years",
+    "D": "two years"
+   },
+   "answer": "D",
+   "explanation": "Commonwealth Heads of Government meet every two years.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 49,
+   "text": "The ECOWAS Fund for Co-operation, Compensation and Development is located in",
+   "options": {
+    "A": "Togo",
+    "B": "Nigeria",
+    "C": "The Gambia",
+    "D": "Sierra Leone."
+   },
+   "answer": "A",
+   "explanation": "The ECOWAS Fund was in Lome, Togo.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 50,
+   "text": "The organ responsible for investigating internal disputes in the United Nations Organization (UNO) is the",
+   "options": {
+    "A": "General Assembly",
+    "B": "Security Council",
+    "C": "Secretariat",
+    "D": "Economic and Social Councul"
+   },
+   "answer": "B",
+   "explanation": "The Security Council deals with disputes that threaten peace.",
+   "topic": "International organisations"
+  }
+ ]
+}

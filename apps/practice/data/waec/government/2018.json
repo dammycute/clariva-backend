@@ -1,0 +1,660 @@
+{
+ "exam": "waec",
+ "subject": "Government",
+ "year": 2018,
+ "source": "myschool.ng WAEC Government",
+ "questions": [
+  {
+   "number": 1,
+   "text": "A government performs the following functions except?",
+   "options": {
+    "A": "safeguarding life and property",
+    "B": "maintaining law and order",
+    "C": "providing all the needs of its citizens",
+    "D": "providing basic welfare needs"
+   },
+   "answer": "C",
+   "explanation": "No government can provide all the needs of its citizens; it protects life and property, keeps order and provides basic welfare.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 2,
+   "text": "A political system in which the government controls every aspect of a citizen's life is _________.",
+   "options": {
+    "A": "feudalism",
+    "B": "monarchy",
+    "C": "democracy",
+    "D": "totalitarianism"
+   },
+   "answer": "D",
+   "explanation": "In totalitarianism the government controls every part of citizens' lives.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 3,
+   "text": "A political system in which the state owns and controls the major means of production is known as?",
+   "options": {
+    "A": "feudalism",
+    "B": "socialism",
+    "C": "fascism",
+    "D": "capitalism"
+   },
+   "answer": "B",
+   "explanation": "Under socialism the state owns and controls the major means of production.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 4,
+   "text": "Communist governments aim at distributing goods and services according to _____________.",
+   "options": {
+    "A": "gender and class",
+    "B": "loyalty to the party",
+    "C": "need and ability",
+    "D": "work and residence"
+   },
+   "answer": "C",
+   "explanation": "Communism distributes according to ability and need: \"from each according to ability, to each according to need\".",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 5,
+   "text": "The theory of separation of power is associated with?",
+   "options": {
+    "A": "Jean Bodin",
+    "B": "Baron de Montesquieu",
+    "C": "A.V Dicey",
+    "D": "J.J Rousseau"
+   },
+   "answer": "B",
+   "explanation": "Baron de Montesquieu is linked with the separation of powers.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 6,
+   "text": "The basic purpose of setting up a state is to ___________.",
+   "options": {
+    "A": "maintain law and order",
+    "B": "protect foreign interest",
+    "C": "Promote development",
+    "D": "provide social facilities"
+   },
+   "answer": "A",
+   "explanation": "A state is set up first of all to maintain law and order.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 7,
+   "text": "The process of taking part in the selection of leaders in a country is political ___________.",
+   "options": {
+    "A": "socialization",
+    "B": "participation",
+    "C": "interaction",
+    "D": "culture"
+   },
+   "answer": "B",
+   "explanation": "Taking part in choosing leaders is political participation.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 8,
+   "text": "By comparison, a state is ______________.",
+   "options": {
+    "A": "less permanent than a government",
+    "B": "more permanent than a government",
+    "C": "more changeable than a government",
+    "D": "equally permanent with a government"
+   },
+   "answer": "B",
+   "explanation": "The state is more permanent than the government, which changes.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 9,
+   "text": "in modern democracy, a government is?",
+   "options": {
+    "A": "a contract between the rulers and the ruled",
+    "B": "a preserve of the political party in power",
+    "C": "monopoly of the ethnic groups in the majority",
+    "D": "alternation of power between the minority and majority tribes"
+   },
+   "answer": "A",
+   "explanation": "In modern democracy, government is a contract (social contract) between rulers and the ruled.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 10,
+   "text": "The rule of law can be limited by?",
+   "options": {
+    "A": "power",
+    "B": "state of emergency",
+    "C": "legitimacy",
+    "D": "checks and balances"
+   },
+   "answer": "B",
+   "explanation": "A state of emergency limits the rule of law, as some rights are suspended.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 11,
+   "text": "The principle of separation of power becomes meaningful when it is linked with the concept of?",
+   "options": {
+    "A": "the certainty of the law",
+    "B": "checks and balances",
+    "C": "legality of the law",
+    "D": "judicial independence"
+   },
+   "answer": "B",
+   "explanation": "Separation of powers works best together with checks and balances.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 12,
+   "text": "Which of the following does not militate against representative government in West Africa?",
+   "options": {
+    "A": "electoral irregularities",
+    "B": "coup d' etat",
+    "C": "gagged media",
+    "D": "universal adult suffrage"
+   },
+   "answer": "D",
+   "explanation": "Universal adult suffrage supports representative government; the others work against it.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 13,
+   "text": "Those who believe in democracy and good governance are opposed to a single party system because?",
+   "options": {
+    "A": "encourages weak leadership",
+    "B": "does not ensure national unity",
+    "C": "curtails personal liberty",
+    "D": "encourages divisiveness"
+   },
+   "answer": "C",
+   "explanation": "Democrats oppose a single-party system because it curtails personal liberty.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 14,
+   "text": "The fundamental law of a country refers to its?",
+   "options": {
+    "A": "acts of parliament",
+    "B": "conventions",
+    "C": "constitution",
+    "D": "judicial precedence"
+   },
+   "answer": "C",
+   "explanation": "The constitution is the fundamental law of a country.",
+   "topic": "Constitutions"
+  },
+  {
+   "number": 15,
+   "text": "A country's constitution could be derived from the following sources except?",
+   "options": {
+    "A": "judicial precedents",
+    "B": "customary sources",
+    "C": "statutory sources",
+    "D": "party manifestoes"
+   },
+   "answer": "D",
+   "explanation": "Party manifestoes are not a source of a constitution.",
+   "topic": "Constitutions"
+  },
+  {
+   "number": 16,
+   "text": "Planning and formulation of government policies are first initiated at?",
+   "options": {
+    "A": "cabinet meetings",
+    "B": "media houses",
+    "C": "political rallies",
+    "D": "open forum"
+   },
+   "answer": "A",
+   "explanation": "Government policies are first planned and formulated at cabinet meetings.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 17,
+   "text": "Which of the following is the primary function of a parliament?",
+   "options": {
+    "A": "impeachment of the president",
+    "B": "making of laws",
+    "C": "ratifying international treaties",
+    "D": "acting as an electoral college"
+   },
+   "answer": "B",
+   "explanation": "The primary function of parliament is making laws.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 18,
+   "text": "Judicial review is a mechanism for checking __________.",
+   "options": {
+    "A": "arbitrary use of power",
+    "B": "irresponsible journalism",
+    "C": "electoral malpractices",
+    "D": "military adventures"
+   },
+   "answer": "A",
+   "explanation": "Judicial review checks arbitrary use of power by the other organs.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 19,
+   "text": "In a parliamentary system of government, the legislature and executive are fused to ensure\n.",
+   "options": {
+    "A": "supremacy of the ruling party in administering the state",
+    "B": "smoothness in the administration of the state",
+    "C": "the constitution is read in parliament at all time",
+    "D": "the judiciary consults parliament before ruling on cases"
+   },
+   "answer": "B",
+   "explanation": "Fusing legislature and executive in a parliamentary system makes administration smoother.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 20,
+   "text": "A country with homogeneous societies and a small population is suitable for the establishment of ____________.",
+   "options": {
+    "A": "a unitary state",
+    "B": "a nation state",
+    "C": "a federal state",
+    "D": "an autonomous state"
+   },
+   "answer": "A",
+   "explanation": "A small, homogeneous country suits a unitary state.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 21,
+   "text": "Which of the following factors usually leads to the collapse of a confederal state?",
+   "options": {
+    "A": "weak central government",
+    "B": "absent of a confederal parliament",
+    "C": "ill equipped armed forces",
+    "D": "absence of a ceremonial head of state"
+   },
+   "answer": "A",
+   "explanation": "A confederation often collapses because its central government is weak.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 22,
+   "text": "In the presidential system of government, the chief executive is responsible to the _____________.",
+   "options": {
+    "A": "judiciary",
+    "B": "monarch",
+    "C": "electorate",
+    "D": "senate"
+   },
+   "answer": "C",
+   "explanation": "A president is elected by, and answerable to, the electorate.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 23,
+   "text": "A federal government is a form of __________.",
+   "options": {
+    "A": "decentralization",
+    "B": "centralization",
+    "C": "confederation",
+    "D": "revolution"
+   },
+   "answer": "A",
+   "explanation": "Federalism is a form of decentralisation.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 24,
+   "text": "Which of the following alternatives is a feature of a federation",
+   "options": {
+    "A": "unwritten constitution",
+    "B": "unicameral legislature",
+    "C": "supremacy of the constitution",
+    "D": "right to secede"
+   },
+   "answer": "C",
+   "explanation": "In a federation the constitution is supreme over both levels of government.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 25,
+   "text": "To preserve individual liberties, the judiciary should _____________.",
+   "options": {
+    "A": "consist of honest and impartial judges",
+    "B": "be appointed by the executives",
+    "C": "be prosecuted for judgement against the executive",
+    "D": "participate in partisan politics"
+   },
+   "answer": "A",
+   "explanation": "Honest and impartial judges protect individual liberties.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 26,
+   "text": "Citizens can seek redress against injustice from the state through the?",
+   "options": {
+    "A": "ombudsman",
+    "B": "head of civil service",
+    "C": "civil service commission",
+    "D": "titular executive"
+   },
+   "answer": "A",
+   "explanation": "Citizens can complain about injustice by officials to the ombudsman.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 27,
+   "text": "Which of these functions is performed by both political parties and pressure groups?",
+   "options": {
+    "A": "interest aggregation and articulation",
+    "B": "source of mediation in a state",
+    "C": "provision of specialized information",
+    "D": "seeking to manage the affairs of the state"
+   },
+   "answer": "A",
+   "explanation": "Both parties and pressure groups articulate and aggregate interests.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 28,
+   "text": "Which of these is not a source of revenue for political parties?",
+   "options": {
+    "A": "dues",
+    "B": "grants",
+    "C": "tolls",
+    "D": "donations"
+   },
+   "answer": "C",
+   "explanation": "Tolls are charged by government on roads and bridges, not by parties.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 29,
+   "text": "Pressure groups seek to influence the policies of the government ______________.",
+   "options": {
+    "A": "to the advantage of their members",
+    "B": "so that all citizens can benefit",
+    "C": "to suit the manifestos of political parties",
+    "D": "to conform with electoral act"
+   },
+   "answer": "A",
+   "explanation": "Pressure groups seek policies that favour their members.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 30,
+   "text": "Which of the following agencies helps the most in shaping public opinion?",
+   "options": {
+    "A": "pressure groups",
+    "B": "mass media",
+    "C": "college and universities",
+    "D": "peer groups"
+   },
+   "answer": "B",
+   "explanation": "The mass media does most to shape public opinion.",
+   "topic": "Public opinion and the media"
+  },
+  {
+   "number": 31,
+   "text": "Public opinion can be measured through all of the following except the?",
+   "options": {
+    "A": "imposition of laws without any debate",
+    "B": "conduct of opinion",
+    "C": "general review",
+    "D": "holding of referendum in a state"
+   },
+   "answer": "A",
+   "explanation": "Imposing laws without debate ignores public opinion; it does not measure it.",
+   "topic": "Public opinion and the media"
+  },
+  {
+   "number": 32,
+   "text": "An electoral system which allows party members to elect candidates for elective offices is called?",
+   "options": {
+    "A": "by election",
+    "B": "primary election",
+    "C": "general election",
+    "D": "direct election"
+   },
+   "answer": "B",
+   "explanation": "A primary election lets party members choose the party's candidates.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 33,
+   "text": "On which of the following grounds can a citizen abstain from voting?",
+   "options": {
+    "A": "religion",
+    "B": "education",
+    "C": "wealth",
+    "D": "status"
+   },
+   "answer": "D",
+   "explanation": "The key gives status.",
+   "topic": "Elections and electoral systems",
+   "check": "Religion (A) is the usual accepted ground for abstaining from voting (some faiths forbid it); the key gives status (D)."
+  },
+  {
+   "number": 34,
+   "text": "Indirect election is best described as?",
+   "options": {
+    "A": "only women electing legislators",
+    "B": "the citizenry electing legislators",
+    "C": "electoral college electing legislators",
+    "D": "only adults electing legislators"
+   },
+   "answer": "C",
+   "explanation": "In an indirect election an electoral college chooses the representatives.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 35,
+   "text": "The class that controls and supervises the activities of the executive class in the civil service is?",
+   "options": {
+    "A": "clerical class",
+    "B": "manipulative class",
+    "C": "professional class",
+    "D": "administrative class"
+   },
+   "answer": "D",
+   "explanation": "The administrative class directs and supervises the executive class.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 36,
+   "text": "The agency responsible for investigating allegations of maladministration and punishing offending career officers in the executive is the?",
+   "options": {
+    "A": "federal character commission",
+    "B": "ethics commission",
+    "C": "judicial commission",
+    "D": "public/civil service commission"
+   },
+   "answer": "D",
+   "explanation": "The civil service commission disciplines career civil servants.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 37,
+   "text": "The anonymity of civil servants means that they should not be?",
+   "options": {
+    "A": "prosecuted for any professional misconduct",
+    "B": "disciplined because of their expertise",
+    "C": "above the law of the land",
+    "D": "praised or blamed publicly"
+   },
+   "answer": "D",
+   "explanation": "Anonymity means civil servants are not praised or blamed publicly.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 38,
+   "text": "The following were limitations imposed on traditional rulers under colonial rule except?",
+   "options": {
+    "A": "were not permitted to raise armed forces",
+    "B": "had no power to impose tax",
+    "C": "had no power to install or dispose a chief",
+    "D": "were no longer spiritual heads of the people"
+   },
+   "answer": "D",
+   "explanation": "Under colonial rule chiefs lost armies, taxing powers and control of chieftaincy, but they remained spiritual heads.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 39,
+   "text": "A system of administration which allowed traditional rulers to rule their people under the supervision of the British officials in West Africa is?",
+   "options": {
+    "A": "divide and rule",
+    "B": "colonization",
+    "C": "indirect rule",
+    "D": "assimilation"
+   },
+   "answer": "C",
+   "explanation": "Indirect rule let traditional rulers govern under British supervision.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 40,
+   "text": "Local government is established in order to _________",
+   "options": {
+    "A": "bring government nearer to the people",
+    "B": "build churches and mosque",
+    "C": "curb corruption in the society",
+    "D": "promote political apathy"
+   },
+   "answer": "A",
+   "explanation": "Local government brings government nearer to the people.",
+   "topic": "Local government"
+  },
+  {
+   "number": 41,
+   "text": "One reason for the adoption of Indirect Rule in British West Africa was?",
+   "options": {
+    "A": "availability of British officials",
+    "B": "to ensure justice",
+    "C": "inadequate finance",
+    "D": "to assimilate the indigenes"
+   },
+   "answer": "C",
+   "explanation": "Britain lacked the money (and officials) to rule directly, so it used indirect rule.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 42,
+   "text": "Which of the following policies replaced Assimilation?",
+   "options": {
+    "A": "indigenat",
+    "B": "loi cadre",
+    "C": "association",
+    "D": "indirect rule"
+   },
+   "answer": "C",
+   "explanation": "Association replaced assimilation.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 43,
+   "text": "Which of the following is a reason for the failure of the assimilation policy in French West Africa?",
+   "options": {
+    "A": "the change in the name of their culture",
+    "B": "the refusal of Africans to be culturally colonized",
+    "C": "the democratic policy of the french",
+    "D": "bribery of the opinion leaders by the french"
+   },
+   "answer": "B",
+   "explanation": "Assimilation failed partly because Africans refused to give up their own culture.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 44,
+   "text": "Nationalism prior to the second world war was led by?",
+   "options": {
+    "A": "educated elites and chiefs",
+    "B": "chiefs and elders",
+    "C": "aggrieved cocoa farmers",
+    "D": "African merchants"
+   },
+   "answer": "A",
+   "explanation": "Early nationalism was led by the educated elite, often with chiefs.",
+   "topic": "Nationalism and independence"
+  },
+  {
+   "number": 45,
+   "text": "Which of the following is not a factor leading to military intervention in West African states?",
+   "options": {
+    "A": "excessive control of public enterprise",
+    "B": "falsification of election results",
+    "C": "mismanagement of the country's economy",
+    "D": "corruption in high places"
+   },
+   "answer": "A",
+   "explanation": "Rigging, economic mismanagement and corruption were reasons given for coups. \"Excessive control of public enterprise\" was not.",
+   "topic": "Military rule"
+  },
+  {
+   "number": 46,
+   "text": "One of the problems of military administration in West Africa is that soldiers",
+   "options": {
+    "A": "are representatives of the people",
+    "B": "lack discipline",
+    "C": "are not well organized",
+    "D": "are not trained for governance"
+   },
+   "answer": "D",
+   "explanation": "Soldiers are trained to fight, not to govern.",
+   "topic": "Military rule"
+  },
+  {
+   "number": 47,
+   "text": "In order to promote democracy and good governance, the commonwealth of Nations",
+   "options": {
+    "A": "prosecutes leaders who commit atrocities at the international criminal court",
+    "B": "organises seminars and training programs on technical assistance to members",
+    "C": "sanction members who do not pay their dues",
+    "D": "sponsors election observer teams to monitor the conduct of elections."
+   },
+   "answer": "D",
+   "explanation": "The Commonwealth sends observer teams to monitor elections in member countries.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 48,
+   "text": "The foreign policy of a country could be influenced by?",
+   "options": {
+    "A": "personality of political leader",
+    "B": "number of schools in a country",
+    "C": "number of ministers in a country",
+    "D": "national"
+   },
+   "answer": "A",
+   "explanation": "A leader's personality can shape foreign policy.",
+   "topic": "Foreign policy"
+  },
+  {
+   "number": 49,
+   "text": "Which of the following is not a problem faced by ECOWAS",
+   "options": {
+    "A": "financial security",
+    "B": "political instability",
+    "C": "larger market",
+    "D": "colonial heritage"
+   },
+   "answer": "A",
+   "explanation": "The key gives financial security.",
+   "topic": "International organisations",
+   "check": "A larger market (C) is a benefit of ECOWAS, not a problem; the key gives financial security (A). C looks like the answer."
+  },
+  {
+   "number": 50,
+   "text": "The United Nation Organisation (UNO) is primary regarded as successful because",
+   "options": {
+    "A": "its members continue to increase",
+    "B": "of its control of outbreak of another world war",
+    "C": "all member countries have veto power",
+    "D": "more member countries acquire more nuclear power"
+   },
+   "answer": "B",
+   "explanation": "The UN is counted a success because another world war has not broken out.",
+   "topic": "International organisations"
+  }
+ ]
+}

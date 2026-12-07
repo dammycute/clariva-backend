@@ -1,0 +1,646 @@
+{
+ "exam": "waec",
+ "subject": "Government",
+ "year": 2013,
+ "source": "myschool.ng WAEC Government",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Government can be defined as the study of",
+   "options": {
+    "A": "constitutions",
+    "B": "cabinet system of government only",
+    "C": "how people rule themselves",
+    "D": "presidential system of government only"
+   },
+   "answer": "C",
+   "explanation": "Government as a subject studies how people govern (rule) themselves.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 2,
+   "text": "Which of the following is a feature of a state?",
+   "options": {
+    "A": "Pursuance of sectional interest",
+    "B": "Colonial expericnce",
+    "C": "Territorial boundary",
+    "D": "Temporary existence"
+   },
+   "answer": "C",
+   "explanation": "A state has a defined territory with boundaries.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 3,
+   "text": "As a political ideology, communism seeks to",
+   "options": {
+    "A": "accumulate capital in the hands of a few",
+    "B": "accommodate division of citizens into classes",
+    "C": "eliminate all forms of socio-economic inequalities",
+    "D": "create economic opportunities for profit making"
+   },
+   "answer": "C",
+   "explanation": "Communism aims to remove all social and economic inequalities by abolishing private ownership.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 4,
+   "text": "Totalitarianism means a government headed by",
+   "options": {
+    "A": "a dictor",
+    "B": "wealthy people",
+    "C": "educated elite",
+    "D": "the masses"
+   },
+   "answer": "A",
+   "explanation": "A totalitarian government is headed by a dictator who controls every part of life.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 5,
+   "text": "Monarchy means government",
+   "options": {
+    "A": "headed by a king",
+    "B": "by the people",
+    "C": "of the majority",
+    "D": "run by the elite"
+   },
+   "answer": "A",
+   "explanation": "A monarchy is headed by a king or queen.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 6,
+   "text": "The rule of law is observed when",
+   "options": {
+    "A": "democracy is practised",
+    "B": "laws are kept scret",
+    "C": "revolution is encouraged",
+    "D": "only the elite can govern"
+   },
+   "answer": "A",
+   "explanation": "The rule of law is observed in a democracy, where everyone is equal before the law.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 7,
+   "text": "Delegated legislation is necessary because it",
+   "options": {
+    "A": "helps to promote dictatorship",
+    "B": "prevents even development",
+    "C": "is useful in times of emergency",
+    "D": "gives a lot of power to the president"
+   },
+   "answer": "C",
+   "explanation": "Delegated legislation is useful in emergencies, because ministers can act faster than parliament.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 8,
+   "text": "One of the criticisms against delegated legislation is that it",
+   "options": {
+    "A": "promotes separation of powers",
+    "B": "is not parctised in advanced countries",
+    "C": "encroaches on parliamentary power",
+    "D": "gives too much power to the judicary"
+   },
+   "answer": "C",
+   "explanation": "Delegated legislation takes over part of parliament's law-making power.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 9,
+   "text": "Fundamental Human Rights seek to",
+   "options": {
+    "A": "promote the dignity of man",
+    "B": "train political activists",
+    "C": "encourages economic activities",
+    "D": "enthrone mob rule"
+   },
+   "answer": "A",
+   "explanation": "Fundamental human rights protect human dignity.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 10,
+   "text": "Constitutionalism implies that",
+   "options": {
+    "A": "citizens should read the constitution always",
+    "B": "leaders should ignore the dictates of the constitution",
+    "C": "citizens should challenge the provisions of the constitution",
+    "D": "leaders should act according to the stipulations of the constitution"
+   },
+   "answer": "D",
+   "explanation": "Constitutionalism means leaders act according to the constitution.",
+   "topic": "Constitutions"
+  },
+  {
+   "number": 11,
+   "text": "Which of the following is not a source of a country's constitution?",
+   "options": {
+    "A": "Legislative decisions",
+    "B": "past contitutions",
+    "C": "writ of Mandamus",
+    "D": "Judicial precedents"
+   },
+   "answer": "C",
+   "explanation": "A writ of mandamus is a court order, not a source of a constitution.",
+   "topic": "Constitutions"
+  },
+  {
+   "number": 12,
+   "text": "which of the following is not within the scope of a constitution?",
+   "options": {
+    "A": "Fundamental Human Rights",
+    "B": "Organs of government",
+    "C": "Coup d'etat",
+    "D": "Preamble"
+   },
+   "answer": "C",
+   "explanation": "A coup d'etat is outside the constitution.",
+   "topic": "Constitutions"
+  },
+  {
+   "number": 13,
+   "text": "Centralization of power is a feature of a",
+   "options": {
+    "A": "federal system",
+    "B": "unitary system",
+    "C": "confederal system",
+    "D": "presidential system"
+   },
+   "answer": "B",
+   "explanation": "A unitary system concentrates power at the centre.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 14,
+   "text": "In a unitary state, governmental powers are concentrated at the",
+   "options": {
+    "A": "component units",
+    "B": "local level",
+    "C": "centre",
+    "D": "regions"
+   },
+   "answer": "C",
+   "explanation": "In a unitary state power is concentrated at the centre.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 15,
+   "text": "Which of the following is true of a parliamentary system of government?",
+   "options": {
+    "A": "there is an Executive President",
+    "B": "Fusion of powers is discouraged",
+    "C": "Collective responsibility is emphasized",
+    "D": "The Prime Minister is the head of the judiciary"
+   },
+   "answer": "C",
+   "explanation": "In a parliamentary system the cabinet bears collective responsibility for its decisions.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 16,
+   "text": "The system of government in which the president acts as the head of state and the head of government is",
+   "options": {
+    "A": "diarchy",
+    "B": "Presidential",
+    "C": "unitary",
+    "D": "parliamentary"
+   },
+   "answer": "B",
+   "explanation": "In a presidential system one person is both head of state and head of government.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 17,
+   "text": "Which of the following is a factor in the formation of a federation?",
+   "options": {
+    "A": "Desire for a union",
+    "B": "Absence of a common enemy",
+    "C": "Small population",
+    "D": "Geographical incontiguity"
+   },
+   "answer": "A",
+   "explanation": "Federations form where units desire union but want to keep some independence.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 18,
+   "text": "Which of the following is a feature of a confederation?",
+   "options": {
+    "A": "it has a rigid constitution",
+    "B": "the central government is stronger than the component units",
+    "C": "there is a legal right of secession",
+    "D": "there is no provision for a state constitution"
+   },
+   "answer": "C",
+   "explanation": "In a confederation the member units have a legal right to secede.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 19,
+   "text": "The formation and implementation of policies are the major duties of the",
+   "options": {
+    "A": "police",
+    "B": "judicary",
+    "C": "executive",
+    "D": "legislature"
+   },
+   "answer": "C",
+   "explanation": "The executive formulates and implements policies.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 20,
+   "text": "Bicameralism is adopted because it",
+   "options": {
+    "A": "guards against intra-party clashes",
+    "B": "prevents arbitary law making",
+    "C": "projects party manifestoes",
+    "D": "is the only system available"
+   },
+   "answer": "B",
+   "explanation": "With two chambers, each one checks the other, which prevents hasty or arbitrary laws.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 21,
+   "text": "Parliamentary filibuster refers to a",
+   "options": {
+    "A": "a procedure of impeachng the president",
+    "B": "delay method of prolonging debates in parliament",
+    "C": "process of passing bills into law",
+    "D": "a special way of initiating money bills"
+   },
+   "answer": "B",
+   "explanation": "A filibuster prolongs debate to delay a bill.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 22,
+   "text": "Which of the following functions is performed by the executive?",
+   "options": {
+    "A": "Recruitment of judges",
+    "B": "Passing of bills to laws",
+    "C": "Adjudication of cases",
+    "D": "Implementation of policies"
+   },
+   "answer": "D",
+   "explanation": "The executive implements (carries out) policies.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 23,
+   "text": "When a court of law declares an action of the executive ultra-vires , it implies that",
+   "options": {
+    "A": "the action is illegal and above the power given",
+    "B": "the executive has to implement the action",
+    "C": "such an action should be passed into law",
+    "D": "only the legislature can deal with such an action"
+   },
+   "answer": "A",
+   "explanation": "Ultra vires means \"beyond the powers\": the action is illegal because it goes beyond the power given.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 24,
+   "text": "Which of the following is a duty of a good citizen?",
+   "options": {
+    "A": "paying tax regularly",
+    "B": "Must assist the poor",
+    "C": "should challenge the of the land",
+    "D": "Must join the law enforcement agents"
+   },
+   "answer": "A",
+   "explanation": "Paying tax is a duty of a good citizen.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 25,
+   "text": "Citizens can be deprived of their rights during",
+   "options": {
+    "A": "democratic regime",
+    "B": "parliamentary debate",
+    "C": "emergency periods",
+    "D": "political campaigns"
+   },
+   "answer": "C",
+   "explanation": "Some rights can be suspended during a state of emergency.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 26,
+   "text": "Which of the following is an obligation of a citizen?",
+   "options": {
+    "A": "Arresting offenders",
+    "B": "Voting at elections",
+    "C": "Prosecuting offenders",
+    "D": "Adjudicating cases"
+   },
+   "answer": "B",
+   "explanation": "Voting at elections is a civic obligation.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 27,
+   "text": "A multi-party system often leads to the formation of a",
+   "options": {
+    "A": "coalition government",
+    "B": "very strong executive",
+    "C": "dictatoral government",
+    "D": "confederal government"
+   },
+   "answer": "A",
+   "explanation": "With many parties, often no party wins a majority, so a coalition government is formed.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 28,
+   "text": "Which of the following is not a function of a political party?",
+   "options": {
+    "A": "Educating the government",
+    "B": "Interest articulation",
+    "C": "Aggregation of opinions",
+    "D": "Selection of persons for gobvernment"
+   },
+   "answer": "C",
+   "explanation": "The key gives \"aggregation of opinions\" as not a function of parties.",
+   "topic": "Political parties and pressure groups",
+   "check": "Aggregating opinions is a classic function of political parties; interest articulation is usually linked with pressure groups. The key (C) may be wrong."
+  },
+  {
+   "number": 29,
+   "text": "Franchise means the right of all qualified citizens to",
+   "options": {
+    "A": "manipulate election results",
+    "B": "conduct elections",
+    "C": "enforec electoral laws",
+    "D": "vote and be voted for"
+   },
+   "answer": "D",
+   "explanation": "Franchise is the right to vote and be voted for.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 30,
+   "text": "The geographical units into which a country is divided for the purpose of election are called",
+   "options": {
+    "A": "states",
+    "B": "constituencies",
+    "C": "polling areas",
+    "D": "county councils"
+   },
+   "answer": "B",
+   "explanation": "A country is divided into constituencies for elections.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 31,
+   "text": "One way to ensure a free and fair election is to",
+   "options": {
+    "A": "operate a one-party system",
+    "B": "allow parties to campaign on election day",
+    "C": "guarantee the security of electoral officers and materials",
+    "D": "appoint a politician as the chairman of the electoral commission"
+   },
+   "answer": "C",
+   "explanation": "Protecting electoral officers and materials helps make an election free and fair.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 32,
+   "text": "An election which involves the use of an electoral college is",
+   "options": {
+    "A": "run-off election",
+    "B": "a general election",
+    "C": "an open balloting",
+    "D": "an indirect election"
+   },
+   "answer": "D",
+   "explanation": "In an indirect election an electoral college, not the voters, makes the final choice.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 33,
+   "text": "Which of the following functions is performed by the electoral commission?",
+   "options": {
+    "A": "Distribution of party membership cards",
+    "B": "Presenting parties manifestoes",
+    "C": "Delimiting the country into constituencies",
+    "D": "Conducting oath of office for elected president"
+   },
+   "answer": "C",
+   "explanation": "The electoral commission divides (delimits) the country into constituencies.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 34,
+   "text": "Which of the following statements distinguishes political parties from pressure groups?",
+   "options": {
+    "A": "Political parties only lobby government to change certain policies",
+    "B": "Pressure groups select candidates for political of fices",
+    "C": "Political parties influence government policies",
+    "D": "Pressure groups influence government policies to member's interest"
+   },
+   "answer": "D",
+   "explanation": "Pressure groups try to influence policy for their members' interests; they do not seek to form a government.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 35,
+   "text": "Public opinion enables a government to",
+   "options": {
+    "A": "influence the public",
+    "B": "Suppress its opponents",
+    "C": "cut down the coat of governing",
+    "D": "know the feeling of the masses"
+   },
+   "answer": "D",
+   "explanation": "Public opinion shows government how the masses feel.",
+   "topic": "Public opinion and the media"
+  },
+  {
+   "number": 36,
+   "text": "The anonymity in the civil service means that a civil servant",
+   "options": {
+    "A": "is above the law of the land",
+    "B": "receives neither praise nor blame",
+    "C": "should take part in partisan politics",
+    "D": "should not be disciplined for any misconduct"
+   },
+   "answer": "B",
+   "explanation": "Anonymity means a civil servant receives neither public praise nor blame; the minister takes responsibility.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 37,
+   "text": "Which of the following is a problem of civil service?",
+   "options": {
+    "A": "Red-tapism",
+    "B": "Offering professional advice to political leaders",
+    "C": "Continuous keeping of records",
+    "D": "Changing of government through election"
+   },
+   "answer": "A",
+   "explanation": "Red tape, slow rule-bound procedure, is a common problem of the civil service.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 38,
+   "text": "Public corporations are Set Up by",
+   "options": {
+    "A": "a minister",
+    "B": "a director",
+    "C": "a permanent secretary",
+    "D": "an act of parliament"
+   },
+   "answer": "D",
+   "explanation": "A public corporation is set up by an act of parliament.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 39,
+   "text": "Which of the following is true of a Public Corporation it is?",
+   "options": {
+    "A": "established by a bye-law",
+    "B": "owned by the minister of finance",
+    "C": "set up to make profit for share holders",
+    "D": "set up to provide essential services"
+   },
+   "answer": "D",
+   "explanation": "Public corporations are set up to provide essential services.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 40,
+   "text": "Local governments are established to",
+   "options": {
+    "A": "bring government nearer to the people",
+    "B": "give more powers to the traditional rulers",
+    "C": "make people less loyal to the central government",
+    "D": "make central government interfere in local affairs"
+   },
+   "answer": "A",
+   "explanation": "Local government brings government nearer to the people.",
+   "topic": "Local government"
+  },
+  {
+   "number": 41,
+   "text": "All the following are problems facing local governments in the West Africa except",
+   "options": {
+    "A": "shortage of trained personnel",
+    "B": "obtaining loans form banks",
+    "C": "nepotism",
+    "D": "corruption"
+   },
+   "answer": "B",
+   "explanation": "Shortage of staff, nepotism and corruption trouble local governments. Getting bank loans is not their usual problem.",
+   "topic": "Local government"
+  },
+  {
+   "number": 42,
+   "text": "A British colony means",
+   "options": {
+    "A": "a territory endowed with arable farm land",
+    "B": "an area for colonial plantation",
+    "C": "an area directly under the control of the traditional rulers and chiefs",
+    "D": "a territory acquired by the colonialists through settlement or conquest"
+   },
+   "answer": "D",
+   "explanation": "A colony was a territory acquired by settlement or conquest and ruled directly by Britain.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 43,
+   "text": "Which of the following was not a reason for the adoption of indirect Rule in British West African territories?",
+   "options": {
+    "A": "The chiefs approved of it",
+    "B": "Administrative officers were in short supply",
+    "C": "there was insufficient funding",
+    "D": "the traditional rulers commanded respect among their subjects"
+   },
+   "answer": "A",
+   "explanation": "Britain used indirect rule because of few officers, little money and the respect chiefs enjoyed. The chiefs' approval was not a reason.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 44,
+   "text": "A major disadvantage of the Indirect Rule System was that he",
+   "options": {
+    "A": "economy was over industrialized",
+    "B": "appointments were based on qualification",
+    "C": "British failed to give qualitative education to Africans",
+    "D": "central administration was dominated by Africans"
+   },
+   "answer": "C",
+   "explanation": "Indirect rule kept power with chiefs and gave little Western education to Africans.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 45,
+   "text": "The organ of the United Nations Organization that coordinates the activities of its specialized agencies the",
+   "options": {
+    "A": "General Assembly",
+    "B": "International Court of Justice",
+    "C": "Economic and Social Council",
+    "D": "Trusteeship Council"
+   },
+   "answer": "C",
+   "explanation": "The UN Economic and Social Council coordinates the specialised agencies.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 46,
+   "text": "The primary objective of the United Nations Organization (UNO) is to",
+   "options": {
+    "A": "stop aggression",
+    "B": "help poor countries",
+    "C": "fight against injustice",
+    "D": "maintain world peace"
+   },
+   "answer": "D",
+   "explanation": "The main aim of the UN is to maintain world peace and security.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 47,
+   "text": "Which of the following international organizations did all West African countries belong to?",
+   "options": {
+    "A": "Organization of Petroleum Exporting Countries",
+    "B": "North Atlantic Treaty Organization",
+    "C": "European Union",
+    "D": "Organization of African Unity"
+   },
+   "answer": "D",
+   "explanation": "All West African countries belonged to the OAU.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 48,
+   "text": "Which of the following is not an organ of the Organization of African Unity (OAU)? The",
+   "options": {
+    "A": "Assembly of Heads of State and Government",
+    "B": "Tribunal of the Community",
+    "C": "Council of Ministers",
+    "D": "Secretariat"
+   },
+   "answer": "B",
+   "explanation": "The Tribunal of the Community belongs to ECOWAS, not the OAU.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 49,
+   "text": "The headquarters of the Economic Community of West African States (ECOWAS) Fund for Cooperation Compensation and Development is located in",
+   "options": {
+    "A": "Lome",
+    "B": "Lagos",
+    "C": "Accra",
+    "D": "Dakar"
+   },
+   "answer": "A",
+   "explanation": "The ECOWAS Fund for Cooperation, Compensation and Development was in Lome, Togo.",
+   "topic": "International organisations"
+  }
+ ]
+}

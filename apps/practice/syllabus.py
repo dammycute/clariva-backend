@@ -48,6 +48,18 @@ SYLLABUS = {
         ('Development and trade', ['Development and planning', 'International trade', 'Economic integration',
                                    'International organisations']),
     ],
+    # WAEC Government: the syllabus's three parts, with the political process split out of part one.
+    ('waec', 'Government'): [
+        ('Elements of government', ['Basic concepts', 'Forms of government', 'Systems of government',
+                                    'Constitutions', 'Organs of government', 'Citizenship and rights']),
+        ('The political process', ['Political parties and pressure groups', 'Elections and electoral systems',
+                                   'Public opinion and the media', 'Public administration', 'Local government']),
+        ('Political development in Nigeria and West Africa', ['Pre-colonial political systems',
+                                                              'Colonial administration',
+                                                              'Nationalism and independence',
+                                                              'Constitutional development', 'Military rule']),
+        ('Foreign policy and international organisations', ['Foreign policy', 'International organisations']),
+    ],
 }
 
 

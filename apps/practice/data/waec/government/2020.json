@@ -1,0 +1,661 @@
+{
+ "exam": "waec",
+ "subject": "Government",
+ "year": 2020,
+ "source": "myschool.ng WAEC Government",
+ "questions": [
+  {
+   "number": 1,
+   "text": "In modern democracy, a government is _________",
+   "options": {
+    "A": "a contrast between the rulers and the ruled",
+    "B": "a preserve of the political party in power",
+    "C": "monopoly of the ethnic group",
+    "D": "alternation of power between the majority and minority tribes"
+   },
+   "answer": "A",
+   "explanation": "In modern democracy government is a contract between rulers and the ruled (\"contrast\" is a typo for contract).",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 2,
+   "text": "The ability to make and enforce laws and administer justice constitute the major functions of a _________",
+   "options": {
+    "A": "nation",
+    "B": "society",
+    "C": "government",
+    "D": "pressure group"
+   },
+   "answer": "C",
+   "explanation": "Making and enforcing laws and administering justice are the main functions of government.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 3,
+   "text": "Executive power in a cabinet system of government is vested in the ________",
+   "options": {
+    "A": "legislature",
+    "B": "judiciary",
+    "C": "civil service",
+    "D": "council of ministers"
+   },
+   "answer": "D",
+   "explanation": "In a cabinet system executive power is held by the council of ministers (the cabinet).",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 4,
+   "text": "A feature of a confederal state is that _______",
+   "options": {
+    "A": "it is a single sovereign state",
+    "B": "its constitution is flexible",
+    "C": "any unit can secede at will",
+    "D": "its powers are distributed equally between the centre and units"
+   },
+   "answer": "C",
+   "explanation": "In a confederation any unit can secede at will.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 5,
+   "text": "One of the limitations to the principles of rule of law is _________",
+   "options": {
+    "A": "Immunity",
+    "B": "equality",
+    "C": "liberty",
+    "D": "impartiality"
+   },
+   "answer": "A",
+   "explanation": "Immunity limits the rule of law, since some people cannot be tried.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 6,
+   "text": "Countries adopt the unitary system of government because it __________",
+   "options": {
+    "A": "detests dictatorship",
+    "B": "promote national integration",
+    "C": "concentrates power only at the centre",
+    "D": "allows the component units to secede at will"
+   },
+   "answer": "B",
+   "explanation": "A unitary system is said to promote national integration.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 7,
+   "text": "Which of the following is an advantage of monocephalous executive ___________",
+   "options": {
+    "A": "sharing of power",
+    "B": "quick decision making",
+    "C": "impartial dispension of justice",
+    "D": "enjoyment of press freedom"
+   },
+   "answer": "B",
+   "explanation": "A single (monocephalous) executive can make decisions quickly.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 8,
+   "text": "A major difference between power and authority is that, authority is ________",
+   "options": {
+    "A": "scarcely exercised",
+    "B": "more dependent on coercion",
+    "C": "acquired popularly",
+    "D": "exercised through force"
+   },
+   "answer": "C",
+   "explanation": "Authority rests on acceptance by the people, while power can rest on force.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 9,
+   "text": "Political participation can take the form of __________",
+   "options": {
+    "A": "belonging to a trade union",
+    "B": "being a member of a pressure group",
+    "C": "canvassing for votes",
+    "D": "organizing festival for good harvest"
+   },
+   "answer": "C",
+   "explanation": "Canvassing for votes is a form of political participation.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 10,
+   "text": "Which of the following is a disadvantage of proportional representation?",
+   "options": {
+    "A": "encourages rigging",
+    "B": "promotes strong government",
+    "C": "makes for easy decision making in parliament",
+    "D": "is difficult and cumbersome to operate"
+   },
+   "answer": "D",
+   "explanation": "Proportional representation is complicated and cumbersome to operate.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 11,
+   "text": "The sum total of authority in a state unrestrained by law is _______",
+   "options": {
+    "A": "monarchy",
+    "B": "society",
+    "C": "oligarchy",
+    "D": "sovereignty"
+   },
+   "answer": "D",
+   "explanation": "Sovereignty is supreme authority in a state, not limited by any other law.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 12,
+   "text": "The flexibility and rigidity of the constitution refer to the __________",
+   "options": {
+    "A": "sources of constitution",
+    "B": "making of constitution",
+    "C": "ease of amending constitution",
+    "D": "coding of constitution"
+   },
+   "answer": "C",
+   "explanation": "Flexible and rigid describe how easy a constitution is to amend.",
+   "topic": "Constitutions"
+  },
+  {
+   "number": 13,
+   "text": "The observance of Rule of Law in a state requires _________",
+   "options": {
+    "A": "an independent judiciary",
+    "B": "an ineffective police system",
+    "C": "a flexible constitution",
+    "D": "existence of a two-party system"
+   },
+   "answer": "A",
+   "explanation": "The rule of law needs an independent judiciary.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 14,
+   "text": "The principle of separating the judiciary from the other organs of government and making it free from executive and legislative influence is termed __________",
+   "options": {
+    "A": "judiciary",
+    "B": "judicial review",
+    "C": "separation of powers",
+    "D": "fusions of powers"
+   },
+   "answer": "C",
+   "explanation": "Keeping the judiciary apart from, and free of, the other organs is part of the separation of powers.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 15,
+   "text": "The right to respect the personality of the individual is a _________",
+   "options": {
+    "A": "civil right",
+    "B": "natural right",
+    "C": "social right",
+    "D": "economic right"
+   },
+   "answer": "B",
+   "explanation": "Respect for the dignity of a person is a natural (human) right.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 16,
+   "text": "Which of the following constitutional provisions gives a high degree of autonomy to component parts of a unitary state?",
+   "options": {
+    "A": "Devolution",
+    "B": "Delegation",
+    "C": "Divestiture",
+    "D": "Declaration"
+   },
+   "answer": "A",
+   "explanation": "Devolution gives component parts of a unitary state a high degree of autonomy.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 17,
+   "text": "The following are redresses available at the courts for aggrieved people except _________",
+   "options": {
+    "A": "injunction",
+    "B": "mandamus",
+    "C": "certiorari",
+    "D": "prorogation"
+   },
+   "answer": "D",
+   "explanation": "Injunction, mandamus and certiorari are court remedies. Prorogation is ending a session of parliament.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 18,
+   "text": "Which of the following usually leads to the curtailment of the rights of citizens?",
+   "options": {
+    "A": "transitional period",
+    "B": "granting of presidential pardon",
+    "C": "period of constitutional pardon",
+    "D": "violent socio-political unrest"
+   },
+   "answer": "D",
+   "explanation": "Violent unrest often leads to emergency rule and curtailed rights.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 19,
+   "text": "The national secretariat of a political party is managed by the ________",
+   "options": {
+    "A": "presidential candidate",
+    "B": "funding members",
+    "C": "national chairman and general secretary",
+    "D": "national executive and youth organizer"
+   },
+   "answer": "C",
+   "explanation": "A party's national secretariat is run by the national chairman and general secretary.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 20,
+   "text": "The type of election which allows party members to elect candidates for elective offices is _________",
+   "options": {
+    "A": "general election",
+    "B": "bye election",
+    "C": "direct election",
+    "D": "primary election"
+   },
+   "answer": "D",
+   "explanation": "Primary elections let party members choose the party's candidates.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 21,
+   "text": "An opposition party which sees itself as ''government -in-waiting'' is called ______",
+   "options": {
+    "A": "shadow government",
+    "B": "caretaker government",
+    "C": "national government",
+    "D": "responsible government"
+   },
+   "answer": "A",
+   "explanation": "An opposition that sees itself as government-in-waiting forms a shadow government (cabinet).",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 22,
+   "text": "The document which sets out the programme of a political party and guides the electorate to vote for it is the ________",
+   "options": {
+    "A": "constitution",
+    "B": "electoral register",
+    "C": "manifesto",
+    "D": "white paper"
+   },
+   "answer": "C",
+   "explanation": "A manifesto sets out a party's programme for voters.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 23,
+   "text": "An advantage of a two-party system is that it __________",
+   "options": {
+    "A": "simplifies the electoral process",
+    "B": "ensures winner takes all",
+    "C": "protects the electoral commission",
+    "D": "protects the electorate from votr buying"
+   },
+   "answer": "A",
+   "explanation": "With only two main parties, voters have a simple choice.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 24,
+   "text": "Which of the following is a non-partisan organisation with the aim of influencing government policies?",
+   "options": {
+    "A": "Political party",
+    "B": "Pressure group",
+    "C": "Humanitarian",
+    "D": "Relief organization"
+   },
+   "answer": "B",
+   "explanation": "A pressure group is non-partisan and seeks to influence policy.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 25,
+   "text": "The collective views held by majority of citizens of a country about a particular policy is _________",
+   "options": {
+    "A": "national interest",
+    "B": "public opinion",
+    "C": "commentary",
+    "D": "bullentin"
+   },
+   "answer": "B",
+   "explanation": "Public opinion is the collective view of most citizens on an issue.",
+   "topic": "Public opinion and the media"
+  },
+  {
+   "number": 26,
+   "text": "An institution under the executive arm of government responsible for formulating and implementing government policies is the ________",
+   "options": {
+    "A": "public service",
+    "B": "public corporation",
+    "C": "civil service",
+    "D": "judicial service"
+   },
+   "answer": "C",
+   "explanation": "The civil service helps formulate and implements government policies.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 27,
+   "text": "The following are means of controlling public corporation except _________",
+   "options": {
+    "A": "legislative control",
+    "B": "judicial control",
+    "C": "ministerial control",
+    "D": "chief of staff control"
+   },
+   "answer": "D",
+   "explanation": "Public corporations are controlled by the legislature, the courts and the minister. \"Chief of staff control\" does not exist.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 28,
+   "text": "The institution established by the constitution to be responsible for recruiting personnel into the civil service is the ___________",
+   "options": {
+    "A": "personnel management office",
+    "B": "office of the president",
+    "C": "National labour commission",
+    "D": "Public service commission"
+   },
+   "answer": "D",
+   "explanation": "The Public (Civil) Service Commission recruits civil servants.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 29,
+   "text": "If a winner emerges in an election as a result of his/her votes being more than the combined votes of the opposing contestants, what types of electoral system is being practised?",
+   "options": {
+    "A": "Absolute majority",
+    "B": "plurality",
+    "C": "second ballot",
+    "D": "alternative vote"
+   },
+   "answer": "A",
+   "explanation": "Winning more votes than all opponents together is an absolute majority.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 30,
+   "text": "Which of the following is a function of an electoral commission?",
+   "options": {
+    "A": "adjudicating election petitions",
+    "B": "provision of electoral registers",
+    "C": "disciplining personnel in the civil service",
+    "D": "promotion of public servants"
+   },
+   "answer": "B",
+   "explanation": "The electoral commission prepares the electoral register.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 31,
+   "text": "Which of the following is not an electoral malpractice?",
+   "options": {
+    "A": "impersonation",
+    "B": "threatening",
+    "C": "campaigning for a candidate",
+    "D": "gerrymandering"
+   },
+   "answer": "C",
+   "explanation": "Campaigning for a candidate is lawful. Impersonation, threats and gerrymandering are malpractices.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 32,
+   "text": "Local government sources of revenue can best be improved through?",
+   "options": {
+    "A": "schools",
+    "B": "the collection of import duties",
+    "C": "the provision of housing units",
+    "D": "cottage industries"
+   },
+   "answer": "D",
+   "explanation": "Cottage industries can earn revenue for local governments.",
+   "topic": "Local government"
+  },
+  {
+   "number": 33,
+   "text": "Public opinion is important in that, it ________",
+   "options": {
+    "A": "helps political parties to assess their policies",
+    "B": "creates delays in the execution of policies",
+    "C": "may be unreliable and misleading",
+    "D": "can be manipulated by political opponents"
+   },
+   "answer": "A",
+   "explanation": "Public opinion helps parties judge their policies.",
+   "topic": "Public opinion and the media"
+  },
+  {
+   "number": 34,
+   "text": "One of the features of pressure groups is that all members ________",
+   "options": {
+    "A": "are rich",
+    "B": "think in the same way",
+    "C": "have similar interests",
+    "D": "oppose the government"
+   },
+   "answer": "C",
+   "explanation": "Members of a pressure group share similar interests.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 35,
+   "text": "Which of the following modes of operation of pressure group undermines the economic, social and political stability of the state ________",
+   "options": {
+    "A": "Lobbying",
+    "B": "symposia",
+    "C": "strikes",
+    "D": "debates"
+   },
+   "answer": "C",
+   "explanation": "Strikes can disrupt the economy and stability of the state.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 36,
+   "text": "The police perform all the following functions except ________",
+   "options": {
+    "A": "Public execution of law breakers",
+    "B": "prosecuting law breakers",
+    "C": "protection of life and property",
+    "D": "enforcement of law and order"
+   },
+   "answer": "A",
+   "explanation": "The police do not carry out public executions.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 37,
+   "text": "Which of the following is a reason for the failure of the assimilation policy in French West Africa?",
+   "options": {
+    "A": "The change in name of their culture",
+    "B": "The refusal of the African to be culturally colonized",
+    "C": "The paternal policy of the French",
+    "D": "Bribery of the opinion leaders by the French"
+   },
+   "answer": "B",
+   "explanation": "Assimilation failed partly because Africans refused to be culturally colonised.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 38,
+   "text": "The capital of the French Federation of West Africa states was located in?",
+   "options": {
+    "A": "Bamako, Mali",
+    "B": "Dakar, Senegal",
+    "C": "Conakry. Guinea",
+    "D": "Niamey,Niger"
+   },
+   "answer": "B",
+   "explanation": "Dakar, Senegal, was the capital of French West Africa.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 39,
+   "text": "Under the crown colony system of administration, major policies were implemented in the colonies by the ________",
+   "options": {
+    "A": "Chiefs and their elders",
+    "B": "Secretary of states for the colonies",
+    "C": "Chiefs and the British",
+    "D": "Colonial governor"
+   },
+   "answer": "D",
+   "explanation": "In crown colonies the colonial governor carried out major policies.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 40,
+   "text": "One way of improving productivity in the public service is through?",
+   "options": {
+    "A": "promotion without examination",
+    "B": "higher salaries and allowances",
+    "C": "increase in working hours",
+    "D": "open door policy"
+   },
+   "answer": "B",
+   "explanation": "Better pay and allowances can raise productivity in the public service.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 41,
+   "text": "Which of the following made the colonial Government a \" Virtual Dictator\"?",
+   "options": {
+    "A": "Legislative council",
+    "B": "Executive council",
+    "C": "appointment of departmental heads",
+    "D": "Reserved veto powers"
+   },
+   "answer": "D",
+   "explanation": "The Governor's reserved veto powers made him almost a dictator.",
+   "topic": "Constitutional development"
+  },
+  {
+   "number": 42,
+   "text": "Which of the following is a feature of the French policy of Association?",
+   "options": {
+    "A": "Elevation of the position of the chiefs",
+    "B": "French citizenship to subjects",
+    "C": "scholarships to needy students",
+    "D": "language barrier and race"
+   },
+   "answer": "B",
+   "explanation": "The key gives French citizenship.",
+   "topic": "Colonial administration",
+   "check": "Giving French citizenship (B) was part of assimilation. Association instead respected local institutions, raising the position of chiefs (A)."
+  },
+  {
+   "number": 43,
+   "text": "The African Union is most often unable to resolve conflicts because of _________",
+   "options": {
+    "A": "financial weekness",
+    "B": "absence of African High Command",
+    "C": "Differences in Culture",
+    "D": "Language barrier and race"
+   },
+   "answer": "D",
+   "explanation": "The key gives language and race.",
+   "topic": "International organisations",
+   "check": "The AU's inability to resolve conflicts is usually blamed on lack of money (A) or of a standing force (B), not language and race (D, the key)."
+  },
+  {
+   "number": 44,
+   "text": "The formation of the African Union is aimed at achieving a wider goal of ________",
+   "options": {
+    "A": "cultural integration",
+    "B": "continental government",
+    "C": "national solidarity",
+    "D": "African identity"
+   },
+   "answer": "D",
+   "explanation": "The AU aims to build a common African identity and unity.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 45,
+   "text": "A major advantage of a country's foreign policy is that, it __________",
+   "options": {
+    "A": "encourages infringement on the territories of other states",
+    "B": "promotes the country's national interest",
+    "C": "stimulates political activities in the state",
+    "D": "promotes understanding between the leaders and the led"
+   },
+   "answer": "B",
+   "explanation": "Foreign policy promotes the country's national interest.",
+   "topic": "Foreign policy"
+  },
+  {
+   "number": 46,
+   "text": "The West African Students Union (WASU) was formed by _______",
+   "options": {
+    "A": "Siaka Stevens",
+    "B": "K. A. Gbedemah",
+    "C": "E.F Small",
+    "D": "Oladipo Solake"
+   },
+   "answer": "D",
+   "explanation": "Ladipo Solanke founded WASU in 1925.",
+   "topic": "Nationalism and independence"
+  },
+  {
+   "number": 47,
+   "text": "A military coup d'etat is followed by _________",
+   "options": {
+    "A": "enforcement of fundamental human rights",
+    "B": "suspension of the constitution",
+    "C": "breaking of diplomatic relations with foreign countries",
+    "D": "mass importation of firearms"
+   },
+   "answer": "B",
+   "explanation": "A coup is usually followed by suspension of the constitution.",
+   "topic": "Military rule"
+  },
+  {
+   "number": 48,
+   "text": "Which of the following countries is a unitary state?",
+   "options": {
+    "A": "Nigeria",
+    "B": "Egypt",
+    "C": "Ghana",
+    "D": "Canada"
+   },
+   "answer": "B",
+   "explanation": "The key gives Egypt as a unitary state.",
+   "topic": "Systems of government",
+   "check": "Both Egypt (B, the key) and Ghana (C) are unitary states. Check the original options."
+  },
+  {
+   "number": 49,
+   "text": "Which of the following does not influence a country's foreign policy?",
+   "options": {
+    "A": "Desire for foreign investments",
+    "B": "International law, Conventions and Treaties",
+    "C": "Religion and racial factors",
+    "D": "Age of the leader"
+   },
+   "answer": "D",
+   "explanation": "National interest, law and treaties and religion shape foreign policy. A leader's age does not.",
+   "topic": "Foreign policy"
+  },
+  {
+   "number": 50,
+   "text": "The National Congress of British West Africa (NCBWA) was founded in _______",
+   "options": {
+    "A": "Sierra Leone",
+    "B": "Liberia",
+    "C": "Ghana",
+    "D": "Nigeria"
+   },
+   "answer": "C",
+   "explanation": "The NCBWA was founded in Accra, Gold Coast (Ghana), in 1920.",
+   "topic": "Nationalism and independence"
+  }
+ ]
+}

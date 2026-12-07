@@ -1,0 +1,632 @@
+{
+ "exam": "waec",
+ "subject": "Government",
+ "year": 2011,
+ "source": "myschool.ng WAEC Government",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Government as an institution of the state is defined as a body which",
+   "options": {
+    "A": "conducts elections for the country",
+    "B": "makes, enforces and interprets laws for the state",
+    "C": "hires and trains political leaders",
+    "D": "makes and interprets laws"
+   },
+   "answer": "B",
+   "explanation": "Government as an institution makes, enforces and interprets laws for the state, through the legislature, executive and judiciary.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 2,
+   "text": "The study of government in school is important because the students can",
+   "options": {
+    "A": "be assisted by political leaders",
+    "B": "learn about their rights",
+    "C": "quality for elections",
+    "D": "be nominated for a trip abroad"
+   },
+   "answer": "B",
+   "explanation": "Studying government teaches students their rights and duties as citizens.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 3,
+   "text": "The primary function of government in a state is to",
+   "options": {
+    "A": "maintain law and order",
+    "B": "provide transport services",
+    "C": "engage in campaigns and rallies",
+    "D": "imprison criminals"
+   },
+   "answer": "A",
+   "explanation": "The first duty of any government is to maintain law and order.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 4,
+   "text": "The functions of the state are achieved through",
+   "options": {
+    "A": "political socialization",
+    "B": "separation of powers",
+    "C": "organs of government",
+    "D": "diplomatic means"
+   },
+   "answer": "C",
+   "explanation": "The state acts through its organs of government: the legislature, executive and judiciary.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 5,
+   "text": "A unique feature of a state is",
+   "options": {
+    "A": "information",
+    "B": "anarchy",
+    "C": "organized laws",
+    "D": "direct democracy"
+   },
+   "answer": "C",
+   "explanation": "A state has organised laws and a government that enforces them.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 6,
+   "text": "Ability to enforce obedience is known as",
+   "options": {
+    "A": "legitimacy",
+    "B": "power",
+    "C": "influence",
+    "D": "fame"
+   },
+   "answer": "B",
+   "explanation": "Power is the ability to make others obey, if need be by force.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 7,
+   "text": "A major source of political power is",
+   "options": {
+    "A": "election",
+    "B": "force",
+    "C": "influence",
+    "D": "ombudsman"
+   },
+   "answer": "A",
+   "explanation": "In a democracy, elections are a major source of political power.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 8,
+   "text": "Power is transferred into authority through",
+   "options": {
+    "A": "force",
+    "B": "legitimacy",
+    "C": "judiciary",
+    "D": "sovereighty"
+   },
+   "answer": "B",
+   "explanation": "Power becomes authority when it is legitimate, that is accepted by the people as rightful.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 9,
+   "text": "Political authority is the",
+   "options": {
+    "A": "legitimate right to exercise political power",
+    "B": "ability to control political behaviour",
+    "C": "right to participate in political campaigns",
+    "D": "right to form political parties"
+   },
+   "answer": "A",
+   "explanation": "Political authority is the legitimate right to exercise political power.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 10,
+   "text": "The extent to which the citizens accept the institutions, official and activities of government is known as",
+   "options": {
+    "A": "authority",
+    "B": "permission",
+    "C": "legitimacy",
+    "D": "power"
+   },
+   "answer": "C",
+   "explanation": "Legitimacy is how far citizens accept the government, its officials and its actions as rightful.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 11,
+   "text": "The concept of sovereignty was propounded by",
+   "options": {
+    "A": "Adam Smith",
+    "B": "Jeremy Bentham",
+    "C": "Kari Marx",
+    "D": "Jean Bodin"
+   },
+   "answer": "D",
+   "explanation": "The French writer Jean Bodin set out the theory of sovereignty in 1576.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 12,
+   "text": "Popular sovereignty belongs to the",
+   "options": {
+    "A": "immigrants",
+    "B": "electorate",
+    "C": "cabinet",
+    "D": "legislature"
+   },
+   "answer": "B",
+   "explanation": "Popular sovereignty means power belongs to the people, exercised by the electorate.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 13,
+   "text": "Which of the following factors places limitation to the application of Sovereignty in a state?",
+   "options": {
+    "A": "Civil service",
+    "B": "International laws",
+    "C": "Political culture",
+    "D": "Political parties"
+   },
+   "answer": "B",
+   "explanation": "International law and treaties limit what a sovereign state can do.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 14,
+   "text": "Democracy originated from",
+   "options": {
+    "A": "Greece",
+    "B": "Britain",
+    "C": "USA",
+    "D": "Germany"
+   },
+   "answer": "A",
+   "explanation": "Democracy began in ancient Greece, in city-states such as Athens.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 15,
+   "text": "Which of the following is a basic principle of democracy? Rule by",
+   "options": {
+    "A": "the majority and the protection of the minority",
+    "B": "the wealthy few",
+    "C": "the minority at the expense of the majority",
+    "D": "two political parties"
+   },
+   "answer": "A",
+   "explanation": "Democracy means majority rule while protecting the rights of the minority.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 16,
+   "text": "The concept of political culture was introduced by",
+   "options": {
+    "A": "Friendrich Engels",
+    "B": "Abraham Lincoln",
+    "C": "Harold Laski",
+    "D": "Gabriel Almond"
+   },
+   "answer": "D",
+   "explanation": "The American political scientist Gabriel Almond introduced the idea of political culture.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 17,
+   "text": "Which of the following is a component of political culture ?",
+   "options": {
+    "A": "Injunction",
+    "B": "Congnitive orientation",
+    "C": "Mandamus",
+    "D": "Harbeas corpus"
+   },
+   "answer": "B",
+   "explanation": "Cognitive orientation (what people know about politics) is a part of political culture.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 18,
+   "text": "The teaching and learning of political culture is known as political",
+   "options": {
+    "A": "participation",
+    "B": "socialization",
+    "C": "administration",
+    "D": "development"
+   },
+   "answer": "B",
+   "explanation": "Political socialisation is how people learn the political culture of their society.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 19,
+   "text": "Which of the following political concepts promotes sharing and cooperation in a society?",
+   "options": {
+    "A": "Aristocracy",
+    "B": "Capitalism",
+    "C": "Communalism",
+    "D": "Oligarchy"
+   },
+   "answer": "C",
+   "explanation": "Communalism is based on sharing and cooperation within the community.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 20,
+   "text": "Which of the following can contribute to political socialization?",
+   "options": {
+    "A": "Gerrymandering",
+    "B": "Tourism",
+    "C": "Diplomatic immunity",
+    "D": "Terrorism"
+   },
+   "answer": "B",
+   "explanation": "Travel (tourism) exposes people to other political ideas and so contributes to political socialisation.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 21,
+   "text": "Which of the following is true about a capitalist state?",
+   "options": {
+    "A": "Private individuals control the economy",
+    "B": "The workers are not exploited",
+    "C": "Government controls the means of production",
+    "D": "There is no class struggle"
+   },
+   "answer": "A",
+   "explanation": "In a capitalist state private individuals own and control most of the economy.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 22,
+   "text": "The highest stage of socialism is",
+   "options": {
+    "A": "oligarchy",
+    "B": "capitalism",
+    "C": "totalitarianism",
+    "D": "communism"
+   },
+   "answer": "D",
+   "explanation": "In Marxist theory, communism is the highest stage, which comes after socialism.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 23,
+   "text": "Foreign domination by a group of people for social and economic benefits is known as",
+   "options": {
+    "A": "nationalism",
+    "B": "colonialism",
+    "C": "feudalism",
+    "D": "constitutionalism"
+   },
+   "answer": "B",
+   "explanation": "Colonialism is the domination of one people by another for economic and social gain.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 24,
+   "text": "A communist system recognizes",
+   "options": {
+    "A": "class division",
+    "B": "the need of individual",
+    "C": "human capital",
+    "D": "division of labour"
+   },
+   "answer": "B",
+   "explanation": "Communism aims to meet the needs of each individual: \"to each according to his needs\".",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 25,
+   "text": "Which of the following is the lowest in the hierarchy of a feudal system?",
+   "options": {
+    "A": "Lords",
+    "B": "Serfs",
+    "C": "Knights",
+    "D": "Nobles"
+   },
+   "answer": "B",
+   "explanation": "In feudalism the serfs were at the bottom, working the land for the lords.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 26,
+   "text": "A common feature of feudalism is",
+   "options": {
+    "A": "hierarchical land ownership between the lords and the serfs",
+    "B": "private ownership of the means of production and distribution",
+    "C": "separation of powers",
+    "D": "fusion of powers"
+   },
+   "answer": "A",
+   "explanation": "Feudalism was based on a hierarchy of landholding, from lords down to serfs.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 27,
+   "text": "An open market economy is a unique feature of",
+   "options": {
+    "A": "welfarism",
+    "B": "socialism",
+    "C": "feudalism",
+    "D": "capitalism"
+   },
+   "answer": "D",
+   "explanation": "A free (open) market economy is a feature of capitalism.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 28,
+   "text": "Which of the following political system discourages socialism?",
+   "options": {
+    "A": "fascism",
+    "B": "feudalism",
+    "C": "communalism",
+    "D": "welfarism"
+   },
+   "answer": "A",
+   "explanation": "Fascism is strongly opposed to socialism and communism.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 29,
+   "text": "The manor is a unique feature of",
+   "options": {
+    "A": "feudalism",
+    "B": "monarchy",
+    "C": "totalitarianism",
+    "D": "communism"
+   },
+   "answer": "A",
+   "explanation": "The manor, the lord's estate worked by serfs, was the basic unit of feudalism.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 30,
+   "text": "The principle of rule of law was popularized by",
+   "options": {
+    "A": "Gabriel Almond",
+    "B": "Charles Montesquieu",
+    "C": "Jean Bodin",
+    "D": "A.V.Dicey"
+   },
+   "answer": "D",
+   "explanation": "The British jurist A.V. Dicey popularised the rule of law.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 31,
+   "text": "The body charged with the responsibility of preparing a new constitution in a country is the",
+   "options": {
+    "A": "electoral commission",
+    "B": "constitutuent assembly",
+    "C": "judicial service commission",
+    "D": "eletoral college"
+   },
+   "answer": "B",
+   "explanation": "A constituent assembly is elected or chosen to draw up a new constitution.",
+   "topic": "Constitutions"
+  },
+  {
+   "number": 32,
+   "text": "The institution connected with law adjudication is the",
+   "options": {
+    "A": "judiciary",
+    "B": "police",
+    "C": "government",
+    "D": "executive"
+   },
+   "answer": "A",
+   "explanation": "The judiciary adjudicates: it interprets the law and settles disputes.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 33,
+   "text": "Which of the following is not a characteristic of confederation?",
+   "options": {
+    "A": "The right to secede is allowed",
+    "B": "Sovereignty resides in the centre",
+    "C": "The centre and units agree before taking decisions",
+    "D": "Autonomus units are more powerful than the centre"
+   },
+   "answer": "B",
+   "explanation": "In a confederation sovereignty stays with the member units, not with the centre.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 34,
+   "text": "Which of the following is a function of a head of state?",
+   "options": {
+    "A": "Settles cases",
+    "B": "Arbitrates electoral petitions",
+    "C": "Creates new constitutions",
+    "D": "Receives foreign dignitaries"
+   },
+   "answer": "D",
+   "explanation": "A head of state performs ceremonial duties such as receiving foreign dignitaries.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 35,
+   "text": "Citizenship can be changed through",
+   "options": {
+    "A": "proclamation",
+    "B": "residence",
+    "C": "renunciation",
+    "D": "announcement"
+   },
+   "answer": "C",
+   "explanation": "A person can give up citizenship by renunciation.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 36,
+   "text": "On which of the following platforms do political parties mainly present their manifestoes to the electorate?",
+   "options": {
+    "A": "Campaigns and rallies",
+    "B": "The state controlled mass media",
+    "C": "Public lectures",
+    "D": "Inter-party debates"
+   },
+   "answer": "A",
+   "explanation": "Parties mainly present their manifestoes to voters at campaigns and rallies.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 37,
+   "text": "In a two-party system, only two political parties",
+   "options": {
+    "A": "exist in the country",
+    "B": "dominate the political scene",
+    "C": "register their members",
+    "D": "undertake political education"
+   },
+   "answer": "B",
+   "explanation": "In a two-party system other parties may exist, but only two dominate.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 38,
+   "text": "Which of the following is not a form of proportional representation?",
+   "options": {
+    "A": "Alternative vote",
+    "B": "Second ballot",
+    "C": "List system",
+    "D": "Plurality system"
+   },
+   "answer": "D",
+   "explanation": "The plurality (first-past-the-post) system is not proportional representation.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 39,
+   "text": "The efficiency of public corporations can be enhanced through",
+   "options": {
+    "A": "increased production of goods",
+    "B": "appointment of staff based on patronage",
+    "C": "frequent redeployment of staff",
+    "D": "less government interference"
+   },
+   "answer": "D",
+   "explanation": "Public corporations work better with less government interference in their daily running.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 40,
+   "text": "A chief could be deposed in the pre-colonial era if he",
+   "options": {
+    "A": "violated the written constitution",
+    "B": "persistently neglected the advice of his elders",
+    "C": "refused to collect taxes for the British Governor",
+    "D": "married too many wives"
+   },
+   "answer": "B",
+   "explanation": "In many pre-colonial states a chief who kept ignoring his council of elders could be deposed.",
+   "topic": "Pre-colonial political systems"
+  },
+  {
+   "number": 41,
+   "text": "A common feature in a pre-colonial centralized state was",
+   "options": {
+    "A": "loyalty to one political superior",
+    "B": "absence of single superior political authority",
+    "C": "the existence of autocratic rule",
+    "D": "existence of separation of powers"
+   },
+   "answer": "A",
+   "explanation": "In a centralised pre-colonial state, everyone owed loyalty to one supreme ruler.",
+   "topic": "Pre-colonial political systems"
+  },
+  {
+   "number": 42,
+   "text": "Under the British Crown Colony system of administration, the head of the executive council was the",
+   "options": {
+    "A": "Governor-General",
+    "B": "Head of government business",
+    "C": "Speaker",
+    "D": "Prime minister"
+   },
+   "answer": "A",
+   "explanation": "The Governor headed the executive council of a British crown colony.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 43,
+   "text": "Taxation as a feature of Indirect Rule served as a",
+   "options": {
+    "A": "source of revenue for colonial administration",
+    "B": "system of modernizing chieftaincy",
+    "C": "policy of making the local people poor",
+    "D": "means to ridicule the chiefs"
+   },
+   "answer": "A",
+   "explanation": "Under indirect rule, taxes collected through the chiefs paid for the colonial administration.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 44,
+   "text": "One effect of the French policy of Assimilation was that it",
+   "options": {
+    "A": "made all French West Africans French citizens",
+    "B": "increased nationalist activites in French West Africa",
+    "C": "delayed nationalism in French West Africa",
+    "D": "expanded education into the interior of French West Africa"
+   },
+   "answer": "C",
+   "explanation": "Assimilation made the educated elite see themselves as French, which delayed nationalism in French West Africa.",
+   "topic": "Colonial administration"
+  },
+  {
+   "number": 46,
+   "text": "The first British West African country to practise the elective principle was",
+   "options": {
+    "A": "Nigeria",
+    "B": "The Gambia",
+    "C": "Sierra Leone",
+    "D": "Ghana"
+   },
+   "answer": "A",
+   "explanation": "Nigeria's 1922 Clifford Constitution first introduced the elective principle in British West Africa.",
+   "topic": "Constitutional development"
+  },
+  {
+   "number": 47,
+   "text": "The first Pan-West African political organization formed by the educated elite in the early twentieth century was the",
+   "options": {
+    "A": "Aborigines'Rights Protection Society (ARPS)",
+    "B": "National Congress of British West Africa (NCBWA)",
+    "C": "West African Students'Union (WASU)",
+    "D": "West African Youth League (WAYL)"
+   },
+   "answer": "B",
+   "explanation": "The National Congress of British West Africa (1920) was the first pan-West African political body of the educated elite.",
+   "topic": "Nationalism and independence"
+  },
+  {
+   "number": 48,
+   "text": "Which of the following is a process in the transition from military to civil rule?",
+   "options": {
+    "A": "Appointment of an Attorney -General",
+    "B": "Suspension of the constitution",
+    "C": "Setting up of a Constituent Assembly",
+    "D": "Non-implementation of development plans"
+   },
+   "answer": "C",
+   "explanation": "Military regimes usually set up a constituent assembly to draft the constitution for civil rule.",
+   "topic": "Military rule"
+  },
+  {
+   "number": 49,
+   "text": "The objective of the Economic Community of West African States (ECOWAS) is to",
+   "options": {
+    "A": "promote economic development among member states",
+    "B": "achieve unity",
+    "C": "establish political unification of West Africa",
+    "D": "eradicate all forms of racism in West Africa"
+   },
+   "answer": "A",
+   "explanation": "ECOWAS was set up in 1975 to promote economic cooperation and development among member states.",
+   "topic": "International organisations"
+  }
+ ]
+}

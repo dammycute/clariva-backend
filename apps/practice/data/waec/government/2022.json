@@ -1,0 +1,663 @@
+{
+ "exam": "waec",
+ "subject": "Government",
+ "year": 2022,
+ "source": "myschool.ng WAEC Government",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Which political system allows only one ideology for the state?",
+   "options": {
+    "A": "socialism",
+    "B": "aristocracy",
+    "C": "communalism",
+    "D": "capitalism"
+   },
+   "answer": "A",
+   "explanation": "Socialist states usually allow only one official ideology.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 2,
+   "text": "In a representative government, citizens exercise their political power",
+   "options": {
+    "A": "directly",
+    "B": "indirectly",
+    "C": "in reverence for the political system",
+    "D": "under undue political pressure"
+   },
+   "answer": "B",
+   "explanation": "In representative government citizens exercise power indirectly, through elected representatives.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 3,
+   "text": "The essence of the concept of devolution is to cater for the interests of the",
+   "options": {
+    "A": "ruling governement",
+    "B": "majority",
+    "C": "minority",
+    "D": "rule of law"
+   },
+   "answer": "B",
+   "explanation": "The key gives the majority.",
+   "topic": "Systems of government",
+   "check": "Devolution is usually meant to cater for the interests of minorities (C); the key gives the majority (B)."
+  },
+  {
+   "number": 4,
+   "text": "A country's constitution may be derived from which one of the following sources?",
+   "options": {
+    "A": "Educated elites",
+    "B": "Civil society organisations",
+    "C": "civil disobedience",
+    "D": "Customs and conventions"
+   },
+   "answer": "D",
+   "explanation": "Customs and conventions are a source of a constitution.",
+   "topic": "Constitutions"
+  },
+  {
+   "number": 5,
+   "text": "One major problem associated with the cabinet system of government is the",
+   "options": {
+    "A": "abuse of power",
+    "B": "frequent change of government",
+    "C": "large number of ministers",
+    "D": "supremacy of the executive"
+   },
+   "answer": "A",
+   "explanation": "The key gives abuse of power.",
+   "topic": "Systems of government",
+   "check": "The cabinet system is usually criticised for unstable government (B), as 2023 Q50 also says; the key gives abuse of power (A)."
+  },
+  {
+   "number": 6,
+   "text": "Representative governments around the world pay attention to public opinion because of the following factors except",
+   "options": {
+    "A": "protection of the government from media scrutiny",
+    "B": "indication of government in good standing with the people",
+    "C": "provision of feedback on implementation of government policies",
+    "D": "national security concerns"
+   },
+   "answer": "A",
+   "explanation": "Governments heed public opinion for feedback, standing with the people and security. Avoiding media scrutiny is not a reason.",
+   "topic": "Public opinion and the media"
+  },
+  {
+   "number": 7,
+   "text": "The determination and execution of government policies is the core function of",
+   "options": {
+    "A": "Public Complain Commission",
+    "B": "Public Service Commission",
+    "C": "Civil Service",
+    "D": "Judicial Service"
+   },
+   "answer": "C",
+   "explanation": "The civil service helps determine and executes government policies.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 8,
+   "text": "Public corporation has a legal personality which means that",
+   "options": {
+    "A": "no legal suit can be brought against",
+    "B": "it can sue and can be sued",
+    "C": "it has ultimate power to make its own laws",
+    "D": "there is a legal department that represents it"
+   },
+   "answer": "B",
+   "explanation": "A legal personality means a public corporation can sue and be sued in its own name.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 9,
+   "text": "Local Government authorities may not receive cooperation from the local people due to the issue of",
+   "options": {
+    "A": "top bottom approach to development",
+    "B": "accessibility to internet facilities",
+    "C": "lack of support for the ruling governemnt",
+    "D": "non availability of spiritual centres"
+   },
+   "answer": "C",
+   "explanation": "The key gives lack of support for the ruling government.",
+   "topic": "Local government",
+   "check": "People resist local governments that impose a top-down approach (A); the key gives lack of support for the ruling government (C)."
+  },
+  {
+   "number": 10,
+   "text": "Delegated legislation can be controlled by",
+   "options": {
+    "A": "report writing",
+    "B": "press conferences",
+    "C": "parliamentary question time",
+    "D": "threat of secession"
+   },
+   "answer": "C",
+   "explanation": "Parliament controls delegated legislation, for example by questioning ministers at question time.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 11,
+   "text": "A one-party system imposed by law with all other parties proscribed is",
+   "options": {
+    "A": "a social party system",
+    "B": "a de jure one party system",
+    "C": "a communist political system",
+    "D": "an elitist party system"
+   },
+   "answer": "B",
+   "explanation": "A one-party system set by law, with other parties banned, is de jure.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 12,
+   "text": "Multi-party system is saddled with the problem of",
+   "options": {
+    "A": "divisiveness",
+    "B": "limited choice",
+    "C": "weak opposition",
+    "D": "political consciousness"
+   },
+   "answer": "A",
+   "explanation": "Multi-party systems can be divisive.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 13,
+   "text": "One of the importance of voting in a democracy is that, it",
+   "options": {
+    "A": "is less expensive",
+    "B": "ensures development for all voters",
+    "C": "commits citizens to the political system",
+    "D": "ensures winner takes all policy."
+   },
+   "answer": "C",
+   "explanation": "Voting commits citizens to the political system.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 14,
+   "text": "An electoral system in which the electorate elects a small group of people who in turn elects political office holders is known as",
+   "options": {
+    "A": "general election",
+    "B": "second ballot system",
+    "C": "Electoral college",
+    "D": "local election"
+   },
+   "answer": "C",
+   "explanation": "An electoral college is a small group elected to choose office holders.",
+   "topic": "Elections and electoral systems"
+  },
+  {
+   "number": 15,
+   "text": "Most pressure groups especially in West Africa fail to achieve their goals as a result of",
+   "options": {
+    "A": "good governance",
+    "B": "charisma of the president",
+    "C": "transparency of the legislature",
+    "D": "corrupt leadership"
+   },
+   "answer": "D",
+   "explanation": "Many West African pressure groups fail because of corrupt leadership.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 16,
+   "text": "A pressure group which resorts to violence as a means of pressing home its demands is described as",
+   "options": {
+    "A": "anomic",
+    "B": "associational",
+    "C": "labour",
+    "D": "attitudinal"
+   },
+   "answer": "A",
+   "explanation": "An anomic group uses violence and riots.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 17,
+   "text": "Press control is necessary for a state, particularly in the area of",
+   "options": {
+    "A": "the economy",
+    "B": "auditor general's report",
+    "C": "state security and secrets",
+    "D": "foreign trade"
+   },
+   "answer": "C",
+   "explanation": "Press control is justified mainly for state security and secrets.",
+   "topic": "Public opinion and the media"
+  },
+  {
+   "number": 18,
+   "text": "The media helps to enrich discourse on national issues through its",
+   "options": {
+    "A": "marketing",
+    "B": "editorial comments",
+    "C": "sales and advertisement",
+    "D": "correspondents"
+   },
+   "answer": "B",
+   "explanation": "The media enriches debate through editorial comments.",
+   "topic": "Public opinion and the media"
+  },
+  {
+   "number": 19,
+   "text": "Information dissemination and communication in a political environment had been made faster and easier with the advent of",
+   "options": {
+    "A": "educated practitioners",
+    "B": "press censorship",
+    "C": "government spokemen",
+    "D": "social media"
+   },
+   "answer": "D",
+   "explanation": "Social media made spreading information faster and easier.",
+   "topic": "Public opinion and the media"
+  },
+  {
+   "number": 20,
+   "text": "The passing of laws by an arm of government to regulate society is the function of the",
+   "options": {
+    "A": "judiciary",
+    "B": "executive",
+    "C": "legislature",
+    "D": "police"
+   },
+   "answer": "C",
+   "explanation": "The legislature passes laws.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 21,
+   "text": "Militant nationalism in British West Africa after World War II sought to",
+   "options": {
+    "A": "kill British nationals",
+    "B": "overthrow colonialism",
+    "C": "stop the export of raw materials",
+    "D": "stop the denigration of the African culture."
+   },
+   "answer": "B",
+   "explanation": "Post-war militant nationalism sought to overthrow colonial rule.",
+   "topic": "Nationalism and independence"
+  },
+  {
+   "number": 22,
+   "text": "Proto-nationalism was a movement limited to the demands for",
+   "options": {
+    "A": "immediate end to colonialism",
+    "B": "reforms of the political class and respect for African religion",
+    "C": "western education",
+    "D": "social amenities and political participation"
+   },
+   "answer": "B",
+   "explanation": "The key gives reforms and respect for African religion.",
+   "topic": "Nationalism and independence",
+   "check": "Proto-nationalists asked for reforms such as social amenities and political participation (D), not an end to colonialism; the key gives B."
+  },
+  {
+   "number": 23,
+   "text": "The youth movement across British West African territories served as a spring board for the formation of",
+   "options": {
+    "A": "militant groups to fight and kill British officials",
+    "B": "political parties to champion the course of self-rule",
+    "C": "committees to represent the people",
+    "D": "associations in pursuit of justice for the people"
+   },
+   "answer": "B",
+   "explanation": "Youth movements led to political parties that fought for self-rule.",
+   "topic": "Nationalism and independence"
+  },
+  {
+   "number": 24,
+   "text": "A country's foreign policy is foremost driven by",
+   "options": {
+    "A": "economy",
+    "B": "location",
+    "C": "natural resources",
+    "D": "national interest"
+   },
+   "answer": "D",
+   "explanation": "National interest drives foreign policy above all.",
+   "topic": "Foreign policy"
+  },
+  {
+   "number": 25,
+   "text": "The first inter-territorial political movement organized in the 1920s which sought to bring all the British West African territories together to fight the colonial establishment was the",
+   "options": {
+    "A": "Aborigines Right Protection Society",
+    "B": "West African Youth League",
+    "C": "National Congress of British West African",
+    "D": "WestAfrican Students Union"
+   },
+   "answer": "C",
+   "explanation": "The NCBWA (1920) tried to unite all British West Africa.",
+   "topic": "Nationalism and independence"
+  },
+  {
+   "number": 26,
+   "text": "The African Union is unable to play its role on the global political scene very well due to the",
+   "options": {
+    "A": "inadequate system of education",
+    "B": "low level of wages in the member countries",
+    "C": "Outbreak of pandemic on the African continent",
+    "D": "divided loyalty among member states."
+   },
+   "answer": "D",
+   "explanation": "Divided loyalty among member states weakens the AU.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 27,
+   "text": "Which of the following options does the Commonwealth of Nations commit resources to?",
+   "options": {
+    "A": "Use of a common currency",
+    "B": "Superiority of the British Crown",
+    "C": "British Leadership on all matters of diplomacy",
+    "D": "Promotion of representative democracy"
+   },
+   "answer": "D",
+   "explanation": "The Commonwealth promotes representative democracy.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 28,
+   "text": "Which summit drew the road map for the implementation of the African Union?",
+   "options": {
+    "A": "Sirte Summit",
+    "B": "Lusaka Summit",
+    "C": "Lome Summit",
+    "D": "Lagos summit"
+   },
+   "answer": "B",
+   "explanation": "The Lusaka Summit (2001) drew the road map for implementing the African Union.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 29,
+   "text": "One of the benefits which the West African state derives from the United Nations is",
+   "options": {
+    "A": "equal opportunities of appointments to its highest office",
+    "B": "permanent membership of the Security Council",
+    "C": "greater access to all the organs of the United Nations",
+    "D": "total eradication of poverty from the African continent"
+   },
+   "answer": "A",
+   "explanation": "West African states can compete for top UN posts, as Kofi Annan did.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 30,
+   "text": "The Atlantic Charter gave birth to the",
+   "options": {
+    "A": "Commonwealth of Nations",
+    "B": "Allied powers",
+    "C": "United Nations",
+    "D": "North Atlantic Treaty Organisation"
+   },
+   "answer": "C",
+   "explanation": "The Atlantic Charter (1941) led to the United Nations.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 31,
+   "text": "Which of the following factors does not influence a country's foreign policy?",
+   "options": {
+    "A": "Human resources",
+    "B": "Geographical location",
+    "C": "System of education and number of universities",
+    "D": "International laws and conventions"
+   },
+   "answer": "C",
+   "explanation": "The number of universities does not shape foreign policy.",
+   "topic": "Foreign policy"
+  },
+  {
+   "number": 32,
+   "text": "In which political system does the government control every aspect of a citizen's life?",
+   "options": {
+    "A": "communism",
+    "B": "Dictatorship",
+    "C": "Totalitarianism",
+    "D": "Aristocracy"
+   },
+   "answer": "C",
+   "explanation": "Totalitarianism controls every part of life.",
+   "topic": "Forms of government"
+  },
+  {
+   "number": 33,
+   "text": "The administrative head of the ministry is the",
+   "options": {
+    "A": "official of the ruling government",
+    "B": "general manager",
+    "C": "permanent secretary",
+    "D": "chief coordinating officer"
+   },
+   "answer": "C",
+   "explanation": "The permanent secretary is the administrative head of a ministry.",
+   "topic": "Public administration"
+  },
+  {
+   "number": 34,
+   "text": "The sovereignty of a state can be limited to a great extent by",
+   "options": {
+    "A": "Rule of law",
+    "B": "separation of powers",
+    "C": "International Laws and conventions",
+    "D": "Legislative Assembly"
+   },
+   "answer": "C",
+   "explanation": "International laws and conventions limit sovereignty.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 35,
+   "text": "A coalition government is a common feature of a",
+   "options": {
+    "A": "two party systems",
+    "B": "multi-party system",
+    "C": "one party system",
+    "D": "non-party system"
+   },
+   "answer": "B",
+   "explanation": "Coalitions are common in multi-party systems.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 36,
+   "text": "The appointment of judges is based on the recommendation of the",
+   "options": {
+    "A": "Civil Service\nCommission",
+    "B": "Public Service Commission",
+    "C": "Eminent persons in society",
+    "D": "Judicial Service Commission"
+   },
+   "answer": "D",
+   "explanation": "Judges are appointed on the recommendation of the Judicial Service Commission.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 37,
+   "text": "Which of the following options is not a function of political parties?",
+   "options": {
+    "A": "Policy implementation",
+    "B": "Political socialisation",
+    "C": "Political education",
+    "D": "Aggregation of interest"
+   },
+   "answer": "A",
+   "explanation": "Parties educate, socialise and aggregate interests. Implementing policy is the civil service's job.",
+   "topic": "Political parties and pressure groups"
+  },
+  {
+   "number": 38,
+   "text": "In an election, a secret ballot is described as the process where the voter",
+   "options": {
+    "A": "is screened off to conceal the vote",
+    "B": "cast the vote in a sealed box",
+    "C": "is searched before casting the vote"
+   },
+   "answer": "B",
+   "explanation": "The key gives casting the vote in a sealed box.",
+   "topic": "Elections and electoral systems",
+   "check": "A secret ballot means the voter marks the ballot screened off from others (A); the key gives B. One option is missing."
+  },
+  {
+   "number": 39,
+   "text": "In which system of government does the legislature pass a vote of no confidence in the government?",
+   "options": {
+    "A": "Federal",
+    "B": "Cabinet",
+    "C": "De jure",
+    "D": "Monarchical"
+   },
+   "answer": "B",
+   "explanation": "A vote of no confidence belongs to the cabinet system.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 40,
+   "text": "The concept of social justice implies that the state must ensure",
+   "options": {
+    "A": "sharing of political power with opponents",
+    "B": "security for multi- national businesses",
+    "C": "equality of citizens",
+    "D": "fairmess to foreign nationals"
+   },
+   "answer": "C",
+   "explanation": "Social justice means the state ensures equality of citizens.",
+   "topic": "Basic concepts"
+  },
+  {
+   "number": 41,
+   "text": "The basic human right of citizens in a state are",
+   "options": {
+    "A": "freedom of movement, free education and free health",
+    "B": "free social services, speech and religion",
+    "C": "right to life, liberty and property",
+    "D": "Right to higher education, property and freedom of thought"
+   },
+   "answer": "C",
+   "explanation": "The basic human rights are life, liberty and property.",
+   "topic": "Citizenship and rights"
+  },
+  {
+   "number": 42,
+   "text": "A quasi-federal structure is so arranged in order for the",
+   "options": {
+    "A": "citizens to have dual allegiance and dual citizenship",
+    "B": "component units to breakaway at will",
+    "D": "president to amend the constitution at will"
+   },
+   "answer": "A",
+   "explanation": "In a quasi-federal structure, citizens owe allegiance to both levels of government.",
+   "topic": "Systems of government"
+  },
+  {
+   "number": 43,
+   "text": "When a superior court declares an action of the executive ultra-vires, it means that",
+   "options": {
+    "A": "the executive should leave power",
+    "B": "a vote of no confidence had been passed on the government",
+    "C": "the judiciary is more powerful than the executive",
+    "D": "the action is illegal and of no effect"
+   },
+   "answer": "D",
+   "explanation": "Ultra vires means the action is illegal and of no effect.",
+   "topic": "Organs of government"
+  },
+  {
+   "number": 44,
+   "text": "Which of the following options does not constitute the main objectives of the United Nations?",
+   "options": {
+    "A": "The maintenance of international peace and security",
+    "B": "The promotion of the well-being of the peoples of the world",
+    "C": "International cooperation",
+    "D": "The use of force to comply with its provisions"
+   },
+   "answer": "D",
+   "explanation": "Using force to compel compliance is not a main UN objective.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 45,
+   "text": "The Economic Community of West African States was established with the following aims except to",
+   "options": {
+    "A": "use force to depose unconstitutional regimes",
+    "B": "improve the living standard of its people",
+    "C": "contribute to the progress and development of the African continent",
+    "D": "foster relations among membe states"
+   },
+   "answer": "A",
+   "explanation": "Using force to remove unconstitutional regimes was not an original aim of ECOWAS.",
+   "topic": "International organisations"
+  },
+  {
+   "number": 46,
+   "text": "The process of international integration arising from the inter-change of world views, products, ideas and other aspects of culture is known as",
+   "options": {
+    "A": "national interest",
+    "B": "globalisation",
+    "C": "geopolitics",
+    "D": "interest aggregation"
+   },
+   "answer": "B",
+   "explanation": "Globalisation is integration through exchange of ideas, products and culture.",
+   "topic": "Foreign policy"
+  },
+  {
+   "number": 47,
+   "text": "One negative effect of colonialism on the people of West Africa over the years is the",
+   "options": {
+    "A": "introduction of modern idea of governance",
+    "B": "creation of large political units",
+    "C": "change of the socio-political systems of living",
+    "D": "development of political institutions"
+   },
+   "answer": "B",
+   "explanation": "The key gives the creation of large political units.",
+   "topic": "Colonial administration",
+   "check": "Creating large political units (B) is usually seen as a positive effect; changing the socio-political way of life (C) is the negative one."
+  },
+  {
+   "number": 48,
+   "text": "The Council of Elders in the pre-colonial political institutions of West Africa best served on the Council as",
+   "options": {
+    "A": "warriors of the state",
+    "B": "go-between the gods and the people",
+    "C": "custodians of the wealth of the state",
+    "D": "representative of the commoners"
+   },
+   "answer": "D",
+   "explanation": "Elders on the council represented the commoners.",
+   "topic": "Pre-colonial political systems"
+  },
+  {
+   "number": 49,
+   "text": "Public corporations are struggling in the West African States as a result of",
+   "options": {
+    "A": "heavy social and political cost",
+    "B": "private-public partnership",
+    "C": "public scrutiny and accountability",
+    "D": "direct foreign investment"
+   },
+   "answer": "C",
+   "explanation": "The key gives public scrutiny and accountability.",
+   "topic": "Public administration",
+   "check": "Public corporations struggle because of heavy social and political costs (A); public scrutiny (C, the key) would help them."
+  },
+  {
+   "number": 50,
+   "text": "The following options are today the biggest threat to the democracy of West African States except",
+   "options": {
+    "A": "election disputes and related violence",
+    "B": "military intervention in politics",
+    "C": "youth unemployment",
+    "D": "non involvement of traditional rulers in politics."
+   },
+   "answer": "D",
+   "explanation": "Disputed elections, coups and youth unemployment threaten democracy. Non-involvement of traditional rulers does not.",
+   "topic": "Military rule"
+  }
+ ]
+}
