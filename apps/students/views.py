@@ -13,6 +13,7 @@ from apps.accounts.sessions import end_session
 from apps.history import archive_student, person_has_history
 from apps.fees.services import FeeService
 from . import promotion
+from apps.schools.centres import is_centre
 from apps.accounts.hashing import hash_generated
 from .serializers import StudentSerializer, has_login, new_password, parent_login
 
@@ -325,6 +326,9 @@ class StudentViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
     def reset_parent_password(self, request, pk=None):
         """A new password for this child's parent, making the parent account if there is none."""
         student = self.get_object()
+        if is_centre(student.school):
+            return Response({'error': 'Tutorial centres do not have parent logins.'},
+                            status=status.HTTP_400_BAD_REQUEST)
         password = parent_login(student, reset=True)
         if not password:
             return Response({'error': 'This student has no admission number yet.'},

@@ -1,7 +1,8 @@
 import logging
 import secrets
 import string
-
+
+
 from apps.background import after_response
 from rest_framework import generics, permissions, status
 from rest_framework.response import Response
@@ -184,9 +185,17 @@ class MeView(generics.RetrieveUpdateAPIView):
     def get_object(self):
         return self.request.user
 
+    def _data(self, user):
+        from apps.schools.centres import is_centre
+        # The web picks the centre menus and wording from this.
+        return {**UserSerializer(user).data, 'is_centre': is_centre(user.school)}
+
+    def retrieve(self, request, *args, **kwargs):
+        return Response(self._data(request.user))
+
     def update(self, request, *args, **kwargs):
         super().update(request, *args, **kwargs)
-        return Response(UserSerializer(request.user).data)
+        return Response(self._data(request.user))
 
 class StudentLoginView(generics.GenericAPIView):
     permission_classes = (permissions.AllowAny,)
