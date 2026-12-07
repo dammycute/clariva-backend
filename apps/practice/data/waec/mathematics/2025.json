@@ -1,0 +1,675 @@
+{
+ "exam": "waec",
+ "subject": "Mathematics",
+ "year": 2025,
+ "source": "WAEC_Mathematics_2010-2025_Past_Questions.pdf",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Find $(101_2)^2$, expressing the answer in base 2.",
+   "options": {
+    "A": "11101",
+    "B": "10101",
+    "C": "10010",
+    "D": "11001"
+   },
+   "answer": "D",
+   "explanation": "$101_2 = 5$, and $5^2 = 25 = 16 + 8 + 1 = 11001_2$.",
+   "topic": "Number bases"
+  },
+  {
+   "number": 2,
+   "text": "If three children share ₦10.50 among themselves in the ratio 6 : 7 : 8, how much is the largest share?",
+   "options": {
+    "A": "₦3.50",
+    "B": "₦4.00",
+    "C": "₦4.50",
+    "D": "₦3.00"
+   },
+   "answer": "B",
+   "explanation": "There are $6 + 7 + 8 = 21$ parts. The largest share is $\\frac{8}{21} \\times 10.50 = 4.00$, so ₦4.00.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 3,
+   "text": "Express 0.000834 in standard form.",
+   "options": {
+    "A": "$8.34 \\times 10^{-4}$",
+    "B": "$8.34 \\times 10^{-3}$",
+    "C": "$8.34 \\times 10^4$",
+    "D": "$8.34 \\times 10^3$"
+   },
+   "answer": "A",
+   "explanation": "Move the decimal point 4 places to the right to get 8.34, so $0.000834 = 8.34 \\times 10^{-4}$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 4,
+   "text": "Simplify $0.027^{-\\frac{1}{3}}$",
+   "options": {
+    "A": "$\\frac{3}{10}$",
+    "B": "$3\\frac{1}{3}$",
+    "C": "$\\frac{1}{3}$",
+    "D": "3"
+   },
+   "answer": "B",
+   "explanation": "$0.027 = \\frac{27}{1000}$, whose cube root is $\\frac{3}{10}$. The negative power flips it: $\\frac{10}{3} = 3\\frac{1}{3}$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 5,
+   "text": "Given that $\\log_2 a = \\log_8 4$, find $a$.",
+   "options": {
+    "A": "$2^{\\frac{1}{2}}$",
+    "B": "$2^{\\frac{2}{3}}$",
+    "C": "$4^{\\frac{2}{3}}$",
+    "D": "$4^{\\frac{1}{2}}$"
+   },
+   "answer": "B",
+   "explanation": "$\\log_8 4 = \\frac{2}{3}$ because $8^{\\frac{2}{3}} = 4$. So $\\log_2 a = \\frac{2}{3}$ and $a = 2^{\\frac{2}{3}}$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 6,
+   "text": "By selling some crates of soft drinks for ₦600.00, a dealer makes a profit of 50%. How much did the dealer pay for the drinks?",
+   "options": {
+    "A": "₦400.00",
+    "B": "₦1,200.00",
+    "C": "₦900.00",
+    "D": "₦450.00"
+   },
+   "answer": "A",
+   "explanation": "The selling price is 150% of the cost. Cost $= \\frac{600}{1.5} = 400$, so ₦400.00.",
+   "topic": "Commercial arithmetic"
+  },
+  {
+   "number": 7,
+   "text": "Find the $n$th term $U_n$ of the A.P. $11, 4, -3, \\dots$",
+   "options": {
+    "A": "$U_n = 19 - 7n$",
+    "B": "$U_n = 19 + 7n$",
+    "C": "$U_n = 18 - 7n$",
+    "D": "$U_n = 18 + 7n$"
+   },
+   "answer": "C",
+   "explanation": "$a = 11$ and $d = -7$. $U_n = 11 + (n - 1)(-7) = 18 - 7n$.",
+   "topic": "Sequences and series"
+  },
+  {
+   "number": 8,
+   "text": "If $R = \\{2, 4, 6, 7\\}$ and $S = \\{1, 2, 4, 8\\}$, then $R \\cup S$ equals",
+   "options": {
+    "A": "$\\{1, 2, 4, 6, 7, 8\\}$",
+    "B": "$\\{1, 2, 4, 7, 8\\}$",
+    "C": "$\\{1, 4, 7, 8\\}$",
+    "D": "$\\{2, 6, 7\\}$"
+   },
+   "answer": "A",
+   "explanation": "The union holds every element in either set: $\\{1, 2, 4, 6, 7, 8\\}$.",
+   "topic": "Sets"
+  },
+  {
+   "number": 9,
+   "text": "If $\\frac{16}{9}, x, 1, y$ are in geometric progression (G.P.), find the product of $x$ and $y$.",
+   "options": {
+    "A": "$\\frac{16}{9}$",
+    "B": "$\\frac{3}{4}$",
+    "C": "1",
+    "D": "$\\frac{4}{3}$"
+   },
+   "answer": "C",
+   "explanation": "In a G.P. the middle term squared equals the product of its neighbours: $x^2 = \\frac{16}{9} \\times 1$, so $x = \\frac{4}{3}$. The ratio is $1 \\div \\frac{4}{3} = \\frac{3}{4}$, so $y = \\frac{3}{4}$. Then $xy = \\frac{4}{3} \\times \\frac{3}{4} = 1$.",
+   "topic": "Sequences and series"
+  },
+  {
+   "number": 10,
+   "text": "In the diagram, the shaded portion is",
+   "options": {
+    "A": "$(P \\cup Q)' \\cap R$",
+    "B": "$P' \\cap Q \\cap R$",
+    "C": "$P' \\cap R$",
+    "D": "$Q' \\cap R$"
+   },
+   "answer": "C",
+   "explanation": "The shading covers every part of R that is outside P, including the part of R inside Q. That is $P' \\cap R$.",
+   "topic": "Sets",
+   "figure": "/practice/waec/mathematics/2025-10.png"
+  },
+  {
+   "number": 11,
+   "text": "Find the values of $x$ for which the expression $\\frac{6x - 1}{x^2 + 4x - 5}$ is undefined.",
+   "options": {
+    "A": "+5 or −1",
+    "B": "−5 or +1",
+    "C": "−5 or −1",
+    "D": "+4 or +1"
+   },
+   "answer": "B",
+   "explanation": "It is undefined when $x^2 + 4x - 5 = (x + 5)(x - 1) = 0$, so $x = -5$ or $x = 1$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 12,
+   "text": "Solve the inequality $\\frac{1}{3}(2x - 1) < 5$",
+   "options": {
+    "A": "$x < -5$",
+    "B": "$x < 8$",
+    "C": "$x < -6$",
+    "D": "$x < 7$"
+   },
+   "answer": "B",
+   "explanation": "Multiply by 3: $2x - 1 < 15$, so $2x < 16$ and $x < 8$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 13,
+   "text": "What is the smaller value of $x$ for which $x^2 - 3x + 2 = 0$?",
+   "options": {
+    "A": "4",
+    "B": "2",
+    "C": "3",
+    "D": "1"
+   },
+   "answer": "D",
+   "explanation": "$x^2 - 3x + 2 = (x - 1)(x - 2) = 0$, so $x = 1$ or $x = 2$. The smaller value is 1.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 14,
+   "text": "Factorize the expression $x(a - c) + y(c - a)$",
+   "options": {
+    "A": "$(a - c)(y - x)$",
+    "B": "$(a + c)(x + y)$",
+    "C": "$(a + c)(x - y)$",
+    "D": "$(a - c)(x - y)$"
+   },
+   "answer": "D",
+   "explanation": "$y(c - a) = -y(a - c)$. So the expression is $x(a - c) - y(a - c) = (a - c)(x - y)$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 15,
+   "text": "If $y \\propto \\frac{1}{x^2}$ and $x = 3$ when $y = 4$, find $y$ when $x = 2$.",
+   "options": {
+    "A": "3",
+    "B": "9",
+    "C": "1",
+    "D": "18"
+   },
+   "answer": "B",
+   "explanation": "$y = \\frac{k}{x^2}$, so $4 = \\frac{k}{9}$ and $k = 36$. When $x = 2$: $y = \\frac{36}{4} = 9$.",
+   "topic": "Variation"
+  },
+  {
+   "number": 16,
+   "text": "Solve the equation $3x^2 + 25x - 18 = 0$",
+   "options": {
+    "A": "−3, 2",
+    "B": "$-9, \\frac{2}{3}$",
+    "C": "−2, 9",
+    "D": "−2, 3"
+   },
+   "answer": "B",
+   "explanation": "$3x^2 + 25x - 18 = (3x - 2)(x + 9) = 0$. So $x = \\frac{2}{3}$ or $x = -9$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 17,
+   "text": "Solve the equation $(x + 2)(x - 7) = 0$",
+   "options": {
+    "A": "−1 or 8",
+    "B": "−4 or 5",
+    "C": "−3 or 6",
+    "D": "−2 or 7"
+   },
+   "answer": "D",
+   "explanation": "A product is zero when one factor is zero: $x + 2 = 0$ or $x - 7 = 0$, so $x = -2$ or $x = 7$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 18,
+   "text": "Solve the simultaneous equations $x + y = \\frac{3}{2}$ and $x - y = \\frac{5}{2}$, and use your result to find the value of $2y + x$.",
+   "options": {
+    "A": "−2",
+    "B": "$\\frac{1}{2}$",
+    "C": "1",
+    "D": "−1"
+   },
+   "answer": "C",
+   "explanation": "Add the equations: $2x = 4$, so $x = 2$. Then $y = \\frac{3}{2} - 2 = -\\frac{1}{2}$. So $2y + x = -1 + 2 = 1$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 19,
+   "text": "Which of the following could be the inequality illustrated in the sketch graph?",
+   "options": {
+    "A": "$y \\le -3x + 3$",
+    "B": "$y \\le 3x + 2$",
+    "C": "$y \\ge -2x + 3$",
+    "D": "$y \\le x + 3$"
+   },
+   "answer": "A",
+   "explanation": "The line passes through $(0, 3)$ and $(1, 0)$, so its gradient is $-3$ and its equation is $y = -3x + 3$. The shaded part is below the line and includes the origin ($0 \\le 3$), so the inequality is $y \\le -3x + 3$.",
+   "topic": "Coordinate geometry and graphs",
+   "figure": "/practice/waec/mathematics/2025-19.png"
+  },
+  {
+   "number": 20,
+   "text": "The graph of $y = 3x^2 + x - 7$ is shown. What is the minimum value of $y$?",
+   "options": {
+    "A": "−7",
+    "B": "−10",
+    "C": "−4",
+    "D": "−1"
+   },
+   "answer": "A",
+   "explanation": "The lowest point of the curve is just left of the $y$-axis, at about $y = -7$. (By calculation, at $x = -\\frac{1}{6}$, $y = -7.08$.)",
+   "topic": "Coordinate geometry and graphs",
+   "figure": "/practice/waec/mathematics/2025-20.png"
+  },
+  {
+   "number": 21,
+   "text": "The graph of $y = 3x^2 + x - 7$ is shown. Find the roots of the equation $3x^2 + x - 7 = 0$.",
+   "options": {
+    "A": "1.4 and −1.7",
+    "B": "2.0 and −1.9",
+    "C": "1.0 and −1.2",
+    "D": "1.1 and −1.3"
+   },
+   "answer": "A",
+   "explanation": "The roots are where the curve crosses the $x$-axis: about $x = 1.4$ and $x = -1.7$. (By formula: $x = \\frac{-1 \\pm \\sqrt{85}}{6}$, which gives 1.37 and −1.70.)",
+   "topic": "Coordinate geometry and graphs",
+   "figure": "/practice/waec/mathematics/2025-21.png"
+  },
+  {
+   "number": 22,
+   "text": "The diagonals AC and BD of a rhombus ABCD are 16 cm and 12 cm long respectively. Calculate the area of the rhombus.",
+   "options": {
+    "A": "$96\\text{ cm}^2$",
+    "B": "$36\\text{ cm}^2$",
+    "C": "$48\\text{ cm}^2$",
+    "D": "$24\\text{ cm}^2$"
+   },
+   "answer": "A",
+   "explanation": "Area of a rhombus $= \\frac{1}{2} \\times d_1 \\times d_2 = \\frac{1}{2} \\times 16 \\times 12 = 96\\text{ cm}^2$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 23,
+   "text": "A cylindrical container, closed at both ends, has a radius of 7 cm and a height of 5 cm. [Take $\\pi = \\frac{22}{7}$] Find the total surface area of the container.",
+   "options": {
+    "A": "$35\\text{ cm}^2$",
+    "B": "$528\\text{ cm}^2$",
+    "C": "$154\\text{ cm}^2$",
+    "D": "$220\\text{ cm}^2$"
+   },
+   "answer": "B",
+   "explanation": "Two ends: $2\\pi r^2 = 2 \\times \\frac{22}{7} \\times 49 = 308$. Curved side: $2\\pi rh = 2 \\times \\frac{22}{7} \\times 7 \\times 5 = 220$. Total $= 528\\text{ cm}^2$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 24,
+   "text": "Find the total surface area of a solid circular cone with base radius 3 cm and slant height 4 cm. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "$66\\text{ cm}^2$",
+    "B": "$37\\frac{5}{7}\\text{ cm}^2$",
+    "C": "$75\\frac{3}{7}\\text{ cm}^2$",
+    "D": "$78\\frac{6}{7}\\text{ cm}^2$"
+   },
+   "answer": "A",
+   "explanation": "Total surface area $= \\pi r^2 + \\pi rl = \\pi r(r + l) = \\frac{22}{7} \\times 3 \\times 7 = 66\\text{ cm}^2$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 25,
+   "text": "A water tank of height $\\frac{1}{2}$ m has a square base of side $1\\frac{1}{2}$ m. If it is filled with water from a water tanker holding 1500 litres, how many litres of water are left in the tanker? [1000 litres $= 1\\text{ m}^3$]",
+   "options": {
+    "A": "375 litres",
+    "B": "3750 litres",
+    "C": "37.5 litres",
+    "D": "37500 litres"
+   },
+   "answer": "A",
+   "explanation": "Tank volume $= 1.5 \\times 1.5 \\times 0.5 = 1.125\\text{ m}^3 = 1125$ litres. Left in the tanker: $1500 - 1125 = 375$ litres.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 26,
+   "text": "A hollow sphere has a volume of $k\\text{ cm}^3$ and a surface area of $k\\text{ cm}^2$. Calculate the diameter of the sphere.",
+   "options": {
+    "A": "3 cm",
+    "B": "9 cm",
+    "C": "More information needed",
+    "D": "6 cm"
+   },
+   "answer": "D",
+   "explanation": "$\\frac{4}{3}\\pi r^3 = 4\\pi r^2$. Divide both sides by $4\\pi r^2$: $\\frac{r}{3} = 1$, so $r = 3$ cm and the diameter is 6 cm.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 27,
+   "text": "The diagram shows a cone with the dimensions of its frustum indicated. Calculate the height of the cone.",
+   "options": {
+    "A": "24 cm",
+    "B": "15 cm",
+    "C": "8 cm",
+    "D": "12 cm"
+   },
+   "answer": "A",
+   "explanation": "The small cone cut off at the top is similar to the whole cone. Its radius (6 cm) is half of 12 cm, so its height is half the whole height $H$. The frustum is the other half: $\\frac{H}{2} = 12$, so $H = 24$ cm.",
+   "topic": "Mensuration",
+   "figure": "/practice/waec/mathematics/2025-27.png"
+  },
+  {
+   "number": 28,
+   "text": "The positions of two places P and Q are $(15^\\circ\\text{N}, 12^\\circ\\text{E})$ and $(65^\\circ\\text{N}, 12^\\circ\\text{E})$ respectively. What is the difference in latitude?",
+   "options": {
+    "A": "$50^\\circ$",
+    "B": "$104^\\circ$",
+    "C": "$80^\\circ$",
+    "D": "$100^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "Both are north of the equator, so subtract: $65^\\circ - 15^\\circ = 50^\\circ$.",
+   "topic": "Bearings and distances"
+  },
+  {
+   "number": 29,
+   "text": "A $120^\\circ$ sector of a circle of radius 21 cm is bent to form a cone. What is the base radius of the cone?",
+   "options": {
+    "A": "$3\\frac{1}{2}$ cm",
+    "B": "$10\\frac{1}{2}$ cm",
+    "C": "14 cm",
+    "D": "7 cm"
+   },
+   "answer": "D",
+   "explanation": "The arc becomes the circumference of the base: $\\frac{120}{360} \\times 2\\pi \\times 21 = 14\\pi$. So $2\\pi r = 14\\pi$ and $r = 7$ cm. (In short, $r = \\frac{120}{360} \\times 21$.)",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 30,
+   "text": "A cylindrical container, closed at both ends, has a radius of 7 cm and a height of 5 cm. [Take $\\pi = \\frac{22}{7}$] What is the volume of the container?",
+   "options": {
+    "A": "$770\\text{ cm}^3$",
+    "B": "$35\\text{ cm}^3$",
+    "C": "$220\\text{ cm}^3$",
+    "D": "$154\\text{ cm}^3$"
+   },
+   "answer": "A",
+   "explanation": "Volume $= \\pi r^2 h = \\frac{22}{7} \\times 49 \\times 5 = 770\\text{ cm}^3$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 31,
+   "text": "If $\\log_{10} x = \\bar{2}.3675$ and $\\log_{10} y = \\bar{2}.9738$, what is the value of $x + y$, correct to three significant figures?",
+   "options": {
+    "A": "0.118",
+    "B": "0.903",
+    "C": "0.117",
+    "D": "0.944"
+   },
+   "answer": "A",
+   "explanation": "$x = 10^{-2} \\times 10^{0.3675} = 0.02331$ and $y = 10^{-2} \\times 10^{0.9738} = 0.09415$. So $x + y = 0.11746$.",
+   "topic": "Indices and logarithms",
+   "check": "The logarithms seem to have lost their bar signs. Reading them as 2̄.3675 and 2̄.9738 gives x + y = 0.11746, which is 0.117 (option C), but the key says A (0.118). Check the original paper."
+  },
+  {
+   "number": 32,
+   "text": "The angle of a sector of a circle is $108^\\circ$. If the radius of the circle is $3\\frac{1}{2}$ cm, find the perimeter of the sector. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "$6\\frac{3}{5}$ cm",
+    "B": "$7\\frac{2}{10}$ cm",
+    "C": "$6\\frac{4}{5}$ cm",
+    "D": "$13\\frac{3}{5}$ cm"
+   },
+   "answer": "D",
+   "explanation": "Arc $= \\frac{108}{360} \\times 2 \\times \\frac{22}{7} \\times 3.5 = 0.3 \\times 22 = 6.6$ cm. Perimeter = arc + 2 radii $= 6.6 + 7 = 13.6 = 13\\frac{3}{5}$ cm.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 33,
+   "text": "In the diagram, AO is perpendicular to OB. Find $x$.",
+   "options": {
+    "A": "$15^\\circ$",
+    "B": "$22.5^\\circ$",
+    "C": "$7.5^\\circ$",
+    "D": "$30^\\circ$"
+   },
+   "answer": "D",
+   "explanation": "Angles round point O add to $360^\\circ$, and $\\angle AOB = 90^\\circ$. So $4x + 3x + 2x + 90^\\circ = 360^\\circ$, giving $9x = 270^\\circ$ and $x = 30^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2025-33.png"
+  },
+  {
+   "number": 34,
+   "text": "In the diagram, O is the centre of the circle and $|BD| = |DC|$. If $\\angle DCB = 35^\\circ$, find $\\angle BAO$.",
+   "options": {
+    "A": "$25^\\circ$",
+    "B": "$30^\\circ$",
+    "C": "$20^\\circ$",
+    "D": "$35^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "Triangle BDC is isosceles, so $\\angle DBC = 35^\\circ$ and the exterior angle $\\angle ADB = 35^\\circ + 35^\\circ = 70^\\circ$. AD is a diameter, so $\\angle ABD = 90^\\circ$. In triangle ABD: $\\angle BAO = 180^\\circ - 90^\\circ - 70^\\circ = 20^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2025-34.png"
+  },
+  {
+   "number": 35,
+   "text": "Which of the following angles is an exterior angle of a regular polygon?",
+   "options": {
+    "A": "$95^\\circ$",
+    "B": "$78^\\circ$",
+    "C": "$72^\\circ$",
+    "D": "$85^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "An exterior angle of a regular polygon must divide $360^\\circ$ exactly. $\\frac{360}{72} = 5$ (a regular pentagon); the others do not divide exactly.",
+   "topic": "Plane geometry"
+  },
+  {
+   "number": 36,
+   "text": "The locus of a point which is equidistant from two given fixed points is the",
+   "options": {
+    "A": "angle bisector of the straight lines joining them",
+    "B": "parallel line to the straight line joining them",
+    "C": "perpendicular to the straight line joining them",
+    "D": "perpendicular bisector of the straight line joining them"
+   },
+   "answer": "D",
+   "explanation": "Points the same distance from two fixed points lie on the line that cuts the segment joining them in half at right angles: the perpendicular bisector.",
+   "topic": "Plane geometry"
+  },
+  {
+   "number": 37,
+   "text": "In the diagram, $|AB| = 12$ cm, $|AE| = 8$ cm, $|DC| = 9$ cm and $AB \\parallel DC$. Find the length of EC.",
+   "options": {
+    "A": "6 cm",
+    "B": "5 cm",
+    "C": "8 cm",
+    "D": "9 cm"
+   },
+   "answer": "A",
+   "explanation": "Since $AB \\parallel DC$, triangles ABE and CDE are similar. So $\\frac{|EC|}{|AE|} = \\frac{|DC|}{|AB|}$, giving $|EC| = 8 \\times \\frac{9}{12} = 6$ cm.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2025-37.png"
+  },
+  {
+   "number": 38,
+   "text": "In the diagram, PQ is parallel to TU, $\\angle PQR = 50^\\circ$, $\\angle QRS = 86^\\circ$ and $\\angle STU = 64^\\circ$. Calculate the value of $x$.",
+   "options": {
+    "A": "$100^\\circ$",
+    "B": "$108^\\circ$",
+    "C": "$120^\\circ$",
+    "D": "$136^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "For a zigzag between parallel lines, the angles pointing one way add up to the angles pointing the other way. The angles at Q and S point down; those at R and T point up. So $50^\\circ + x = 86^\\circ + 64^\\circ$, and $x = 100^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2025-38.png"
+  },
+  {
+   "number": 39,
+   "text": "In the diagram, $AB \\parallel CD$, and the bisectors of $\\angle BAC$ and $\\angle ACD$ meet at E. Find the value of $\\angle AEC$.",
+   "options": {
+    "A": "$45^\\circ$",
+    "B": "$60^\\circ$",
+    "C": "$30^\\circ$",
+    "D": "$90^\\circ$"
+   },
+   "answer": "D",
+   "explanation": "$\\angle BAC + \\angle ACD = 180^\\circ$ (co-interior angles). Their halves add to $90^\\circ$. In triangle AEC: $\\angle AEC = 180^\\circ - 90^\\circ = 90^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2025-39.png"
+  },
+  {
+   "number": 40,
+   "text": "In the diagram, $AB \\parallel CD$. What is the size of the angle marked $x$?",
+   "options": {
+    "A": "$93^\\circ$",
+    "B": "$77^\\circ$",
+    "C": "$103^\\circ$",
+    "D": "$62^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "CD is parallel to AB, so it also makes $52^\\circ$ with the top line. The slanted line makes $35^\\circ$ with the top line. These two angles and $x$ are the three angles of a triangle, so $x = 180^\\circ - 52^\\circ - 35^\\circ = 93^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2025-40.png",
+   "check": "The diagram is hard to read. The working follows the key (93°); a person should confirm which angles 52° and 35° are."
+  },
+  {
+   "number": 41,
+   "text": "In the diagram, find the value of $b + c$.",
+   "options": {
+    "A": "$a^\\circ$",
+    "B": "$90^\\circ$",
+    "C": "$180^\\circ$",
+    "D": "$d^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "In triangle ADC the angles at A and D are both $a$, so $c = 180^\\circ - 2a$. The angle $b$ is an exterior angle of triangle ABE, whose angles at A and E are both $a$, so $b = 2a$. So $b + c = 180^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2025-41.png",
+   "check": "The labels in the diagram are hard to read. The working follows the key (180°)."
+  },
+  {
+   "number": 42,
+   "text": "In $\\triangle ABC$, BC is produced to D, $|AB| = |AC|$ and $\\angle BAC = 50^\\circ$. Find $\\angle ACD$.",
+   "options": {
+    "A": "$115^\\circ$",
+    "B": "$65^\\circ$",
+    "C": "$60^\\circ$",
+    "D": "$50^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "Triangle ABC is isosceles, so $\\angle ACB = \\frac{180^\\circ - 50^\\circ}{2} = 65^\\circ$. Then $\\angle ACD = 180^\\circ - 65^\\circ = 115^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2025-42.png"
+  },
+  {
+   "number": 43,
+   "text": "In the diagram, $\\angle PRQ = 90^\\circ$, $\\angle QPR = 30^\\circ$ and $|PQ| = 10$ cm. Find $y$.",
+   "options": {
+    "A": "6 cm",
+    "B": "4 cm",
+    "C": "5 cm",
+    "D": "3 cm"
+   },
+   "answer": "C",
+   "explanation": "$y$ is opposite the $30^\\circ$ angle and PQ is the hypotenuse. $y = 10 \\sin 30^\\circ = 5$ cm.",
+   "topic": "Trigonometry",
+   "figure": "/practice/waec/mathematics/2025-43.png"
+  },
+  {
+   "number": 44,
+   "text": "What is the mode of the numbers 8, 10, 9, 9, 10, 8, 11, 8, 10, 9, 8 and 14?",
+   "options": {
+    "A": "8",
+    "B": "9",
+    "C": "10",
+    "D": "11"
+   },
+   "answer": "A",
+   "explanation": "8 appears four times; 9 and 10 appear three times each. The mode is 8.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 45,
+   "text": "The bearings of two points Q and R from a point P are $030^\\circ$ and $120^\\circ$ respectively. If $|PQ| = 12$ m and $|PR| = 5$ m, find the distance QR.",
+   "options": {
+    "A": "11 m",
+    "B": "13 m",
+    "C": "9 m",
+    "D": "7 m"
+   },
+   "answer": "B",
+   "explanation": "The angle QPR is $120^\\circ - 30^\\circ = 90^\\circ$. So $|QR| = \\sqrt{12^2 + 5^2} = 13$ m.",
+   "topic": "Bearings and distances"
+  },
+  {
+   "number": 46,
+   "text": "Without using tables, find the value of $\\frac{\\sin 20^\\circ}{\\cos 70^\\circ} + \\frac{\\cos 25^\\circ}{\\sin 65^\\circ}$",
+   "options": {
+    "A": "2",
+    "B": "0",
+    "C": "1",
+    "D": "−1"
+   },
+   "answer": "A",
+   "explanation": "$\\sin\\theta = \\cos(90^\\circ - \\theta)$. So $\\sin 20^\\circ = \\cos 70^\\circ$ and $\\cos 25^\\circ = \\sin 65^\\circ$. Each fraction is 1, so the sum is 2.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 47,
+   "text": "The mean of 20 observations in an experiment is 4. If the largest value, 23, is removed, find the mean of the remaining observations.",
+   "options": {
+    "A": "4",
+    "B": "2.60",
+    "C": "2.85",
+    "D": "3"
+   },
+   "answer": "D",
+   "explanation": "The total is $20 \\times 4 = 80$. Without 23 it is 57 for 19 observations, so the mean is $\\frac{57}{19} = 3$.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 48,
+   "text": "Two fair dice are tossed together once. Find the probability that the sum of the outcomes is at least 10.",
+   "options": {
+    "A": "$\\frac{1}{6}$",
+    "B": "$\\frac{1}{12}$",
+    "C": "$\\frac{1}{4}$",
+    "D": "$\\frac{5}{36}$"
+   },
+   "answer": "A",
+   "explanation": "Sums of 10 or more: (4, 6), (5, 5), (6, 4), (5, 6), (6, 5), (6, 6). That is 6 of 36 outcomes, so $\\frac{1}{6}$.",
+   "topic": "Probability"
+  },
+  {
+   "number": 49,
+   "text": "Find the median of the following numbers: 2.64, 2.50, 2.72, 2.91 and 2.35.",
+   "options": {
+    "A": "2.50",
+    "B": "2.64",
+    "C": "2.91",
+    "D": "2.72"
+   },
+   "answer": "B",
+   "explanation": "In order: 2.35, 2.50, 2.64, 2.72, 2.91. The middle value is 2.64.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 50,
+   "text": "From a box containing 2 red, 6 white and 5 black balls, a ball is randomly selected. What is the probability that the selected ball is black?",
+   "options": {
+    "A": "$\\frac{5}{13}$",
+    "B": "$\\frac{5}{11}$",
+    "C": "$\\frac{2}{13}$",
+    "D": "$\\frac{5}{6}$"
+   },
+   "answer": "A",
+   "explanation": "There are 13 balls and 5 are black, so the probability is $\\frac{5}{13}$.",
+   "topic": "Probability"
+  }
+ ]
+}

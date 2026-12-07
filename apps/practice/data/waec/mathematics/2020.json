@@ -1,0 +1,658 @@
+{
+ "exam": "waec",
+ "subject": "Mathematics",
+ "year": 2020,
+ "source": "WAEC_Mathematics_2010-2025_Past_Questions.pdf",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Evaluate, correct to two decimal places, $75.0785 - 34.624 + 9.83$.",
+   "options": {
+    "A": "30.60",
+    "B": "50.29",
+    "C": "50.28",
+    "D": "30.63"
+   },
+   "answer": "C",
+   "explanation": "$75.0785 - 34.624 = 40.4545$, and $40.4545 + 9.83 = 50.2845$. To two decimal places this is 50.28 (the next figure, 4, is less than 5).",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 2,
+   "text": "If $X = \\{x : x < 7\\}$ and $Y = \\{y : y \\text{ is a factor of } 24\\}$ are subsets of $\\mu = \\{1, 2, 3, \\dots, 10\\}$, find $X \\cap Y$.",
+   "options": {
+    "A": "$\\{2, 3, 4, 6\\}$",
+    "B": "$\\{1, 2, 3, 4, 6\\}$",
+    "C": "$\\{2, 3, 4, 6, 8\\}$",
+    "D": "$\\{1, 2, 3, 4, 6, 8\\}$"
+   },
+   "answer": "B",
+   "explanation": "$X = \\{1, 2, 3, 4, 5, 6\\}$. The factors of 24 up to 10 are $Y = \\{1, 2, 3, 4, 6, 8\\}$. Common to both: $\\{1, 2, 3, 4, 6\\}$.",
+   "topic": "Sets"
+  },
+  {
+   "number": 3,
+   "text": "Simplify: $\\left[\\left(\\frac{16}{9}\\right)^{-\\frac{3}{2}} \\times 16^{-\\frac{3}{4}}\\right]^{\\frac{1}{3}}$",
+   "options": {
+    "A": "$\\frac{3}{4}$",
+    "B": "$\\frac{9}{16}$",
+    "C": "$\\frac{3}{8}$",
+    "D": "$\\frac{1}{4}$"
+   },
+   "answer": "C",
+   "explanation": "$\\left(\\frac{16}{9}\\right)^{-\\frac{3}{2}} = \\left(\\frac{4}{3}\\right)^{-3} = \\frac{27}{64}$ and $16^{-\\frac{3}{4}} = 2^{-3} = \\frac{1}{8}$. The product is $\\frac{27}{512}$, and its cube root is $\\frac{3}{8}$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 4,
+   "text": "Express $1 + 2\\log_{10} 3$ in the form $\\log_{10} y$.",
+   "options": {
+    "A": "$\\log_{10} 90$",
+    "B": "$\\log_{10} 19$",
+    "C": "$\\log_{10} 9$",
+    "D": "$\\log_{10} 6$"
+   },
+   "answer": "A",
+   "explanation": "$1 = \\log_{10} 10$ and $2\\log_{10} 3 = \\log_{10} 9$. So the sum is $\\log_{10}(10 \\times 9) = \\log_{10} 90$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 5,
+   "text": "If $101_{\\text{two}} + 12_y = 23_{\\text{five}}$, find the value of $y$.",
+   "options": {
+    "A": "8",
+    "B": "7",
+    "C": "6",
+    "D": "5"
+   },
+   "answer": "C",
+   "explanation": "$101_2 = 5$ and $23_5 = 2 \\times 5 + 3 = 13$. So $12_y = 13 - 5 = 8$. $12_y = y + 2$, so $y + 2 = 8$ and $y = 6$.",
+   "topic": "Number bases"
+  },
+  {
+   "number": 6,
+   "text": "An amount of ₦550,000.00 was realized when a principal, $x$, was saved at 2% simple interest for 5 years. Find the value of $x$.",
+   "options": {
+    "A": "₦470,000.00",
+    "B": "₦480,000.00",
+    "C": "₦490,000.00",
+    "D": "₦500,000.00"
+   },
+   "answer": "D",
+   "explanation": "Interest for 5 years at 2% is 10% of $x$, so the amount is $1.1x = 550\\,000$. So $x = 500\\,000$, which is ₦500,000.00.",
+   "topic": "Commercial arithmetic"
+  },
+  {
+   "number": 7,
+   "text": "Given that $\\frac{\\sqrt{3} + \\sqrt{5}}{\\sqrt{5}} = x + y\\sqrt{15}$, find the value of $(x + y)$.",
+   "options": {
+    "A": "$1\\frac{3}{5}$",
+    "B": "$1\\frac{2}{5}$",
+    "C": "$1\\frac{1}{5}$",
+    "D": "$\\frac{1}{5}$"
+   },
+   "answer": "C",
+   "explanation": "Multiply top and bottom by $\\sqrt{5}$: $\\frac{\\sqrt{15} + 5}{5} = 1 + \\frac{1}{5}\\sqrt{15}$. So $x = 1$, $y = \\frac{1}{5}$ and $x + y = 1\\frac{1}{5}$.",
+   "topic": "Surds"
+  },
+  {
+   "number": 8,
+   "text": "If $x = 3$ and $y = -1$, evaluate $2(x^2 - y^3)$.",
+   "options": {
+    "A": "24",
+    "B": "22",
+    "C": "20",
+    "D": "16"
+   },
+   "answer": "C",
+   "explanation": "$x^2 = 9$ and $y^3 = -1$. So $2(9 - (-1)) = 2 \\times 10 = 20$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 9,
+   "text": "Solve $3x - 2y = 10$ and $x + 3y = 7$ simultaneously.",
+   "options": {
+    "A": "$x = -4$ and $y = 1$",
+    "B": "$x = -1$ and $y = -4$",
+    "C": "$x = 1$ and $y = 4$",
+    "D": "$x = 4$ and $y = 1$"
+   },
+   "answer": "D",
+   "explanation": "From the second equation $x = 7 - 3y$. Put it in the first: $21 - 9y - 2y = 10$, so $y = 1$ and $x = 4$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 10,
+   "text": "The implication $x \\rightarrow y$ is equivalent to",
+   "options": {
+    "A": "$\\sim y \\rightarrow \\sim x$",
+    "B": "$y \\rightarrow \\sim x$",
+    "C": "$\\sim x \\rightarrow \\sim y$",
+    "D": "$y \\rightarrow x$"
+   },
+   "answer": "A",
+   "explanation": "An implication is always equivalent to its contrapositive: \"if not $y$, then not $x$\", which is $\\sim y \\rightarrow \\sim x$.",
+   "topic": "Logic"
+  },
+  {
+   "number": 11,
+   "text": "The first term of a geometric progression (G.P.) is 3 and the 5th term is 48. Find the common ratio.",
+   "options": {
+    "A": "2",
+    "B": "4",
+    "C": "8",
+    "D": "16"
+   },
+   "answer": "A",
+   "explanation": "$T_5 = ar^4$, so $3r^4 = 48$. Then $r^4 = 16$ and $r = 2$.",
+   "topic": "Sequences and series"
+  },
+  {
+   "number": 12,
+   "text": "Solve $\\frac{1}{3}(5 - 3x) < \\frac{2}{5}(3 - 7x)$",
+   "options": {
+    "A": "$x > \\frac{7}{22}$",
+    "B": "$x < \\frac{7}{22}$",
+    "C": "$x > -\\frac{7}{27}$",
+    "D": "$x < -\\frac{7}{27}$"
+   },
+   "answer": "D",
+   "explanation": "Multiply by 15: $5(5 - 3x) < 6(3 - 7x)$, so $25 - 15x < 18 - 42x$. Then $27x < -7$, so $x < -\\frac{7}{27}$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 13,
+   "text": "Make $m$ the subject of the relation $k = \\sqrt{\\frac{m - y}{m + 1}}$",
+   "options": {
+    "A": "$m = \\frac{y + k^2}{k^2 + 1}$",
+    "B": "$m = \\frac{y + k^2}{1 - k^2}$",
+    "C": "$m = \\frac{y - k^2}{k^2 + 1}$",
+    "D": "$m = \\frac{y - k^2}{1 - k^2}$"
+   },
+   "answer": "B",
+   "explanation": "Square both sides: $k^2(m + 1) = m - y$. So $k^2 m + k^2 = m - y$, which gives $m - k^2 m = y + k^2$. So $m = \\frac{y + k^2}{1 - k^2}$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 14,
+   "text": "Find the quadratic equation whose roots are $\\frac{1}{2}$ and $-\\frac{1}{3}$.",
+   "options": {
+    "A": "$3x^2 + x + 1 = 0$",
+    "B": "$6x^2 + x - 1 = 0$",
+    "C": "$3x^2 + x - 1 = 0$",
+    "D": "$6x^2 - x - 1 = 0$"
+   },
+   "answer": "D",
+   "explanation": "The factors are $(2x - 1)$ and $(3x + 1)$. Multiply: $6x^2 + 2x - 3x - 1 = 6x^2 - x - 1$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 15,
+   "text": "Given that $x$ is directly proportional to $y$ and inversely proportional to $z$, and $x = 15$ when $y = 10$ and $z = 4$, find the equation connecting $x$, $y$ and $z$.",
+   "options": {
+    "A": "$x = \\frac{6y}{z}$",
+    "B": "$x = \\frac{12y}{z}$",
+    "C": "$x = \\frac{3y}{z}$",
+    "D": "$x = \\frac{3y}{2z}$"
+   },
+   "answer": "A",
+   "explanation": "$x = \\frac{ky}{z}$. So $15 = \\frac{10k}{4}$, giving $k = 6$. The equation is $x = \\frac{6y}{z}$.",
+   "topic": "Variation"
+  },
+  {
+   "number": 16,
+   "text": "Two buses start from the same station at 9.00 am and travel in opposite directions along the same straight road. The first bus travels at 72 km/h and the second at 48 km/h. At what time will they be 240 km apart?",
+   "options": {
+    "A": "1:00 pm",
+    "B": "12:00 noon",
+    "C": "11:00 am",
+    "D": "10:00 am"
+   },
+   "answer": "C",
+   "explanation": "Going in opposite directions, the gap grows by $72 + 48 = 120$ km each hour. 240 km takes 2 hours, so the time is 11:00 am.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 17,
+   "text": "A solid cuboid has a length of 7 cm, a width of 5 cm and a height of 4 cm. Calculate its total surface area.",
+   "options": {
+    "A": "$280\\text{ cm}^2$",
+    "B": "$166\\text{ cm}^2$",
+    "C": "$140\\text{ cm}^2$",
+    "D": "$83\\text{ cm}^2$"
+   },
+   "answer": "B",
+   "explanation": "Total surface area $= 2(lw + lh + wh) = 2(35 + 28 + 20) = 2 \\times 83 = 166\\text{ cm}^2$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 18,
+   "text": "In the diagram, $PQ \\parallel SR$. Find the value of $x$.",
+   "options": {
+    "A": "$34^\\circ$",
+    "B": "$46^\\circ$",
+    "C": "$57^\\circ$",
+    "D": "$68^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "The reflex angle is $246^\\circ$, so the angle between the two lines at the turning point is $360^\\circ - 246^\\circ = 114^\\circ$. With parallel lines, this angle equals the sum of the angles at P and S: $x + 68^\\circ = 114^\\circ$, so $x = 46^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2020-18.png"
+  },
+  {
+   "number": 19,
+   "text": "Find the equation of the line parallel to $2y = 3(x - 2)$ which passes through the point $(2, 3)$.",
+   "options": {
+    "A": "$y = \\frac{2}{3}x - 3$",
+    "B": "$y = \\frac{2}{3}x - 2$",
+    "C": "$y = \\frac{3}{2}x$",
+    "D": "$y = -\\frac{2}{3}x$"
+   },
+   "answer": "C",
+   "explanation": "$2y = 3x - 6$ gives $y = \\frac{3}{2}x - 3$, so the gradient is $\\frac{3}{2}$. Through $(2, 3)$: $y - 3 = \\frac{3}{2}(x - 2)$, so $y = \\frac{3}{2}x$.",
+   "topic": "Coordinate geometry and graphs"
+  },
+  {
+   "number": 20,
+   "text": "The expression $\\frac{5x + 3}{6x(x + 1)}$ will be undefined when $x$ equals",
+   "options": {
+    "A": "$\\{0, 1\\}$",
+    "B": "$\\{0, -1\\}$",
+    "C": "$\\{-3, -11\\}$",
+    "D": "$\\{-3, 0\\}$"
+   },
+   "answer": "B",
+   "explanation": "The denominator is zero when $6x = 0$ or $x + 1 = 0$, that is $x = 0$ or $x = -1$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 21,
+   "text": "A man is five times as old as his son. In four years' time, the product of their ages would be 340. If the son's age is $y$, express the product of their ages in terms of $y$.",
+   "options": {
+    "A": "$5y^2 - 16y - 380 = 0$",
+    "B": "$5y^2 - 24y - 380 = 0$",
+    "C": "$5y^2 - 16y - 330 = 0$",
+    "D": "$5y^2 + 24y - 324 = 0$"
+   },
+   "answer": "D",
+   "explanation": "In four years the son is $y + 4$ and the man is $5y + 4$. So $(y + 4)(5y + 4) = 340$, which is $5y^2 + 24y + 16 = 340$, or $5y^2 + 24y - 324 = 0$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 22,
+   "text": "Simplify: $\\frac{a}{b} - \\frac{b}{a} - \\frac{c}{b}$",
+   "options": {
+    "A": "$\\frac{a - b + c}{ab}$",
+    "B": "$\\frac{ab - bc - ac}{ab}$",
+    "C": "$\\frac{a^2 - b^2 + ac}{ab}$",
+    "D": "$\\frac{a^2 - b^2 - ac}{ab}$"
+   },
+   "answer": "D",
+   "explanation": "Use the common denominator $ab$: $\\frac{a^2}{ab} - \\frac{b^2}{ab} - \\frac{ac}{ab} = \\frac{a^2 - b^2 - ac}{ab}$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 23,
+   "text": "In the diagram, XYZ is an equilateral triangle of side 6 cm and T is the midpoint of $\\overline{XY}$. Find $\\tan \\angle XZT$.",
+   "options": {
+    "A": "$\\frac{1}{\\sqrt{3}}$",
+    "B": "$\\frac{\\sqrt{3}}{2}$",
+    "C": "$\\sqrt{3}$",
+    "D": "$\\frac{1}{2}$"
+   },
+   "answer": "A",
+   "explanation": "In an equilateral triangle, the line from a corner to the midpoint of the opposite side cuts the $60^\\circ$ angle in half. So $\\angle XZT = 30^\\circ$ and $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$.",
+   "topic": "Trigonometry",
+   "figure": "/practice/waec/mathematics/2020-23.png"
+  },
+  {
+   "number": 24,
+   "text": "A fence 2.4 m tall is 10 m away from a tree of height 16 m. Calculate the angle of elevation of the top of the tree from the top of the fence.",
+   "options": {
+    "A": "$76.11^\\circ$",
+    "B": "$53.67^\\circ$",
+    "C": "$52.40^\\circ$",
+    "D": "$51.32^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "From the top of the fence, the tree top is $16 - 2.4 = 13.6$ m higher and 10 m away. $\\tan\\theta = \\frac{13.6}{10} = 1.36$, so $\\theta = 53.67^\\circ$.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 25,
+   "text": "Fati buys milk at ₦$x$ per tin and sells each at a profit of ₦$y$. If she sells 10 tins of milk, how much does she receive from the sales?",
+   "options": {
+    "A": "₦$(xy + 10)$",
+    "B": "₦$(x + 10y)$",
+    "C": "₦$(10x + y)$",
+    "D": "₦$10(x + y)$"
+   },
+   "answer": "D",
+   "explanation": "Each tin sells for cost plus profit, ₦$(x + y)$. For 10 tins she receives ₦$10(x + y)$.",
+   "topic": "Commercial arithmetic"
+  },
+  {
+   "number": 26,
+   "text": "If $\\tan y$ is positive and $\\sin y$ is negative, in which quadrant would $y$ lie?",
+   "options": {
+    "A": "First and third only",
+    "B": "First and second only",
+    "C": "Third only",
+    "D": "Second only"
+   },
+   "answer": "C",
+   "explanation": "$\\sin$ is negative in the third and fourth quadrants. $\\tan$ is positive in the first and third. Both are true only in the third quadrant.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 27,
+   "text": "The rectangular base of a right pyramid measures 9 cm by 5 cm. If the volume of the pyramid is $105\\text{ cm}^3$, how high is the pyramid?",
+   "options": {
+    "A": "10 cm",
+    "B": "6 cm",
+    "C": "8 cm",
+    "D": "7 cm"
+   },
+   "answer": "D",
+   "explanation": "Volume $= \\frac{1}{3} \\times 9 \\times 5 \\times h = 15h$. So $15h = 105$ and $h = 7$ cm.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 28,
+   "text": "Each interior angle of a regular polygon is $168^\\circ$. Find the number of sides of the polygon.",
+   "options": {
+    "A": "30",
+    "B": "36",
+    "C": "24",
+    "D": "18"
+   },
+   "answer": "A",
+   "explanation": "Each exterior angle is $180^\\circ - 168^\\circ = 12^\\circ$. Number of sides $= \\frac{360}{12} = 30$.",
+   "topic": "Plane geometry"
+  },
+  {
+   "number": 29,
+   "text": "In the diagram, $\\overline{MN} \\parallel \\overline{PQ}$, $\\angle MNP = 2x$ and $\\angle NPQ = (3x - 50)^\\circ$. Find the value of $\\angle NPQ$.",
+   "options": {
+    "A": "$200^\\circ$",
+    "B": "$100^\\circ$",
+    "C": "$120^\\circ$",
+    "D": "$90^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "$\\angle MNP$ and $\\angle NPQ$ are alternate angles between the parallel lines, so they are equal: $2x = 3x - 50$, giving $x = 50$. So $\\angle NPQ = 3 \\times 50 - 50 = 100^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2020-29.png"
+  },
+  {
+   "number": 30,
+   "text": "The length of an arc of a circle of radius 3.5 cm is $1\\frac{19}{36}$ cm. Calculate, correct to the nearest degree, the angle subtended at the centre of the circle. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "$55^\\circ$",
+    "B": "$36^\\circ$",
+    "C": "$25^\\circ$",
+    "D": "$22^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "The circumference is $2 \\times \\frac{22}{7} \\times 3.5 = 22$ cm. The arc is $\\frac{55}{36}$ cm. So $\\theta = \\frac{55}{36} \\div 22 \\times 360^\\circ = 25^\\circ$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 31,
+   "text": "In the diagram, $PU \\parallel SR$, $PS \\parallel TR$, $QS \\parallel UR$, $|UR| = 15$ cm, $|SR| = 8$ cm, $|PS| = 10$ cm and the area of $\\triangle SUR = 24\\text{ cm}^2$. Calculate the area of PTRS.",
+   "options": {
+    "A": "$40\\text{ cm}^2$",
+    "B": "$48\\text{ cm}^2$",
+    "C": "$80\\text{ cm}^2$",
+    "D": "$120\\text{ cm}^2$"
+   },
+   "answer": "C",
+   "explanation": "Triangle SUR has base SR = 8 cm, so $\\frac{1}{2} \\times 8 \\times h = 24$ gives the gap between the parallel lines, $h = 6$ cm. PTRS is a parallelogram on the same base SR between the same parallels, so its area is $8 \\times 6 = 48\\text{ cm}^2$.",
+   "topic": "Mensuration",
+   "figure": "/practice/waec/mathematics/2020-31.png",
+   "check": "The key says C (80 cm²), but the working gives 48 cm² (option B)."
+  },
+  {
+   "number": 32,
+   "text": "In the diagram, PQR is a circle with centre O. If $\\angle OPQ = 48^\\circ$, find the value of $m$.",
+   "options": {
+    "A": "$96^\\circ$",
+    "B": "$90^\\circ$",
+    "C": "$68^\\circ$",
+    "D": "$42^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "OP = OQ (radii), so $\\angle OQP = 48^\\circ$ and $\\angle POQ = 180^\\circ - 96^\\circ = 84^\\circ$. ROP is a straight line (diameter), so $m = 180^\\circ - 84^\\circ = 96^\\circ$. (Also: the exterior angle of triangle OPQ equals $48^\\circ + 48^\\circ$.)",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2020-32.png"
+  },
+  {
+   "number": 33,
+   "text": "The pie chart shows the population of men, women and children in a city. If the population of the city is 1,800,000, how many men are in the city?",
+   "options": {
+    "A": "845,000",
+    "B": "600,000",
+    "C": "355,000",
+    "D": "250,000"
+   },
+   "answer": "C",
+   "explanation": "Men take $360^\\circ - 120^\\circ - 169^\\circ = 71^\\circ$. So the number of men is $\\frac{71}{360} \\times 1\\,800\\,000 = 355\\,000$.",
+   "topic": "Statistics",
+   "figure": "/practice/waec/mathematics/2020-33.png"
+  },
+  {
+   "number": 34,
+   "text": "The mean of the numbers 15, 21, 17, 26, 18 and 29 is 21. Calculate the standard deviation.",
+   "options": {
+    "A": "9",
+    "B": "6",
+    "C": "5",
+    "D": "0"
+   },
+   "answer": "C",
+   "explanation": "Differences from 21: −6, 0, −4, 5, −3, 8. Their squares: 36, 0, 16, 25, 9, 64, which add to 150. Variance $= \\frac{150}{6} = 25$, so the standard deviation is $\\sqrt{25} = 5$.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 35,
+   "text": "Find the sum of the interior angles of a pentagon.",
+   "options": {
+    "A": "$340^\\circ$",
+    "B": "$350^\\circ$",
+    "C": "$540^\\circ$",
+    "D": "$550^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "Sum $= (n - 2) \\times 180^\\circ = 3 \\times 180^\\circ = 540^\\circ$.",
+   "topic": "Plane geometry"
+  },
+  {
+   "number": 36,
+   "text": "The diameter of a sphere is 12 cm. Calculate, correct to the nearest $\\text{cm}^3$, the volume of the sphere. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "$903\\text{ cm}^3$",
+    "B": "$904\\text{ cm}^3$",
+    "C": "$905\\text{ cm}^3$",
+    "D": "$906\\text{ cm}^3$"
+   },
+   "answer": "C",
+   "explanation": "$r = 6$ cm. Volume $= \\frac{4}{3} \\times \\frac{22}{7} \\times 216 = 905.1 \\approx 905\\text{ cm}^3$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 37,
+   "text": "A box contains 12 identical balls of which 5 are red, 4 blue, and the rest are green. If a ball is selected at random from the box, what is the probability that it is green?",
+   "options": {
+    "A": "$\\frac{3}{4}$",
+    "B": "$\\frac{1}{2}$",
+    "C": "$\\frac{1}{3}$",
+    "D": "$\\frac{1}{4}$"
+   },
+   "answer": "D",
+   "explanation": "Green balls: $12 - 5 - 4 = 3$. Probability $= \\frac{3}{12} = \\frac{1}{4}$.",
+   "topic": "Probability"
+  },
+  {
+   "number": 38,
+   "text": "A box contains 12 identical balls of which 5 are red, 4 blue, and the rest are green. If two balls are selected at random one after the other with replacement, what is the probability that both are red?",
+   "options": {
+    "A": "$\\frac{25}{144}$",
+    "B": "$\\frac{5}{33}$",
+    "C": "$\\frac{5}{6}$",
+    "D": "$\\frac{103}{132}$"
+   },
+   "answer": "A",
+   "explanation": "With replacement each draw is $\\frac{5}{12}$ red. So $\\frac{5}{12} \\times \\frac{5}{12} = \\frac{25}{144}$.",
+   "topic": "Probability"
+  },
+  {
+   "number": 39,
+   "text": "In the diagram, PQ is a straight line. If $m = \\frac{1}{2}(x + y + z)$, find the value of $m$.",
+   "options": {
+    "A": "$45^\\circ$",
+    "B": "$60^\\circ$",
+    "C": "$90^\\circ$",
+    "D": "$100^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "Angles on a straight line: $x + y + m + z = 180^\\circ$. Since $x + y + z = 2m$, this is $3m = 180^\\circ$, so $m = 60^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2020-39.png"
+  },
+  {
+   "number": 40,
+   "text": "$\\begin{array}{c|ccc} x & 6.20 & 6.85 & 7.50 \\\\ \\hline y & 3.90 & 5.20 & 6.50 \\end{array}$\n\nThe points on a linear graph are as shown in the table. Find the gradient (slope) of the line.",
+   "options": {
+    "A": "$2\\frac{1}{2}$",
+    "B": "2",
+    "C": "1",
+    "D": "$\\frac{1}{2}$"
+   },
+   "answer": "B",
+   "explanation": "Gradient $= \\frac{5.20 - 3.90}{6.85 - 6.20} = \\frac{1.30}{0.65} = 2$.",
+   "topic": "Coordinate geometry and graphs"
+  },
+  {
+   "number": 41,
+   "text": "In the diagram, O is the centre of the circle. $\\overline{PQ}$ and $\\overline{RS}$ are tangents to the circle. Find the value of $(m + n)$.",
+   "options": {
+    "A": "$120^\\circ$",
+    "B": "$90^\\circ$",
+    "C": "$75^\\circ$",
+    "D": "$60^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "The line joining the two points of contact passes through O, so it is a diameter. The angle in a semicircle is $90^\\circ$, so in the triangle the other two angles add to $90^\\circ$: $m + n = 90^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2020-41.png"
+  },
+  {
+   "number": 42,
+   "text": "Which of the following is not a sufficient condition for two triangles to be congruent?",
+   "options": {
+    "A": "AAS",
+    "B": "SSS",
+    "C": "SAS",
+    "D": "SSA"
+   },
+   "answer": "D",
+   "explanation": "SSS, SAS and AAS (and RHS) all guarantee congruence. Two sides and a non-included angle (SSA) can give two different triangles, so it is not enough.",
+   "topic": "Plane geometry"
+  },
+  {
+   "number": 43,
+   "text": "A woman received a discount of 20% on a piece of cloth she purchased from a shop. If she paid USD 525.00, what was the original price?",
+   "options": {
+    "A": "USD 675.25",
+    "B": "USD 660.25",
+    "C": "USD 656.25",
+    "D": "USD 616.25"
+   },
+   "answer": "C",
+   "explanation": "She paid 80% of the original price. So the price is $\\frac{525}{0.8} = 656.25$, which is USD 656.25.",
+   "topic": "Commercial arithmetic"
+  },
+  {
+   "number": 44,
+   "text": "The interquartile range of a distribution is 7. If the 25th percentile is 16, find the upper quartile.",
+   "options": {
+    "A": "35",
+    "B": "30",
+    "C": "23",
+    "D": "9"
+   },
+   "answer": "C",
+   "explanation": "The 25th percentile is the lower quartile. Interquartile range = upper − lower, so upper quartile $= 16 + 7 = 23$.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 45,
+   "text": "The graphs of the equations $y = 2x + 5$ and $y = 2x^2 + x - 1$ are shown. Find the points of intersection of the two graphs.",
+   "options": {
+    "A": "(2.0, 9.0) and (−1.5, 2.0)",
+    "B": "(2.0, 8.5) and (−1.5, 2.0)",
+    "C": "(2.0, 8.0) and (−1.5, 2.5)",
+    "D": "(2.0, 7.5) and (−1.5, 2.5)"
+   },
+   "answer": "A",
+   "explanation": "Set $2x^2 + x - 1 = 2x + 5$: $2x^2 - x - 6 = 0$, so $(2x + 3)(x - 2) = 0$. $x = 2$ gives $y = 9$, and $x = -1.5$ gives $y = 2$. The points are $(2.0, 9.0)$ and $(-1.5, 2.0)$.",
+   "topic": "Coordinate geometry and graphs",
+   "figure": "/practice/waec/mathematics/2020-45.png"
+  },
+  {
+   "number": 46,
+   "text": "The graphs of the equations $y = 2x + 5$ and $y = 2x^2 + x - 1$ are shown. If $x = -2.5$, what is the value of $y$ on the curve?",
+   "options": {
+    "A": "$y = 8.0$",
+    "B": "$y = 8.5$",
+    "C": "$y = 9.0$",
+    "D": "$y = 9.5$"
+   },
+   "answer": "B",
+   "explanation": "On the curve $y = 2x^2 + x - 1$: $y = 2(6.25) - 2.5 - 1 = 9.0$. Reading the graph at $x = -2.5$ gives the same.",
+   "topic": "Coordinate geometry and graphs",
+   "figure": "/practice/waec/mathematics/2020-46.png",
+   "check": "The key says B (8.5), but y = 2(−2.5)² + (−2.5) − 1 = 9.0 (option C)."
+  },
+  {
+   "number": 47,
+   "text": "If $(x + 2)$ is a factor of $x^2 + px - 10$, find the value of $p$.",
+   "options": {
+    "A": "3",
+    "B": "−3",
+    "C": "7",
+    "D": "−7"
+   },
+   "answer": "B",
+   "explanation": "By the factor theorem, $x = -2$ makes the expression zero: $4 - 2p - 10 = 0$, so $p = -3$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 48,
+   "text": "In the diagram, O is the centre of the circle. If $\\angle NLM = 74^\\circ$, $\\angle LMN = 39^\\circ$ and $\\angle LOM = x$, find the value of $x$.",
+   "options": {
+    "A": "$134^\\circ$",
+    "B": "$126^\\circ$",
+    "C": "$113^\\circ$",
+    "D": "$106^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "In triangle LMN, $\\angle LNM = 180^\\circ - 74^\\circ - 39^\\circ = 67^\\circ$. The angle at the centre is twice the angle at the circumference: $x = 2 \\times 67^\\circ = 134^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2020-48.png"
+  },
+  {
+   "number": 49,
+   "text": "Find the least value of $x$ which satisfies the equation $4x \\equiv 7 \\pmod 9$.",
+   "options": {
+    "A": "7",
+    "B": "6",
+    "C": "5",
+    "D": "4"
+   },
+   "answer": "D",
+   "explanation": "Try the values: $4 \\times 1 = 4$, $4 \\times 2 = 8$, $4 \\times 3 = 12 \\equiv 3$, $4 \\times 4 = 16 \\equiv 7 \\pmod 9$. So the least value is $x = 4$.",
+   "topic": "Number and numeration"
+  }
+ ]
+}

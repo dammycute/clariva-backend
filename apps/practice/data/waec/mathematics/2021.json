@@ -1,0 +1,654 @@
+{
+ "exam": "waec",
+ "subject": "Mathematics",
+ "year": 2021,
+ "source": "WAEC_Mathematics_2010-2025_Past_Questions.pdf",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Correct 0.007985 to three significant figures.",
+   "options": {
+    "A": "0.0109",
+    "B": "0.0800",
+    "C": "0.00799",
+    "D": "0.008"
+   },
+   "answer": "C",
+   "explanation": "The first three significant figures are 7, 9, 8 and the next figure is 5, so round up: 798 becomes 799. The answer is 0.00799.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 2,
+   "text": "Simplify: $(11_{\\text{two}})^2$",
+   "options": {
+    "A": "$1001_2$",
+    "B": "$1101_2$",
+    "C": "$101_2$",
+    "D": "$10001_2$"
+   },
+   "answer": "A",
+   "explanation": "$11_2 = 3$, and $3^2 = 9$. In base two, $9 = 8 + 1 = 1001_2$.",
+   "topic": "Number bases"
+  },
+  {
+   "number": 3,
+   "text": "Solve: $2^{\\sqrt{2x + 1}} = 32$",
+   "options": {
+    "A": "13",
+    "B": "24",
+    "C": "12",
+    "D": "11"
+   },
+   "answer": "C",
+   "explanation": "$32 = 2^5$, so $\\sqrt{2x + 1} = 5$. Square: $2x + 1 = 25$, so $x = 12$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 4,
+   "text": "If $\\log_{10} 2 = m$ and $\\log_{10} 3 = n$, find $\\log_{10} 24$ in terms of $m$ and $n$.",
+   "options": {
+    "A": "$3m + n$",
+    "B": "$m + 3n$",
+    "C": "$4mn$",
+    "D": "$3mn$"
+   },
+   "answer": "A",
+   "explanation": "$24 = 2^3 \\times 3$. So $\\log_{10} 24 = 3\\log_{10} 2 + \\log_{10} 3 = 3m + n$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 5,
+   "text": "Find the 5th term of the sequence $2, 5, 10, 17, \\dots$",
+   "options": {
+    "A": "22",
+    "B": "24",
+    "C": "36",
+    "D": "26"
+   },
+   "answer": "D",
+   "explanation": "Each term is one more than a square: $1^2 + 1, 2^2 + 1, 3^2 + 1, 4^2 + 1$. So $T_5 = 5^2 + 1 = 26$.",
+   "topic": "Sequences and series"
+  },
+  {
+   "number": 6,
+   "text": "If $P = \\{x : -3 < x < 1\\}$ and $Q = \\{x : -1 < x < 3\\}$, where $x$ is an integer, find $P \\cap Q$.",
+   "options": {
+    "A": "$\\{0\\}$",
+    "B": "−3, −2, −1 and 1",
+    "C": "−2, −1 and 0",
+    "D": "−1, 0 and 1"
+   },
+   "answer": "A",
+   "explanation": "$P = \\{-2, -1, 0\\}$ and $Q = \\{0, 1, 2\\}$. The only integer in both is 0, so $P \\cap Q = \\{0\\}$.",
+   "topic": "Sets"
+  },
+  {
+   "number": 7,
+   "text": "Factorize $6pq - 3rs - 3ps + 6qr$.",
+   "options": {
+    "A": "$3(r - p)(2q + s)$",
+    "B": "$3(p + r)(2q - 2q - s)$",
+    "C": "$3(2q - s)(p + r)$",
+    "D": "$3(r - p)(s - 2q)$"
+   },
+   "answer": "C",
+   "explanation": "Take out 3: $3(2pq + 2qr - ps - rs)$. Group: $2q(p + r) - s(p + r) = (2q - s)(p + r)$. So the answer is $3(2q - s)(p + r)$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 8,
+   "text": "What number should be subtracted from the sum of $2\\frac{1}{6}$ and $2\\frac{7}{12}$ to give $3\\frac{1}{4}$?",
+   "options": {
+    "A": "$\\frac{1}{3}$",
+    "B": "$1\\frac{1}{2}$",
+    "C": "$1\\frac{1}{6}$",
+    "D": "$\\frac{1}{2}$"
+   },
+   "answer": "B",
+   "explanation": "Sum: $2\\frac{2}{12} + 2\\frac{7}{12} = 4\\frac{9}{12} = 4\\frac{3}{4}$. Then $4\\frac{3}{4} - 3\\frac{1}{4} = 1\\frac{1}{2}$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 9,
+   "text": "Mensah is 5 years old and Joyce is thrice as old as Mensah. In how many years will Joyce be twice as old as Mensah?",
+   "options": {
+    "A": "3 years",
+    "B": "10 years",
+    "C": "5 years",
+    "D": "15 years"
+   },
+   "answer": "C",
+   "explanation": "Joyce is 15. In $t$ years: $15 + t = 2(5 + t)$, so $15 + t = 10 + 2t$ and $t = 5$ years.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 10,
+   "text": "If $16 \\times 2^{(x+1)} = 4^x \\times 8^{(1-x)}$, find the value of $x$.",
+   "options": {
+    "A": "−4",
+    "B": "4",
+    "C": "1",
+    "D": "−1"
+   },
+   "answer": "D",
+   "explanation": "Write everything as powers of 2: $2^4 \\times 2^{x+1} = 2^{2x} \\times 2^{3 - 3x}$. So $x + 5 = 3 - x$, giving $2x = -2$ and $x = -1$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 11,
+   "text": "The circumference of a circular track is 9 km. A cyclist rides round it a number of times and stops after covering a distance of 302 km. How far is the cyclist from the starting point?",
+   "options": {
+    "A": "5 km",
+    "B": "6 km",
+    "C": "7 km",
+    "D": "3 km"
+   },
+   "answer": "A",
+   "explanation": "$302 = 33 \\times 9 + 5$. After 33 full laps the cyclist is back at the start, then rides 5 km more. So the cyclist is 5 km (along the track) from the starting point.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 12,
+   "text": "Simplify $2\\sqrt{7} - \\frac{14}{\\sqrt{7}} + \\frac{7}{\\sqrt{21}}$",
+   "options": {
+    "A": "$\\frac{\\sqrt{21}}{21}$",
+    "B": "$\\frac{7\\sqrt{21}}{21}$",
+    "C": "$\\frac{\\sqrt{21}}{3}$",
+    "D": "$3\\sqrt{21}$"
+   },
+   "answer": "C",
+   "explanation": "$\\frac{14}{\\sqrt{7}} = \\frac{14\\sqrt{7}}{7} = 2\\sqrt{7}$, so the first two terms cancel. $\\frac{7}{\\sqrt{21}} = \\frac{7\\sqrt{21}}{21} = \\frac{\\sqrt{21}}{3}$.",
+   "topic": "Surds"
+  },
+  {
+   "number": 13,
+   "text": "If $4x + 2y = 16$ and $6x - 2y = 4$, find the value of $(y - x)$.",
+   "options": {
+    "A": "8",
+    "B": "2",
+    "C": "4",
+    "D": "6"
+   },
+   "answer": "B",
+   "explanation": "Add the equations: $10x = 20$, so $x = 2$. Then $8 + 2y = 16$, so $y = 4$. $y - x = 2$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 14,
+   "text": "In the diagram, $\\angle ABC$ and $\\angle BCD$ are right angles, $\\angle BAD = t$ and $\\angle EDF = 70^\\circ$. Find the value of $t$.",
+   "options": {
+    "A": "$70^\\circ$",
+    "B": "$165^\\circ$",
+    "C": "$140^\\circ$",
+    "D": "$110^\\circ$"
+   },
+   "answer": "D",
+   "explanation": "AB and CD are both perpendicular to BC, so $AB \\parallel CD$. $\\angle ADC = \\angle EDF = 70^\\circ$ (vertically opposite). $t$ and $\\angle ADC$ are co-interior angles, so $t = 180^\\circ - 70^\\circ = 110^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2021-14.png"
+  },
+  {
+   "number": 15,
+   "text": "The sum of the interior angles of a regular polygon with $k$ sides is $(3k - 10)$ right angles. Find the size of the exterior angle.",
+   "options": {
+    "A": "$60^\\circ$",
+    "B": "$40^\\circ$",
+    "C": "$90^\\circ$",
+    "D": "$120^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "The sum is also $(k - 2) \\times 180^\\circ = (2k - 4)$ right angles. So $2k - 4 = 3k - 10$, giving $k = 6$. Each exterior angle is $\\frac{360^\\circ}{6} = 60^\\circ$.",
+   "topic": "Plane geometry"
+  },
+  {
+   "number": 16,
+   "text": "Make $u$ the subject of $x = \\frac{2u - 3}{3u + 2}$.",
+   "options": {
+    "A": "$u = \\frac{2x + 3}{3x - 2}$",
+    "B": "$u = \\frac{2x - 3}{3x - 2}$",
+    "C": "$u = \\frac{2x + 3}{2 - 3x}$",
+    "D": "$u = \\frac{2x + 3}{3x + 2}$"
+   },
+   "answer": "C",
+   "explanation": "$x(3u + 2) = 2u - 3$, so $3ux + 2x = 2u - 3$. Collect $u$: $2u - 3ux = 2x + 3$, so $u(2 - 3x) = 2x + 3$ and $u = \\frac{2x + 3}{2 - 3x}$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 17,
+   "text": "A trader paid import duty of 38 kobo in the naira on the cost of an engine. If a total of ₦22,800.00 was paid as import duty, calculate the cost of the engine.",
+   "options": {
+    "A": "₦60,000.00",
+    "B": "₦120,000.00",
+    "C": "₦24,000.00",
+    "D": "₦18,000.00"
+   },
+   "answer": "A",
+   "explanation": "38 kobo in the naira means 38% of the cost. So $0.38C = 22\\,800$ and $C = 60\\,000$, which is ₦60,000.00.",
+   "topic": "Commercial arithmetic"
+  },
+  {
+   "number": 18,
+   "text": "The height of an equilateral triangle is $10\\sqrt{3}$ cm. Calculate its perimeter.",
+   "options": {
+    "A": "20 cm",
+    "B": "60 cm",
+    "C": "40 cm",
+    "D": "30 cm"
+   },
+   "answer": "B",
+   "explanation": "The height of an equilateral triangle of side $s$ is $\\frac{\\sqrt{3}}{2}s$. So $\\frac{\\sqrt{3}}{2}s = 10\\sqrt{3}$ gives $s = 20$ cm, and the perimeter is $3 \\times 20 = 60$ cm.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 19,
+   "text": "In $\\triangle LMN$, $|LM| = 6$ cm, $\\angle LMN = 90^\\circ$, $\\angle LNM = x$ and $\\sin x = \\frac{3}{5}$. Find the area of $\\triangle LMN$.",
+   "options": {
+    "A": "$60\\text{ cm}^2$",
+    "B": "$48\\text{ cm}^2$",
+    "C": "$24\\text{ cm}^2$",
+    "D": "$30\\text{ cm}^2$"
+   },
+   "answer": "C",
+   "explanation": "LM is opposite $x$, so $\\sin x = \\frac{6}{|LN|} = \\frac{3}{5}$ and $|LN| = 10$ cm. Then $|MN| = \\sqrt{10^2 - 6^2} = 8$ cm. Area $= \\frac{1}{2} \\times 6 \\times 8 = 24\\text{ cm}^2$.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 20,
+   "text": "Consider the statements:\n\nP: All students offering Literature (L) also offer History (H);\nQ: Students offering History (H) do not offer Geography (G).\n\nWhich of the Venn diagrams correctly illustrates the two statements?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D"
+   },
+   "answer": "C",
+   "explanation": "P means L is inside H. Q means H and G do not overlap. Diagram C shows L inside H, with G separate from H.",
+   "topic": "Sets",
+   "figure": "/practice/waec/mathematics/2021-20.png"
+  },
+  {
+   "number": 21,
+   "text": "Find the quadratic equation whose roots are $-2q$ and $5q$.",
+   "options": {
+    "A": "$3x^2 + 3qx - 10q^2 = 0$",
+    "B": "$x^2 + 3qx + 10q^2 = 0$",
+    "C": "$x^2 - 3qx + 10q^2 = 0$",
+    "D": "$x^2 - 3qx - 10q^2 = 0$"
+   },
+   "answer": "D",
+   "explanation": "$(x + 2q)(x - 5q) = x^2 - 5qx + 2qx - 10q^2 = x^2 - 3qx - 10q^2 = 0$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 22,
+   "text": "If $\\tan\\theta = \\frac{3}{4}$, $180^\\circ < \\theta < 270^\\circ$, find the value of $\\cos\\theta$.",
+   "options": {
+    "A": "$\\frac{4}{5}$",
+    "B": "$\\frac{3}{5}$",
+    "C": "$-\\frac{4}{5}$",
+    "D": "$-\\frac{3}{5}$"
+   },
+   "answer": "C",
+   "explanation": "A 3-4-5 triangle gives $\\cos = \\frac{4}{5}$ in size. Between $180^\\circ$ and $270^\\circ$ (third quadrant) cosine is negative, so $\\cos\\theta = -\\frac{4}{5}$.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 23,
+   "text": "If $\\frac{2}{x - 3} - \\frac{3}{x - 2} = \\frac{p}{(x - 3)(x - 2)}$, find $p$.",
+   "options": {
+    "A": "$5 - x$",
+    "B": "$-(x + 5)$",
+    "C": "$13 - x$",
+    "D": "$-(5x - 13)$"
+   },
+   "answer": "A",
+   "explanation": "$p = 2(x - 2) - 3(x - 3) = 2x - 4 - 3x + 9 = 5 - x$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 24,
+   "text": "The diagonals of a rhombus are 12 cm and 5 cm. Calculate its perimeter.",
+   "options": {
+    "A": "26 cm",
+    "B": "24 cm",
+    "C": "17 cm",
+    "D": "34 cm"
+   },
+   "answer": "A",
+   "explanation": "The diagonals bisect each other at right angles, so each side is $\\sqrt{6^2 + 2.5^2} = \\sqrt{42.25} = 6.5$ cm. Perimeter $= 4 \\times 6.5 = 26$ cm.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 25,
+   "text": "In the diagram, side YZ of $\\triangle XYZ$ is produced to T. If $|XY| = |ZY|$ and $\\angle XYT = 40^\\circ$, find $\\angle XZT$.",
+   "options": {
+    "A": "$110^\\circ$",
+    "B": "$130^\\circ$",
+    "C": "$140^\\circ$",
+    "D": "$180^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "Triangle XYZ is isosceles with $|XY| = |ZY|$, so $\\angle YXZ = \\angle YZX = \\frac{180^\\circ - 40^\\circ}{2} = 70^\\circ$. Then $\\angle XZT = 180^\\circ - 70^\\circ = 110^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2021-25.png"
+  },
+  {
+   "number": 26,
+   "text": "A solid brass cube is melted and recast as a solid cone of height $h$ and base radius $r$. If the height of the cube is $h$, find $r$ in terms of $h$.",
+   "options": {
+    "A": "$r = h$",
+    "B": "$r = \\sqrt{\\frac{3h^2}{\\pi}}$",
+    "C": "$r = \\pi h$",
+    "D": "$r = h\\sqrt{\\frac{3}{h}}$"
+   },
+   "answer": "B",
+   "explanation": "The volumes are equal: $h^3 = \\frac{1}{3}\\pi r^2 h$. So $r^2 = \\frac{3h^2}{\\pi}$ and $r = \\sqrt{\\frac{3h^2}{\\pi}}$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 27,
+   "text": "Which of the following is not an exterior angle of a regular polygon?",
+   "options": {
+    "A": "$66^\\circ$",
+    "B": "$72^\\circ$",
+    "C": "$24^\\circ$",
+    "D": "$15^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "The exterior angle of a regular polygon must divide $360^\\circ$ exactly. $\\frac{360}{72} = 5$, $\\frac{360}{24} = 15$ and $\\frac{360}{15} = 24$, but $\\frac{360}{66}$ is not a whole number. So $66^\\circ$ is not possible.",
+   "topic": "Plane geometry"
+  },
+  {
+   "number": 28,
+   "text": "From a point T, a man moves 12 km due west and then moves 12 km due south to another point Q. Calculate the bearing of T from Q.",
+   "options": {
+    "A": "$225^\\circ$",
+    "B": "$315^\\circ$",
+    "C": "$045^\\circ$",
+    "D": "$135^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "From Q, T is 12 km north and 12 km east. Equal distances north and east give a direction exactly between north and east, so the bearing is $045^\\circ$.",
+   "topic": "Bearings and distances"
+  },
+  {
+   "number": 29,
+   "text": "In the diagram, O is the centre of the circle PQRS, $\\angle PQR = 72^\\circ$ and OR is parallel to PS. Find $\\angle OPS$.",
+   "options": {
+    "A": "$18^\\circ$",
+    "B": "$108^\\circ$",
+    "C": "$54^\\circ$",
+    "D": "$36^\\circ$"
+   },
+   "answer": "D",
+   "explanation": "The angle at the centre is twice the angle at the circumference: $\\angle POR = 144^\\circ$. Since $OR \\parallel PS$, $\\angle OPS$ and $\\angle POR$ are co-interior angles, so $\\angle OPS = 180^\\circ - 144^\\circ = 36^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2021-29.png"
+  },
+  {
+   "number": 30,
+   "text": "A trapezium with parallel sides 10 cm and 21 cm and height 8 cm is inscribed in a circle of radius 7 cm. Calculate the area of the region not covered by the trapezium. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "$84\\text{ cm}^2$",
+    "B": "$80\\text{ cm}^2$",
+    "C": "$30\\text{ cm}^2$",
+    "D": "$94\\text{ cm}^2$"
+   },
+   "answer": "C",
+   "explanation": "Circle: $\\frac{22}{7} \\times 7^2 = 154\\text{ cm}^2$. Trapezium: $\\frac{1}{2}(10 + 21) \\times 8 = 124\\text{ cm}^2$. Not covered: $154 - 124 = 30\\text{ cm}^2$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 31,
+   "text": "Find, correct to two decimal places, the mean of $1\\frac{1}{2}, 2\\frac{2}{3}, 3\\frac{3}{4}, 4\\frac{4}{5}$ and $5\\frac{5}{6}$.",
+   "options": {
+    "A": "3.71",
+    "B": "3.70",
+    "C": "3.69",
+    "D": "3.72"
+   },
+   "answer": "A",
+   "explanation": "As decimals: $1.5 + 2.6667 + 3.75 + 4.8 + 5.8333 = 18.55$. Mean $= \\frac{18.55}{5} = 3.71$.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 32,
+   "text": "A cyclist moved at a speed of $x$ km/h for 2 hours. He then increased his speed by 2 km/h for the next 3 hours. If the total distance covered is 36 km, calculate his initial speed.",
+   "options": {
+    "A": "12 km/h",
+    "B": "3 km/h",
+    "C": "4 km/h",
+    "D": "6 km/h"
+   },
+   "answer": "D",
+   "explanation": "Distance $= 2x + 3(x + 2) = 5x + 6 = 36$. So $5x = 30$ and $x = 6$ km/h.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 33,
+   "text": "Find the value of $(x + y)$ in the diagram.",
+   "options": {
+    "A": "$215^\\circ$",
+    "B": "$70^\\circ$",
+    "C": "$135^\\circ$",
+    "D": "$145^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "The two marked lines are parallel. The line through the $110^\\circ$ angle meets the parallels at $180^\\circ - 110^\\circ = 70^\\circ$, so $y = 70^\\circ$. The line through the $35^\\circ$ angle makes $180^\\circ - 35^\\circ = 145^\\circ$ on the other side, so $x = 145^\\circ$. So $x + y = 215^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2021-33.png"
+  },
+  {
+   "number": 34,
+   "text": "In the diagram, $\\overline{MP}$ is a tangent to the circle NQR at N, $\\angle PNQ = 64^\\circ$ and $|RQ| = |RN|$. Find the angle marked $t$.",
+   "options": {
+    "A": "$130^\\circ$",
+    "B": "$115^\\circ$",
+    "C": "$58^\\circ$",
+    "D": "$68^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "By the alternate segment theorem, $\\angle NRQ = \\angle PNQ = 64^\\circ$. Triangle RNQ is isosceles with $|RQ| = |RN|$, so $t = \\angle RNQ = \\frac{180^\\circ - 64^\\circ}{2} = 58^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2021-34.png"
+  },
+  {
+   "number": 35,
+   "text": "Find the first quartile of 7, 8, 7, 9, 11, 8, 7, 9, 6 and 8.",
+   "options": {
+    "A": "8.5",
+    "B": "7.0",
+    "C": "7.5",
+    "D": "8.0"
+   },
+   "answer": "B",
+   "explanation": "In order: 6, 7, 7, 7, 8, 8, 8, 9, 9, 11. The lower half is 6, 7, 7, 7, 8, and its middle value is 7. So the first quartile is 7.0.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 36,
+   "text": "In the diagram, PQRS is a circle. Find the value of $x$.",
+   "options": {
+    "A": "$50^\\circ$",
+    "B": "$30^\\circ$",
+    "C": "$80^\\circ$",
+    "D": "$100^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "Opposite angles of a cyclic quadrilateral add to $180^\\circ$. P and R: $x + (x + y) = 180^\\circ$, so $y = 180^\\circ - 2x$. Q and S: $(2y - 30^\\circ) + x = 180^\\circ$. Substitute: $360^\\circ - 4x - 30^\\circ + x = 180^\\circ$, so $3x = 150^\\circ$ and $x = 50^\\circ$ (and $y = 80^\\circ$).",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2021-36.png"
+  },
+  {
+   "number": 37,
+   "text": "A cone has a base radius of 8 cm and height 11 cm. Calculate, correct to 2 decimal places, the curved surface area. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "$341.98\\text{ cm}^2$",
+    "B": "$276.57\\text{ cm}^2$",
+    "C": "$201.14\\text{ cm}^2$",
+    "D": "$477.71\\text{ cm}^2$"
+   },
+   "answer": "A",
+   "explanation": "Slant height $l = \\sqrt{8^2 + 11^2} = \\sqrt{185} = 13.601$ cm. Curved surface area $= \\pi r l = \\frac{22}{7} \\times 8 \\times 13.601 = 341.98\\text{ cm}^2$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 38,
+   "text": "Given that $\\sin x = \\frac{3}{5}$, $0^\\circ \\le x \\le 90^\\circ$, evaluate $(\\tan x + 2\\cos x)$.",
+   "options": {
+    "A": "$2\\frac{11}{20}$",
+    "B": "$2\\frac{7}{20}$",
+    "C": "$\\frac{11}{20}$",
+    "D": "$\\frac{1}{20}$"
+   },
+   "answer": "B",
+   "explanation": "A 3-4-5 triangle gives $\\cos x = \\frac{4}{5}$ and $\\tan x = \\frac{3}{4}$. So $\\frac{3}{4} + \\frac{8}{5} = \\frac{15 + 32}{20} = \\frac{47}{20} = 2\\frac{7}{20}$.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 39,
+   "text": "In the diagram, line $\\overline{EC}$ is a diameter of the circle ABCDE. If $\\angle ABC = 158^\\circ$, find $\\angle ADE$.",
+   "options": {
+    "A": "$112^\\circ$",
+    "B": "$90^\\circ$",
+    "C": "$68^\\circ$",
+    "D": "$22^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "ABCE is a cyclic quadrilateral, so $\\angle AEC = 180^\\circ - 158^\\circ = 22^\\circ$. EC is a diameter, so $\\angle EAC = 90^\\circ$ and $\\angle ACE = 68^\\circ$. $\\angle ADE$ and $\\angle ACE$ stand on the same arc AE, so $\\angle ADE = 68^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2021-39.png"
+  },
+  {
+   "number": 40,
+   "text": "$\\begin{array}{c|cccccc} \\text{Height (cm)} & 160 & 161 & 162 & 163 & 164 & 165 \\\\ \\hline \\text{No. of players} & 4 & 6 & 3 & 7 & 8 & 9 \\end{array}$\n\nThe table shows the heights of 37 players of a basketball team. Calculate, correct to one decimal place, the mean height of the players.",
+   "options": {
+    "A": "163.0",
+    "B": "162.0",
+    "C": "160.0",
+    "D": "165.0"
+   },
+   "answer": "A",
+   "explanation": "$\\sum fx = 640 + 966 + 486 + 1141 + 1312 + 1485 = 6030$. Mean $= \\frac{6030}{37} = 162.97 \\approx 163.0$ cm.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 41,
+   "text": "$\\overline{XY}$ is a line segment with $X(-8, -12)$ and $Y(p, q)$. If the midpoint of $\\overline{XY}$ is $(-4, -2)$, find the coordinates of Y.",
+   "options": {
+    "A": "(−6, −2)",
+    "B": "(0, 8)",
+    "C": "(4, 10)",
+    "D": "(0, 4)"
+   },
+   "answer": "B",
+   "explanation": "$\\frac{-8 + p}{2} = -4$ gives $p = 0$. $\\frac{-12 + q}{2} = -2$ gives $q = 8$. So Y is $(0, 8)$.",
+   "topic": "Coordinate geometry and graphs"
+  },
+  {
+   "number": 42,
+   "text": "500 tickets were sold for a concert. Tickets for adults and children were sold at USD 4.50 and USD 3.00 respectively. If the total receipts for the concert were USD 1,987.50, how many tickets for adults were sold?",
+   "options": {
+    "A": "325",
+    "B": "235",
+    "C": "175",
+    "D": "400"
+   },
+   "answer": "A",
+   "explanation": "Let $a$ adult tickets be sold, so $500 - a$ children. $4.5a + 3(500 - a) = 1987.5$, so $1.5a = 487.5$ and $a = 325$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 43,
+   "text": "The distance $d$ between two villages is more than 18 km but not more than 23 km. Which of these inequalities represents the statement?",
+   "options": {
+    "A": "$18 \\le d \\le 23$",
+    "B": "$18 < d < 23$",
+    "C": "$18 \\le d < 23$",
+    "D": "$18 < d \\le 23$"
+   },
+   "answer": "D",
+   "explanation": "\"More than 18\" is $d > 18$ (18 not included). \"Not more than 23\" is $d \\le 23$. Together: $18 < d \\le 23$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 44,
+   "text": "The pie chart represents the distribution of fruits on display in a shop. If there are 60 apples on display, how many oranges are there?",
+   "options": {
+    "A": "80",
+    "B": "270",
+    "C": "120",
+    "D": "90"
+   },
+   "answer": "D",
+   "explanation": "Orange takes $360^\\circ - 80^\\circ - 60^\\circ - 100^\\circ = 120^\\circ$. Apples take $80^\\circ$ for 60 fruits, so oranges are $\\frac{120}{80} \\times 60 = 90$.",
+   "topic": "Statistics",
+   "figure": "/practice/waec/mathematics/2021-44.png"
+  },
+  {
+   "number": 45,
+   "text": "A box contains 40 identical balls of which 10 are red and 12 are blue. If a ball is selected at random from the box, what is the probability that it is neither red nor blue?",
+   "options": {
+    "A": "$\\frac{9}{20}$",
+    "B": "$\\frac{3}{10}$",
+    "C": "$\\frac{1}{4}$",
+    "D": "$\\frac{11}{20}$"
+   },
+   "answer": "A",
+   "explanation": "Balls that are neither red nor blue: $40 - 10 - 12 = 18$. Probability $= \\frac{18}{40} = \\frac{9}{20}$.",
+   "topic": "Probability"
+  },
+  {
+   "number": 46,
+   "text": "A fair die is tossed twice. What is the probability of getting a sum of at least 10?",
+   "options": {
+    "A": "$\\frac{5}{36}$",
+    "B": "$\\frac{2}{3}$",
+    "C": "$\\frac{5}{18}$",
+    "D": "$\\frac{1}{6}$"
+   },
+   "answer": "D",
+   "explanation": "Of the 36 outcomes, these give 10 or more: (4, 6), (5, 5), (6, 4), (5, 6), (6, 5), (6, 6). That is 6, so the probability is $\\frac{6}{36} = \\frac{1}{6}$.",
+   "topic": "Probability"
+  },
+  {
+   "number": 47,
+   "text": "A man will be $(x + 10)$ years old in 8 years' time. If 2 years ago he was 63 years old, find the value of $x$.",
+   "options": {
+    "A": "55",
+    "B": "63",
+    "C": "57",
+    "D": "67"
+   },
+   "answer": "B",
+   "explanation": "He is $63 + 2 = 65$ now, so in 8 years he will be 73. $x + 10 = 73$, so $x = 63$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 48,
+   "text": "The equation of a line is given as $3x - 5y = 7$. Find its gradient (slope).",
+   "options": {
+    "A": "$\\frac{5}{3}$",
+    "B": "$\\frac{3}{5}$",
+    "C": "$-\\frac{3}{5}$",
+    "D": "$-\\frac{5}{3}$"
+   },
+   "answer": "B",
+   "explanation": "Make $y$ the subject: $5y = 3x - 7$, so $y = \\frac{3}{5}x - \\frac{7}{5}$. The gradient is $\\frac{3}{5}$.",
+   "topic": "Coordinate geometry and graphs"
+  },
+  {
+   "number": 49,
+   "text": "For what value of $x$ is $\\frac{4 - 2x}{x + 1}$ undefined?",
+   "options": {
+    "A": "2",
+    "B": "−1",
+    "C": "1",
+    "D": "−2"
+   },
+   "answer": "B",
+   "explanation": "It is undefined when the denominator is zero: $x + 1 = 0$, so $x = -1$.",
+   "topic": "Algebraic expressions"
+  }
+ ]
+}

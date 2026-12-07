@@ -585,7 +585,7 @@
    "explanation": "The line passes through $(3, 0)$ and $(0, 3)$, so it is $x + y = 3$. It is drawn solid, so the line itself is included ($\\le$ or $\\ge$). The shaded side is away from the origin, where $x + y$ is bigger than 3, so the region is $x + y \\ge 3$.",
    "topic": "Coordinate geometry and graphs",
    "figure": "/practice/waec/mathematics/2010-44.png",
-   "check": "the diagram is too unclear to confirm which side is shaded; the key says D"
+   "check": "The key says B (x + y < 3), but the shading seems to be on the side away from the origin (x + y ≥ 3). The diagram is too unclear to be sure."
   },
   {
    "number": 45,

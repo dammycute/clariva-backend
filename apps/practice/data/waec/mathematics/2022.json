@@ -1,0 +1,611 @@
+{
+ "exam": "waec",
+ "subject": "Mathematics",
+ "year": 2022,
+ "source": "WAEC_Mathematics_2010-2025_Past_Questions.pdf",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Evaluate, correct to four significant figures, $573.06 \\times 184.25$.",
+   "options": {
+    "A": "105600.00",
+    "B": "105622.00",
+    "C": "105500.00",
+    "D": "105632.00"
+   },
+   "answer": "A",
+   "explanation": "$573.06 \\times 184.25 = 105\\,586.3$. To four significant figures, look at the fifth figure (8): round up, giving 105 600.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 2,
+   "text": "Change $432_{\\text{five}}$ to a number in base three.",
+   "options": {
+    "A": "$10100_{\\text{three}}$",
+    "B": "$11100_{\\text{three}}$",
+    "C": "$11101_{\\text{three}}$",
+    "D": "$10110_{\\text{three}}$"
+   },
+   "answer": "B",
+   "explanation": "$432_5 = 4 \\times 25 + 3 \\times 5 + 2 = 117$. In base three: $117 = 81 + 27 + 9 = 1 \\times 3^4 + 1 \\times 3^3 + 1 \\times 3^2 + 0 + 0$, which is $11100_3$.",
+   "topic": "Number bases"
+  },
+  {
+   "number": 3,
+   "text": "Given that A and B are sets such that $n(A) = 8$, $n(B) = 12$ and $n(A \\cap B) = 3$, find $n(A \\cup B)$.",
+   "options": {
+    "A": "15",
+    "B": "17",
+    "C": "20",
+    "D": "23"
+   },
+   "answer": "B",
+   "explanation": "$n(A \\cup B) = n(A) + n(B) - n(A \\cap B) = 8 + 12 - 3 = 17$.",
+   "topic": "Sets"
+  },
+  {
+   "number": 4,
+   "text": "If $\\sqrt{24} + \\sqrt{96} - \\sqrt{600} = y\\sqrt{6}$, find the value of $y$.",
+   "options": {
+    "A": "4",
+    "B": "2",
+    "C": "âˆ’2",
+    "D": "âˆ’4"
+   },
+   "answer": "D",
+   "explanation": "$\\sqrt{24} = 2\\sqrt{6}$, $\\sqrt{96} = 4\\sqrt{6}$ and $\\sqrt{600} = 10\\sqrt{6}$. So $2\\sqrt{6} + 4\\sqrt{6} - 10\\sqrt{6} = -4\\sqrt{6}$, and $y = -4$.",
+   "topic": "Surds"
+  },
+  {
+   "number": 5,
+   "text": "Evaluate $23 \\times 54 \\pmod 7$.",
+   "options": {
+    "A": "2",
+    "B": "3",
+    "C": "5",
+    "D": "6"
+   },
+   "answer": "B",
+   "explanation": "$23 \\equiv 2$ and $54 \\equiv 5 \\pmod 7$. So $23 \\times 54 \\equiv 2 \\times 5 = 10 \\equiv 3 \\pmod 7$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 6,
+   "text": "If $4^{3x} = 16^{x+1}$, find the value of $x$.",
+   "options": {
+    "A": "2",
+    "B": "3",
+    "C": "4",
+    "D": "5"
+   },
+   "answer": "A",
+   "explanation": "$16^{x+1} = 4^{2x+2}$. So $3x = 2x + 2$ and $x = 2$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 7,
+   "text": "A weaver bought a bundle of grass for USD 50.00 from which he made 8 mats. If each mat was sold for USD 15.00, find the percentage profit.",
+   "options": {
+    "A": "240%",
+    "B": "140%",
+    "C": "120%",
+    "D": "40%"
+   },
+   "answer": "B",
+   "explanation": "He sold the mats for $8 \\times 15 = 120$. Profit $= 120 - 50 = 70$. Percentage profit $= \\frac{70}{50} \\times 100\\% = 140\\%$.",
+   "topic": "Commercial arithmetic"
+  },
+  {
+   "number": 8,
+   "text": "Find the 17th term of the Arithmetic Progression (A.P.): $-6, -1, 4, \\dots$",
+   "options": {
+    "A": "âˆ’91",
+    "B": "âˆ’86",
+    "C": "74",
+    "D": "79"
+   },
+   "answer": "C",
+   "explanation": "$a = -6$ and $d = 5$. $T_{17} = a + 16d = -6 + 80 = 74$.",
+   "topic": "Sequences and series"
+  },
+  {
+   "number": 9,
+   "text": "M varies directly as $n$ and inversely as the square of $p$. If $M = 3$ when $n = 2$ and $p = 1$, find M in terms of $n$ and $p$.",
+   "options": {
+    "A": "$\\frac{3n}{2p^2}$",
+    "B": "$\\frac{2n}{3p^2}$",
+    "C": "$\\frac{2n}{3p}$",
+    "D": "$\\frac{3n^2}{2p^2}$"
+   },
+   "answer": "A",
+   "explanation": "$M = \\frac{kn}{p^2}$. So $3 = \\frac{2k}{1}$, giving $k = \\frac{3}{2}$. Then $M = \\frac{3n}{2p^2}$.",
+   "topic": "Variation"
+  },
+  {
+   "number": 10,
+   "text": "If $a = 3$ and $b = -7$, find the value of $\\frac{5b + (a + b)^2}{(a - b)^2}$.",
+   "options": {
+    "A": "0.51",
+    "B": "0.91",
+    "C": "âˆ’0.19",
+    "D": "âˆ’0.51"
+   },
+   "answer": "C",
+   "explanation": "$5b = -35$, $(a + b)^2 = (-4)^2 = 16$ and $(a - b)^2 = 10^2 = 100$. So $\\frac{-35 + 16}{100} = -0.19$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 11,
+   "text": "Three boys shared D10,500.00 in the ratio 6 : 7 : 8. Find the largest share.",
+   "options": {
+    "A": "D4,000.00",
+    "B": "D5,000.00",
+    "C": "D4,500.00",
+    "D": "D3,500.00"
+   },
+   "answer": "A",
+   "explanation": "There are $6 + 7 + 8 = 21$ parts. The largest share is $\\frac{8}{21} \\times 10\\,500 = 4\\,000$, so D4,000.00.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 12,
+   "text": "The length of a piece of stick is 1.75 m. A boy measured it as 1.80 m. Find the percentage error.",
+   "options": {
+    "A": "$4\\frac{4}{7}\\%$",
+    "B": "$2\\frac{6}{7}\\%$",
+    "C": "$2\\frac{7}{9}\\%$",
+    "D": "$4\\frac{7}{9}\\%$"
+   },
+   "answer": "B",
+   "explanation": "Error $= 1.80 - 1.75 = 0.05$ m. Percentage error $= \\frac{0.05}{1.75} \\times 100\\% = \\frac{20}{7}\\% = 2\\frac{6}{7}\\%$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 13,
+   "text": "If $5x + 3y = 4$ and $5x - 3y = 2$, what is the value of $(25x^2 - 9y^2)$?",
+   "options": {
+    "A": "20",
+    "B": "16",
+    "C": "2",
+    "D": "8"
+   },
+   "answer": "D",
+   "explanation": "$25x^2 - 9y^2 = (5x + 3y)(5x - 3y) = 4 \\times 2 = 8$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 14,
+   "text": "Mary has USD 3.00 more than Ben but USD 5.00 less than Jane. If Mary has USD $x$, how much do Jane and Ben have altogether?",
+   "options": {
+    "A": "USD $(2x - 8)$",
+    "B": "USD $(2x + 8)$",
+    "C": "USD $(2x - 2)$",
+    "D": "USD $(2x + 2)$"
+   },
+   "answer": "D",
+   "explanation": "Ben has $x - 3$ and Jane has $x + 5$. Together: $(x - 3) + (x + 5) = 2x + 2$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 15,
+   "text": "Consider the statements:\np: Stephen is intelligent\nq: Stephen is good at Mathematics\n\nIf $p \\Rightarrow q$, which of the following is a valid conclusion?",
+   "options": {
+    "A": "If Stephen is good at Mathematics, then he is intelligent",
+    "B": "If Stephen is not good at Mathematics, then he is not intelligent",
+    "C": "If Stephen is not intelligent, then he is not good at Mathematics",
+    "D": "If Stephen is not good at Mathematics, then he is intelligent"
+   },
+   "answer": "B",
+   "explanation": "$p \\Rightarrow q$ is equivalent to its contrapositive $\\sim q \\Rightarrow \\sim p$: if Stephen is not good at Mathematics, then he is not intelligent.",
+   "topic": "Logic"
+  },
+  {
+   "number": 16,
+   "text": "What value of $p$ will make $(x^2 - 4x + p)$ a perfect square?",
+   "options": {
+    "A": "âˆ’2",
+    "B": "16",
+    "C": "4",
+    "D": "âˆ’8"
+   },
+   "answer": "C",
+   "explanation": "$(x - 2)^2 = x^2 - 4x + 4$. So $p = 4$ (half of 4, squared).",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 17,
+   "text": "Find the value of $x$ such that $\\frac{1}{x} + \\frac{4}{3x} - \\frac{5}{6x} + 1 = 0$.",
+   "options": {
+    "A": "$\\frac{1}{6}$",
+    "B": "$\\frac{1}{4}$",
+    "C": "$-\\frac{3}{2}$",
+    "D": "$-\\frac{7}{6}$"
+   },
+   "answer": "C",
+   "explanation": "Over $6x$: $\\frac{6 + 8 - 5}{6x} = \\frac{9}{6x} = \\frac{3}{2x}$. So $\\frac{3}{2x} = -1$ and $x = -\\frac{3}{2}$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 18,
+   "text": "Make $t$ the subject of $k = m\\sqrt{\\frac{t - p}{r}}$.",
+   "options": {
+    "A": "$\\frac{k^2 r + p}{m^2}$",
+    "B": "$\\frac{k^2 r + pm^2}{m^2}$",
+    "C": "$\\frac{k^2 r - p}{m^2}$",
+    "D": "$\\frac{k^2 r + p^2}{m^2}$"
+   },
+   "answer": "B",
+   "explanation": "Square: $\\frac{k^2}{m^2} = \\frac{t - p}{r}$. So $t - p = \\frac{k^2 r}{m^2}$ and $t = \\frac{k^2 r}{m^2} + p = \\frac{k^2 r + pm^2}{m^2}$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 19,
+   "text": "An exterior angle of a regular polygon is $22.5^\\circ$. Find the number of sides.",
+   "options": {
+    "A": "13",
+    "B": "14",
+    "C": "15",
+    "D": "16"
+   },
+   "answer": "D",
+   "explanation": "Number of sides $= \\frac{360}{22.5} = 16$.",
+   "topic": "Plane geometry"
+  },
+  {
+   "number": 20,
+   "text": "In the diagram, $\\angle POQ = 150^\\circ$ and the radius of the circle PSQR is 4.2 cm. [Take $\\pi = \\frac{22}{7}$] What is the length of the minor arc?",
+   "options": {
+    "A": "11 cm",
+    "B": "15.4 cm",
+    "C": "17.64 cm",
+    "D": "23.10 cm"
+   },
+   "answer": "A",
+   "explanation": "Minor arc $= \\frac{150}{360} \\times 2 \\times \\frac{22}{7} \\times 4.2 = \\frac{150}{360} \\times 26.4 = 11$ cm.",
+   "topic": "Mensuration",
+   "figure": "/practice/waec/mathematics/2022-20.png"
+  },
+  {
+   "number": 21,
+   "text": "In the diagram, $\\angle POQ = 150^\\circ$ and the radius of the circle PSQR is 4.2 cm. [Take $\\pi = \\frac{22}{7}$] Find the area of the sector OPSQ.",
+   "options": {
+    "A": "$15.40\\text{ cm}^2$",
+    "B": "$17.64\\text{ cm}^2$",
+    "C": "$23.10\\text{ cm}^2$",
+    "D": "$32.34\\text{ cm}^2$"
+   },
+   "answer": "D",
+   "explanation": "Sector OPSQ is the major sector, with angle $360^\\circ - 150^\\circ = 210^\\circ$. Area $= \\frac{210}{360} \\times \\frac{22}{7} \\times 4.2^2 = \\frac{210}{360} \\times 55.44 = 32.34\\text{ cm}^2$.",
+   "topic": "Mensuration",
+   "figure": "/practice/waec/mathematics/2022-21.png"
+  },
+  {
+   "number": 22,
+   "text": "A ladder 6 m long leans against a vertical wall at an angle of $53^\\circ$ to the horizontal. How high up the wall does the ladder reach?",
+   "options": {
+    "A": "3.611 m",
+    "B": "4.521 m",
+    "C": "4.792 m",
+    "D": "3.962 m"
+   },
+   "answer": "C",
+   "explanation": "Height $= 6 \\sin 53^\\circ = 6 \\times 0.7986 = 4.792$ m.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 23,
+   "text": "A cylinder, open at one end, has a radius of 3.5 cm and height 8 cm. Calculate the total surface area. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "$126.5\\text{ cm}^2$",
+    "B": "$165.0\\text{ cm}^2$",
+    "C": "$212.0\\text{ cm}^2$",
+    "D": "$214.5\\text{ cm}^2$"
+   },
+   "answer": "D",
+   "explanation": "One end: $\\pi r^2 = \\frac{22}{7} \\times 12.25 = 38.5$. Curved side: $2\\pi rh = 2 \\times \\frac{22}{7} \\times 3.5 \\times 8 = 176$. Total $= 214.5\\text{ cm}^2$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 24,
+   "text": "In the diagram, $\\angle WZY$ and $\\angle WYX$ are right angles. Find the perimeter of WXYZ.",
+   "options": {
+    "A": "30 cm",
+    "B": "32 cm",
+    "C": "35 cm",
+    "D": "37 cm"
+   },
+   "answer": "B",
+   "explanation": "In triangle WZY: $|WY| = \\sqrt{4^2 + 3^2} = 5$ cm. In triangle WYX: $|WX| = \\sqrt{5^2 + 12^2} = 13$ cm. Perimeter $= 4 + 3 + 12 + 13 = 32$ cm.",
+   "topic": "Mensuration",
+   "figure": "/practice/waec/mathematics/2022-24.png"
+  },
+  {
+   "number": 25,
+   "text": "The length of a rectangle is 10 cm. If its perimeter is 28 cm, find the area.",
+   "options": {
+    "A": "$30\\text{ cm}^2$",
+    "B": "$40\\text{ cm}^2$",
+    "C": "$60\\text{ cm}^2$",
+    "D": "$80\\text{ cm}^2$"
+   },
+   "answer": "B",
+   "explanation": "$2(10 + w) = 28$, so $w = 4$ cm. Area $= 10 \\times 4 = 40\\text{ cm}^2$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 26,
+   "text": "A boy 1.4 m tall stood 10 m away from a tree of height 12 m. Calculate, correct to the nearest degree, the angle of elevation of the top of the tree from the boy's eyes.",
+   "options": {
+    "A": "$70^\\circ$",
+    "B": "$47^\\circ$",
+    "C": "$19^\\circ$",
+    "D": "$8^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "Above his eyes the tree rises $12 - 1.4 = 10.6$ m. $\\tan\\theta = \\frac{10.6}{10} = 1.06$, so $\\theta = 46.7^\\circ \\approx 47^\\circ$.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 27,
+   "text": "Given that $\\sin(5x - 28)^\\circ = \\cos(3x - 50)^\\circ$, $0^\\circ \\le x \\le 90^\\circ$, find the value of $x$.",
+   "options": {
+    "A": "39",
+    "B": "32",
+    "C": "21",
+    "D": "14"
+   },
+   "answer": "C",
+   "explanation": "$\\sin A = \\cos B$ when $A + B = 90^\\circ$. So $5x - 28 + 3x - 50 = 90$, giving $8x = 168$ and $x = 21$.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 28,
+   "text": "In the diagram, MNR is a tangent to the circle with centre O at N and $\\angle NOS = 108^\\circ$. Find $\\angle OSN$.",
+   "options": {
+    "A": "$72^\\circ$",
+    "B": "$32^\\circ$",
+    "C": "$36^\\circ$",
+    "D": "$18^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "ON = OS (radii), so triangle NOS is isosceles: $\\angle OSN = \\frac{180^\\circ - 108^\\circ}{2} = 36^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2022-28.png"
+  },
+  {
+   "number": 30,
+   "text": "Mrs Gabriel is pregnant. The probability that she will give birth to a girl is $\\frac{1}{2}$ and with blue eyes is $\\frac{1}{4}$. What is the probability that she will give birth to a girl with blue eyes?",
+   "options": {
+    "A": "1",
+    "B": "$\\frac{3}{4}$",
+    "C": "$\\frac{1}{8}$",
+    "D": "$\\frac{1}{4}$"
+   },
+   "answer": "C",
+   "explanation": "The two events are independent, so multiply: $\\frac{1}{2} \\times \\frac{1}{4} = \\frac{1}{8}$.",
+   "topic": "Probability"
+  },
+  {
+   "number": 31,
+   "text": "The mean of a set of 10 numbers is 56. If the mean of the first nine numbers is 55, find the 10th number.",
+   "options": {
+    "A": "75",
+    "B": "65",
+    "C": "55",
+    "D": "45"
+   },
+   "answer": "B",
+   "explanation": "Total of 10 numbers $= 560$. Total of the first 9 $= 495$. The 10th number is $560 - 495 = 65$.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 32,
+   "text": "Simplify $\\frac{2 - 18m^2}{1 + 3m}$",
+   "options": {
+    "A": "$2(1 + 3m)$",
+    "B": "$2(1 - 3m)$",
+    "C": "$2(1 - 3m^2)$",
+    "D": "$2(1 + 3m^2)$"
+   },
+   "answer": "B",
+   "explanation": "$2 - 18m^2 = 2(1 - 9m^2) = 2(1 - 3m)(1 + 3m)$. Cancel $(1 + 3m)$: $2(1 - 3m)$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 33,
+   "text": "In the diagram, triangle MNR is inscribed in the circle and PQ is a straight line through M and N. If $\\angle MRN = 41^\\circ$ and $\\angle PMR = 141^\\circ$, find $\\angle QNR$.",
+   "options": {
+    "A": "$39^\\circ$",
+    "B": "$80^\\circ$",
+    "C": "$110^\\circ$",
+    "D": "$141^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "Angles on the straight line at M: $\\angle NMR = 180^\\circ - 141^\\circ = 39^\\circ$. $\\angle QNR$ is an exterior angle of triangle MNR, so it equals the sum of the two opposite interior angles: $39^\\circ + 41^\\circ = 80^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2022-33.png"
+  },
+  {
+   "number": 34,
+   "text": "Solve $\\frac{y + 2}{4} - \\frac{y - 1}{3} > 1$",
+   "options": {
+    "A": "$y < -10$",
+    "B": "$y < -2$",
+    "C": "$y < 2$",
+    "D": "$y < 10$"
+   },
+   "answer": "B",
+   "explanation": "Multiply by 12: $3(y + 2) - 4(y - 1) > 12$, so $3y + 6 - 4y + 4 > 12$. That is $-y > 2$, so $y < -2$ (the sign flips when dividing by âˆ’1).",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 35,
+   "text": "The ages (years) of some members of a singing group are: 12, 47, 49, 15, 43, 41, 13, 39, 43, 41 and 36. Find the lower quartile.",
+   "options": {
+    "A": "12",
+    "B": "13",
+    "C": "15",
+    "D": "20"
+   },
+   "answer": "C",
+   "explanation": "In order: 12, 13, 15, 36, 39, 41, 41, 43, 43, 47, 49 (11 values). The lower quartile is the $\\frac{11 + 1}{4} = 3$rd value, 15.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 36,
+   "text": "The ages (years) of some members of a singing group are: 12, 47, 49, 15, 43, 41, 13, 39, 43, 41 and 36. Find the mean.",
+   "options": {
+    "A": "33.35",
+    "B": "35.54",
+    "C": "34.45",
+    "D": "36.44"
+   },
+   "answer": "C",
+   "explanation": "The ages add to 379. Mean $= \\frac{379}{11} = 34.45$ years.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 37,
+   "text": "Find, correct to two decimal places, the volume of a sphere whose radius is 3 cm. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "$72.57\\text{ cm}^3$",
+    "B": "$88.12\\text{ cm}^3$",
+    "C": "$105.29\\text{ cm}^3$",
+    "D": "$113.14\\text{ cm}^3$"
+   },
+   "answer": "D",
+   "explanation": "Volume $= \\frac{4}{3} \\times \\frac{22}{7} \\times 3^3 = \\frac{4 \\times 22 \\times 27}{21} = 113.14\\text{ cm}^3$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 38,
+   "text": "The lengths of the parallel sides of a trapezium are 9 cm and 12 cm. If the area of the trapezium is $105\\text{ cm}^2$, find the perpendicular distance between the parallel sides.",
+   "options": {
+    "A": "5 cm",
+    "B": "7 cm",
+    "C": "10 cm",
+    "D": "15 cm"
+   },
+   "answer": "C",
+   "explanation": "$\\frac{1}{2}(9 + 12)h = 105$, so $10.5h = 105$ and $h = 10$ cm.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 39,
+   "text": "Find the volume of a cone of radius 3.5 cm and vertical height 12 cm. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "$15.5\\text{ cm}^3$",
+    "B": "$21.0\\text{ cm}^3$",
+    "C": "$142\\text{ cm}^3$",
+    "D": "$154\\text{ cm}^3$"
+   },
+   "answer": "D",
+   "explanation": "Volume $= \\frac{1}{3}\\pi r^2 h = \\frac{1}{3} \\times \\frac{22}{7} \\times 12.25 \\times 12 = 154\\text{ cm}^3$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 40,
+   "text": "A local community has two newspapers: the Morning Times and the Evening Dispatch. The Morning Times is read by 45% of the households. The Evening Dispatch is read by 60% of the households. Twenty percent of the households read both papers. What is the probability that a particular household reads at least one paper?",
+   "options": {
+    "A": "0.45",
+    "B": "0.65",
+    "C": "0.85",
+    "D": "0.95"
+   },
+   "answer": "C",
+   "explanation": "$P(\\text{at least one}) = 0.45 + 0.60 - 0.20 = 0.85$.",
+   "topic": "Probability"
+  },
+  {
+   "number": 41,
+   "text": "A rectangle has width $\\frac{3}{4}$ cm and area $3\\frac{3}{8}\\text{ cm}^2$. Find the length.",
+   "options": {
+    "A": "6 cm",
+    "B": "$4\\frac{1}{2}$ cm",
+    "C": "$2\\frac{5}{8}$ cm",
+    "D": "12 cm"
+   },
+   "answer": "B",
+   "explanation": "Length $= \\frac{27}{8} \\div \\frac{3}{4} = \\frac{27}{8} \\times \\frac{4}{3} = \\frac{9}{2} = 4\\frac{1}{2}$ cm.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 42,
+   "text": "The mean of two numbers $x$ and $y$ is 4. Find the mean of the four numbers $x$, $2x$, $y$ and $2y$.",
+   "options": {
+    "A": "2",
+    "B": "4",
+    "C": "6",
+    "D": "8"
+   },
+   "answer": "C",
+   "explanation": "$x + y = 8$. The four numbers add to $3x + 3y = 24$, so their mean is $\\frac{24}{4} = 6$.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 43,
+   "text": "The straight line $y = mx - 4$ passes through the point $(-4, 16)$. Calculate the gradient of the line.",
+   "options": {
+    "A": "âˆ’5",
+    "B": "âˆ’3",
+    "C": "3",
+    "D": "5"
+   },
+   "answer": "A",
+   "explanation": "$16 = -4m - 4$, so $-4m = 20$ and $m = -5$.",
+   "topic": "Coordinate geometry and graphs"
+  },
+  {
+   "number": 44,
+   "text": "If the equations $x^2 - 5x + 6 = 0$ and $x^2 + px + 6 = 0$ have the same roots, find the value of $p$.",
+   "options": {
+    "A": "5",
+    "B": "6",
+    "C": "âˆ’5",
+    "D": "âˆ’6"
+   },
+   "answer": "C",
+   "explanation": "Equations with the same roots (and the same $x^2$ and constant terms) are the same equation, so $p = -5$. (The roots are 2 and 3.)",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 45,
+   "text": "A trader made a loss of 15% when an article was sold. Find the ratio of the selling price to the cost price.",
+   "options": {
+    "A": "3 : 20",
+    "B": "3 : 17",
+    "C": "17 : 20",
+    "D": "20 : 23"
+   },
+   "answer": "C",
+   "explanation": "Selling price $= 85\\%$ of cost price. So SP : CP $= 85 : 100 = 17 : 20$.",
+   "topic": "Commercial arithmetic"
+  },
+  {
+   "number": 46,
+   "text": "Given that $\\log_3 27 = 2x + 1$, find the value of $x$.",
+   "options": {
+    "A": "0",
+    "B": "1",
+    "C": "2",
+    "D": "3"
+   },
+   "answer": "B",
+   "explanation": "$\\log_3 27 = 3$ since $3^3 = 27$. So $2x + 1 = 3$ and $x = 1$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 47,
+   "text": "Solve $6x^2 = 5x - 1$.",
+   "options": {
+    "A": "$x = 2, 3$",
+    "B": "$x = 0, 3$",
+    "C": "$x = \\frac{1}{2}, \\frac{1}{3}$",
+    "D": "$x = \\frac{1}{2}, -\\frac{1}{3}$"
+   },
+   "answer": "C",
+   "explanation": "$6x^2 - 5x + 1 = 0$, so $(2x - 1)(3x - 1) = 0$. $x = \\frac{1}{2}$ or $x = \\frac{1}{3}$.",
+   "topic": "Equations and inequalities"
+  }
+ ]
+}

@@ -475,7 +475,8 @@
    "answer": "A",
    "explanation": "Add the heights of the bars, from the first class to the last: $2 + 5 + 8 + 12 + 11 + 7 + 3 + 2 = 50$ members.",
    "topic": "Statistics",
-   "figure": "/practice/waec/mathematics/2011-39.png"
+   "figure": "/practice/waec/mathematics/2011-39.png",
+   "check": "The key says A (52), but the bar heights as read add to 50 (option B). The bars are hard to read in the scan."
   },
   {
    "number": 40,
@@ -585,9 +586,10 @@
     "D": "38.5"
    },
    "answer": "B",
-   "explanation": "The total frequency is 150, so the median is the $\\frac{150}{2} = 75$th value. Go across from 75 on the cumulative frequency axis to the curve, then down to the class boundary axis: about 37.5.",
+   "explanation": "The total frequency is 150, so the median is the $\\frac{150}{2} = 75$th value. Go across from 75 on the cumulative frequency axis to the curve, then down to the class boundary axis: about 36.5.",
    "topic": "Statistics",
-   "figure": "/practice/waec/mathematics/2011-48.png"
+   "figure": "/practice/waec/mathematics/2011-48.png",
+   "check": "The scan of the curve is blurry; the explanation uses the key value (36.5). Confirm the reading."
   },
   {
    "number": 49,
@@ -599,9 +601,10 @@
     "D": "48.5"
    },
    "answer": "C",
-   "explanation": "The 80th percentile is the $\\frac{80}{100} \\times 150 = 120$th value. Go across from 120 on the cumulative frequency axis to the curve, then down: about 48.5.",
+   "explanation": "The 80th percentile is the $\\frac{80}{100} \\times 150 = 120$th value. Go across from 120 on the cumulative frequency axis to the curve, then down: about 47.5.",
    "topic": "Statistics",
-   "figure": "/practice/waec/mathematics/2011-49.png"
+   "figure": "/practice/waec/mathematics/2011-49.png",
+   "check": "The scan of the curve is blurry; the explanation uses the key value (47.5). Confirm the reading."
   }
  ]
 }

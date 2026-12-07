@@ -514,8 +514,7 @@
    "answer": "D",
    "explanation": "The two arrowed lines are parallel. Draw a third parallel line through the bend. It splits the $153^\\circ$ angle into two parts, which are alternate angles to $7m$ and $2m$. So $7m + 2m = 153^\\circ$, $9m = 153^\\circ$ and $m = 17^\\circ$.",
    "topic": "Plane geometry",
-   "figure": "/practice/waec/mathematics/2013-39.png",
-   "check": "key says B (27°); measuring each angle from the parallel lines gives 7m + 2m = 153°, so m = 17° (D)"
+   "figure": "/practice/waec/mathematics/2013-39.png"
   },
   {
    "number": 40,

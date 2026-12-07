@@ -1,0 +1,666 @@
+{
+ "exam": "waec",
+ "subject": "Mathematics",
+ "year": 2024,
+ "source": "WAEC_Mathematics_2010-2025_Past_Questions.pdf",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Multiply $3.4 \\times 10^{-5}$ by $7.1 \\times 10^8$ and leave the answer in standard form.",
+   "options": {
+    "A": "$2.414 \\times 10^2$",
+    "B": "$2.414 \\times 10^3$",
+    "C": "$2.414 \\times 10^4$",
+    "D": "$2.414 \\times 10^5$"
+   },
+   "answer": "C",
+   "explanation": "$3.4 \\times 7.1 = 24.14$ and $10^{-5} \\times 10^8 = 10^3$. So the product is $24.14 \\times 10^3 = 2.414 \\times 10^4$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 2,
+   "text": "Given that $P = \\{p : 1 < p < 20$, $p$ an integer$\\}$ and $R = \\{r : 0 \\le r \\le 25$, $r$ a multiple of $4\\}$, find $P \\cap R$.",
+   "options": {
+    "A": "$\\{4, 8, 10, 16\\}$",
+    "B": "$\\{4, 8, 12, 16\\}$",
+    "C": "$\\{4, 8, 12, 16, 20\\}$",
+    "D": "$\\{4, 8, 12, 16, 20, 24\\}$"
+   },
+   "answer": "B",
+   "explanation": "$R = \\{0, 4, 8, 12, 16, 20, 24\\}$. P is the integers 2 to 19. Common to both: $\\{4, 8, 12, 16\\}$.",
+   "topic": "Sets"
+  },
+  {
+   "number": 3,
+   "text": "The first term of an Arithmetic Progression (A.P.) is 2 and the last term is 29. If the common difference is 3, how many terms are in the A.P.?",
+   "options": {
+    "A": "8",
+    "B": "9",
+    "C": "10",
+    "D": "11"
+   },
+   "answer": "C",
+   "explanation": "$T_n = a + (n - 1)d$, so $2 + 3(n - 1) = 29$. Then $n - 1 = 9$ and $n = 10$.",
+   "topic": "Sequences and series"
+  },
+  {
+   "number": 4,
+   "text": "Express in index form: $\\log_a x + \\log_a y = 3$",
+   "options": {
+    "A": "$x + y = 3$",
+    "B": "$xy = 3$",
+    "C": "$xy = a^3$",
+    "D": "$x + y = a^3$"
+   },
+   "answer": "C",
+   "explanation": "$\\log_a x + \\log_a y = \\log_a(xy) = 3$. In index form this is $xy = a^3$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 5,
+   "text": "Simplify: $(2p - q)^2 - (p + q)^2$",
+   "options": {
+    "A": "$3p(p - 2q)$",
+    "B": "$2p(p - 3q)$",
+    "C": "$3p(2p - q)$",
+    "D": "$2p(3p - q)$"
+   },
+   "answer": "A",
+   "explanation": "Difference of two squares: $(2p - q - p - q)(2p - q + p + q) = (p - 2q)(3p) = 3p(p - 2q)$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 6,
+   "text": "If $(3 - 4\\sqrt{2})(1 + 3\\sqrt{2}) = a + b\\sqrt{2}$, find the value of $b$.",
+   "options": {
+    "A": "−5",
+    "B": "5",
+    "C": "−21",
+    "D": "21"
+   },
+   "answer": "B",
+   "explanation": "Expand: $3 + 9\\sqrt{2} - 4\\sqrt{2} - 12 \\times 2 = -21 + 5\\sqrt{2}$. So $b = 5$.",
+   "topic": "Surds"
+  },
+  {
+   "number": 7,
+   "text": "Find the time for which USD 1,250.00 will amount to USD 2,031.25 at 12.5% per annum simple interest.",
+   "options": {
+    "A": "2 years",
+    "B": "3 years",
+    "C": "4 years",
+    "D": "5 years"
+   },
+   "answer": "D",
+   "explanation": "Interest $= 2031.25 - 1250 = 781.25$. One year of interest is $12.5\\% \\times 1250 = 156.25$. Time $= \\frac{781.25}{156.25} = 5$ years.",
+   "topic": "Commercial arithmetic"
+  },
+  {
+   "number": 8,
+   "text": "If $\\log_3(2x - 1) = 5$, find the value of $x$.",
+   "options": {
+    "A": "8",
+    "B": "16",
+    "C": "64",
+    "D": "122"
+   },
+   "answer": "D",
+   "explanation": "$2x - 1 = 3^5 = 243$, so $2x = 244$ and $x = 122$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 9,
+   "text": "The population of a town increases by 3% every year. In the year 2000, the population was 3,000. Find the population in the year 2003.",
+   "options": {
+    "A": "3,182",
+    "B": "3,278",
+    "C": "6,591",
+    "D": "7,515"
+   },
+   "answer": "B",
+   "explanation": "Each year multiply by 1.03. After 3 years: $3000 \\times 1.03^3 = 3000 \\times 1.092727 = 3278.2 \\approx 3278$.",
+   "topic": "Commercial arithmetic"
+  },
+  {
+   "number": 10,
+   "text": "A trader gave a change of ₦540.00 instead of ₦570.00 to a customer. Calculate the percentage error.",
+   "options": {
+    "A": "$5\\frac{5}{19}\\%$",
+    "B": "$5\\frac{5}{9}\\%$",
+    "C": "$5\\frac{7}{19}\\%$",
+    "D": "$5\\frac{7}{9}\\%$"
+   },
+   "answer": "A",
+   "explanation": "Error $= 570 - 540 = 30$. Percentage error $= \\frac{30}{570} \\times 100\\% = \\frac{100}{19}\\% = 5\\frac{5}{19}\\%$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 11,
+   "text": "The interior angle of a regular polygon is $168^\\circ$. Find the number of sides of the polygon.",
+   "options": {
+    "A": "24",
+    "B": "30",
+    "C": "15",
+    "D": "12"
+   },
+   "answer": "B",
+   "explanation": "Each exterior angle is $180^\\circ - 168^\\circ = 12^\\circ$. Number of sides $= \\frac{360}{12} = 30$.",
+   "topic": "Plane geometry"
+  },
+  {
+   "number": 12,
+   "text": "If $3x - 2y = -5$ and $x + 2y = 9$, find the value of $\\frac{x - y}{x + y}$.",
+   "options": {
+    "A": "$\\frac{5}{3}$",
+    "B": "$\\frac{3}{5}$",
+    "C": "$-\\frac{3}{5}$",
+    "D": "$-\\frac{5}{3}$"
+   },
+   "answer": "C",
+   "explanation": "Add the equations: $4x = 4$, so $x = 1$. Then $2y = 8$, so $y = 4$. $\\frac{1 - 4}{1 + 4} = -\\frac{3}{5}$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 13,
+   "text": "A variable W varies partly as M and partly inversely as P. Which of the following correctly represents the relation, with $k_1$ and $k_2$ constants?",
+   "options": {
+    "A": "$W = \\frac{k_1 M}{k_2 P}$",
+    "B": "$W = (k_1 + k_2)\\frac{M}{P}$",
+    "C": "$W = k_1 M + \\frac{k_2}{P}$",
+    "D": "$W = (k_1 + k_2)M + P$"
+   },
+   "answer": "C",
+   "explanation": "\"Partly\" means a sum of two parts: one varies directly as M ($k_1 M$), the other inversely as P ($\\frac{k_2}{P}$). So $W = k_1 M + \\frac{k_2}{P}$.",
+   "topic": "Variation"
+  },
+  {
+   "number": 14,
+   "text": "A cylindrical metallic barrel of height 2.5 m and radius 0.245 m is closed at one end. Find, correct to one decimal place, the total surface area of the barrel. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "$2.1\\text{ m}^2$",
+    "B": "$3.5\\text{ m}^2$",
+    "C": "$4.0\\text{ m}^2$",
+    "D": "$9.4\\text{ m}^2$"
+   },
+   "answer": "C",
+   "explanation": "One end: $\\pi r^2 = \\frac{22}{7} \\times 0.245^2 = 0.189$. Curved side: $2\\pi rh = 2 \\times \\frac{22}{7} \\times 0.245 \\times 2.5 = 3.85$. Total $= 4.04 \\approx 4.0\\text{ m}^2$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 15,
+   "text": "Make R the subject of the relation $V = \\pi l(R^2 - r^2)$.",
+   "options": {
+    "A": "$R = \\sqrt{\\frac{V}{\\pi l} + r^2}$",
+    "B": "$R = \\sqrt{\\frac{V}{\\pi l} - r^2}$",
+    "C": "$R = \\sqrt{V - \\pi l r^2}$",
+    "D": "$R = \\sqrt{V + \\pi l r^2}$"
+   },
+   "answer": "A",
+   "explanation": "Divide by $\\pi l$: $R^2 - r^2 = \\frac{V}{\\pi l}$. So $R^2 = \\frac{V}{\\pi l} + r^2$ and $R = \\sqrt{\\frac{V}{\\pi l} + r^2}$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 16,
+   "text": "Consider the following statements:\nm: Edna is respectful\nn: Edna is brilliant\n\nIf $m \\Rightarrow n$, which of the following is valid?",
+   "options": {
+    "A": "$\\neg n \\Rightarrow \\neg m$",
+    "B": "$\\neg m \\Rightarrow \\neg n$",
+    "C": "$n \\Rightarrow \\neg m$",
+    "D": "$m \\Rightarrow n$"
+   },
+   "answer": "A",
+   "explanation": "An implication is equivalent to its contrapositive: $m \\Rightarrow n$ gives $\\neg n \\Rightarrow \\neg m$ (if Edna is not brilliant, she is not respectful).",
+   "topic": "Logic"
+  },
+  {
+   "number": 17,
+   "text": "A number is added to both the numerator and the denominator of the fraction $\\frac{1}{8}$. If the result is $\\frac{1}{2}$, find the number.",
+   "options": {
+    "A": "3",
+    "B": "4",
+    "C": "5",
+    "D": "6"
+   },
+   "answer": "D",
+   "explanation": "$\\frac{1 + x}{8 + x} = \\frac{1}{2}$, so $2 + 2x = 8 + x$ and $x = 6$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 18,
+   "text": "Gifty, Justina and Frank shared 60 oranges in the ratio 5 : 3 : 7 respectively. How many oranges did Justina receive?",
+   "options": {
+    "A": "16",
+    "B": "12",
+    "C": "20",
+    "D": "28"
+   },
+   "answer": "B",
+   "explanation": "There are $5 + 3 + 7 = 15$ parts. Justina gets $\\frac{3}{15} \\times 60 = 12$ oranges.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 19,
+   "text": "Find the quadratic equation whose roots are $\\frac{2}{3}$ and $-1$.",
+   "options": {
+    "A": "$3x^2 - x - 2 = 0$",
+    "B": "$3x^2 + x + 2 = 0$",
+    "C": "$3x^2 + x - 2 = 0$",
+    "D": "$3x^2 + x - 1 = 0$"
+   },
+   "answer": "C",
+   "explanation": "The factors are $(3x - 2)$ and $(x + 1)$. Multiply: $3x^2 + 3x - 2x - 2 = 3x^2 + x - 2 = 0$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 20,
+   "text": "A rod of length 44 m is bent to form a rectangle such that the ratio of the length to the breadth is 7 : 4. Find the breadth.",
+   "options": {
+    "A": "8 m",
+    "B": "14 m",
+    "C": "16 m",
+    "D": "24 m"
+   },
+   "answer": "A",
+   "explanation": "Length + breadth $= \\frac{44}{2} = 22$ m. Breadth $= \\frac{4}{11} \\times 22 = 8$ m.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 21,
+   "text": "In the diagram, $\\overline{MN} \\parallel \\overline{KL}$, and $\\overline{ML}$ and $\\overline{KN}$ intersect at X. $|MN| = 12$ cm, $|MX| = 10$ cm and $|KL| = 9$ cm. If the area of $\\triangle MXN$ is $16\\text{ cm}^2$, calculate the area of $\\triangle LXK$.",
+   "options": {
+    "A": "$9\\text{ cm}^2$",
+    "B": "$8\\text{ cm}^2$",
+    "C": "$10\\text{ cm}^2$",
+    "D": "$12\\text{ cm}^2$"
+   },
+   "answer": "A",
+   "explanation": "Since $MN \\parallel KL$, triangles LXK and MXN are similar with scale factor $\\frac{9}{12} = \\frac{3}{4}$. Areas scale by the square: $16 \\times \\frac{9}{16} = 9\\text{ cm}^2$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2024-21.png"
+  },
+  {
+   "number": 22,
+   "text": "A ladder 15 m long leans against a vertical pole, making an angle of $72^\\circ$ with the horizontal. Calculate, correct to one decimal place, the distance between the foot of the ladder and the pole.",
+   "options": {
+    "A": "15.8 m",
+    "B": "14.3 m",
+    "C": "4.9 m",
+    "D": "4.6 m"
+   },
+   "answer": "D",
+   "explanation": "Distance $= 15 \\cos 72^\\circ = 15 \\times 0.3090 = 4.6$ m.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 23,
+   "text": "In the diagram, O is the centre of the circle. If $|OA| = 25$ cm and $|AB| = 40$ cm, find $|OH|$.",
+   "options": {
+    "A": "15 cm",
+    "B": "20 cm",
+    "C": "25 cm",
+    "D": "30 cm"
+   },
+   "answer": "A",
+   "explanation": "The perpendicular OH from the centre cuts the chord in half, so $|AH| = 20$ cm. $|OH| = \\sqrt{25^2 - 20^2} = \\sqrt{225} = 15$ cm.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2024-23.png"
+  },
+  {
+   "number": 24,
+   "text": "A car valued at USD 600,000.00 depreciates by 10% each year. What will be the value of the car at the end of two years?",
+   "options": {
+    "A": "USD 120,000.00",
+    "B": "USD 480,000.00",
+    "C": "USD 486,000.00",
+    "D": "USD 540,000.00"
+   },
+   "answer": "C",
+   "explanation": "Each year the value is multiplied by 0.9: $600\\,000 \\times 0.9 \\times 0.9 = 486\\,000$, so USD 486,000.00.",
+   "topic": "Commercial arithmetic"
+  },
+  {
+   "number": 25,
+   "text": "Given that P is 25 m on a bearing of $330^\\circ$ from Q, how far south of P is Q?",
+   "options": {
+    "A": "25.2 m",
+    "B": "21.7 m",
+    "C": "19.8 m",
+    "D": "18.5 m"
+   },
+   "answer": "B",
+   "explanation": "A bearing of $330^\\circ$ is $30^\\circ$ west of north. The northward part is $25 \\cos 30^\\circ = 21.65$ m. So Q is about 21.7 m south of P.",
+   "topic": "Bearings and distances"
+  },
+  {
+   "number": 26,
+   "text": "The length and breadth of a cuboid are 15 cm and 8 cm respectively. If the volume of the cuboid is $1560\\text{ cm}^3$, calculate the total surface area.",
+   "options": {
+    "A": "$976\\text{ cm}^2$",
+    "B": "$838\\text{ cm}^2$",
+    "C": "$792\\text{ cm}^2$",
+    "D": "$746\\text{ cm}^2$"
+   },
+   "answer": "B",
+   "explanation": "Height $= \\frac{1560}{15 \\times 8} = 13$ cm. Total surface area $= 2(15 \\times 8 + 15 \\times 13 + 8 \\times 13) = 2(120 + 195 + 104) = 838\\text{ cm}^2$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 27,
+   "text": "The number 1621 was subtracted from 6244 in base $x$. If the result was 4323, find $x$.",
+   "options": {
+    "A": "Seven",
+    "B": "Eight",
+    "C": "Nine",
+    "D": "Ten"
+   },
+   "answer": "A",
+   "explanation": "Subtract column by column from the right: $4 - 1 = 3$ and $4 - 2 = 2$. In the third column $2 - 6$ needs a borrow: $2 + x - 6 = 3$, so $x = 7$. Check the last column: $6 - 1 - 1 = 4$. It works.",
+   "topic": "Number bases"
+  },
+  {
+   "number": 28,
+   "text": "Factorize completely: $27x^2 - 48y^2$",
+   "options": {
+    "A": "$3(3x + 4y)(3x - 4y)$",
+    "B": "$3(3x + 4y)(3x + 4y)$",
+    "C": "$3(9x - 16y)(9x + 16y)$",
+    "D": "$3(9x - 16y)(9x - 16y)$"
+   },
+   "answer": "A",
+   "explanation": "Take out 3: $3(9x^2 - 16y^2)$. Then use the difference of two squares: $3(3x + 4y)(3x - 4y)$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 29,
+   "text": "For what values of $x$ is $\\frac{x - 3}{4} + \\frac{x + 1}{8} \\ge 2$?",
+   "options": {
+    "A": "$x \\ge 5$",
+    "B": "$x \\ge 6$",
+    "C": "$x \\ge 7$",
+    "D": "$x \\ge 8$"
+   },
+   "answer": "C",
+   "explanation": "Multiply by 8: $2(x - 3) + (x + 1) \\ge 16$, so $3x - 5 \\ge 16$, $3x \\ge 21$ and $x \\ge 7$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 30,
+   "text": "In the diagram, $\\angle SQR = 52^\\circ$ and $\\angle PRT = 16^\\circ$. Find the value of the angle marked $y$.",
+   "options": {
+    "A": "$64^\\circ$",
+    "B": "$68^\\circ$",
+    "C": "$112^\\circ$",
+    "D": "$128^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "PQST is a cyclic quadrilateral. Its exterior angle at Q equals the interior opposite angle at T: $\\angle PTS = 52^\\circ$. In triangle PRT: $y = 180^\\circ - 16^\\circ - 52^\\circ = 112^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2024-30.png"
+  },
+  {
+   "number": 31,
+   "text": "In the diagram, JKL is a tangent to the circle GHIK at K. Find the value of the angle marked $x$.",
+   "options": {
+    "A": "$93^\\circ$",
+    "B": "$55^\\circ$",
+    "C": "$42^\\circ$",
+    "D": "$23^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "GHIK is cyclic, so $\\angle HGK = 180^\\circ - 87^\\circ = 93^\\circ$. HGL is a straight line, so $\\angle KGL = 180^\\circ - 93^\\circ = 87^\\circ$. In triangle GKL: $x = 180^\\circ - 87^\\circ - 38^\\circ = 55^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2024-31.png"
+  },
+  {
+   "number": 32,
+   "text": "A cone and a cylinder are of equal volume. The base radius of the cone is twice the radius of the cylinder. What is the ratio of the height of the cylinder to that of the cone?",
+   "options": {
+    "A": "5 : 4",
+    "B": "4 : 3",
+    "C": "3 : 2",
+    "D": "3 : 4"
+   },
+   "answer": "B",
+   "explanation": "Let the cylinder radius be $r$. $\\frac{1}{3}\\pi(2r)^2 h_{\\text{cone}} = \\pi r^2 h_{\\text{cyl}}$, so $\\frac{4}{3}h_{\\text{cone}} = h_{\\text{cyl}}$. The ratio $h_{\\text{cyl}} : h_{\\text{cone}} = 4 : 3$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 33,
+   "text": "Find, correct to the nearest whole number, the value of $h$ in the diagram.",
+   "options": {
+    "A": "15 m",
+    "B": "22 m",
+    "C": "23 m",
+    "D": "18 m"
+   },
+   "answer": "C",
+   "explanation": "Draw a line across from the top of the 17 m side. It makes a right triangle with hypotenuse 20 m and base 19 m, whose height is $\\sqrt{20^2 - 19^2} = \\sqrt{39} = 6.24$ m. So $h = 17 + 6.24 = 23.24 \\approx 23$ m.",
+   "topic": "Mensuration",
+   "figure": "/practice/waec/mathematics/2024-33.png"
+  },
+  {
+   "number": 34,
+   "text": "The gradient of the line joining the points $P(2, -8)$ and $Q(1, y)$ is $-4$. Find the value of $y$.",
+   "options": {
+    "A": "2",
+    "B": "4",
+    "C": "−4",
+    "D": "−3"
+   },
+   "answer": "C",
+   "explanation": "$\\frac{y - (-8)}{1 - 2} = -4$, so $\\frac{y + 8}{-1} = -4$ and $y + 8 = 4$. So $y = -4$.",
+   "topic": "Coordinate geometry and graphs"
+  },
+  {
+   "number": 35,
+   "text": "In the diagram, $\\overline{PQ} \\parallel \\overline{RS}$, $\\angle WYZ = 44^\\circ$ and $\\angle WXZ = 50^\\circ$. Find $\\angle WTX$.",
+   "options": {
+    "A": "$65^\\circ$",
+    "B": "$68^\\circ$",
+    "C": "$86^\\circ$",
+    "D": "$90^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "$\\angle XWY = \\angle WYZ = 44^\\circ$ (alternate angles, $PQ \\parallel RS$). In triangle WTX: $\\angle WTX = 180^\\circ - 44^\\circ - 50^\\circ = 86^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2024-35.png"
+  },
+  {
+   "number": 36,
+   "text": "The perimeter of a rectangular garden is 90 m. If the width is 7 m less than the length, find the length of the garden.",
+   "options": {
+    "A": "19 m",
+    "B": "23 m",
+    "C": "24 m",
+    "D": "26 m"
+   },
+   "answer": "D",
+   "explanation": "Length + width $= 45$ m and width $=$ length $- 7$. So $2 \\times \\text{length} - 7 = 45$, giving length $= 26$ m.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 37,
+   "text": "Four of the angles of a hexagon sum up to $420^\\circ$. If the remaining angles are equal, find the value of each of the angles.",
+   "options": {
+    "A": "$60^\\circ$",
+    "B": "$100^\\circ$",
+    "C": "$120^\\circ$",
+    "D": "$150^\\circ$"
+   },
+   "answer": "D",
+   "explanation": "The angles of a hexagon add to $(6 - 2) \\times 180^\\circ = 720^\\circ$. The other two angles share $720^\\circ - 420^\\circ = 300^\\circ$, so each is $150^\\circ$.",
+   "topic": "Plane geometry"
+  },
+  {
+   "number": 38,
+   "text": "Find the value of $x$ in the diagram.",
+   "options": {
+    "A": "$120^\\circ$",
+    "B": "$100^\\circ$",
+    "C": "$60^\\circ$",
+    "D": "$150^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "In triangle NMP, $\\angle NMP = 180^\\circ - 65^\\circ - 55^\\circ = 60^\\circ$. Since $QR \\parallel MP$, $\\angle NQR = 60^\\circ$ (corresponding angles). $x$ is on a straight line with it: $x = 180^\\circ - 60^\\circ = 120^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2024-38.png"
+  },
+  {
+   "number": 39,
+   "text": "The following are the masses (in kg) of members of a club: 59, 44, 53, 49, 57, 40, 48 and 50. Calculate the mean mass.",
+   "options": {
+    "A": "44 kg",
+    "B": "50 kg",
+    "C": "40 kg",
+    "D": "53 kg"
+   },
+   "answer": "B",
+   "explanation": "The masses add to 400 kg. Mean $= \\frac{400}{8} = 50$ kg.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 40,
+   "text": "The following are the masses (in kg) of members of a club: 59, 44, 53, 49, 57, 40, 48 and 50. Calculate the variance of the distribution.",
+   "options": {
+    "A": "35",
+    "B": "36",
+    "C": "40",
+    "D": "50"
+   },
+   "answer": "A",
+   "explanation": "The mean is 50. Squared differences: 81, 36, 9, 1, 49, 100, 4, 0, which add to 280. Variance $= \\frac{280}{8} = 35$.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 41,
+   "text": "Two opposite sides of a rectangle are $(5x + 3)$ m and $(2x + 9)$ m. If an adjacent side is $(6x - 7)$ m, find, in $\\text{m}^2$, the area of the rectangle.",
+   "options": {
+    "A": "45",
+    "B": "65",
+    "C": "125",
+    "D": "165"
+   },
+   "answer": "B",
+   "explanation": "Opposite sides are equal: $5x + 3 = 2x + 9$, so $x = 2$. The sides are 13 m and $6(2) - 7 = 5$ m. Area $= 13 \\times 5 = 65\\text{ m}^2$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 42,
+   "text": "A die is tossed once. Find the probability of getting a prime number.",
+   "options": {
+    "A": "$\\frac{1}{2}$",
+    "B": "$\\frac{1}{6}$",
+    "C": "$\\frac{1}{3}$",
+    "D": "$\\frac{2}{3}$"
+   },
+   "answer": "A",
+   "explanation": "The primes on a die are 2, 3 and 5. That is 3 out of 6, so the probability is $\\frac{1}{2}$.",
+   "topic": "Probability"
+  },
+  {
+   "number": 43,
+   "text": "The area of a sector of a circle with radius 7 cm is $51.3\\text{ cm}^2$. Calculate, correct to the nearest whole number, the angle of the sector. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "$60^\\circ$",
+    "B": "$120^\\circ$",
+    "C": "$150^\\circ$",
+    "D": "$180^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "The whole circle has area $\\frac{22}{7} \\times 49 = 154\\text{ cm}^2$. So $\\theta = \\frac{51.3}{154} \\times 360^\\circ = 119.9^\\circ \\approx 120^\\circ$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 44,
+   "text": "A cliff on the bank of a river is 87 m high. A boat on the river is 22 m away from the cliff. Calculate, correct to the nearest degree, the angle of depression of the boat from the top of the cliff.",
+   "options": {
+    "A": "$76^\\circ$",
+    "B": "$64^\\circ$",
+    "C": "$36^\\circ$",
+    "D": "$24^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "$\\tan\\theta = \\frac{87}{22} = 3.955$, so $\\theta = 75.8^\\circ \\approx 76^\\circ$.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 45,
+   "text": "In the diagram, $\\overline{TU}$ is a tangent to the circle SPQR at P. If $\\angle PTS = 44^\\circ$ and $\\angle SQP = 35^\\circ$, find $\\angle PST$.",
+   "options": {
+    "A": "$101^\\circ$",
+    "B": "$125^\\circ$",
+    "C": "$130^\\circ$",
+    "D": "$135^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "By the alternate segment theorem, $\\angle SPT = \\angle SQP = 35^\\circ$. In triangle PST: $\\angle PST = 180^\\circ - 44^\\circ - 35^\\circ = 101^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2024-45.png"
+  },
+  {
+   "number": 46,
+   "text": "The probability that Amaka will pass an examination is $\\frac{3}{7}$ and that Bala will pass is $\\frac{4}{9}$. Find the probability that both will pass the examination.",
+   "options": {
+    "A": "$\\frac{2}{21}$",
+    "B": "$\\frac{4}{21}$",
+    "C": "$\\frac{5}{21}$",
+    "D": "$\\frac{9}{21}$"
+   },
+   "answer": "B",
+   "explanation": "Multiply: $\\frac{3}{7} \\times \\frac{4}{9} = \\frac{12}{63} = \\frac{4}{21}$.",
+   "topic": "Probability"
+  },
+  {
+   "number": 47,
+   "text": "Which of the following points lies on the line $3x - 8y = 11$?",
+   "options": {
+    "A": "(1, 1)",
+    "B": "(1, −1)",
+    "C": "(−1, 1)",
+    "D": "(−1, −1)"
+   },
+   "answer": "B",
+   "explanation": "Try $(1, -1)$: $3(1) - 8(-1) = 3 + 8 = 11$. It works.",
+   "topic": "Coordinate geometry and graphs"
+  },
+  {
+   "number": 48,
+   "text": "Find the range of the following set of numbers: 28, 29, 39, 38, 33, 37, 26, 20, 15 and 25.",
+   "options": {
+    "A": "22",
+    "B": "24",
+    "C": "25",
+    "D": "27"
+   },
+   "answer": "B",
+   "explanation": "Range = largest − smallest $= 39 - 15 = 24$.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 49,
+   "text": "The fourth and eighth terms of an Arithmetic Progression are 16 and 40 respectively. Find the common difference.",
+   "options": {
+    "A": "−6",
+    "B": "6",
+    "C": "−2",
+    "D": "2"
+   },
+   "answer": "B",
+   "explanation": "From the 4th to the 8th term is 4 steps: $4d = 40 - 16 = 24$, so $d = 6$.",
+   "topic": "Sequences and series"
+  },
+  {
+   "number": 50,
+   "text": "For what values of $y$ is $\\frac{y + 2}{8y^2 - 10y + 3}$ not defined?",
+   "options": {
+    "A": "$-\\frac{3}{4}, \\frac{1}{2}$",
+    "B": "$-\\frac{3}{4}, -\\frac{1}{2}$",
+    "C": "$\\frac{3}{4}, \\frac{1}{2}$",
+    "D": "$\\frac{3}{4}, -\\frac{1}{2}$"
+   },
+   "answer": "C",
+   "explanation": "It is not defined when $8y^2 - 10y + 3 = 0$, that is $(4y - 3)(2y - 1) = 0$. So $y = \\frac{3}{4}$ or $y = \\frac{1}{2}$.",
+   "topic": "Algebraic expressions"
+  }
+ ]
+}

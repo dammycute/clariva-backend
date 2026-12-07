@@ -446,8 +446,7 @@
    "answer": "B",
    "explanation": "The angle at the centre is twice the angle at the circumference standing on the same arc PR: $x = 2 \\times 86^\\circ = 172^\\circ$.",
    "topic": "Circle geometry",
-   "figure": "/practice/waec/mathematics/2012-35.png",
-   "check": "key says C (130°), but the angle at the centre is 2 × 86° = 172° (B); the text also says PQR where the diagram marks x at O"
+   "figure": "/practice/waec/mathematics/2012-35.png"
   },
   {
    "number": 36,
@@ -587,8 +586,7 @@
    "answer": "A",
    "explanation": "The angle at the centre, $8x$, stands on the arc PTS, so $\\angle PRS = \\frac{8x}{2} = 4x$. PRST is a cyclic quadrilateral, so opposite angles add up to $180^\\circ$: $4x + x = 180^\\circ$, which gives $x = 36^\\circ$ and $\\angle PRS = 144^\\circ$.",
    "topic": "Circle geometry",
-   "figure": "/practice/waec/mathematics/2012-45.png",
-   "check": "question asks for angle PRS, which is 4x = 144° (A); the key gives D (36°), the value of x"
+   "figure": "/practice/waec/mathematics/2012-45.png"
   },
   {
    "number": 46,
@@ -644,8 +642,7 @@
    "answer": "D",
    "explanation": "The marked angles are exterior angles, and the exterior angles of a polygon add up to $360^\\circ$: $3x + 2x + 2x + x + 4x = 12x = 360^\\circ$, so $x = 30^\\circ$. The largest interior angle is next to the smallest exterior angle, $x = 30^\\circ$: $180^\\circ - 30^\\circ = 150^\\circ$.",
    "topic": "Plane geometry",
-   "figure": "/practice/waec/mathematics/2012-49.png",
-   "check": "reading the marked angles as exterior angles gives 12x = 360°, x = 30° and a largest interior angle of 150° (D); the key says C (120°)"
+   "figure": "/practice/waec/mathematics/2012-49.png"
   }
  ]
 }

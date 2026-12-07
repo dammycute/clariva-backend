@@ -1,0 +1,653 @@
+{
+ "exam": "waec",
+ "subject": "Mathematics",
+ "year": 2023,
+ "source": "WAEC_Mathematics_2010-2025_Past_Questions.pdf",
+ "questions": [
+  {
+   "number": 1,
+   "text": "In the diagram, O is the centre of the circle QRS and $\\angle SQR = 28^\\circ$. Find $\\angle ORS$.",
+   "options": {
+    "A": "$56^\\circ$",
+    "B": "$28^\\circ$",
+    "C": "$76^\\circ$",
+    "D": "$62^\\circ$"
+   },
+   "answer": "D",
+   "explanation": "The angle at the centre is twice the angle at the circumference: $\\angle SOR = 56^\\circ$. OS = OR (radii), so $\\angle ORS = \\frac{180^\\circ - 56^\\circ}{2} = 62^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2023-1.png"
+  },
+  {
+   "number": 2,
+   "text": "Solve $1 + \\sqrt[3]{x - 3} = 4$",
+   "options": {
+    "A": "30",
+    "B": "6",
+    "C": "12",
+    "D": "66"
+   },
+   "answer": "A",
+   "explanation": "$\\sqrt[3]{x - 3} = 3$. Cube both sides: $x - 3 = 27$, so $x = 30$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 3,
+   "text": "The angle of a sector of a circle of radius 3.4 cm is $115^\\circ$. Find the area of the sector. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "$11.6\\text{ cm}^2$",
+    "B": "$12.7\\text{ cm}^2$",
+    "C": "$10.2\\text{ cm}^2$",
+    "D": "$9.4\\text{ cm}^2$"
+   },
+   "answer": "A",
+   "explanation": "Area $= \\frac{115}{360} \\times \\frac{22}{7} \\times 3.4^2 = \\frac{115}{360} \\times 36.33 = 11.6\\text{ cm}^2$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 4,
+   "text": "There are 30 students in a class. 15 study woodwork and 13 study metalwork. 6 study neither of the 2 subjects. How many students study woodwork but not metalwork?",
+   "options": {
+    "A": "13",
+    "B": "11",
+    "C": "5",
+    "D": "9"
+   },
+   "answer": "B",
+   "explanation": "$30 - 6 = 24$ study at least one subject. Both: $15 + 13 - 24 = 4$. Woodwork only: $15 - 4 = 11$.",
+   "topic": "Sets"
+  },
+  {
+   "number": 5,
+   "text": "Mr Manu is 4 times as old as his son, Adu. 7 years ago the sum of their ages was 76. How old is Adu?",
+   "options": {
+    "A": "22 years",
+    "B": "12 years",
+    "C": "18 years",
+    "D": "15 years"
+   },
+   "answer": "C",
+   "explanation": "Let Adu be $a$, so Mr Manu is $4a$. Seven years ago: $(a - 7) + (4a - 7) = 76$, so $5a = 90$ and $a = 18$ years.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 6,
+   "text": "The angle of elevation of the top of a building from a point Z on the ground is $50^\\circ$. If the height of the building is 124 m, find the distance from Z to the foot of the building.",
+   "options": {
+    "A": "147.78 m",
+    "B": "104.05 m",
+    "C": "161.87 m",
+    "D": "192.91 m"
+   },
+   "answer": "B",
+   "explanation": "$\\tan 50^\\circ = \\frac{124}{d}$, so $d = \\frac{124}{1.1918} = 104.05$ m.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 7,
+   "text": "One-third of the sum of two numbers is 12, and twice their difference is 12. Find the numbers.",
+   "options": {
+    "A": "22 and 14",
+    "B": "20 and 16",
+    "C": "21 and 15",
+    "D": "23 and 13"
+   },
+   "answer": "C",
+   "explanation": "Sum $= 36$ and difference $= 6$. Adding: twice the larger is 42, so the numbers are 21 and 15.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 8,
+   "text": "In the diagram, M, N and R are points on the circle with centre O. $\\angle ORN = 48^\\circ$ and $\\angle RNM = 124^\\circ$. Find $\\angle OMN$.",
+   "options": {
+    "A": "$58^\\circ$",
+    "B": "$64^\\circ$",
+    "C": "$48^\\circ$",
+    "D": "$76^\\circ$"
+   },
+   "answer": "D",
+   "explanation": "$\\angle MNR = 124^\\circ$ stands on the major arc MR, so the reflex angle MOR is $248^\\circ$ and the angle MOR inside OMNR is $360^\\circ - 248^\\circ = 112^\\circ$. The angles of quadrilateral OMNR add to $360^\\circ$: $\\angle OMN = 360^\\circ - 124^\\circ - 48^\\circ - 112^\\circ = 76^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2023-8.png"
+  },
+  {
+   "number": 9,
+   "text": "Simplify $3\\sqrt{12} + 10\\sqrt{3} - \\frac{6}{\\sqrt{3}}$",
+   "options": {
+    "A": "$10\\sqrt{3}$",
+    "B": "$18\\sqrt{3}$",
+    "C": "$14\\sqrt{3}$",
+    "D": "$7\\sqrt{3}$"
+   },
+   "answer": "C",
+   "explanation": "$3\\sqrt{12} = 6\\sqrt{3}$ and $\\frac{6}{\\sqrt{3}} = \\frac{6\\sqrt{3}}{3} = 2\\sqrt{3}$. So $6\\sqrt{3} + 10\\sqrt{3} - 2\\sqrt{3} = 14\\sqrt{3}$.",
+   "topic": "Surds"
+  },
+  {
+   "number": 10,
+   "text": "For what values of $x$ is $\\frac{x^2 + 2}{10x^2 - 13x - 3}$ undefined?",
+   "options": {
+    "A": "$\\frac{1}{5}, \\frac{3}{2}$",
+    "B": "$-\\frac{1}{5}, \\frac{3}{2}$",
+    "C": "$\\frac{1}{5}, -\\frac{3}{2}$",
+    "D": "$-\\frac{1}{5}, -\\frac{3}{2}$"
+   },
+   "answer": "B",
+   "explanation": "It is undefined when the denominator is zero: $10x^2 - 13x - 3 = (5x + 1)(2x - 3) = 0$. So $x = -\\frac{1}{5}$ or $x = \\frac{3}{2}$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 11,
+   "text": "Express $413_7$ in base 5.",
+   "options": {
+    "A": "$2311_5$",
+    "B": "$1131_5$",
+    "C": "$1311_5$",
+    "D": "$2132_5$"
+   },
+   "answer": "C",
+   "explanation": "$413_7 = 4 \\times 49 + 1 \\times 7 + 3 = 206$. In base 5: $206 = 1 \\times 125 + 3 \\times 25 + 1 \\times 5 + 1$, which is $1311_5$.",
+   "topic": "Number bases"
+  },
+  {
+   "number": 12,
+   "text": "Evaluate, correct to three decimal places, $\\frac{4.314 \\times 0.000056}{0.0067}$.",
+   "options": {
+    "A": "0.037",
+    "B": "0.004",
+    "C": "0.361",
+    "D": "0.036"
+   },
+   "answer": "D",
+   "explanation": "Top: $4.314 \\times 0.000056 = 0.00024158$. Divide by 0.0067: $0.03606$. To three decimal places: 0.036.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 13,
+   "text": "The interior angle of a regular polygon is 6 times its exterior angle. Find the number of sides of the polygon.",
+   "options": {
+    "A": "12",
+    "B": "15",
+    "C": "10",
+    "D": "14"
+   },
+   "answer": "D",
+   "explanation": "Interior + exterior $= 180^\\circ$, so $7 \\times \\text{exterior} = 180^\\circ$. Number of sides $= \\frac{360}{180/7} = 14$.",
+   "topic": "Plane geometry"
+  },
+  {
+   "number": 14,
+   "text": "Solve $2^{5x} \\div 2^x = \\sqrt[5]{2^{10}}$",
+   "options": {
+    "A": "$\\frac{3}{2}$",
+    "B": "$\\frac{1}{2}$",
+    "C": "$\\frac{1}{3}$",
+    "D": "$\\frac{5}{3}$"
+   },
+   "answer": "B",
+   "explanation": "Left side: $2^{4x}$. Right side: $2^{10/5} = 2^2$. So $4x = 2$ and $x = \\frac{1}{2}$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 15,
+   "text": "Find the roots of the equation $3m^2 - 2m - 65 = 0$.",
+   "options": {
+    "A": "$\\left(-5, -\\frac{13}{3}\\right)$",
+    "B": "$\\left(5, -\\frac{13}{3}\\right)$",
+    "C": "$\\left(5, \\frac{13}{3}\\right)$",
+    "D": "$\\left(-5, \\frac{13}{3}\\right)$"
+   },
+   "answer": "B",
+   "explanation": "$3m^2 - 2m - 65 = (m - 5)(3m + 13) = 0$. So $m = 5$ or $m = -\\frac{13}{3}$. Check: $3 \\times 25 - 10 - 65 = 0$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 16,
+   "text": "A student measured the height of a pole as 5.98 m, which is less than the actual height. If the percentage error is 5%, find, correct to two decimal places, the actual height of the pole.",
+   "options": {
+    "A": "6.29 m",
+    "B": "7.67 m",
+    "C": "7.18 m",
+    "D": "6.65 m"
+   },
+   "answer": "A",
+   "explanation": "The measurement is 5% too small, so it is 95% of the actual height. Actual $= \\frac{5.98}{0.95} = 6.29$ m.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 17,
+   "text": "The radius and height of a solid cylinder are 8 cm and 14 cm respectively. Find, correct to two decimal places, the total surface area. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "$1106.29\\text{ cm}^2$",
+    "B": "$1016.29\\text{ cm}^2$",
+    "C": "$1106.89\\text{ cm}^2$",
+    "D": "$1206.27\\text{ cm}^2$"
+   },
+   "answer": "A",
+   "explanation": "Total surface area $= 2\\pi r(r + h) = 2 \\times \\frac{22}{7} \\times 8 \\times 22 = \\frac{7744}{7} = 1106.29\\text{ cm}^2$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 18,
+   "text": "Find the value of $a$ in the equation $\\cos(a + 14)^\\circ = \\sin(4a + 6)^\\circ$.",
+   "options": {
+    "A": "15",
+    "B": "17",
+    "C": "14",
+    "D": "21"
+   },
+   "answer": "C",
+   "explanation": "$\\cos A = \\sin B$ when $A + B = 90^\\circ$. So $a + 14 + 4a + 6 = 90$, giving $5a = 70$ and $a = 14$.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 19,
+   "text": "The radius of a sphere is 3 cm. Find, in terms of $\\pi$, its volume.",
+   "options": {
+    "A": "$30\\pi\\text{ cm}^3$",
+    "B": "$108\\pi\\text{ cm}^3$",
+    "C": "$27\\pi\\text{ cm}^3$",
+    "D": "$36\\pi\\text{ cm}^3$"
+   },
+   "answer": "D",
+   "explanation": "Volume $= \\frac{4}{3}\\pi r^3 = \\frac{4}{3}\\pi \\times 27 = 36\\pi\\text{ cm}^3$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 20,
+   "text": "If $m : n = 2\\frac{1}{3} : 1\\frac{1}{5}$ and $n : q = 1\\frac{1}{2} : 1\\frac{1}{3}$, find $q : m$.",
+   "options": {
+    "A": "35 : 18",
+    "B": "16 : 35",
+    "C": "18 : 35",
+    "D": "35 : 16"
+   },
+   "answer": "B",
+   "explanation": "$m : n = \\frac{7}{3} : \\frac{6}{5} = 35 : 18$ and $n : q = \\frac{3}{2} : \\frac{4}{3} = 9 : 8 = 18 : 16$. So $m : q = 35 : 16$, and $q : m = 16 : 35$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 21,
+   "text": "Make $x$ the subject of the relation $y = \\frac{ax^3 - b}{3z}$.",
+   "options": {
+    "A": "$x = \\sqrt[3]{\\frac{ax^3 - b}{3z}}$",
+    "B": "$x = \\sqrt[3]{\\frac{3yz - b}{a}}$",
+    "C": "$x = \\sqrt[3]{\\frac{3yz + b}{a}}$",
+    "D": "$x = \\sqrt[3]{\\frac{3yzb}{a}}$"
+   },
+   "answer": "C",
+   "explanation": "$3yz = ax^3 - b$, so $ax^3 = 3yz + b$ and $x^3 = \\frac{3yz + b}{a}$. Take the cube root: $x = \\sqrt[3]{\\frac{3yz + b}{a}}$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 22,
+   "text": "An empty cylindrical tank is 140 cm in diameter. If 200 litres of water is poured into the tank, calculate, correct to the nearest centimetre, the height of the water in the tank. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "91 cm",
+    "B": "7 cm",
+    "C": "13 cm",
+    "D": "57 cm"
+   },
+   "answer": "C",
+   "explanation": "200 litres $= 200\\,000\\text{ cm}^3$. The base area is $\\frac{22}{7} \\times 70^2 = 15\\,400\\text{ cm}^2$. Height $= \\frac{200\\,000}{15\\,400} = 12.99 \\approx 13$ cm.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 23,
+   "text": "Arrange the following in ascending order of magnitude: $110_{\\text{two}}$, $31_{\\text{eight}}$, $42_{\\text{five}}$.",
+   "options": {
+    "A": "$110_{\\text{two}}, 31_{\\text{five}}, 42_{\\text{eight}}$",
+    "B": "$42_{\\text{five}}, 110_{\\text{two}}, 31_{\\text{eight}}$",
+    "C": "$42_{\\text{five}}, 31_{\\text{eight}}, 110_{\\text{two}}$",
+    "D": "$110_{\\text{two}}, 42_{\\text{five}}, 31_{\\text{eight}}$"
+   },
+   "answer": "D",
+   "explanation": "In base ten: $110_2 = 6$, $31_8 = 25$ and $42_5 = 22$. Smallest to largest: $110_2, 42_5, 31_8$.",
+   "topic": "Number bases"
+  },
+  {
+   "number": 24,
+   "text": "A number is chosen at random from 40 to 50 inclusive. Find the probability that the number is prime.",
+   "options": {
+    "A": "$\\frac{8}{11}$",
+    "B": "$\\frac{3}{11}$",
+    "C": "$\\frac{4}{11}$",
+    "D": "$\\frac{5}{11}$"
+   },
+   "answer": "B",
+   "explanation": "There are 11 numbers from 40 to 50. The primes are 41, 43 and 47. Probability $= \\frac{3}{11}$.",
+   "topic": "Probability"
+  },
+  {
+   "number": 25,
+   "text": "John was facing S$35^\\circ$E. If he turned $90^\\circ$ in the anticlockwise direction, find his new direction.",
+   "options": {
+    "A": "S$55^\\circ$E",
+    "B": "S$35^\\circ$W",
+    "C": "N$55^\\circ$E",
+    "D": "N$35^\\circ$W"
+   },
+   "answer": "C",
+   "explanation": "S$35^\\circ$E is a bearing of $180^\\circ - 35^\\circ = 145^\\circ$. Turning $90^\\circ$ anticlockwise gives $145^\\circ - 90^\\circ = 55^\\circ$, which is N$55^\\circ$E.",
+   "topic": "Bearings and distances"
+  },
+  {
+   "number": 26,
+   "text": "A line L passing through the point $(6, -13)$ is parallel to the line which passes through $(7, 4)$ and $(-3, 9)$. Find the equation of the line L.",
+   "options": {
+    "A": "$y = \\frac{1}{2}x - 10$",
+    "B": "$y = -\\frac{1}{2}x + 10$",
+    "C": "$y = -\\frac{1}{2}x - 10$",
+    "D": "$y = \\frac{1}{2}x + 10$"
+   },
+   "answer": "C",
+   "explanation": "Gradient $= \\frac{9 - 4}{-3 - 7} = -\\frac{1}{2}$. Through $(6, -13)$: $y + 13 = -\\frac{1}{2}(x - 6)$, so $y = -\\frac{1}{2}x + 3 - 13 = -\\frac{1}{2}x - 10$.",
+   "topic": "Coordinate geometry and graphs"
+  },
+  {
+   "number": 27,
+   "text": "A bag contains 4 white marbles and 3 blue marbles. Another bag contains 5 red and 6 blue marbles. If a marble is picked at random from each bag, find the probability that they are of the same colour.",
+   "options": {
+    "A": "$\\frac{9}{11}$",
+    "B": "$\\frac{18}{77}$",
+    "C": "$\\frac{1}{2}$",
+    "D": "$\\frac{11}{12}$"
+   },
+   "answer": "B",
+   "explanation": "The only colour in both bags is blue. $P(\\text{both blue}) = \\frac{3}{7} \\times \\frac{6}{11} = \\frac{18}{77}$.",
+   "topic": "Probability"
+  },
+  {
+   "number": 28,
+   "text": "The truth set of $8 + 2x - x^2 = 0$ is $\\{p, q\\}$. Evaluate $p + q$.",
+   "options": {
+    "A": "4",
+    "B": "2",
+    "C": "−6",
+    "D": "−2"
+   },
+   "answer": "B",
+   "explanation": "$x^2 - 2x - 8 = 0$, so $(x - 4)(x + 2) = 0$ and the roots are 4 and −2. $p + q = 2$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 29,
+   "text": "The bar chart represents the distribution of marks scored by students in an economics examination. If students who scored 4 marks or less failed, what is the probability that a student selected at random passed?",
+   "options": {
+    "A": "0.36",
+    "B": "0.74",
+    "C": "0.52",
+    "D": "0.64"
+   },
+   "answer": "D",
+   "explanation": "From the chart, marks 1 to 8 have frequencies 3, 6, 9, 1, 12, 7, 5 and 10, a total of 53 students. Marks 5 to 8: $12 + 7 + 5 + 10 = 34$ students. Probability $= \\frac{34}{53} = 0.64$.",
+   "topic": "Probability",
+   "figure": "/practice/waec/mathematics/2023-29.png"
+  },
+  {
+   "number": 30,
+   "text": "The bar chart represents the distribution of marks scored by students in an economics examination. What percentage of the students scored at most 5 marks?",
+   "options": {
+    "A": "58.5%",
+    "B": "63.2%",
+    "C": "38.3%",
+    "D": "41.5%"
+   },
+   "answer": "A",
+   "explanation": "From the chart, marks 1 to 8 have frequencies 3, 6, 9, 1, 12, 7, 5 and 10, a total of 53 students. Marks 1 to 5: $3 + 6 + 9 + 1 + 12 = 31$ students. $\\frac{31}{53} \\times 100\\% = 58.5\\%$.",
+   "topic": "Statistics",
+   "figure": "/practice/waec/mathematics/2023-30.png"
+  },
+  {
+   "number": 31,
+   "text": "The bar chart represents the distribution of marks scored by students in an economics examination. How many students scored at least 3 marks?",
+   "options": {
+    "A": "44",
+    "B": "52",
+    "C": "38",
+    "D": "18"
+   },
+   "answer": "A",
+   "explanation": "From the chart, marks 1 to 8 have frequencies 3, 6, 9, 1, 12, 7, 5 and 10, a total of 53 students. Marks 3 to 8: $9 + 1 + 12 + 7 + 5 + 10 = 44$ students.",
+   "topic": "Statistics",
+   "figure": "/practice/waec/mathematics/2023-31.png"
+  },
+  {
+   "number": 32,
+   "text": "Factorize completely: $x^2 - (y + z)^2$",
+   "options": {
+    "A": "$(x - y - z)(x - y - z)$",
+    "B": "$(x + y + z)(x - y - z)$",
+    "C": "$(x + y + z)(x + y - z)$",
+    "D": "$(x + y - z)(x - y + z)$"
+   },
+   "answer": "B",
+   "explanation": "Difference of two squares: $(x + (y + z))(x - (y + z)) = (x + y + z)(x - y - z)$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 33,
+   "text": "An equilateral triangle has a side of 2 cm. Calculate the height of the triangle.",
+   "options": {
+    "A": "5 cm",
+    "B": "$\\sqrt{5}$ cm",
+    "C": "3 cm",
+    "D": "$\\sqrt{3}$ cm"
+   },
+   "answer": "D",
+   "explanation": "The height cuts the base in half, making a right triangle with hypotenuse 2 cm and base 1 cm. $h = \\sqrt{2^2 - 1^2} = \\sqrt{3}$ cm.",
+   "topic": "Mensuration",
+   "figure": "/practice/waec/mathematics/2023-33.png"
+  },
+  {
+   "number": 34,
+   "text": "Mrs Kebeh stands at a distance of 110 m away from a building of vertical height 58 m. If Kebeh is 2 m tall, find the angle of elevation of the top of the building from her eye.",
+   "options": {
+    "A": "$27^\\circ$",
+    "B": "$28^\\circ$",
+    "C": "$20^\\circ$",
+    "D": "$26^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "Above her eye the building rises $58 - 2 = 56$ m. $\\tan\\theta = \\frac{56}{110} = 0.509$, so $\\theta \\approx 27^\\circ$.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 35,
+   "text": "Consider the statements:\np: Siah is from Foya.\nq: Foya is in Lofa.\n\nWrite in symbols the statement \"If Siah is from Foya, then Foya is in Lofa\".",
+   "options": {
+    "A": "$\\sim q \\Leftrightarrow p$",
+    "B": "$q \\Rightarrow p$",
+    "C": "$p \\Rightarrow q$",
+    "D": "$p \\Leftrightarrow q$"
+   },
+   "answer": "C",
+   "explanation": "\"If $p$, then $q$\" is written $p \\Rightarrow q$.",
+   "topic": "Logic"
+  },
+  {
+   "number": 36,
+   "text": "Name the triangle with vertices $(1, -3)$, $(6, 2)$ and $(0, 4)$.",
+   "options": {
+    "A": "Scalene triangle",
+    "B": "Isosceles triangle",
+    "C": "Right-angled triangle",
+    "D": "Equilateral triangle"
+   },
+   "answer": "B",
+   "explanation": "Squared side lengths: from $(1, -3)$ to $(6, 2)$: $25 + 25 = 50$; from $(6, 2)$ to $(0, 4)$: $36 + 4 = 40$; from $(0, 4)$ to $(1, -3)$: $1 + 49 = 50$. Two sides are equal, so it is isosceles.",
+   "topic": "Coordinate geometry and graphs"
+  },
+  {
+   "number": 37,
+   "text": "The price of a shoe was decreased by 22%. If the new price is USD 27.30, what was the original price?",
+   "options": {
+    "A": "USD 62.30",
+    "B": "USD 42.30",
+    "C": "USD 72.00",
+    "D": "USD 35.00"
+   },
+   "answer": "D",
+   "explanation": "The new price is 78% of the original. Original $= \\frac{27.30}{0.78} = 35$, so USD 35.00.",
+   "topic": "Commercial arithmetic"
+  },
+  {
+   "number": 38,
+   "text": "In the diagram, NR is a diameter, SRM is a straight line, $\\angle MNR = x^\\circ$ and $\\angle SRN = (5x + 20)^\\circ$. Find the value of $2x$.",
+   "options": {
+    "A": "$42^\\circ$",
+    "B": "$35^\\circ$",
+    "C": "$20^\\circ$",
+    "D": "$90^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "NR is a diameter, so $\\angle NMR = 90^\\circ$. $\\angle SRN$ is an exterior angle of triangle MNR, so it equals $90^\\circ + x$. So $5x + 20 = 90 + x$, giving $x = 17.5$ and $2x = 35^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2023-38.png"
+  },
+  {
+   "number": 39,
+   "text": "Solve: $\\log_3 x + \\log_3(x - 8) = 2$",
+   "options": {
+    "A": "8",
+    "B": "6",
+    "C": "9",
+    "D": "7"
+   },
+   "answer": "C",
+   "explanation": "$\\log_3[x(x - 8)] = 2$, so $x(x - 8) = 9$. Then $x^2 - 8x - 9 = 0$, so $(x - 9)(x + 1) = 0$. $x = -1$ is not allowed in a logarithm, so $x = 9$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 40,
+   "text": "Find the quadratic equation whose roots are $\\frac{2}{3}$ and $-\\frac{3}{4}$.",
+   "options": {
+    "A": "$12y^2 - y - 6 = 0$",
+    "B": "$12y^2 - y + 6 = 0$",
+    "C": "$12y^2 + y - 6 = 0$",
+    "D": "$y^2 + y - 6 = 0$"
+   },
+   "answer": "C",
+   "explanation": "The factors are $(3y - 2)$ and $(4y + 3)$. Multiply: $12y^2 + 9y - 8y - 6 = 12y^2 + y - 6 = 0$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 41,
+   "text": "The length of the diagonal of a square is 12 cm. Calculate the area of the square.",
+   "options": {
+    "A": "$36\\text{ cm}^2$",
+    "B": "$48\\text{ cm}^2$",
+    "C": "$72\\text{ cm}^2$",
+    "D": "$18\\text{ cm}^2$"
+   },
+   "answer": "C",
+   "explanation": "The area of a square is half the square of its diagonal: $\\frac{12^2}{2} = 72\\text{ cm}^2$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 42,
+   "text": "In the diagram, O is the centre of the circle NST, RY is a tangent at S, $|NT| = |ST|$ and $\\angle NTS = 36^\\circ$. Find the angle marked $t$.",
+   "options": {
+    "A": "$72^\\circ$",
+    "B": "$54^\\circ$",
+    "C": "$36^\\circ$",
+    "D": "$108^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "$t$ is the angle between the tangent RS and the chord SN. By the alternate segment theorem it equals the angle in the other segment: $t = \\angle NTS = 36^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2023-42.png"
+  },
+  {
+   "number": 43,
+   "text": "Find the value of $m$ in the diagram.",
+   "options": {
+    "A": "$40^\\circ$",
+    "B": "$50^\\circ$",
+    "C": "$130^\\circ$",
+    "D": "$140^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "Draw a line through the right-angle corner parallel to the two lines. The $90^\\circ$ splits into $40^\\circ$ (alternate to the lower angle) and $50^\\circ$. The $50^\\circ$ part and $m$ are co-interior angles, so $m = 180^\\circ - 50^\\circ = 130^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2023-43.png"
+  },
+  {
+   "number": 44,
+   "text": "Find the gradient of the line passing through the points $\\left(\\frac{1}{2}, -\\frac{1}{3}\\right)$ and $\\left(3, \\frac{2}{3}\\right)$.",
+   "options": {
+    "A": "$\\frac{2}{5}$",
+    "B": "$\\frac{5}{2}$",
+    "C": "$\\frac{2}{7}$",
+    "D": "$\\frac{7}{2}$"
+   },
+   "answer": "A",
+   "explanation": "Gradient $= \\frac{\\frac{2}{3} + \\frac{1}{3}}{3 - \\frac{1}{2}} = \\frac{1}{\\frac{5}{2}} = \\frac{2}{5}$.",
+   "topic": "Coordinate geometry and graphs"
+  },
+  {
+   "number": 45,
+   "text": "A notebook of length 15 cm was measured to be 16.8 cm. Calculate, correct to two decimal places, the percentage error in the measurement.",
+   "options": {
+    "A": "12.00%",
+    "B": "11.71%",
+    "C": "10.71%",
+    "D": "11.21%"
+   },
+   "answer": "A",
+   "explanation": "Error $= 16.8 - 15 = 1.8$ cm. Percentage error $= \\frac{1.8}{15} \\times 100\\% = 12.00\\%$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 46,
+   "text": "If $2x - 3y = -11$ and $3x + 2y = 3$, evaluate $(y - x)^2$.",
+   "options": {
+    "A": "16",
+    "B": "25",
+    "C": "9",
+    "D": "4"
+   },
+   "answer": "A",
+   "explanation": "Multiply the first by 2 and the second by 3: $4x - 6y = -22$ and $9x + 6y = 9$. Add: $13x = -13$, so $x = -1$ and $y = 3$. $(y - x)^2 = 4^2 = 16$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 47,
+   "text": "The diagonals of a rhombus are 16 cm and 12 cm. Find the length of a side.",
+   "options": {
+    "A": "20 cm",
+    "C": "14 cm",
+    "D": "10 cm"
+   },
+   "answer": "D",
+   "explanation": "The diagonals bisect each other at right angles, so a side is $\\sqrt{8^2 + 6^2} = \\sqrt{100} = 10$ cm.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 48,
+   "text": "M varies jointly as the square of $n$ and the square root of $q$. If $M = 24$ when $n = 2$ and $q = 4$, find M when $n = 5$ and $q = 9$.",
+   "options": {
+    "A": "288",
+    "B": "400",
+    "C": "300",
+    "D": "225"
+   },
+   "answer": "D",
+   "explanation": "$M = kn^2\\sqrt{q}$. So $24 = k \\times 4 \\times 2$ and $k = 3$. Then $M = 3 \\times 25 \\times 3 = 225$.",
+   "topic": "Variation"
+  },
+  {
+   "number": 49,
+   "text": "Find the mean deviation of the set of numbers: 14, 15, 16, 17, 18 and 19.",
+   "options": {
+    "A": "2.5",
+    "B": "1.7",
+    "C": "1.5",
+    "D": "3.5"
+   },
+   "answer": "C",
+   "explanation": "Mean $= \\frac{99}{6} = 16.5$. Distances from the mean: 2.5, 1.5, 0.5, 0.5, 1.5, 2.5, which add to 9. Mean deviation $= \\frac{9}{6} = 1.5$.",
+   "topic": "Statistics"
+  }
+ ]
+}
