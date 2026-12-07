@@ -70,6 +70,7 @@ INSTALLED_APPS = [
     'apps.guardian',
     'apps.leads',
     'apps.billing',
+    'apps.practice',
 ]
 
 MIDDLEWARE = [

@@ -1,0 +1,661 @@
+{
+ "exam": "waec",
+ "subject": "Mathematics",
+ "year": 2010,
+ "source": "WAEC_Mathematics_2010-2025_Past_Questions.pdf",
+ "questions": [
+  {
+   "number": 1,
+   "text": "Simplify $0.000215 \\times 0.000028$ and express your answer in standard form.",
+   "options": {
+    "A": "$6.03 \\times 10^{9}$",
+    "B": "$6.02 \\times 10^{9}$",
+    "C": "$6.03 \\times 10^{-9}$",
+    "D": "$6.02 \\times 10^{-9}$"
+   },
+   "answer": "D",
+   "explanation": "Write each number in standard form: $2.15 \\times 10^{-4}$ and $2.8 \\times 10^{-5}$. Multiply the numbers: $2.15 \\times 2.8 = 6.02$. Add the powers: $10^{-4} \\times 10^{-5} = 10^{-9}$. So the answer is $6.02 \\times 10^{-9}$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 2,
+   "text": "Factorize: $x + y - ax - ay$",
+   "options": {
+    "A": "$(x - y)(1 - a)$",
+    "B": "$(x + y)(1 + a)$",
+    "C": "$(x + y)(1 - a)$",
+    "D": "$(x - y)(1 + a)$"
+   },
+   "answer": "C",
+   "explanation": "Group the terms: $(x + y) - a(x + y)$. Both parts have $(x + y)$, so take it out: $(x + y)(1 - a)$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 3,
+   "text": "A car uses one litre of petrol for every 14 km. If one litre of petrol costs ₦63.00, how far can the car go with ₦900.00 worth of petrol?",
+   "options": {
+    "A": "420 km",
+    "B": "405 km",
+    "C": "210 km",
+    "D": "200 km"
+   },
+   "answer": "D",
+   "explanation": "Litres bought: $\\frac{900}{63} = \\frac{100}{7}$ litres. Distance: $\\frac{100}{7} \\times 14 = 200$ km.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 4,
+   "text": "Correct 0.002473 to 3 significant figures.",
+   "options": {
+    "A": "0.002",
+    "B": "0.0024",
+    "C": "0.00247",
+    "D": "0.0025"
+   },
+   "answer": "C",
+   "explanation": "The zeros at the front do not count. The first three significant figures are 2, 4, 7. The next digit is 3, which is less than 5, so we do not round up: 0.00247.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 5,
+   "text": "Simplify $1\\frac{1}{2} + 2\\frac{1}{3} \\times \\frac{3}{4} - \\frac{1}{2}$",
+   "options": {
+    "A": "$-2\\frac{1}{3}$",
+    "B": "$-2\\frac{1}{4}$",
+    "C": "$2\\frac{1}{8}$",
+    "D": "$2\\frac{3}{4}$"
+   },
+   "answer": "D",
+   "explanation": "Multiply first (BODMAS): $2\\frac{1}{3} \\times \\frac{3}{4} = \\frac{7}{3} \\times \\frac{3}{4} = \\frac{7}{4}$. Then $1\\frac{1}{2} + \\frac{7}{4} - \\frac{1}{2} = 1 + \\frac{7}{4} = 2\\frac{3}{4}$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 6,
+   "text": "The sum of 2 consecutive whole numbers is $\\frac{5}{6}$ of their product. Find the numbers.",
+   "options": {
+    "A": "3, 4",
+    "B": "1, 2",
+    "C": "2, 3",
+    "D": "0, 1"
+   },
+   "answer": "C",
+   "explanation": "Test each pair. For 2 and 3: sum $= 5$, product $= 6$, and $\\frac{5}{6} \\times 6 = 5$. It works. (For 3 and 4: $\\frac{5}{6} \\times 12 = 10$, but the sum is 7.)",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 7,
+   "text": "A casting is made up of copper and zinc. If 65% of the casting is zinc and there are 147 g of copper, what is the mass of the casting?",
+   "options": {
+    "A": "320 g",
+    "B": "420 g",
+    "C": "520 g",
+    "D": "620 g"
+   },
+   "answer": "B",
+   "explanation": "Copper is $100\\% - 65\\% = 35\\%$ of the casting. So $35\\%$ is 147 g, and the whole is $\\frac{147}{35} \\times 100 = 420$ g.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 8,
+   "text": "Given that $P = \\{x : 1 \\le x \\le 6\\}$ and $Q = \\{x : 2 \\le x \\le 10\\}$, where $x$ is an integer, find $n(P \\cap Q)$.",
+   "options": {
+    "A": "5",
+    "B": "6",
+    "C": "8",
+    "D": "10"
+   },
+   "answer": "A",
+   "explanation": "$P = \\{1, 2, 3, 4, 5, 6\\}$ and $Q = \\{2, 3, \\dots, 10\\}$. The numbers in both are $\\{2, 3, 4, 5, 6\\}$, so $n(P \\cap Q) = 5$.",
+   "topic": "Sets"
+  },
+  {
+   "number": 9,
+   "text": "The sum of 6 and one-third of $x$ is one more than twice $x$. Find $x$.",
+   "options": {
+    "A": "$x = 7$",
+    "B": "$x = 5$",
+    "C": "$x = 3$",
+    "D": "$x = 2$"
+   },
+   "answer": "C",
+   "explanation": "$6 + \\frac{x}{3} = 2x + 1$. Multiply by 3: $18 + x = 6x + 3$, so $15 = 5x$ and $x = 3$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 10,
+   "text": "Given that $T = \\{x : -2 < x \\le 9\\}$, where $x$ is an integer, what is $n(T)$?",
+   "options": {
+    "A": "9",
+    "B": "10",
+    "C": "11",
+    "D": "12"
+   },
+   "answer": "C",
+   "explanation": "$-2$ is not included, 9 is. So $T = \\{-1, 0, 1, 2, \\dots, 9\\}$. That is 1 number below zero, zero itself, and 9 above: $n(T) = 11$.",
+   "topic": "Sets"
+  },
+  {
+   "number": 11,
+   "text": "Solve the inequality: $3(x + 1) \\le 5(x + 2) + 15$",
+   "options": {
+    "A": "$x \\ge -14$",
+    "B": "$x \\le -14$",
+    "C": "$x \\ge -11$",
+    "D": "$x \\le -11$"
+   },
+   "answer": "C",
+   "explanation": "Expand: $3x + 3 \\le 5x + 25$. Then $-22 \\le 2x$, so $x \\ge -11$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 12,
+   "text": "An empty rectangular tank is 250 cm long and 120 cm wide. If 180 litres of water is poured into the tank, calculate the height of the water.",
+   "options": {
+    "A": "6.0 cm",
+    "B": "5.5 cm",
+    "C": "5.0 cm",
+    "D": "4.5 cm"
+   },
+   "answer": "A",
+   "explanation": "1 litre $= 1000\\ \\text{cm}^3$, so 180 litres $= 180\\,000\\ \\text{cm}^3$. Height $= \\frac{\\text{volume}}{\\text{length} \\times \\text{width}} = \\frac{180\\,000}{250 \\times 120} = 6$ cm.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 13,
+   "text": "Given that $\\frac{5^{n+3}}{25^{2n-3}} = 5^0$, find $n$.",
+   "options": {
+    "A": "$n = 1$",
+    "B": "$n = 2$",
+    "C": "$n = 3$",
+    "D": "$n = 5$"
+   },
+   "answer": "C",
+   "explanation": "$25^{2n-3} = 5^{2(2n-3)} = 5^{4n-6}$. So $5^{n+3-(4n-6)} = 5^0$, which gives $-3n + 9 = 0$ and $n = 3$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 14,
+   "text": "The table shows the number of pets kept by 30 students in a class.\n$\\begin{array}{c|ccccc} \\text{No. of pets} & 0 & 1 & 2 & 3 & 4 \\\\ \\hline \\text{No. of students} & 8 & 4 & 5 & 10 & 3 \\end{array}$\nIf a student is picked at random from the class, what is the probability that he/she kept more than one pet?",
+   "options": {
+    "A": "$\\frac{1}{5}$",
+    "B": "$\\frac{2}{5}$",
+    "C": "$\\frac{3}{5}$",
+    "D": "$\\frac{4}{5}$"
+   },
+   "answer": "C",
+   "explanation": "More than one pet means 2, 3 or 4 pets: $5 + 10 + 3 = 18$ students. Probability $= \\frac{18}{30} = \\frac{3}{5}$.",
+   "topic": "Probability"
+  },
+  {
+   "number": 15,
+   "text": "Simplify $2\\sqrt{3} - \\frac{6}{\\sqrt{3}} + \\frac{3}{\\sqrt{27}}$",
+   "options": {
+    "A": "1",
+    "B": "$\\frac{1}{3}\\sqrt{3}$",
+    "C": "$2\\sqrt{3} - 5\\frac{2}{3}$",
+    "D": "$6\\sqrt{3} - 17$"
+   },
+   "answer": "B",
+   "explanation": "$\\frac{6}{\\sqrt{3}} = \\frac{6\\sqrt{3}}{3} = 2\\sqrt{3}$ and $\\frac{3}{\\sqrt{27}} = \\frac{3}{3\\sqrt{3}} = \\frac{1}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3}$. So the sum is $2\\sqrt{3} - 2\\sqrt{3} + \\frac{1}{3}\\sqrt{3} = \\frac{1}{3}\\sqrt{3}$.",
+   "topic": "Surds"
+  },
+  {
+   "number": 16,
+   "text": "If $\\sin 3y = \\cos 2y$ and $0^\\circ \\le y \\le 90^\\circ$, find the value of $y$.",
+   "options": {
+    "A": "$18^\\circ$",
+    "B": "$36^\\circ$",
+    "C": "$54^\\circ$",
+    "D": "$90^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "$\\sin A = \\cos B$ when $A + B = 90^\\circ$. So $3y + 2y = 90^\\circ$, giving $y = 18^\\circ$.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 17,
+   "text": "A rectangle has length $x$ cm and width $(x - 1)$ cm. If the perimeter is 16 cm, find the value of $x$.",
+   "options": {
+    "A": "$3\\frac{1}{2}$ cm",
+    "B": "4 cm",
+    "C": "$4\\frac{1}{2}$ cm",
+    "D": "5 cm"
+   },
+   "answer": "C",
+   "explanation": "Perimeter $= 2(x + x - 1) = 4x - 2 = 16$, so $4x = 18$ and $x = 4\\frac{1}{2}$ cm.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 18,
+   "text": "Given that $\\tan x = 1$, where $0^\\circ < x < 90^\\circ$, evaluate $\\frac{1 - \\sin^2 x}{\\cos x}$.",
+   "options": {
+    "A": "$2\\sqrt{2}$",
+    "B": "$\\sqrt{2}$",
+    "C": "$\\frac{\\sqrt{2}}{2}$",
+    "D": "$\\frac{1}{2}$"
+   },
+   "answer": "C",
+   "explanation": "$\\tan x = 1$ means $x = 45^\\circ$. Since $1 - \\sin^2 x = \\cos^2 x$, the expression is $\\frac{\\cos^2 x}{\\cos x} = \\cos x = \\cos 45^\\circ = \\frac{\\sqrt{2}}{2}$.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 19,
+   "text": "What is the length of a rectangular garden whose perimeter is 32 cm and area $39\\ \\text{cm}^2$?",
+   "options": {
+    "A": "25 cm",
+    "B": "18 cm",
+    "C": "13 cm",
+    "D": "9 cm"
+   },
+   "answer": "C",
+   "explanation": "Length + width $= 16$ and length $\\times$ width $= 39$. The two numbers are 13 and 3. The length is the longer side: 13 cm.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 20,
+   "text": "Simplify $\\frac{2}{2 + x} + \\frac{2}{2 - x}$",
+   "options": {
+    "A": "$\\frac{4}{4 - x^3}$",
+    "B": "$\\frac{8}{4 - x^2}$",
+    "C": "$\\frac{4x}{4 - x^2}$",
+    "D": "$\\frac{8 - 4x}{4 - x^2}$"
+   },
+   "answer": "B",
+   "explanation": "Common denominator $(2 + x)(2 - x) = 4 - x^2$. Numerator: $2(2 - x) + 2(2 + x) = 8$. So the answer is $\\frac{8}{4 - x^2}$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 21,
+   "text": "The sum of the exterior angles of an $n$-sided convex polygon is half the sum of its interior angles. Find $n$.",
+   "options": {
+    "A": "6",
+    "B": "8",
+    "C": "9",
+    "D": "12"
+   },
+   "answer": "A",
+   "explanation": "Exterior angles always add up to $360^\\circ$. So the interior angles add up to $720^\\circ$: $(n - 2) \\times 180 = 720$, giving $n - 2 = 4$ and $n = 6$.",
+   "topic": "Plane geometry"
+  },
+  {
+   "number": 22,
+   "text": "If $y = \\frac{2\\sqrt{x^2 + m}}{3N}$, make $x$ the subject of the formula.",
+   "options": {
+    "A": "$\\frac{\\sqrt{9y^2N^2 - 2m}}{3}$",
+    "B": "$\\frac{\\sqrt{9y^2N^2 - 4m}}{2}$",
+    "C": "$\\frac{\\sqrt{9y^2N^2 - 3m}}{2}$",
+    "D": "$\\frac{\\sqrt{9y^2N - 3m}}{2}$"
+   },
+   "answer": "B",
+   "explanation": "$3Ny = 2\\sqrt{x^2 + m}$, so $\\sqrt{x^2 + m} = \\frac{3Ny}{2}$. Square: $x^2 + m = \\frac{9N^2y^2}{4}$. Then $x^2 = \\frac{9y^2N^2 - 4m}{4}$ and $x = \\frac{\\sqrt{9y^2N^2 - 4m}}{2}$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 23,
+   "text": "The $n$th term of the sequence $-2, 4, -8, 16, \\dots$ is given by",
+   "options": {
+    "A": "$T_n = 2^n$",
+    "B": "$T_n = (-2)^n$",
+    "C": "$T_n = -2n$",
+    "D": "$T_n = n$"
+   },
+   "answer": "B",
+   "explanation": "Each term is the one before times $-2$, starting at $-2$. So $T_n = (-2)^n$. Check: $(-2)^1 = -2$, $(-2)^2 = 4$, $(-2)^3 = -8$.",
+   "topic": "Sequences and series"
+  },
+  {
+   "number": 24,
+   "text": "How many times, correct to the nearest whole number, will a man run round a circular track of diameter 100 m to cover a distance of 1000 m?",
+   "options": {
+    "A": "3",
+    "B": "4",
+    "C": "5",
+    "D": "6"
+   },
+   "answer": "A",
+   "explanation": "One round $= \\pi d = 3.142 \\times 100 = 314.2$ m. Number of rounds $= \\frac{1000}{314.2} \\approx 3.18$, which is 3 to the nearest whole number.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 25,
+   "text": "Bola sold an article for ₦6,900.00 and made a profit of 15%. If he sold it for ₦6,600.00, he would make a",
+   "options": {
+    "A": "profit of 13%",
+    "B": "loss of 12%",
+    "C": "profit of 10%",
+    "D": "loss of 5%"
+   },
+   "answer": "C",
+   "explanation": "Cost price $= \\frac{6900}{1.15} = ₦6000$. Selling at ₦6600 gives a profit of ₦600, which is $\\frac{600}{6000} \\times 100 = 10\\%$.",
+   "topic": "Commercial arithmetic"
+  },
+  {
+   "number": 26,
+   "text": "The mean age of $R$ men in a club is 50 years. Two men aged 55 and 63 left the club and the mean age reduced by 1 year. Find the value of $R$.",
+   "options": {
+    "A": "18",
+    "B": "20",
+    "C": "22",
+    "D": "28"
+   },
+   "answer": "B",
+   "explanation": "Total age at first $= 50R$. After the two leave: $50R - 118 = 49(R - 2)$. So $50R - 118 = 49R - 98$ and $R = 20$.",
+   "topic": "Statistics"
+  },
+  {
+   "number": 27,
+   "text": "$\\begin{array}{c|cccc} x & 0 & 2 & 4 & 6 \\\\ \\hline y & 1 & 2 & 3 & 4 \\end{array}$\nThe table is for the relation $y = mx + c$, where $m$ and $c$ are constants. What is the equation of the line described in the table?",
+   "options": {
+    "A": "$y = 2x$",
+    "B": "$y = x + 1$",
+    "C": "$y = x$",
+    "D": "$y = \\frac{1}{2}x + 1$"
+   },
+   "answer": "D",
+   "explanation": "When $x = 0$, $y = 1$, so $c = 1$. Each time $x$ goes up by 2, $y$ goes up by 1, so $m = \\frac{1}{2}$. The line is $y = \\frac{1}{2}x + 1$.",
+   "topic": "Coordinate geometry and graphs"
+  },
+  {
+   "number": 28,
+   "text": "What is the value of $x$ when $y = 5$, given $y = \\frac{1}{2}x + 1$?",
+   "options": {
+    "A": "8",
+    "B": "9",
+    "C": "10",
+    "D": "11"
+   },
+   "answer": "A",
+   "explanation": "$5 = \\frac{1}{2}x + 1$, so $\\frac{1}{2}x = 4$ and $x = 8$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 29,
+   "text": "The subtraction below is in base seven. Find the missing number (*).\n$\\begin{array}{r} 5\\,1\\,6\\,2_{\\text{seven}} \\\\ -\\ 2\\,6\\,4\\,4_{\\text{seven}} \\\\ \\hline 2\\,*\\,1\\,5 \\end{array}$",
+   "options": {
+    "A": "2",
+    "B": "3",
+    "C": "4",
+    "D": "5"
+   },
+   "answer": "A",
+   "explanation": "Work from the right. Units: 2 is less than 4, so borrow 7: $9 - 4 = 5$. Sevens: $6 - 1 = 5$, and $5 - 4 = 1$. Forty-nines: 1 is less than 6, so borrow 7: $8 - 6 = 2$. The missing digit is 2.",
+   "topic": "Number bases"
+  },
+  {
+   "number": 30,
+   "text": "If the sum of the roots of the equation $(x - p)(2x + 1) = 0$ is 1, find the value of $p$.",
+   "options": {
+    "A": "$1\\frac{1}{2}$",
+    "B": "$\\frac{1}{2}$",
+    "C": "$-\\frac{3}{2}$",
+    "D": "$-1\\frac{1}{2}$"
+   },
+   "answer": "A",
+   "explanation": "The roots are $x = p$ and $x = -\\frac{1}{2}$. Their sum is $p - \\frac{1}{2} = 1$, so $p = 1\\frac{1}{2}$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 31,
+   "text": "If $x^2 + kx + \\frac{16}{9}$ is a perfect square, find the value of $k$.",
+   "options": {
+    "A": "$\\frac{8}{3}$",
+    "B": "$\\frac{7}{3}$",
+    "C": "$\\frac{5}{3}$",
+    "D": "$\\frac{2}{3}$"
+   },
+   "answer": "A",
+   "explanation": "$\\frac{16}{9} = \\left(\\frac{4}{3}\\right)^2$, so the square is $\\left(x + \\frac{4}{3}\\right)^2 = x^2 + \\frac{8}{3}x + \\frac{16}{9}$. So $k = \\frac{8}{3}$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 32,
+   "text": "If $x$ km/h $= y$ m/s, then $y =$",
+   "options": {
+    "A": "$\\frac{7}{18}x$",
+    "B": "$\\frac{11}{20}x$",
+    "C": "$\\frac{4}{15}x$",
+    "D": "$\\frac{5}{18}x$"
+   },
+   "answer": "D",
+   "explanation": "$x$ km/h $= \\frac{x \\times 1000}{3600}$ m/s $= \\frac{5}{18}x$ m/s.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 33,
+   "text": "The mean of the numbers 2, 5, $2x$ and 7 is less than or equal to 5. Find the range of values of $x$.",
+   "options": {
+    "A": "$x \\le 3$",
+    "B": "$x \\ge 3$",
+    "C": "$x < 3$",
+    "D": "$x > 3$"
+   },
+   "answer": "A",
+   "explanation": "$\\frac{2 + 5 + 2x + 7}{4} \\le 5$, so $14 + 2x \\le 20$, $2x \\le 6$ and $x \\le 3$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 34,
+   "text": "In an athletics competition, the probability that an athlete wins a 100 m race is $\\frac{1}{8}$ and the probability that he wins the high jump is $\\frac{1}{4}$. What is the probability that he wins only one of the events?",
+   "options": {
+    "A": "$\\frac{3}{32}$",
+    "B": "$\\frac{7}{3}$",
+    "C": "$\\frac{5}{3}$",
+    "D": "$\\frac{5}{16}$"
+   },
+   "answer": "D",
+   "explanation": "Wins the race only: $\\frac{1}{8} \\times \\frac{3}{4} = \\frac{3}{32}$. Wins the jump only: $\\frac{7}{8} \\times \\frac{1}{4} = \\frac{7}{32}$. Add: $\\frac{10}{32} = \\frac{5}{16}$.",
+   "topic": "Probability"
+  },
+  {
+   "number": 35,
+   "text": "In the diagram, $\\angle PSR = 22^\\circ$, $\\angle SPQ = 58^\\circ$ and $\\angle PQR = 41^\\circ$. Calculate the obtuse angle QRS.",
+   "options": {
+    "A": "$90^\\circ$",
+    "B": "$100^\\circ$",
+    "C": "$121^\\circ$",
+    "D": "$60^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "In this arrow-head shape, the angle at the dent R (facing P) equals the sum of the other three angles: $22^\\circ + 58^\\circ + 41^\\circ = 121^\\circ$. (Join P to R and use the exterior angle of each triangle to see why.)",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2010-35.png"
+  },
+  {
+   "number": 36,
+   "text": "The bar chart shows the marks distribution in an English test. If 50% is the pass mark, how many students passed the test?",
+   "options": {
+    "A": "100",
+    "B": "85",
+    "C": "80",
+    "D": "70"
+   },
+   "answer": "B",
+   "explanation": "Read the bars for 50 marks and above: 50 marks has 45 students, 65 has 25 and 80 has 15. Passed $= 45 + 25 + 15 = 85$.",
+   "topic": "Statistics",
+   "figure": "/practice/waec/mathematics/2010-36.png"
+  },
+  {
+   "number": 37,
+   "text": "The bar chart shows the marks distribution in an English test. What percentage of the students had marks ranging from 35 to 50?",
+   "options": {
+    "A": "$55\\frac{1}{3}\\%$",
+    "B": "60%",
+    "C": "65%",
+    "D": "$66\\frac{2}{3}\\%$"
+   },
+   "answer": "D",
+   "explanation": "Bars: 20 → 20, 35 → 35, 40 → 40, 50 → 45, 65 → 25, 80 → 15, a total of 180 students. From 35 to 50: $35 + 40 + 45 = 120$. Percentage $= \\frac{120}{180} \\times 100 = 66\\frac{2}{3}\\%$.",
+   "topic": "Statistics",
+   "figure": "/practice/waec/mathematics/2010-37.png"
+  },
+  {
+   "number": 38,
+   "text": "What is the value of $m$ in the diagram?",
+   "options": {
+    "A": "$20^\\circ$",
+    "B": "$30^\\circ$",
+    "C": "$40^\\circ$",
+    "D": "$50^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "The two marked angles are vertically opposite, so they are equal: $4m - 15 = m + 75$. Then $3m = 90$ and $m = 30^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2010-38.png"
+  },
+  {
+   "number": 39,
+   "text": "In the diagram, QR ∥ ST, $|PQ| = |PR|$ and $\\angle PST = 75^\\circ$. Find the value of $y$.",
+   "options": {
+    "A": "$105^\\circ$",
+    "B": "$110^\\circ$",
+    "C": "$130^\\circ$",
+    "D": "$150^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "QR ∥ ST, so $\\angle PQR = \\angle PST = 75^\\circ$ (corresponding angles). $|PQ| = |PR|$, so $\\angle PRQ = \\angle PQR = 75^\\circ$. Angles on a straight line: $y = 180^\\circ - 75^\\circ = 105^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2010-39.png"
+  },
+  {
+   "number": 40,
+   "text": "In the diagram, triangles HKL and HIJ are similar. Which of the following ratios is equal to $\\frac{LH}{JH}$?",
+   "options": {
+    "A": "$\\frac{KL}{JI}$",
+    "B": "$\\frac{HK}{JK}$",
+    "C": "$\\frac{JI}{KL}$",
+    "D": "$\\frac{HK}{LK}$"
+   },
+   "answer": "A",
+   "explanation": "The equal angles $x$ are at L and J, so L matches J, K matches I and H matches H. In similar triangles the matching sides are in the same ratio: $\\frac{LH}{JH} = \\frac{KH}{IH} = \\frac{KL}{IJ}$. So the answer is $\\frac{KL}{JI}$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2010-40.png"
+  },
+  {
+   "number": 41,
+   "text": "In the diagram, $\\angle ROS = 66^\\circ$ and $\\angle POQ = 3x$. Some construction lines are shown. Calculate the value of $x$.",
+   "options": {
+    "A": "$10^\\circ$",
+    "B": "$11^\\circ$",
+    "C": "$22^\\circ$",
+    "D": "$35^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "The arcs show that OP is the bisector of angle ROS. So $\\angle POQ = \\frac{66^\\circ}{2} = 33^\\circ$. Then $3x = 33^\\circ$ and $x = 11^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2010-41.png"
+  },
+  {
+   "number": 42,
+   "text": "In the diagram, the tangent MN makes an angle of $55^\\circ$ with the chord PS. If O is the centre of the circle, find $\\angle RPS$.",
+   "options": {
+    "A": "$55^\\circ$",
+    "B": "$45^\\circ$",
+    "C": "$35^\\circ$",
+    "D": "$25^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "QS passes through the centre, so it meets the tangent at $90^\\circ$. So $\\angle PSO = 90^\\circ - 55^\\circ = 35^\\circ$. OP and OS are both radii, so triangle OPS is isosceles and $\\angle OPS = \\angle OSP = 35^\\circ$. Since R lies on PO extended, $\\angle RPS = 35^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2010-42.png"
+  },
+  {
+   "number": 43,
+   "text": "In the diagram, O is the centre of the circle, $\\angle SQR = 60^\\circ$, $\\angle SPR = y$ and $\\angle SOR = 3x$. Find the value of $(x + y)$.",
+   "options": {
+    "A": "$110^\\circ$",
+    "B": "$100^\\circ$",
+    "C": "$80^\\circ$",
+    "D": "$70^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "Angles in the same segment are equal: $y = \\angle SQR = 60^\\circ$. The angle at the centre is twice the angle at the circumference: $3x = 2 \\times 60^\\circ = 120^\\circ$, so $x = 40^\\circ$. Then $x + y = 100^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2010-43.png"
+  },
+  {
+   "number": 44,
+   "text": "The shaded portion in the diagram is the solution of",
+   "options": {
+    "A": "$x + y \\le 3$",
+    "B": "$x + y < 3$",
+    "C": "$x + y > 3$",
+    "D": "$x + y \\ge 3$"
+   },
+   "answer": "B",
+   "explanation": "The line passes through $(3, 0)$ and $(0, 3)$, so it is $x + y = 3$. It is drawn solid, so the line itself is included ($\\le$ or $\\ge$). The shaded side is away from the origin, where $x + y$ is bigger than 3, so the region is $x + y \\ge 3$.",
+   "topic": "Coordinate geometry and graphs",
+   "figure": "/practice/waec/mathematics/2010-44.png",
+   "check": "the diagram is too unclear to confirm which side is shaded; the key says D"
+  },
+  {
+   "number": 45,
+   "text": "In the diagram, GI is a tangent to the circle at H. If EF ∥ GI, calculate the size of $\\angle EHF$.",
+   "options": {
+    "A": "$126^\\circ$",
+    "B": "$72^\\circ$",
+    "C": "$64^\\circ$",
+    "D": "$32^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "$\\angle FHI = 54^\\circ$. EF ∥ GI, so $\\angle EFH = \\angle FHI = 54^\\circ$ (alternate angles). By the alternate segment theorem, $\\angle HEF = \\angle FHI = 54^\\circ$. In triangle EHF: $\\angle EHF = 180^\\circ - 54^\\circ - 54^\\circ = 72^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2010-45.png"
+  },
+  {
+   "number": 46,
+   "text": "The diagram is the net of a right rectangular pyramid. Calculate the total surface area.",
+   "options": {
+    "A": "$208\\ \\text{cm}^2$",
+    "B": "$112\\ \\text{cm}^2$",
+    "C": "$92\\ \\text{cm}^2$",
+    "D": "$76\\ \\text{cm}^2$"
+   },
+   "answer": "C",
+   "explanation": "The base is $8 \\times 5 = 40\\ \\text{cm}^2$. Across the net is 16 cm, so the triangles on the 5 cm sides are $\\frac{16 - 8}{2} = 4$ cm high. Down the net is 13 cm, so the triangles on the 8 cm sides are $\\frac{13 - 5}{2} = 4$ cm high. Total $= 40 + 2 \\times \\frac{1}{2} \\times 8 \\times 4 + 2 \\times \\frac{1}{2} \\times 5 \\times 4 = 40 + 32 + 20 = 92\\ \\text{cm}^2$.",
+   "topic": "Mensuration",
+   "figure": "/practice/waec/mathematics/2010-46.png"
+  },
+  {
+   "number": 47,
+   "text": "The diagram shows a rectangular cardboard from which a semicircle is cut off. Calculate the area of the remaining part. [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "$44\\ \\text{cm}^2$",
+    "B": "$99\\ \\text{cm}^2$",
+    "C": "$154\\ \\text{cm}^2$",
+    "D": "$165\\ \\text{cm}^2$"
+   },
+   "answer": "B",
+   "explanation": "Rectangle: $22 \\times 8 = 176\\ \\text{cm}^2$. The diameter of the semicircle is $22 - 4 - 4 = 14$ cm, so $r = 7$ cm and its area is $\\frac{1}{2} \\times \\frac{22}{7} \\times 7^2 = 77\\ \\text{cm}^2$. Remaining: $176 - 77 = 99\\ \\text{cm}^2$.",
+   "topic": "Mensuration",
+   "figure": "/practice/waec/mathematics/2010-47.png"
+  },
+  {
+   "number": 48,
+   "text": "In the diagram, O is the centre of the circle. Find the value of $x$.",
+   "options": {
+    "A": "34",
+    "B": "29",
+    "C": "17",
+    "D": "14"
+   },
+   "answer": "D",
+   "explanation": "OQ and OR are radii, so triangle OQR is isosceles and $\\angle ORQ = \\angle OQR = 2x$. $\\angle POR = 56^\\circ$ is the exterior angle of triangle OQR, so $56^\\circ = 2x + 2x$, giving $x = 14$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2010-48.png"
+  },
+  {
+   "number": 49,
+   "text": "In the diagram, $\\angle WOX = 60^\\circ$, $\\angle YOE = 50^\\circ$ and $\\angle OXY = 30^\\circ$. What is the bearing of X from Y?",
+   "options": {
+    "A": "$300^\\circ$",
+    "B": "$240^\\circ$",
+    "C": "$190^\\circ$",
+    "D": "$150^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "$\\angle XOY = 180^\\circ - 60^\\circ - 50^\\circ = 70^\\circ$, so in triangle OXY, $\\angle OYX = 180^\\circ - 30^\\circ - 70^\\circ = 80^\\circ$. Y is on a bearing of $040^\\circ$ from O, so O is on a bearing of $220^\\circ$ from Y. Turn a further $80^\\circ$ clockwise to reach X: $220^\\circ + 80^\\circ = 300^\\circ$.",
+   "topic": "Bearings and distances",
+   "figure": "/practice/waec/mathematics/2010-49.png"
+  }
+ ]
+}

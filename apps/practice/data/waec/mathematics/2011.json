@@ -1,0 +1,607 @@
+{
+ "exam": "waec",
+ "subject": "Mathematics",
+ "year": 2011,
+ "source": "WAEC_Mathematics_2010-2025_Past_Questions.pdf",
+ "questions": [
+  {
+   "number": 1,
+   "text": "If ₦112.00 exchanges for D14.95, calculate the value of D1.00 in naira.",
+   "options": {
+    "A": "0.13",
+    "B": "7.49",
+    "C": "8.00",
+    "D": "13.00"
+   },
+   "answer": "B",
+   "explanation": "D14.95 is worth ₦112.00, so D1.00 is worth $\\frac{112}{14.95} = 7.49$ naira.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 2,
+   "text": "Solve for $x$ in the equation $\\frac{3}{5}(2x - 1) = \\frac{1}{4}(5x - 3)$.",
+   "options": {
+    "A": "zero",
+    "B": "1",
+    "C": "2",
+    "D": "3"
+   },
+   "answer": "D",
+   "explanation": "Multiply both sides by 20: $12(2x - 1) = 5(5x - 3)$. So $24x - 12 = 25x - 15$, which gives $x = 3$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 3,
+   "text": "Given that $\\cos x = \\frac{1}{r}$, express $\\tan x$ in terms of $r$.",
+   "options": {
+    "A": "$\\frac{1}{\\sqrt{r}}$",
+    "B": "$\\sqrt{r}$",
+    "C": "$\\sqrt{r^2 + 1}$",
+    "D": "$\\sqrt{r^2 - 1}$"
+   },
+   "answer": "D",
+   "explanation": "Draw a right-angled triangle with adjacent side 1 and hypotenuse $r$. By Pythagoras the opposite side is $\\sqrt{r^2 - 1}$. So $\\tan x = \\frac{\\text{opposite}}{\\text{adjacent}} = \\sqrt{r^2 - 1}$.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 4,
+   "text": "Solve the equations: $3x - 2y = 7$, $x + 2y = -3$",
+   "options": {
+    "A": "$x = 1, y = -2$",
+    "B": "$x = 1, y = 3$",
+    "C": "$x = -2, y = -1$",
+    "D": "$x = 4, y = -3$"
+   },
+   "answer": "A",
+   "explanation": "Add the two equations to remove $y$: $4x = 4$, so $x = 1$. Then $1 + 2y = -3$, so $y = -2$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 5,
+   "text": "If a number is chosen at random from the set $\\{x : 4 \\le x \\le 15\\}$, find the probability that it is a multiple of 3 or a multiple of 4.",
+   "options": {
+    "A": "$\\frac{1}{2}$",
+    "B": "$\\frac{5}{12}$",
+    "C": "$\\frac{7}{12}$",
+    "D": "$\\frac{11}{12}$"
+   },
+   "answer": "A",
+   "explanation": "The set has 12 numbers (4 to 15). Multiples of 3: 6, 9, 12, 15. Multiples of 4: 4, 8, 12. Together (12 only once): 4, 6, 8, 9, 12, 15, which is 6 numbers. Probability $= \\frac{6}{12} = \\frac{1}{2}$.",
+   "topic": "Probability"
+  },
+  {
+   "number": 6,
+   "text": "One of the factors of $(mn - nq - n^2 + mq)$ is $(m - n)$. The other factor is",
+   "options": {
+    "A": "$(n - q)$",
+    "B": "$(q - n)$",
+    "C": "$(n + q)$",
+    "D": "$(q - m)$"
+   },
+   "answer": "C",
+   "explanation": "Group: $mn - n^2 + mq - nq = n(m - n) + q(m - n) = (m - n)(n + q)$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 7,
+   "text": "A cylindrical container has a base radius of 14 cm and height 18 cm. How many litres of liquid can it hold, correct to the nearest litre? [Take $\\pi = \\frac{22}{7}$]",
+   "options": {
+    "A": "11",
+    "B": "14",
+    "C": "16",
+    "D": "18"
+   },
+   "answer": "A",
+   "explanation": "Volume $= \\pi r^2 h = \\frac{22}{7} \\times 14^2 \\times 18 = 11\\,088\\ \\text{cm}^3$. 1000 cm³ is 1 litre, so this is 11.088 litres, which is 11 litres to the nearest litre.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 8,
+   "text": "A regular polygon of $n$ sides has each exterior angle equal to $45^\\circ$. Find the value of $n$.",
+   "options": {
+    "A": "6",
+    "B": "8",
+    "C": "12",
+    "D": "15"
+   },
+   "answer": "B",
+   "explanation": "The exterior angles of any polygon add up to $360^\\circ$. So $n = \\frac{360}{45} = 8$.",
+   "topic": "Plane geometry"
+  },
+  {
+   "number": 9,
+   "text": "Esther was facing S 20° W. She turned 90° in the clockwise direction. What direction is she facing?",
+   "options": {
+    "A": "N 70° W",
+    "B": "S 70° W",
+    "C": "N 20° W",
+    "D": "S 20° E"
+   },
+   "answer": "A",
+   "explanation": "S 20° W is a bearing of $180^\\circ + 20^\\circ = 200^\\circ$. Turning $90^\\circ$ clockwise gives $290^\\circ$. That is $70^\\circ$ west of north: N 70° W.",
+   "topic": "Bearings and distances"
+  },
+  {
+   "number": 10,
+   "text": "The cross section of a uniform prism is a right-angled triangle with sides 3 cm, 4 cm and 5 cm. If its length is 10 cm, calculate the total surface area.",
+   "options": {
+    "A": "$142\\ \\text{cm}^2$",
+    "B": "$132\\ \\text{cm}^2$",
+    "C": "$122\\ \\text{cm}^2$",
+    "D": "$112\\ \\text{cm}^2$"
+   },
+   "answer": "B",
+   "explanation": "Two triangular ends: $2 \\times \\frac{1}{2} \\times 3 \\times 4 = 12\\ \\text{cm}^2$. Three rectangles: $(3 + 4 + 5) \\times 10 = 120\\ \\text{cm}^2$. Total $= 132\\ \\text{cm}^2$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 11,
+   "text": "Form the equation whose roots are $x = \\frac{1}{2}$ and $-\\frac{2}{3}$.",
+   "options": {
+    "A": "$6x^2 - x + 2 = 0$",
+    "B": "$6x^2 - x - 2 = 0$",
+    "C": "$6x^2 + x + 2 = 0$",
+    "D": "$6x^2 + x - 2 = 0$"
+   },
+   "answer": "D",
+   "explanation": "The factors are $(2x - 1)$ and $(3x + 2)$. Multiply: $(2x - 1)(3x + 2) = 6x^2 + 4x - 3x - 2 = 6x^2 + x - 2$. So the equation is $6x^2 + x - 2 = 0$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 12,
+   "text": "Simplify $\\frac{\\log \\sqrt{27}}{\\log \\sqrt{81}}$",
+   "options": {
+    "A": "3",
+    "B": "2",
+    "C": "$\\frac{3}{2}$",
+    "D": "$\\frac{3}{4}$"
+   },
+   "answer": "D",
+   "explanation": "$\\sqrt{27} = 3^{3/2}$ and $\\sqrt{81} = 3^2$. So the fraction is $\\frac{\\frac{3}{2}\\log 3}{2 \\log 3} = \\frac{3}{4}$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 13,
+   "text": "Which of these angles can be constructed using a ruler and a pair of compasses only?",
+   "options": {
+    "A": "$115^\\circ$",
+    "B": "$125^\\circ$",
+    "C": "$135^\\circ$",
+    "D": "$145^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "With ruler and compasses we can make $90^\\circ$ and $60^\\circ$ and halve angles, so we can make $45^\\circ$. Then $135^\\circ = 90^\\circ + 45^\\circ$. The others cannot be made this way.",
+   "topic": "Plane geometry"
+  },
+  {
+   "number": 14,
+   "text": "The perimeter of a sector of a circle of radius 4 cm is $(\\pi + 8)$ cm. Calculate the angle of the sector.",
+   "options": {
+    "A": "$45^\\circ$",
+    "B": "$60^\\circ$",
+    "C": "$75^\\circ$",
+    "D": "$90^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "Perimeter = two radii + arc, so $8 + \\text{arc} = \\pi + 8$ and the arc is $\\pi$ cm. Arc $= \\frac{\\theta}{360} \\times 2\\pi \\times 4$, so $\\frac{\\theta}{360} \\times 8\\pi = \\pi$ and $\\theta = 45^\\circ$.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 15,
+   "text": "The length of a piece of stick is 1.75 m. A girl measured it as 1.80 m. Find the percentage error.",
+   "options": {
+    "A": "$\\frac{28}{7}\\%$",
+    "B": "$\\frac{29}{7}\\%$",
+    "C": "5%",
+    "D": "$\\frac{20}{7}\\%$"
+   },
+   "answer": "D",
+   "explanation": "Error $= 1.80 - 1.75 = 0.05$ m. Percentage error $= \\frac{0.05}{1.75} \\times 100 = \\frac{20}{7}\\%$ (about 2.86%).",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 16,
+   "text": "What is the value of 3 in the number 42.7531?",
+   "options": {
+    "A": "$\\frac{3}{10000}$",
+    "B": "$\\frac{3}{1000}$",
+    "C": "$\\frac{3}{100}$",
+    "D": "$\\frac{1}{10}$"
+   },
+   "answer": "B",
+   "explanation": "After the decimal point: 7 is tenths, 5 is hundredths, 3 is thousandths. So the 3 is worth $\\frac{3}{1000}$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 17,
+   "text": "The height of a cylinder is equal to its radius. If the volume is $0.216\\pi\\ \\text{m}^3$, calculate the radius.",
+   "options": {
+    "A": "0.46 m",
+    "B": "0.60 m",
+    "C": "0.87 m",
+    "D": "1.80 m"
+   },
+   "answer": "B",
+   "explanation": "$V = \\pi r^2 h = \\pi r^3$ since $h = r$. So $r^3 = 0.216$ and $r = 0.6$ m.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 20,
+   "text": "Factorize the expression: $am + bn - an - bm$",
+   "options": {
+    "A": "$(a - b)(m + n)$",
+    "B": "$(a - b)(m - n)$",
+    "C": "$(a + b)(m - n)$",
+    "D": "$(a + b)(m + n)$"
+   },
+   "answer": "B",
+   "explanation": "Group: $am - an - bm + bn = a(m - n) - b(m - n) = (a - b)(m - n)$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 21,
+   "text": "The graph represents the relation $y = x^2 - 3x - 3$. Find the values of $x$ for which $x^2 - 3x = 7$.",
+   "options": {
+    "A": "−1.55, 4.55",
+    "B": "1.55, −4.55",
+    "C": "−1.55, −4.55",
+    "D": "1.55, 4.55"
+   },
+   "answer": "A",
+   "explanation": "$x^2 - 3x = 7$ is the same as $x^2 - 3x - 3 = 4$. So draw the line $y = 4$ and read where it cuts the curve: $x \\approx -1.55$ and $x \\approx 4.55$. (Check with the formula: $x = \\frac{3 \\pm \\sqrt{37}}{2}$.)",
+   "topic": "Coordinate geometry and graphs",
+   "figure": "/practice/waec/mathematics/2011-21.png"
+  },
+  {
+   "number": 22,
+   "text": "Simplify $\\frac{m}{n} + \\frac{m - 1}{5n} - \\frac{m - 2}{10n}$, where $n \\neq 0$.",
+   "options": {
+    "A": "$\\frac{m - 3}{10n}$",
+    "B": "$\\frac{11m}{10n}$",
+    "C": "$\\frac{m + 1}{10n}$",
+    "D": "$\\frac{11m + 4}{10n}$"
+   },
+   "answer": "B",
+   "explanation": "Use the common denominator $10n$: $\\frac{10m + 2(m - 1) - (m - 2)}{10n} = \\frac{10m + 2m - 2 - m + 2}{10n} = \\frac{11m}{10n}$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 23,
+   "text": "If $\\sqrt{72} + \\sqrt{32} - 3\\sqrt{18} = x\\sqrt{8}$, find the value of $x$.",
+   "options": {
+    "A": "1",
+    "B": "$\\frac{3}{4}$",
+    "C": "$\\frac{1}{2}$",
+    "D": "$\\frac{1}{4}$"
+   },
+   "answer": "C",
+   "explanation": "$\\sqrt{72} = 6\\sqrt{2}$, $\\sqrt{32} = 4\\sqrt{2}$, $3\\sqrt{18} = 9\\sqrt{2}$. Left side $= \\sqrt{2}$. Right side $= x\\sqrt{8} = 2x\\sqrt{2}$. So $2x = 1$ and $x = \\frac{1}{2}$.",
+   "topic": "Surds"
+  },
+  {
+   "number": 24,
+   "text": "G varies directly as the square of H. If G is 4 when H is 3, find H when G = 100.",
+   "options": {
+    "A": "15",
+    "B": "25",
+    "C": "75",
+    "D": "225"
+   },
+   "answer": "A",
+   "explanation": "$G = kH^2$. From $4 = 9k$, $k = \\frac{4}{9}$. Then $100 = \\frac{4}{9}H^2$, so $H^2 = 225$ and $H = 15$.",
+   "topic": "Variation"
+  },
+  {
+   "number": 25,
+   "text": "Given that $n(P) = 19$, $n(P \\cup Q) = 38$ and $n(P \\cap Q) = 7$, find $n(Q)$.",
+   "options": {
+    "A": "26",
+    "B": "31",
+    "C": "36",
+    "D": "50"
+   },
+   "answer": "A",
+   "explanation": "$n(P \\cup Q) = n(P) + n(Q) - n(P \\cap Q)$. So $38 = 19 + n(Q) - 7$, which gives $n(Q) = 26$.",
+   "topic": "Sets"
+  },
+  {
+   "number": 26,
+   "text": "What must be added to $(2x - 3y)$ to get $(x - 2y)$?",
+   "options": {
+    "A": "$5y - x$",
+    "B": "$y - x$",
+    "C": "$x - 5x$",
+    "D": "$x - y$"
+   },
+   "answer": "B",
+   "explanation": "Subtract: $(x - 2y) - (2x - 3y) = x - 2y - 2x + 3y = y - x$.",
+   "topic": "Algebraic expressions"
+  },
+  {
+   "number": 27,
+   "text": "Simplify $1\\frac{3}{4} - \\left(2\\frac{1}{3} + 4\\right)$",
+   "options": {
+    "A": "$3\\frac{5}{12}$",
+    "B": "$2\\frac{7}{12}$",
+    "C": "$-4\\frac{7}{12}$",
+    "D": "$-5\\frac{7}{12}$"
+   },
+   "answer": "C",
+   "explanation": "Bracket first: $2\\frac{1}{3} + 4 = 6\\frac{1}{3}$. Then $1\\frac{3}{4} - 6\\frac{1}{3} = \\frac{21}{12} - \\frac{76}{12} = -\\frac{55}{12} = -4\\frac{7}{12}$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 28,
+   "text": "Find the smaller value of $x$ that satisfies the equation $x^2 + 7x + 10 = 0$.",
+   "options": {
+    "A": "−5",
+    "B": "−2",
+    "C": "2",
+    "D": "5"
+   },
+   "answer": "A",
+   "explanation": "$x^2 + 7x + 10 = (x + 5)(x + 2) = 0$, so $x = -5$ or $x = -2$. The smaller is $-5$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 29,
+   "text": "The perpendicular bisectors of the sides of an acute-angled triangle are drawn. Which of these statements is correct? They intersect",
+   "options": {
+    "A": "on one of the vertices",
+    "B": "at a midpoint of a side",
+    "C": "inside the triangle",
+    "D": "outside the triangle"
+   },
+   "answer": "C",
+   "explanation": "The perpendicular bisectors meet at the centre of the circle through the three corners. For an acute-angled triangle this point is inside the triangle. (For a right-angled triangle it is on the longest side; for an obtuse one it is outside.)",
+   "topic": "Plane geometry"
+  },
+  {
+   "number": 30,
+   "text": "A rectangular garden measures 18.6 m by 12.5 m. Calculate, correct to three significant figures, the area of the garden.",
+   "options": {
+    "A": "$230\\ \\text{m}^2$",
+    "B": "$231\\ \\text{m}^2$",
+    "C": "$232\\ \\text{m}^2$",
+    "D": "$233\\ \\text{m}^2$"
+   },
+   "answer": "D",
+   "explanation": "Area $= 18.6 \\times 12.5 = 232.5\\ \\text{m}^2$. To 3 significant figures, the 5 rounds the 2 up: $233\\ \\text{m}^2$.",
+   "topic": "Number and numeration"
+  },
+  {
+   "number": 31,
+   "text": "John pours 96 litres of red oil into a rectangular container with length 220 cm and breadth 40 cm. Calculate, correct to the nearest cm, the height of the oil in the container.",
+   "options": {
+    "A": "11 cm",
+    "B": "18 cm",
+    "C": "21 cm",
+    "D": "34 cm"
+   },
+   "answer": "A",
+   "explanation": "96 litres $= 96\\,000\\ \\text{cm}^3$. Height $= \\frac{96\\,000}{220 \\times 40} = \\frac{96\\,000}{8800} \\approx 10.9$ cm, which is 11 cm to the nearest cm.",
+   "topic": "Mensuration"
+  },
+  {
+   "number": 33,
+   "text": "In a quiz competition, a student answers $n$ questions correctly and was given D$(n + 50)$ for each question correctly answered. If he gets D600.00 altogether, how many questions did he answer correctly?",
+   "options": {
+    "A": "18",
+    "B": "15",
+    "C": "12",
+    "D": "10"
+   },
+   "answer": "D",
+   "explanation": "Total $= n(n + 50) = 600$. So $n^2 + 50n - 600 = 0$, which factorises as $(n + 60)(n - 10) = 0$. The number of questions is positive, so $n = 10$.",
+   "topic": "Equations and inequalities"
+  },
+  {
+   "number": 34,
+   "text": "If $27^x = 9^y$, find the value of $\\frac{x}{y}$.",
+   "options": {
+    "A": "$\\frac{1}{3}$",
+    "B": "$\\frac{2}{3}$",
+    "C": "$1\\frac{1}{2}$",
+    "D": "3"
+   },
+   "answer": "B",
+   "explanation": "Write both as powers of 3: $3^{3x} = 3^{2y}$. So $3x = 2y$ and $\\frac{x}{y} = \\frac{2}{3}$.",
+   "topic": "Indices and logarithms"
+  },
+  {
+   "number": 35,
+   "text": "A boy looks through a window of a building and sees a mango fruit on the ground 50 m away from the foot of the building. If the window is 9 m from the ground, calculate, correct to the nearest degree, the angle of depression of the mango from the window.",
+   "options": {
+    "A": "$9^\\circ$",
+    "B": "$10^\\circ$",
+    "C": "$11^\\circ$",
+    "D": "$12^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "The angle of depression $\\theta$ satisfies $\\tan\\theta = \\frac{9}{50} = 0.18$. So $\\theta \\approx 10.2^\\circ$, which is $10^\\circ$ to the nearest degree.",
+   "topic": "Trigonometry"
+  },
+  {
+   "number": 36,
+   "text": "The diagram shows a cyclic quadrilateral PQRS with its diagonals intersecting at K. Which of the following triangles is similar to triangle QKR?",
+   "options": {
+    "A": "△PQK",
+    "B": "△PKS",
+    "C": "△SKR",
+    "D": "△PSR"
+   },
+   "answer": "B",
+   "explanation": "$\\angle KQR = \\angle SQR = \\angle SPR = \\angle KPS$ (angles in the same segment, on arc SR). $\\angle QKR = \\angle PKS$ (vertically opposite). Two pairs of equal angles, so triangle QKR is similar to triangle PKS.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2011-36.png"
+  },
+  {
+   "number": 37,
+   "text": "In the diagram, PO and OR are radii, $|PQ| = |QR|$ and reflex $\\angle POR$ is $240^\\circ$. Calculate the value of $x$.",
+   "options": {
+    "A": "$60^\\circ$",
+    "B": "$55^\\circ$",
+    "C": "$50^\\circ$",
+    "D": "$45^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "The angle at the circumference is half the angle at the centre: $\\angle PQR = \\frac{240^\\circ}{2} = 120^\\circ$. Triangle PQR is isosceles, so $\\angle QPR = \\frac{180^\\circ - 120^\\circ}{2} = 30^\\circ$. The other angle at O is $360^\\circ - 240^\\circ = 120^\\circ$, and triangle OPR is isosceles (radii), so $\\angle OPR = 30^\\circ$. So $x = \\angle OPR + \\angle RPQ = 30^\\circ + 30^\\circ = 60^\\circ$.",
+   "topic": "Circle geometry",
+   "figure": "/practice/waec/mathematics/2011-37.png"
+  },
+  {
+   "number": 38,
+   "text": "Find the size of the angle marked $x$ in the diagram.",
+   "options": {
+    "A": "$108^\\circ$",
+    "B": "$112^\\circ$",
+    "C": "$128^\\circ$",
+    "D": "$142^\\circ$"
+   },
+   "answer": "C",
+   "explanation": "Both slanting lines are perpendicular to the same line, so they are parallel. The line crossing them makes $52^\\circ$ with the left one. $x$ and the $52^\\circ$ angle are co-interior (between the parallel lines, on the same side), so $x = 180^\\circ - 52^\\circ = 128^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2011-38.png"
+  },
+  {
+   "number": 39,
+   "text": "The histogram shows the age distribution of members of a club. How many members are in the club?",
+   "options": {
+    "A": "52",
+    "B": "50",
+    "C": "48",
+    "D": "40"
+   },
+   "answer": "A",
+   "explanation": "Add the heights of the bars, from the first class to the last: $2 + 5 + 8 + 12 + 11 + 7 + 3 + 2 = 50$ members.",
+   "topic": "Statistics",
+   "figure": "/practice/waec/mathematics/2011-39.png"
+  },
+  {
+   "number": 40,
+   "text": "The histogram shows the age distribution of members of a club. What is their modal age?",
+   "options": {
+    "A": "44.5",
+    "B": "42.5",
+    "C": "41.5",
+    "D": "40.5"
+   },
+   "answer": "D",
+   "explanation": "The tallest bar is 40.5–45.5 (12 members); the bars on each side have 8 and 11. Mode $= L + \\frac{d_1}{d_1 + d_2} \\times c = 40.5 + \\frac{12 - 8}{(12 - 8) + (12 - 11)} \\times 5 = 40.5 + \\frac{4}{5} \\times 5 = 44.5$. The crossed lines on the tallest bar find the same point.",
+   "topic": "Statistics",
+   "figure": "/practice/waec/mathematics/2011-40.png"
+  },
+  {
+   "number": 41,
+   "text": "In the diagram, MN ∥ OP and $\\angle QOP = 125^\\circ$. What is the size of $\\angle MQR$?",
+   "options": {
+    "A": "$110^\\circ$",
+    "B": "$120^\\circ$",
+    "C": "$130^\\circ$",
+    "D": "$160^\\circ$"
+   },
+   "answer": "B",
+   "explanation": "On the straight line NR, $\\angle NOP = 180^\\circ - 125^\\circ = 55^\\circ$. MN ∥ OP, so $\\angle MNQ = \\angle NOP = 55^\\circ$ (alternate angles). In triangle MNQ: $\\angle MQN = 180^\\circ - 65^\\circ - 55^\\circ = 60^\\circ$. On the straight line NR: $\\angle MQR = 180^\\circ - 60^\\circ = 120^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2011-41.png"
+  },
+  {
+   "number": 42,
+   "text": "The graph represents the relation $y = x^2 - 3x - 3$. What is the equation of the line of symmetry of the graph?",
+   "options": {
+    "A": "$y = 0.5$",
+    "B": "$x = 1.0$",
+    "C": "$x = 1.5$",
+    "D": "$y = 4.6$"
+   },
+   "answer": "C",
+   "explanation": "For $y = ax^2 + bx + c$ the line of symmetry is $x = -\\frac{b}{2a} = -\\frac{-3}{2} = 1.5$. On the graph it is the vertical line through the lowest point.",
+   "topic": "Coordinate geometry and graphs",
+   "figure": "/practice/waec/mathematics/2011-42.png"
+  },
+  {
+   "number": 43,
+   "text": "From the diagram, which of the following statements are true?\ni. $m = q$   ii. $n = q$   iii. $n + p = 180^\\circ$   iv. $p + m = 180^\\circ$",
+   "options": {
+    "A": "i and iii",
+    "B": "i and iv",
+    "C": "ii and iii",
+    "D": "ii and iv"
+   },
+   "answer": "A",
+   "explanation": "MPQN is a parallelogram (both pairs of sides parallel). Opposite angles are equal, so $m = q$ (i is true) and $n = p$. Angles next to each other add up to $180^\\circ$, so $p + m = 180^\\circ$ (iv is true). ii and iii are not true in general.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2011-43.png"
+  },
+  {
+   "number": 44,
+   "text": "In the diagram, STUV is a straight line, $\\angle TSY = \\angle UXY = 40^\\circ$ and $\\angle VUW = 110^\\circ$. Calculate $\\angle TYW$.",
+   "options": {
+    "A": "$150^\\circ$",
+    "B": "$140^\\circ$",
+    "C": "$130^\\circ$",
+    "D": "$120^\\circ$"
+   },
+   "answer": "A",
+   "explanation": "$\\angle TUX = 180^\\circ - 110^\\circ = 70^\\circ$. In triangle TUX: $\\angle UTX = 180^\\circ - 70^\\circ - 40^\\circ = 70^\\circ$, so $\\angle STY = 180^\\circ - 70^\\circ = 110^\\circ$. In triangle STY: $\\angle SYT = 180^\\circ - 40^\\circ - 110^\\circ = 30^\\circ$. On the straight line SW: $\\angle TYW = 180^\\circ - 30^\\circ = 150^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2011-44.png"
+  },
+  {
+   "number": 45,
+   "text": "The Venn diagram shows the number of students in a class who like reading (R), dancing (D) and swimming (S). How many students like dancing and swimming?",
+   "options": {
+    "A": "7",
+    "B": "9",
+    "C": "11",
+    "D": "13"
+   },
+   "answer": "A",
+   "explanation": "S has 16 students: $6 + 3 + 2 + (\\text{S and D only}) = 16$, so S and D only is 5. Students who like both dancing and swimming are those in S and D only plus those in all three: $5 + 2 = 7$.",
+   "topic": "Sets",
+   "figure": "/practice/waec/mathematics/2011-45.png"
+  },
+  {
+   "number": 46,
+   "text": "In the diagram, PR ∥ TU, $\\angle PST = 115^\\circ$, $\\angle STU = 65^\\circ$ and $\\angle RPS = x$. Find the value of $x$.",
+   "options": {
+    "A": "$80^\\circ$",
+    "B": "$70^\\circ$",
+    "C": "$60^\\circ$",
+    "D": "$50^\\circ$"
+   },
+   "answer": "D",
+   "explanation": "Draw a line through S parallel to PR and TU. It splits $\\angle PST$ into two alternate angles: one equal to $\\angle RPS = x$ and one equal to $\\angle STU = 65^\\circ$. So $x + 65^\\circ = 115^\\circ$ and $x = 50^\\circ$.",
+   "topic": "Plane geometry",
+   "figure": "/practice/waec/mathematics/2011-46.png"
+  },
+  {
+   "number": 48,
+   "text": "Using the cumulative frequency curve, estimate the median of the data represented on the graph.",
+   "options": {
+    "A": "35.5",
+    "B": "36.5",
+    "C": "37.5",
+    "D": "38.5"
+   },
+   "answer": "B",
+   "explanation": "The total frequency is 150, so the median is the $\\frac{150}{2} = 75$th value. Go across from 75 on the cumulative frequency axis to the curve, then down to the class boundary axis: about 37.5.",
+   "topic": "Statistics",
+   "figure": "/practice/waec/mathematics/2011-48.png"
+  },
+  {
+   "number": 49,
+   "text": "Using the cumulative frequency curve, what is the 80th percentile?",
+   "options": {
+    "A": "45.5",
+    "B": "46.5",
+    "C": "47.5",
+    "D": "48.5"
+   },
+   "answer": "C",
+   "explanation": "The 80th percentile is the $\\frac{80}{100} \\times 150 = 120$th value. Go across from 120 on the cumulative frequency axis to the curve, then down: about 48.5.",
+   "topic": "Statistics",
+   "figure": "/practice/waec/mathematics/2011-49.png"
+  }
+ ]
+}

@@ -5,7 +5,8 @@ from .models import ActivityLog
 import threading
 from contextlib import contextmanager
 
-_IGNORE_MODELS = {'ActivityLog', 'Session', 'LogEntry', 'ContentType', 'Token'}
+# A student's own practice is not school business worth logging.
+_IGNORE_MODELS = {'ActivityLog', 'Session', 'LogEntry', 'ContentType', 'Token', 'PracticeAttempt', 'PracticeAnswer'}
 _thread_local = threading.local()
 
 
