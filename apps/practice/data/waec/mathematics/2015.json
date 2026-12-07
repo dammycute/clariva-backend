@@ -15,7 +15,7 @@
    },
    "answer": "C",
    "explanation": "$7 + x = 4 \\pmod 9$ means $x = 4 - 7 = -3 = 6 \\pmod 9$. So $x$ is 6, 15, 24, … In the range 2 to 19 the values are 6 and 15. The highest is 15.",
-   "topic": "Number and numeration"
+   "topic": "Modular arithmetic"
   },
   {
    "number": 2,
@@ -41,7 +41,7 @@
    },
    "answer": "B",
    "explanation": "Each naira is worth USD 0.075, so the cost in naira is $\\frac{15\\,000}{0.075} = ₦200\\,000$.",
-   "topic": "Number and numeration"
+   "topic": "Ratio, proportions and rates"
   },
   {
    "number": 4,
@@ -54,7 +54,7 @@
    },
    "answer": "B",
    "explanation": "Write everything as powers of 3: $\\frac{3^{3x} \\times 3^{1-x}}{3^{4x}} = 3^{3x + 1 - x - 4x} = 3^{1 - 2x}$. This equals $1 = 3^0$, so $1 - 2x = 0$ and $x = \\frac{1}{2}$.",
-   "topic": "Indices and logarithms"
+   "topic": "Indices"
   },
   {
    "number": 5,
@@ -67,7 +67,7 @@
    },
    "answer": "C",
    "explanation": "Each term is one more than a square: $1^2 + 1, 2^2 + 1, 3^2 + 1, \\dots$ So $T_n = n^2 + 1$ and $T_7 = 49 + 1 = 50$.",
-   "topic": "Sequences and series"
+   "topic": "Sequence and series"
   },
   {
    "number": 6,
@@ -80,7 +80,7 @@
    },
    "answer": "C",
    "explanation": "$x^3 = 64$, so $x = 4$. $\\log_2 8 = 3$ since $2^3 = 8$. So $x \\log_2 8 = 4 \\times 3 = 12$.",
-   "topic": "Indices and logarithms"
+   "topic": "Logarithms"
   },
   {
    "number": 7,
@@ -93,7 +93,7 @@
    },
    "answer": "A",
    "explanation": "$2^{2 + \\frac{n}{3}} = 2^2 \\times (2^n)^{\\frac{1}{3}} = 4y^{\\frac{1}{3}}$.",
-   "topic": "Indices and logarithms"
+   "topic": "Indices"
   },
   {
    "number": 8,
@@ -106,7 +106,7 @@
    },
    "answer": "B",
    "explanation": "Group the $a$ terms and the $b$ terms: $(6ax - 9ay) + (8bx - 12by) = 3a(2x - 3y) + 4b(2x - 3y) = (3a + 4b)(2x - 3y)$.",
-   "topic": "Algebraic expressions"
+   "topic": "Expansion and factorisation"
   },
   {
    "number": 9,
@@ -119,7 +119,7 @@
    },
    "answer": "C",
    "explanation": "The factors are $(4x - 3)$ and $(x + 4)$. Multiply: $4x^2 + 16x - 3x - 12 = 4x^2 + 13x - 12$.",
-   "topic": "Equations and inequalities"
+   "topic": "Quadratic equations"
   },
   {
    "number": 10,
@@ -132,7 +132,7 @@
    },
    "answer": "D",
    "explanation": "$\\frac{4}{9} - \\frac{16}{9} + \\frac{9}{16} = -\\frac{12}{9} + \\frac{9}{16} = -\\frac{4}{3} + \\frac{9}{16} = \\frac{-64 + 27}{48} = -\\frac{37}{48}$.",
-   "topic": "Number and numeration"
+   "topic": "Fractions, decimals and approximations"
   },
   {
    "number": 11,
@@ -145,7 +145,7 @@
    },
    "answer": "C",
    "explanation": "$x + 42 = x^2$, so $x^2 - x - 42 = 0$, i.e. $(x - 7)(x + 6) = 0$. The number is positive, so $x = 7$.",
-   "topic": "Equations and inequalities"
+   "topic": "Quadratic equations"
   },
   {
    "number": 12,
@@ -158,7 +158,7 @@
    },
    "answer": "B",
    "explanation": "Where the graphs meet, the $y$ values are equal: $x^2 - x - 2 = 2x - 1$. Bring everything to one side: $x^2 - 3x - 1 = 0$.",
-   "topic": "Coordinate geometry and graphs"
+   "topic": "Graphs of linear and quadratic functions"
   },
   {
    "number": 13,
@@ -171,7 +171,7 @@
    },
    "answer": "B",
    "explanation": "$\\frac{1}{3}\\pi r^2 h = \\frac{1}{3} \\times \\frac{22}{7} \\times r^2 \\times 3 = \\frac{22}{7}r^2 = 38.5$. So $r^2 = 12.25$ and $r = 3.5$ cm.",
-   "topic": "Mensuration"
+   "topic": "Volumes"
   },
   {
    "number": 14,
@@ -184,7 +184,7 @@
    },
    "answer": "C",
    "explanation": "Volume of the rectangular tank $= 2 \\times 7 \\times 11 = 154\\ \\text{m}^3$. For the cylinder: $\\frac{22}{7} \\times r^2 \\times 4 = 154$, so $r^2 = 12.25$ and $r = 3\\frac{1}{2}$ m.",
-   "topic": "Mensuration"
+   "topic": "Volumes"
   },
   {
    "number": 15,
@@ -197,7 +197,7 @@
    },
    "answer": "A",
    "explanation": "On the straight line RS, $\\angle ONM = 180^\\circ - 140^\\circ = 40^\\circ$. OM = ON (radii), so $\\angle OMN = 40^\\circ$. PQ ∥ RS, so $\\angle POM = \\angle OMN = 40^\\circ$ (alternate angles).",
-   "topic": "Circle geometry",
+   "topic": "Circles",
    "figure": "/practice/waec/mathematics/2015-15.png"
   },
   {
@@ -211,7 +211,7 @@
    },
    "answer": "B",
    "explanation": "OT = ON (radii), so $\\angle OTN = \\frac{180^\\circ - 108^\\circ}{2} = 36^\\circ$. The radius OT meets the tangent at $90^\\circ$, so $\\angle PTN = 90^\\circ + 36^\\circ = 126^\\circ$.",
-   "topic": "Circle geometry",
+   "topic": "Circles",
    "figure": "/practice/waec/mathematics/2015-16.png"
   },
   {
@@ -225,7 +225,7 @@
    },
    "answer": "B",
    "explanation": "PQ ∥ RT, so the line TR points the same way as QP: it makes $48^\\circ$ with the direction of QR. QR ∥ SU, so $\\angle RTU = 48^\\circ$ as well. On the straight line SU: $x = 180^\\circ - 48^\\circ = 132^\\circ$.",
-   "topic": "Plane geometry",
+   "topic": "Angles and intercepts on parallel lines",
    "figure": "/practice/waec/mathematics/2015-17.png"
   },
   {
@@ -239,7 +239,7 @@
    },
    "answer": "C",
    "explanation": "$\\angle PRT = \\angle PQT = 33^\\circ$ (angles in the same segment, on chord PT). RT is a diameter, so $\\angle RPT = 90^\\circ$. In triangle PRT: $\\angle PTR = 180^\\circ - 90^\\circ - 33^\\circ = 57^\\circ$.",
-   "topic": "Circle geometry",
+   "topic": "Circles",
    "figure": "/practice/waec/mathematics/2015-18.png"
   },
   {
@@ -253,7 +253,7 @@
    },
    "answer": "B",
    "explanation": "Gradient $= \\frac{\\text{change in } y}{\\text{change in } x} = \\frac{5\\frac{1}{2} - 3}{1\\frac{1}{4} - 0} = \\frac{2.5}{1.25} = 2$.",
-   "topic": "Coordinate geometry and graphs"
+   "topic": "Graphs of linear and quadratic functions"
   },
   {
    "number": 21,
@@ -266,7 +266,7 @@
    },
    "answer": "C",
    "explanation": "Let the side be 2. Then $PX = 1$ and $PS = 2$, with a right angle at P. $\\tan\\angle PXS = \\frac{PS}{PX} = 2$, so $\\angle PXS \\approx 63.4^\\circ$, which is $63^\\circ$.",
-   "topic": "Trigonometry"
+   "topic": "Sine, cosine and tangent"
   },
   {
    "number": 22,
@@ -279,7 +279,7 @@
    },
    "answer": "D",
    "explanation": "The height is opposite the $30^\\circ$ angle and the distance from K is the hypotenuse: $\\sin 30^\\circ = \\frac{800}{d}$, so $d = \\frac{800}{0.5} = 1600$ m.",
-   "topic": "Trigonometry"
+   "topic": "Angles of elevation and depression"
   },
   {
    "number": 23,
@@ -344,7 +344,7 @@
    },
    "answer": "D",
    "explanation": "VW ∥ YZ, so triangles XVW and XYZ are similar (V matches Y, W matches Z). So $\\frac{VX}{XY} = \\frac{WX}{XZ}$, i.e. $\\frac{VX}{16} = \\frac{6}{12}$, which gives $VX = 8$ cm.",
-   "topic": "Plane geometry",
+   "topic": "Triangles and polygons",
    "figure": "/practice/waec/mathematics/2015-27.png"
   },
   {
@@ -358,7 +358,7 @@
    },
    "answer": "A",
    "explanation": "Tom's present age is $25 - n$. Bade is 5 years older: $(25 - n) + 5 = (30 - n)$ years.",
-   "topic": "Equations and inequalities"
+   "topic": "Linear equations"
   },
   {
    "number": 29,
@@ -384,7 +384,7 @@
    },
    "answer": "A",
    "explanation": "QT is straight: $90^\\circ + m + 2m = 180^\\circ$, so $m = 30^\\circ$. PR is straight: $2m + n + (3n - 20) = 180^\\circ$, so $60 + 4n - 20 = 180$, $4n = 140$ and $n = 35^\\circ$.",
-   "topic": "Plane geometry",
+   "topic": "Angles",
    "figure": "/practice/waec/mathematics/2015-30.png"
   },
   {
@@ -398,7 +398,7 @@
    },
    "answer": "A",
    "explanation": "Square: $T^2 = \\frac{TK - H}{K - H}$, so $T^2K - T^2H = TK - H$. Collect the $K$ terms: $K(T^2 - T) = T^2H - H = H(T^2 - 1)$. So $K = \\frac{H(T^2 - 1)}{T^2 - T}$.",
-   "topic": "Algebraic expressions"
+   "topic": "Change of subject of a formula"
   },
   {
    "number": 32,
@@ -424,7 +424,7 @@
    },
    "answer": "A",
    "explanation": "Area of a rhombus $= \\frac{1}{2} \\times d_1 \\times d_2$. So $\\frac{1}{2} \\times 20 \\times (2x + 1) = 110$, giving $2x + 1 = 11$ and $x = 5$.",
-   "topic": "Mensuration"
+   "topic": "Areas"
   },
   {
    "number": 34,
@@ -437,7 +437,7 @@
    },
    "answer": "D",
    "explanation": "Use the common denominator $2xy$: $\\frac{2(3x - y) - (2x + 3y) + xy}{2xy} = \\frac{6x - 2y - 2x - 3y + xy}{2xy} = \\frac{4x - 5y + xy}{2xy}$.",
-   "topic": "Algebraic expressions"
+   "topic": "Algebraic fractions"
   },
   {
    "number": 35,
@@ -450,7 +450,7 @@
    },
    "answer": "B",
    "explanation": "After cassava, $\\frac{3}{5}$ is left. Yam takes $\\frac{1}{3} \\times \\frac{3}{5} = \\frac{1}{5}$. Maize gets $\\frac{3}{5} - \\frac{1}{5} = \\frac{2}{5}$.",
-   "topic": "Number and numeration"
+   "topic": "Fractions, decimals and approximations"
   },
   {
    "number": 36,
@@ -476,7 +476,7 @@
    },
    "answer": "D",
    "explanation": "Cost: $\\frac{100}{5} \\times 40 = ₦800$. Sale: $\\frac{100}{20} \\times 120 = ₦600$. Loss $= ₦200$, which is $\\frac{200}{800} \\times 100 = 25\\%$ loss.",
-   "topic": "Commercial arithmetic"
+   "topic": "Percentages"
   },
   {
    "number": 38,
@@ -503,7 +503,7 @@
    },
    "answer": "A",
    "explanation": "From the second equation, $q = 3(2p - 7) = 6p - 21$. Put this in the first: $\\frac{1}{4}p + 18p - 63 = 10$, so $\\frac{73}{4}p = 73$ and $p = 4$.",
-   "topic": "Equations and inequalities"
+   "topic": "Linear equations"
   },
   {
    "number": 40,
@@ -529,7 +529,7 @@
    },
    "answer": "A",
    "explanation": "Room: $3.5 \\times 2.2 = 7.7\\ \\text{m}^2$. The carpet is 0.5 m shorter on each side: $2.5 \\times 1.2 = 3\\ \\text{m}^2$. Margin $= 7.7 - 3 = 4.7\\ \\text{m}^2$.",
-   "topic": "Mensuration",
+   "topic": "Areas",
    "figure": "/practice/waec/mathematics/2015-41.png"
   },
   {
@@ -543,7 +543,7 @@
    },
    "answer": "D",
    "explanation": "The angles of a pentagon add up to $540^\\circ$. So $2k + 3k + 3 \\times 60 = 540$, $5k = 360$ and $k = 72$. The smaller angle is $2k = 144^\\circ$.",
-   "topic": "Plane geometry"
+   "topic": "Triangles and polygons"
   },
   {
    "number": 43,
@@ -569,7 +569,7 @@
    },
    "answer": "B",
    "explanation": "Half the chord is $8\\sqrt{3}$. By Pythagoras, $r^2 = (8\\sqrt{3})^2 + 10^2 = 192 + 100 = 292$, so $r \\approx 17.1$, which is 17 cm.",
-   "topic": "Circle geometry"
+   "topic": "Circles"
   },
   {
    "number": 45,
@@ -582,7 +582,7 @@
    },
    "answer": "D",
    "explanation": "$\\angle YXZ + \\angle YZX = 180^\\circ - 68^\\circ = 112^\\circ$. Half of each: $\\angle OXZ + \\angle OZX = 56^\\circ$. So $\\angle XOZ = 180^\\circ - 56^\\circ = 124^\\circ$.",
-   "topic": "Plane geometry",
+   "topic": "Triangles and polygons",
    "figure": "/practice/waec/mathematics/2015-45.png"
   }
  ]

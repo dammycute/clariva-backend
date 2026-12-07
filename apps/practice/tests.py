@@ -57,6 +57,11 @@ class ImportTest(TestCase):
         self.assertEqual(BankQuestion.objects.count(), 1)
         self.assertEqual(len(report['held']), 2)
 
+    def test_a_topic_outside_the_syllabus_is_held(self):
+        report = import_paper(paper(questions=[question(1, topic='Algebra stuff')]))
+        self.assertEqual(report['published'], 0)
+        self.assertIn('not in the syllabus', BankQuestion.objects.get(number=1).problem)
+
     def test_importing_again_updates_the_same_questions(self):
         import_paper(paper())
         fixed = paper()
@@ -104,6 +109,9 @@ class AccessTest(PracticeBase):
         self.assertEqual(maths['questions'], 8)
         self.assertEqual([y['year'] for y in maths['years']], [2011, 2010])
         self.assertEqual({t['topic'] for t in maths['topics']}, {'Indices', 'Sets'})
+        # Grouped by syllabus section, in syllabus order.
+        self.assertEqual([(s['section'], s['questions'], [t['topic'] for t in s['topics']]) for s in maths['sections']],
+                         [('Number and numeration', 8, ['Indices', 'Sets'])])
         self.assertEqual(maths['mock'], {'questions': 50, 'minutes': 90})
 
     def test_drafts_and_other_centres_questions_are_not_seen(self):
@@ -146,6 +154,12 @@ class PracticeModeTest(PracticeBase):
         res = self.start(mode='topic', topic='Sets', count=2)
         self.assertEqual(len(res.json()['questions']), 2)
         self.assertTrue(all(q['topic'] == 'Sets' for q in res.json()['questions']))
+
+    def test_by_section_picks_from_all_its_topics(self):
+        res = self.start(mode='topic', section='Number and numeration', count=50)
+        self.assertEqual(res.status_code, 201, res.content)
+        self.assertEqual((len(res.json()['questions']), res.json()['topic']), (8, 'Number and numeration'))
+        self.assertEqual(self.start(mode='topic', section='Mensuration').status_code, 400)
 
     def test_nothing_to_practise_is_said_plainly(self):
         res = self.start(mode='year', year=1999)

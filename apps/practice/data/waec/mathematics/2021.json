@@ -15,7 +15,7 @@
    },
    "answer": "C",
    "explanation": "The first three significant figures are 7, 9, 8 and the next figure is 5, so round up: 798 becomes 799. The answer is 0.00799.",
-   "topic": "Number and numeration"
+   "topic": "Fractions, decimals and approximations"
   },
   {
    "number": 2,
@@ -41,7 +41,7 @@
    },
    "answer": "C",
    "explanation": "$32 = 2^5$, so $\\sqrt{2x + 1} = 5$. Square: $2x + 1 = 25$, so $x = 12$.",
-   "topic": "Indices and logarithms"
+   "topic": "Indices"
   },
   {
    "number": 4,
@@ -54,7 +54,7 @@
    },
    "answer": "A",
    "explanation": "$24 = 2^3 \\times 3$. So $\\log_{10} 24 = 3\\log_{10} 2 + \\log_{10} 3 = 3m + n$.",
-   "topic": "Indices and logarithms"
+   "topic": "Logarithms"
   },
   {
    "number": 5,
@@ -67,7 +67,7 @@
    },
    "answer": "D",
    "explanation": "Each term is one more than a square: $1^2 + 1, 2^2 + 1, 3^2 + 1, 4^2 + 1$. So $T_5 = 5^2 + 1 = 26$.",
-   "topic": "Sequences and series"
+   "topic": "Sequence and series"
   },
   {
    "number": 6,
@@ -93,7 +93,7 @@
    },
    "answer": "C",
    "explanation": "Take out 3: $3(2pq + 2qr - ps - rs)$. Group: $2q(p + r) - s(p + r) = (2q - s)(p + r)$. So the answer is $3(2q - s)(p + r)$.",
-   "topic": "Algebraic expressions"
+   "topic": "Expansion and factorisation"
   },
   {
    "number": 8,
@@ -106,7 +106,7 @@
    },
    "answer": "B",
    "explanation": "Sum: $2\\frac{2}{12} + 2\\frac{7}{12} = 4\\frac{9}{12} = 4\\frac{3}{4}$. Then $4\\frac{3}{4} - 3\\frac{1}{4} = 1\\frac{1}{2}$.",
-   "topic": "Number and numeration"
+   "topic": "Fractions, decimals and approximations"
   },
   {
    "number": 9,
@@ -119,7 +119,7 @@
    },
    "answer": "C",
    "explanation": "Joyce is 15. In $t$ years: $15 + t = 2(5 + t)$, so $15 + t = 10 + 2t$ and $t = 5$ years.",
-   "topic": "Equations and inequalities"
+   "topic": "Linear equations"
   },
   {
    "number": 10,
@@ -132,7 +132,7 @@
    },
    "answer": "D",
    "explanation": "Write everything as powers of 2: $2^4 \\times 2^{x+1} = 2^{2x} \\times 2^{3 - 3x}$. So $x + 5 = 3 - x$, giving $2x = -2$ and $x = -1$.",
-   "topic": "Indices and logarithms"
+   "topic": "Indices"
   },
   {
    "number": 11,
@@ -145,7 +145,7 @@
    },
    "answer": "A",
    "explanation": "$302 = 33 \\times 9 + 5$. After 33 full laps the cyclist is back at the start, then rides 5 km more. So the cyclist is 5 km (along the track) from the starting point.",
-   "topic": "Mensuration"
+   "topic": "Lengths and perimeters"
   },
   {
    "number": 12,
@@ -171,7 +171,7 @@
    },
    "answer": "B",
    "explanation": "Add the equations: $10x = 20$, so $x = 2$. Then $8 + 2y = 16$, so $y = 4$. $y - x = 2$.",
-   "topic": "Equations and inequalities"
+   "topic": "Linear equations"
   },
   {
    "number": 14,
@@ -184,7 +184,7 @@
    },
    "answer": "D",
    "explanation": "AB and CD are both perpendicular to BC, so $AB \\parallel CD$. $\\angle ADC = \\angle EDF = 70^\\circ$ (vertically opposite). $t$ and $\\angle ADC$ are co-interior angles, so $t = 180^\\circ - 70^\\circ = 110^\\circ$.",
-   "topic": "Plane geometry",
+   "topic": "Angles",
    "figure": "/practice/waec/mathematics/2021-14.png"
   },
   {
@@ -198,7 +198,7 @@
    },
    "answer": "A",
    "explanation": "The sum is also $(k - 2) \\times 180^\\circ = (2k - 4)$ right angles. So $2k - 4 = 3k - 10$, giving $k = 6$. Each exterior angle is $\\frac{360^\\circ}{6} = 60^\\circ$.",
-   "topic": "Plane geometry"
+   "topic": "Triangles and polygons"
   },
   {
    "number": 16,
@@ -211,7 +211,7 @@
    },
    "answer": "C",
    "explanation": "$x(3u + 2) = 2u - 3$, so $3ux + 2x = 2u - 3$. Collect $u$: $2u - 3ux = 2x + 3$, so $u(2 - 3x) = 2x + 3$ and $u = \\frac{2x + 3}{2 - 3x}$.",
-   "topic": "Algebraic expressions"
+   "topic": "Change of subject of a formula"
   },
   {
    "number": 17,
@@ -224,7 +224,7 @@
    },
    "answer": "A",
    "explanation": "38 kobo in the naira means 38% of the cost. So $0.38C = 22\\,800$ and $C = 60\\,000$, which is ₦60,000.00.",
-   "topic": "Commercial arithmetic"
+   "topic": "Percentages"
   },
   {
    "number": 18,
@@ -237,7 +237,7 @@
    },
    "answer": "B",
    "explanation": "The height of an equilateral triangle of side $s$ is $\\frac{\\sqrt{3}}{2}s$. So $\\frac{\\sqrt{3}}{2}s = 10\\sqrt{3}$ gives $s = 20$ cm, and the perimeter is $3 \\times 20 = 60$ cm.",
-   "topic": "Mensuration"
+   "topic": "Lengths and perimeters"
   },
   {
    "number": 19,
@@ -250,7 +250,7 @@
    },
    "answer": "C",
    "explanation": "LM is opposite $x$, so $\\sin x = \\frac{6}{|LN|} = \\frac{3}{5}$ and $|LN| = 10$ cm. Then $|MN| = \\sqrt{10^2 - 6^2} = 8$ cm. Area $= \\frac{1}{2} \\times 6 \\times 8 = 24\\text{ cm}^2$.",
-   "topic": "Trigonometry"
+   "topic": "Sine, cosine and tangent"
   },
   {
    "number": 20,
@@ -277,7 +277,7 @@
    },
    "answer": "D",
    "explanation": "$(x + 2q)(x - 5q) = x^2 - 5qx + 2qx - 10q^2 = x^2 - 3qx - 10q^2 = 0$.",
-   "topic": "Equations and inequalities"
+   "topic": "Quadratic equations"
   },
   {
    "number": 22,
@@ -290,7 +290,7 @@
    },
    "answer": "C",
    "explanation": "A 3-4-5 triangle gives $\\cos = \\frac{4}{5}$ in size. Between $180^\\circ$ and $270^\\circ$ (third quadrant) cosine is negative, so $\\cos\\theta = -\\frac{4}{5}$.",
-   "topic": "Trigonometry"
+   "topic": "Sine, cosine and tangent"
   },
   {
    "number": 23,
@@ -303,7 +303,7 @@
    },
    "answer": "A",
    "explanation": "$p = 2(x - 2) - 3(x - 3) = 2x - 4 - 3x + 9 = 5 - x$.",
-   "topic": "Algebraic expressions"
+   "topic": "Algebraic fractions"
   },
   {
    "number": 24,
@@ -316,7 +316,7 @@
    },
    "answer": "A",
    "explanation": "The diagonals bisect each other at right angles, so each side is $\\sqrt{6^2 + 2.5^2} = \\sqrt{42.25} = 6.5$ cm. Perimeter $= 4 \\times 6.5 = 26$ cm.",
-   "topic": "Mensuration"
+   "topic": "Lengths and perimeters"
   },
   {
    "number": 25,
@@ -329,7 +329,7 @@
    },
    "answer": "A",
    "explanation": "Triangle XYZ is isosceles with $|XY| = |ZY|$, so $\\angle YXZ = \\angle YZX = \\frac{180^\\circ - 40^\\circ}{2} = 70^\\circ$. Then $\\angle XZT = 180^\\circ - 70^\\circ = 110^\\circ$.",
-   "topic": "Plane geometry",
+   "topic": "Triangles and polygons",
    "figure": "/practice/waec/mathematics/2021-25.png"
   },
   {
@@ -343,7 +343,7 @@
    },
    "answer": "B",
    "explanation": "The volumes are equal: $h^3 = \\frac{1}{3}\\pi r^2 h$. So $r^2 = \\frac{3h^2}{\\pi}$ and $r = \\sqrt{\\frac{3h^2}{\\pi}}$.",
-   "topic": "Mensuration"
+   "topic": "Volumes"
   },
   {
    "number": 27,
@@ -356,7 +356,7 @@
    },
    "answer": "A",
    "explanation": "The exterior angle of a regular polygon must divide $360^\\circ$ exactly. $\\frac{360}{72} = 5$, $\\frac{360}{24} = 15$ and $\\frac{360}{15} = 24$, but $\\frac{360}{66}$ is not a whole number. So $66^\\circ$ is not possible.",
-   "topic": "Plane geometry"
+   "topic": "Triangles and polygons"
   },
   {
    "number": 28,
@@ -369,7 +369,7 @@
    },
    "answer": "C",
    "explanation": "From Q, T is 12 km north and 12 km east. Equal distances north and east give a direction exactly between north and east, so the bearing is $045^\\circ$.",
-   "topic": "Bearings and distances"
+   "topic": "Bearings"
   },
   {
    "number": 29,
@@ -382,7 +382,7 @@
    },
    "answer": "D",
    "explanation": "The angle at the centre is twice the angle at the circumference: $\\angle POR = 144^\\circ$. Since $OR \\parallel PS$, $\\angle OPS$ and $\\angle POR$ are co-interior angles, so $\\angle OPS = 180^\\circ - 144^\\circ = 36^\\circ$.",
-   "topic": "Circle geometry",
+   "topic": "Circles",
    "figure": "/practice/waec/mathematics/2021-29.png"
   },
   {
@@ -396,7 +396,7 @@
    },
    "answer": "C",
    "explanation": "Circle: $\\frac{22}{7} \\times 7^2 = 154\\text{ cm}^2$. Trapezium: $\\frac{1}{2}(10 + 21) \\times 8 = 124\\text{ cm}^2$. Not covered: $154 - 124 = 30\\text{ cm}^2$.",
-   "topic": "Mensuration"
+   "topic": "Areas"
   },
   {
    "number": 31,
@@ -422,7 +422,7 @@
    },
    "answer": "D",
    "explanation": "Distance $= 2x + 3(x + 2) = 5x + 6 = 36$. So $5x = 30$ and $x = 6$ km/h.",
-   "topic": "Equations and inequalities"
+   "topic": "Linear equations"
   },
   {
    "number": 33,
@@ -435,7 +435,7 @@
    },
    "answer": "A",
    "explanation": "The two marked lines are parallel. The line through the $110^\\circ$ angle meets the parallels at $180^\\circ - 110^\\circ = 70^\\circ$, so $y = 70^\\circ$. The line through the $35^\\circ$ angle makes $180^\\circ - 35^\\circ = 145^\\circ$ on the other side, so $x = 145^\\circ$. So $x + y = 215^\\circ$.",
-   "topic": "Plane geometry",
+   "topic": "Angles",
    "figure": "/practice/waec/mathematics/2021-33.png"
   },
   {
@@ -449,7 +449,7 @@
    },
    "answer": "C",
    "explanation": "By the alternate segment theorem, $\\angle NRQ = \\angle PNQ = 64^\\circ$. Triangle RNQ is isosceles with $|RQ| = |RN|$, so $t = \\angle RNQ = \\frac{180^\\circ - 64^\\circ}{2} = 58^\\circ$.",
-   "topic": "Circle geometry",
+   "topic": "Circles",
    "figure": "/practice/waec/mathematics/2021-34.png"
   },
   {
@@ -476,7 +476,7 @@
    },
    "answer": "A",
    "explanation": "Opposite angles of a cyclic quadrilateral add to $180^\\circ$. P and R: $x + (x + y) = 180^\\circ$, so $y = 180^\\circ - 2x$. Q and S: $(2y - 30^\\circ) + x = 180^\\circ$. Substitute: $360^\\circ - 4x - 30^\\circ + x = 180^\\circ$, so $3x = 150^\\circ$ and $x = 50^\\circ$ (and $y = 80^\\circ$).",
-   "topic": "Circle geometry",
+   "topic": "Circles",
    "figure": "/practice/waec/mathematics/2021-36.png"
   },
   {
@@ -490,7 +490,7 @@
    },
    "answer": "A",
    "explanation": "Slant height $l = \\sqrt{8^2 + 11^2} = \\sqrt{185} = 13.601$ cm. Curved surface area $= \\pi r l = \\frac{22}{7} \\times 8 \\times 13.601 = 341.98\\text{ cm}^2$.",
-   "topic": "Mensuration"
+   "topic": "Areas"
   },
   {
    "number": 38,
@@ -503,7 +503,7 @@
    },
    "answer": "B",
    "explanation": "A 3-4-5 triangle gives $\\cos x = \\frac{4}{5}$ and $\\tan x = \\frac{3}{4}$. So $\\frac{3}{4} + \\frac{8}{5} = \\frac{15 + 32}{20} = \\frac{47}{20} = 2\\frac{7}{20}$.",
-   "topic": "Trigonometry"
+   "topic": "Sine, cosine and tangent"
   },
   {
    "number": 39,
@@ -516,7 +516,7 @@
    },
    "answer": "C",
    "explanation": "ABCE is a cyclic quadrilateral, so $\\angle AEC = 180^\\circ - 158^\\circ = 22^\\circ$. EC is a diameter, so $\\angle EAC = 90^\\circ$ and $\\angle ACE = 68^\\circ$. $\\angle ADE$ and $\\angle ACE$ stand on the same arc AE, so $\\angle ADE = 68^\\circ$.",
-   "topic": "Circle geometry",
+   "topic": "Circles",
    "figure": "/practice/waec/mathematics/2021-39.png"
   },
   {
@@ -543,7 +543,7 @@
    },
    "answer": "B",
    "explanation": "$\\frac{-8 + p}{2} = -4$ gives $p = 0$. $\\frac{-12 + q}{2} = -2$ gives $q = 8$. So Y is $(0, 8)$.",
-   "topic": "Coordinate geometry and graphs"
+   "topic": "Coordinate geometry of straight lines"
   },
   {
    "number": 42,
@@ -556,7 +556,7 @@
    },
    "answer": "A",
    "explanation": "Let $a$ adult tickets be sold, so $500 - a$ children. $4.5a + 3(500 - a) = 1987.5$, so $1.5a = 487.5$ and $a = 325$.",
-   "topic": "Equations and inequalities"
+   "topic": "Linear equations"
   },
   {
    "number": 43,
@@ -569,7 +569,7 @@
    },
    "answer": "D",
    "explanation": "\"More than 18\" is $d > 18$ (18 not included). \"Not more than 23\" is $d \\le 23$. Together: $18 < d \\le 23$.",
-   "topic": "Equations and inequalities"
+   "topic": "Linear inequalities"
   },
   {
    "number": 44,
@@ -622,7 +622,7 @@
    },
    "answer": "B",
    "explanation": "He is $63 + 2 = 65$ now, so in 8 years he will be 73. $x + 10 = 73$, so $x = 63$.",
-   "topic": "Equations and inequalities"
+   "topic": "Linear equations"
   },
   {
    "number": 48,
@@ -635,7 +635,7 @@
    },
    "answer": "B",
    "explanation": "Make $y$ the subject: $5y = 3x - 7$, so $y = \\frac{3}{5}x - \\frac{7}{5}$. The gradient is $\\frac{3}{5}$.",
-   "topic": "Coordinate geometry and graphs"
+   "topic": "Coordinate geometry of straight lines"
   },
   {
    "number": 49,
@@ -648,7 +648,7 @@
    },
    "answer": "B",
    "explanation": "It is undefined when the denominator is zero: $x + 1 = 0$, so $x = -1$.",
-   "topic": "Algebraic expressions"
+   "topic": "Algebraic fractions"
   }
  ]
 }

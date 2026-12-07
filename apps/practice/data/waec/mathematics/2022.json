@@ -15,7 +15,7 @@
    },
    "answer": "A",
    "explanation": "$573.06 \\times 184.25 = 105\\,586.3$. To four significant figures, look at the fifth figure (8): round up, giving 105 600.",
-   "topic": "Number and numeration"
+   "topic": "Fractions, decimals and approximations"
   },
   {
    "number": 2,
@@ -67,7 +67,7 @@
    },
    "answer": "B",
    "explanation": "$23 \\equiv 2$ and $54 \\equiv 5 \\pmod 7$. So $23 \\times 54 \\equiv 2 \\times 5 = 10 \\equiv 3 \\pmod 7$.",
-   "topic": "Number and numeration"
+   "topic": "Modular arithmetic"
   },
   {
    "number": 6,
@@ -80,7 +80,7 @@
    },
    "answer": "A",
    "explanation": "$16^{x+1} = 4^{2x+2}$. So $3x = 2x + 2$ and $x = 2$.",
-   "topic": "Indices and logarithms"
+   "topic": "Indices"
   },
   {
    "number": 7,
@@ -93,7 +93,7 @@
    },
    "answer": "B",
    "explanation": "He sold the mats for $8 \\times 15 = 120$. Profit $= 120 - 50 = 70$. Percentage profit $= \\frac{70}{50} \\times 100\\% = 140\\%$.",
-   "topic": "Commercial arithmetic"
+   "topic": "Percentages"
   },
   {
    "number": 8,
@@ -106,7 +106,7 @@
    },
    "answer": "C",
    "explanation": "$a = -6$ and $d = 5$. $T_{17} = a + 16d = -6 + 80 = 74$.",
-   "topic": "Sequences and series"
+   "topic": "Sequence and series"
   },
   {
    "number": 9,
@@ -145,7 +145,7 @@
    },
    "answer": "A",
    "explanation": "There are $6 + 7 + 8 = 21$ parts. The largest share is $\\frac{8}{21} \\times 10\\,500 = 4\\,000$, so D4,000.00.",
-   "topic": "Number and numeration"
+   "topic": "Ratio, proportions and rates"
   },
   {
    "number": 12,
@@ -158,7 +158,7 @@
    },
    "answer": "B",
    "explanation": "Error $= 1.80 - 1.75 = 0.05$ m. Percentage error $= \\frac{0.05}{1.75} \\times 100\\% = \\frac{20}{7}\\% = 2\\frac{6}{7}\\%$.",
-   "topic": "Number and numeration"
+   "topic": "Percentages"
   },
   {
    "number": 13,
@@ -197,7 +197,7 @@
    },
    "answer": "B",
    "explanation": "$p \\Rightarrow q$ is equivalent to its contrapositive $\\sim q \\Rightarrow \\sim p$: if Stephen is not good at Mathematics, then he is not intelligent.",
-   "topic": "Logic"
+   "topic": "Logical reasoning"
   },
   {
    "number": 16,
@@ -210,7 +210,7 @@
    },
    "answer": "C",
    "explanation": "$(x - 2)^2 = x^2 - 4x + 4$. So $p = 4$ (half of 4, squared).",
-   "topic": "Algebraic expressions"
+   "topic": "Expansion and factorisation"
   },
   {
    "number": 17,
@@ -223,7 +223,7 @@
    },
    "answer": "C",
    "explanation": "Over $6x$: $\\frac{6 + 8 - 5}{6x} = \\frac{9}{6x} = \\frac{3}{2x}$. So $\\frac{3}{2x} = -1$ and $x = -\\frac{3}{2}$.",
-   "topic": "Equations and inequalities"
+   "topic": "Linear equations"
   },
   {
    "number": 18,
@@ -236,7 +236,7 @@
    },
    "answer": "B",
    "explanation": "Square: $\\frac{k^2}{m^2} = \\frac{t - p}{r}$. So $t - p = \\frac{k^2 r}{m^2}$ and $t = \\frac{k^2 r}{m^2} + p = \\frac{k^2 r + pm^2}{m^2}$.",
-   "topic": "Algebraic expressions"
+   "topic": "Change of subject of a formula"
   },
   {
    "number": 19,
@@ -249,7 +249,7 @@
    },
    "answer": "D",
    "explanation": "Number of sides $= \\frac{360}{22.5} = 16$.",
-   "topic": "Plane geometry"
+   "topic": "Triangles and polygons"
   },
   {
    "number": 20,
@@ -262,7 +262,7 @@
    },
    "answer": "A",
    "explanation": "Minor arc $= \\frac{150}{360} \\times 2 \\times \\frac{22}{7} \\times 4.2 = \\frac{150}{360} \\times 26.4 = 11$ cm.",
-   "topic": "Mensuration",
+   "topic": "Lengths and perimeters",
    "figure": "/practice/waec/mathematics/2022-20.png"
   },
   {
@@ -276,7 +276,7 @@
    },
    "answer": "D",
    "explanation": "Sector OPSQ is the major sector, with angle $360^\\circ - 150^\\circ = 210^\\circ$. Area $= \\frac{210}{360} \\times \\frac{22}{7} \\times 4.2^2 = \\frac{210}{360} \\times 55.44 = 32.34\\text{ cm}^2$.",
-   "topic": "Mensuration",
+   "topic": "Areas",
    "figure": "/practice/waec/mathematics/2022-21.png"
   },
   {
@@ -290,7 +290,7 @@
    },
    "answer": "C",
    "explanation": "Height $= 6 \\sin 53^\\circ = 6 \\times 0.7986 = 4.792$ m.",
-   "topic": "Trigonometry"
+   "topic": "Sine, cosine and tangent"
   },
   {
    "number": 23,
@@ -303,7 +303,7 @@
    },
    "answer": "D",
    "explanation": "One end: $\\pi r^2 = \\frac{22}{7} \\times 12.25 = 38.5$. Curved side: $2\\pi rh = 2 \\times \\frac{22}{7} \\times 3.5 \\times 8 = 176$. Total $= 214.5\\text{ cm}^2$.",
-   "topic": "Mensuration"
+   "topic": "Areas"
   },
   {
    "number": 24,
@@ -316,7 +316,7 @@
    },
    "answer": "B",
    "explanation": "In triangle WZY: $|WY| = \\sqrt{4^2 + 3^2} = 5$ cm. In triangle WYX: $|WX| = \\sqrt{5^2 + 12^2} = 13$ cm. Perimeter $= 4 + 3 + 12 + 13 = 32$ cm.",
-   "topic": "Mensuration",
+   "topic": "Lengths and perimeters",
    "figure": "/practice/waec/mathematics/2022-24.png"
   },
   {
@@ -330,7 +330,7 @@
    },
    "answer": "B",
    "explanation": "$2(10 + w) = 28$, so $w = 4$ cm. Area $= 10 \\times 4 = 40\\text{ cm}^2$.",
-   "topic": "Mensuration"
+   "topic": "Areas"
   },
   {
    "number": 26,
@@ -343,7 +343,7 @@
    },
    "answer": "B",
    "explanation": "Above his eyes the tree rises $12 - 1.4 = 10.6$ m. $\\tan\\theta = \\frac{10.6}{10} = 1.06$, so $\\theta = 46.7^\\circ \\approx 47^\\circ$.",
-   "topic": "Trigonometry"
+   "topic": "Angles of elevation and depression"
   },
   {
    "number": 27,
@@ -356,7 +356,7 @@
    },
    "answer": "C",
    "explanation": "$\\sin A = \\cos B$ when $A + B = 90^\\circ$. So $5x - 28 + 3x - 50 = 90$, giving $8x = 168$ and $x = 21$.",
-   "topic": "Trigonometry"
+   "topic": "Sine, cosine and tangent"
   },
   {
    "number": 28,
@@ -369,7 +369,7 @@
    },
    "answer": "C",
    "explanation": "ON = OS (radii), so triangle NOS is isosceles: $\\angle OSN = \\frac{180^\\circ - 108^\\circ}{2} = 36^\\circ$.",
-   "topic": "Circle geometry",
+   "topic": "Circles",
    "figure": "/practice/waec/mathematics/2022-28.png"
   },
   {
@@ -409,7 +409,7 @@
    },
    "answer": "B",
    "explanation": "$2 - 18m^2 = 2(1 - 9m^2) = 2(1 - 3m)(1 + 3m)$. Cancel $(1 + 3m)$: $2(1 - 3m)$.",
-   "topic": "Algebraic expressions"
+   "topic": "Algebraic fractions"
   },
   {
    "number": 33,
@@ -422,7 +422,7 @@
    },
    "answer": "B",
    "explanation": "Angles on the straight line at M: $\\angle NMR = 180^\\circ - 141^\\circ = 39^\\circ$. $\\angle QNR$ is an exterior angle of triangle MNR, so it equals the sum of the two opposite interior angles: $39^\\circ + 41^\\circ = 80^\\circ$.",
-   "topic": "Circle geometry",
+   "topic": "Circles",
    "figure": "/practice/waec/mathematics/2022-33.png"
   },
   {
@@ -436,7 +436,7 @@
    },
    "answer": "B",
    "explanation": "Multiply by 12: $3(y + 2) - 4(y - 1) > 12$, so $3y + 6 - 4y + 4 > 12$. That is $-y > 2$, so $y < -2$ (the sign flips when dividing by âˆ’1).",
-   "topic": "Equations and inequalities"
+   "topic": "Linear inequalities"
   },
   {
    "number": 35,
@@ -475,7 +475,7 @@
    },
    "answer": "D",
    "explanation": "Volume $= \\frac{4}{3} \\times \\frac{22}{7} \\times 3^3 = \\frac{4 \\times 22 \\times 27}{21} = 113.14\\text{ cm}^3$.",
-   "topic": "Mensuration"
+   "topic": "Volumes"
   },
   {
    "number": 38,
@@ -488,7 +488,7 @@
    },
    "answer": "C",
    "explanation": "$\\frac{1}{2}(9 + 12)h = 105$, so $10.5h = 105$ and $h = 10$ cm.",
-   "topic": "Mensuration"
+   "topic": "Areas"
   },
   {
    "number": 39,
@@ -501,7 +501,7 @@
    },
    "answer": "D",
    "explanation": "Volume $= \\frac{1}{3}\\pi r^2 h = \\frac{1}{3} \\times \\frac{22}{7} \\times 12.25 \\times 12 = 154\\text{ cm}^3$.",
-   "topic": "Mensuration"
+   "topic": "Volumes"
   },
   {
    "number": 40,
@@ -527,7 +527,7 @@
    },
    "answer": "B",
    "explanation": "Length $= \\frac{27}{8} \\div \\frac{3}{4} = \\frac{27}{8} \\times \\frac{4}{3} = \\frac{9}{2} = 4\\frac{1}{2}$ cm.",
-   "topic": "Mensuration"
+   "topic": "Lengths and perimeters"
   },
   {
    "number": 42,
@@ -553,7 +553,7 @@
    },
    "answer": "A",
    "explanation": "$16 = -4m - 4$, so $-4m = 20$ and $m = -5$.",
-   "topic": "Coordinate geometry and graphs"
+   "topic": "Coordinate geometry of straight lines"
   },
   {
    "number": 44,
@@ -566,7 +566,7 @@
    },
    "answer": "C",
    "explanation": "Equations with the same roots (and the same $x^2$ and constant terms) are the same equation, so $p = -5$. (The roots are 2 and 3.)",
-   "topic": "Equations and inequalities"
+   "topic": "Quadratic equations"
   },
   {
    "number": 45,
@@ -579,7 +579,7 @@
    },
    "answer": "C",
    "explanation": "Selling price $= 85\\%$ of cost price. So SP : CP $= 85 : 100 = 17 : 20$.",
-   "topic": "Commercial arithmetic"
+   "topic": "Percentages"
   },
   {
    "number": 46,
@@ -592,7 +592,7 @@
    },
    "answer": "B",
    "explanation": "$\\log_3 27 = 3$ since $3^3 = 27$. So $2x + 1 = 3$ and $x = 1$.",
-   "topic": "Indices and logarithms"
+   "topic": "Logarithms"
   },
   {
    "number": 47,
@@ -605,7 +605,7 @@
    },
    "answer": "C",
    "explanation": "$6x^2 - 5x + 1 = 0$, so $(2x - 1)(3x - 1) = 0$. $x = \\frac{1}{2}$ or $x = \\frac{1}{3}$.",
-   "topic": "Equations and inequalities"
+   "topic": "Quadratic equations"
   }
  ]
 }

@@ -15,6 +15,7 @@ import json
 from django.db import transaction
 
 from .models import EXAMS, LETTERS, BankQuestion
+from .syllabus import topics_of
 
 SUBJECTS = {
     'Mathematics', 'Further Mathematics', 'English Language', 'Use of English', 'Physics', 'Chemistry',
@@ -36,6 +37,9 @@ def problems_of(item, exam, subject, seen):
         found.append('question number used twice')
     if not str(item.get('text') or '').strip():
         found.append('no question text')
+    syllabus = topics_of(exam, subject)
+    if syllabus and item.get('topic') not in syllabus:
+        found.append(f'topic {item.get("topic")!r} is not in the syllabus')
     options = item.get('options') or {}
     if len(options) < 2 or any(k not in LETTERS or not str(v).strip() for k, v in options.items()):
         found.append('options must be A to E, at least two, none empty')

@@ -15,7 +15,7 @@
    },
    "answer": "C",
    "explanation": "The first significant figure is 4, the second is 0, and the next figure is 7, so round the 0 up to 1: 0.000041.",
-   "topic": "Number and numeration"
+   "topic": "Fractions, decimals and approximations"
   },
   {
    "number": 2,
@@ -41,7 +41,7 @@
    },
    "answer": "B",
    "explanation": "Top: $\\frac{13}{4} \\times \\frac{8}{5} = \\frac{26}{5}$. Bottom: $11\\frac{1}{3} - 5\\frac{1}{3} = 6$. So the value is $\\frac{26}{5} \\div 6 = \\frac{26}{30} = \\frac{13}{15}$.",
-   "topic": "Number and numeration"
+   "topic": "Fractions, decimals and approximations"
   },
   {
    "number": 4,
@@ -54,7 +54,7 @@
    },
    "answer": "C",
    "explanation": "Make Ola the same in both ratios: Tunde : Ola $= 1 : 2 = 2 : 4$, and Ola : Musa $= 4 : 5$. So Tunde : Musa $= 2 : 5$.",
-   "topic": "Number and numeration"
+   "topic": "Ratio, proportions and rates"
   },
   {
    "number": 5,
@@ -80,7 +80,7 @@
    },
    "answer": "C",
    "explanation": "$\\log 35 = \\log 7 + \\log 5$, and $\\log 5 = \\log \\frac{10}{2} = 1 - \\log 2$. So $\\log 35 = a + 1 - b = a - b + 1$.",
-   "topic": "Indices and logarithms"
+   "topic": "Logarithms"
   },
   {
    "number": 7,
@@ -106,7 +106,7 @@
    },
    "answer": "B",
    "explanation": "$\\frac{1}{5x} + \\frac{5}{5x} = \\frac{6}{5x} = 3$. So $15x = 6$ and $x = \\frac{2}{5}$.",
-   "topic": "Equations and inequalities"
+   "topic": "Linear equations"
   },
   {
    "number": 9,
@@ -119,7 +119,7 @@
    },
    "answer": "C",
    "explanation": "Let a girl's share be $g$. Then $5(g + 20) + 4g = 18\\,100$, so $9g = 18\\,000$ and $g = 2\\,000$. A boy gets ₦2,020.00.",
-   "topic": "Equations and inequalities"
+   "topic": "Linear equations"
   },
   {
    "number": 10,
@@ -132,7 +132,7 @@
    },
    "answer": "C",
    "explanation": "Find two numbers that multiply to $7 \\times (-10) = -70$ and add to 33: 35 and −2. So $7x^2 + 35x - 2x - 10 = 7x(x + 5) - 2(x + 5) = (7x - 2)(x + 5)$.",
-   "topic": "Algebraic expressions"
+   "topic": "Expansion and factorisation"
   },
   {
    "number": 11,
@@ -145,7 +145,7 @@
    },
    "answer": "A",
    "explanation": "Multiply through by $\\frac{4}{3}$: $-\\frac{1}{3} < 3x - 2 < \\frac{2}{3}$. Add 2: $\\frac{5}{3} < 3x < \\frac{8}{3}$. Divide by 3: $\\frac{5}{9} < x < \\frac{8}{9}$.",
-   "topic": "Equations and inequalities"
+   "topic": "Linear inequalities"
   },
   {
    "number": 12,
@@ -171,7 +171,7 @@
    },
    "answer": "B",
    "explanation": "$\\frac{\\theta}{360} \\times 2 \\times \\frac{22}{7} \\times 7.5 = 7.5$. So $\\theta = \\frac{360 \\times 7}{44} = 57.3^\\circ \\approx 57^\\circ$.",
-   "topic": "Mensuration"
+   "topic": "Lengths and perimeters"
   },
   {
    "number": 14,
@@ -184,7 +184,7 @@
    },
    "answer": "A",
    "explanation": "In 4 seconds the volume is $160\\pi\\text{ cm}^3$. Volume $= \\pi r^2 h = 16\\pi h$. So $16\\pi h = 160\\pi$ and $h = 10$ cm.",
-   "topic": "Mensuration"
+   "topic": "Areas"
   },
   {
    "number": 15,
@@ -197,7 +197,7 @@
    },
    "answer": "A",
    "explanation": "Full volume $= 13 \\times 10 \\times 70 = 9\\,100\\text{ cm}^3$. Half is $4\\,550\\text{ cm}^3$. Since $1000\\text{ cm}^3 = 1$ litre, that is 4.55 litres.",
-   "topic": "Mensuration"
+   "topic": "Volumes"
   },
   {
    "number": 16,
@@ -210,7 +210,7 @@
    },
    "answer": "B",
    "explanation": "Total surface area $=$ curved part $+$ flat circle $= 2\\pi r^2 + \\pi r^2 = 3\\pi r^2$. Volume $= \\frac{2}{3}\\pi r^3$. So $3\\pi r^2 = \\frac{2}{3}\\pi r^3$, giving $r = \\frac{9}{2} = 4.5$ cm.",
-   "topic": "Mensuration"
+   "topic": "Volumes"
   },
   {
    "number": 17,
@@ -223,7 +223,7 @@
    },
    "answer": "C",
    "explanation": "In a parallelogram, opposite angles are equal. It is the adjacent (neighbouring) angles that are supplementary.",
-   "topic": "Plane geometry"
+   "topic": "Triangles and polygons"
   },
   {
    "number": 18,
@@ -236,7 +236,7 @@
    },
    "answer": "A",
    "explanation": "Gradient $= \\frac{-2 - 1}{2 - (-1)} = \\frac{-3}{3} = -1$.",
-   "topic": "Coordinate geometry and graphs"
+   "topic": "Coordinate geometry of straight lines"
   },
   {
    "number": 19,
@@ -249,7 +249,7 @@
    },
    "answer": "D",
    "explanation": "Both points have $x = 2$, so the line is vertical. The length is $5 - 3 = 2$ units.",
-   "topic": "Coordinate geometry and graphs"
+   "topic": "Coordinate geometry of straight lines"
   },
   {
    "number": 20,
@@ -262,7 +262,7 @@
    },
    "answer": "B",
    "explanation": "$320^\\circ$ is between west ($270^\\circ$) and north ($360^\\circ$). It is $360^\\circ - 320^\\circ = 40^\\circ$ west of north: N $40^\\circ$ W.",
-   "topic": "Bearings and distances"
+   "topic": "Bearings"
   },
   {
    "number": 21,
@@ -275,7 +275,7 @@
    },
    "answer": "C",
    "explanation": "$\\tan 60^\\circ = \\frac{\\sin 60^\\circ}{\\cos 60^\\circ} = \\sqrt{3}$ and $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$. So the fraction is $\\frac{\\sqrt{3} - 1}{1 - \\frac{1}{\\sqrt{3}}} = \\frac{\\sqrt{3} - 1}{\\frac{\\sqrt{3} - 1}{\\sqrt{3}}} = \\sqrt{3}$.",
-   "topic": "Trigonometry"
+   "topic": "Sine, cosine and tangent"
   },
   {
    "number": 22,
@@ -327,7 +327,7 @@
    },
    "answer": "C",
    "explanation": "Exterior angles add to $360^\\circ$. The rest is $360^\\circ - 130^\\circ = 230^\\circ$, which is $230 \\div 46 = 5$ angles. So there are $3 + 5 = 8$ sides: an octagon.",
-   "topic": "Plane geometry"
+   "topic": "Triangles and polygons"
   },
   {
    "number": 26,
@@ -340,7 +340,7 @@
    },
    "answer": "D",
    "explanation": "Top: $a^2b^2(b^2 - a^2) = a^2b^2(b - a)(b + a)$. Divide by $ab(a + b)$: $ab(b - a) = ab^2 - a^2b$.",
-   "topic": "Algebraic expressions"
+   "topic": "Algebraic fractions"
   },
   {
    "number": 27,
@@ -353,7 +353,7 @@
    },
    "answer": "A",
    "explanation": "Write the terms over 15: $\\frac{10}{15}, \\frac{7}{15}, \\frac{4}{15}$. The common difference is $-\\frac{3}{15}$. So $T_6 = \\frac{10}{15} + 5 \\times \\left(-\\frac{3}{15}\\right) = -\\frac{5}{15} = -\\frac{1}{3}$.",
-   "topic": "Sequences and series"
+   "topic": "Sequence and series"
   },
   {
    "number": 28,
@@ -366,7 +366,7 @@
    },
    "answer": "B",
    "explanation": "The factors are $(2x + 1)$ and $(3x - 2)$. Multiply: $6x^2 - 4x + 3x - 2 = 6x^2 - x - 2$.",
-   "topic": "Equations and inequalities"
+   "topic": "Quadratic equations"
   },
   {
    "number": 29,
@@ -379,7 +379,7 @@
    },
    "answer": "D",
    "explanation": "Square both sides: $d^2 = \\frac{6}{x} - \\frac{y}{2}$. So $\\frac{6}{x} = d^2 + \\frac{y}{2} = \\frac{2d^2 + y}{2}$. Flip both sides: $x = \\frac{12}{2d^2 + y}$.",
-   "topic": "Algebraic expressions"
+   "topic": "Change of subject of a formula"
   },
   {
    "number": 30,
@@ -392,7 +392,7 @@
    },
    "answer": "D",
    "explanation": "\"It is raining\" is $q$. \"It is cold\" means it is not hot, which is $\\sim p$. \"If and only if\" is $\\Leftrightarrow$. So the statement is $q \\Leftrightarrow \\sim p$.",
-   "topic": "Logic"
+   "topic": "Logical reasoning"
   },
   {
    "number": 31,
@@ -405,7 +405,7 @@
    },
    "answer": "A",
    "explanation": "$2^x = \\frac{1}{t}$. So $2^{x+1} = 2 \\times 2^x = \\frac{2}{t}$.",
-   "topic": "Indices and logarithms"
+   "topic": "Indices"
   },
   {
    "number": 32,
@@ -431,7 +431,7 @@
    },
    "answer": "D",
    "explanation": "In 5 years the interest is $5 \\times 2.5\\% = 12.5\\%$ of $P$, so $0.125P = 500$ and $P = 4\\,000$. In 6 years the interest is $15\\%$ of 4,000 = 600. Amount $= 4\\,000 + 600 =$ ₦4,600.00.",
-   "topic": "Commercial arithmetic"
+   "topic": "Percentages"
   },
   {
    "number": 34,
@@ -456,7 +456,7 @@
    },
    "answer": "D",
    "explanation": "The outer radius is $4 + 2.5 = 6.5$ m. Path area $= \\pi(6.5^2 - 4^2) = \\frac{22}{7} \\times (42.25 - 16) = \\frac{22}{7} \\times 26.25 = 82.50\\text{ m}^2$.",
-   "topic": "Mensuration"
+   "topic": "Areas"
   },
   {
    "number": 36,
@@ -469,7 +469,7 @@
    },
    "answer": "C",
    "explanation": "From Fig. 2, the only number that gives 1 when multiplied by 3 is 2 ($2 \\otimes 3 = 6 = 1$). So $n \\oplus 4 = 2$. From Fig. 1, $3 \\oplus 4 = 7 = 2$, so $n = 3$.",
-   "topic": "Number and numeration",
+   "topic": "Modular arithmetic",
    "figure": "/practice/waec/mathematics/2017-36.png",
    "check": "The equation is cut off in the PDF (\"solve the equation (n ⊕ 4)\"). Rebuilt as (n ⊕ 4) ⊗ 3 = 1, which gives the key answer 3. Confirm against the original paper."
   },
@@ -484,7 +484,7 @@
    },
    "answer": "B",
    "explanation": "In triangle RST, $\\angle SRT = 180^\\circ - 46^\\circ - 29^\\circ = 105^\\circ$. This is an obtuse angle at the circumference, so the reflex angle SOT is $2 \\times 105^\\circ = 210^\\circ$ and the angle SOT inside triangle SOT is $360^\\circ - 210^\\circ = 150^\\circ$. Triangle SOT is isosceles (OS = OT are radii), so $\\angle STO = \\frac{180^\\circ - 150^\\circ}{2} = 15^\\circ$.",
-   "topic": "Circle geometry",
+   "topic": "Circles",
    "figure": "/practice/waec/mathematics/2017-37.png"
   },
   {
@@ -498,7 +498,7 @@
    },
    "answer": "B",
    "explanation": "Let $\\angle POX = \\angle POQ = a$ and $\\angle QOR = \\angle ROY = b$. Angles on a straight line: $2a + 2b = 180^\\circ$, so $a + b = 90^\\circ$.",
-   "topic": "Plane geometry",
+   "topic": "Angles",
    "figure": "/practice/waec/mathematics/2017-38.png"
   },
   {
@@ -512,7 +512,7 @@
    },
    "answer": "B",
    "explanation": "$\\angle ZXW = \\angle ZYW = 33^\\circ$ (angles in the same segment). WX is a diameter, so $\\angle WZX = 90^\\circ$. In triangle WZX: $\\angle ZWX = 180^\\circ - 90^\\circ - 33^\\circ = 57^\\circ$.",
-   "topic": "Circle geometry",
+   "topic": "Circles",
    "figure": "/practice/waec/mathematics/2017-39.png"
   },
   {
@@ -526,7 +526,7 @@
    },
    "answer": "B",
    "explanation": "QR is a diameter, so the tangent PQ makes $90^\\circ$ with it: $\\angle PQS = 90^\\circ - 33^\\circ = 57^\\circ$. Tangents from P are equal, so triangle PQS is isosceles and $m = \\angle PSQ = 57^\\circ$. Then $n = 180^\\circ - 57^\\circ - 57^\\circ = 66^\\circ$. So $m + n = 123^\\circ$.",
-   "topic": "Circle geometry",
+   "topic": "Circles",
    "figure": "/practice/waec/mathematics/2017-40.png"
   },
   {
@@ -579,7 +579,7 @@
    },
    "answer": "B",
    "explanation": "$\\angle PQR = \\angle RTS = 50^\\circ$ (alternate angles, since $NQ \\parallel TS$). $\\angle PRQ = 180^\\circ - 100^\\circ = 80^\\circ$ (angles on a straight line). In triangle PQR, $\\angle QPR = 180^\\circ - 50^\\circ - 80^\\circ = 50^\\circ$. So $\\angle NPR = 180^\\circ - 50^\\circ = 130^\\circ$.",
-   "topic": "Plane geometry",
+   "topic": "Angles and intercepts on parallel lines",
    "figure": "/practice/waec/mathematics/2017-44.png"
   },
   {
@@ -593,7 +593,7 @@
    },
    "answer": "C",
    "explanation": "$\\tan\\theta = \\frac{\\text{height}}{\\text{horizontal distance}} = \\frac{100}{80} = 1.25$. So $\\theta = 51.34^\\circ$.",
-   "topic": "Trigonometry"
+   "topic": "Angles of elevation and depression"
   },
   {
    "number": 46,
@@ -606,7 +606,7 @@
    },
    "answer": "D",
    "explanation": "For a square of side $s$, the diagonal is $s\\sqrt{2}$. So $s = \\frac{60}{\\sqrt{2}} = 30\\sqrt{2}$ cm, and the perimeter is $4 \\times 30\\sqrt{2} = 120\\sqrt{2}$ cm.",
-   "topic": "Mensuration"
+   "topic": "Lengths and perimeters"
   },
   {
    "number": 47,
@@ -619,7 +619,7 @@
    },
    "answer": "C",
    "explanation": "The exterior angle $2x$ equals the sum of the two opposite interior angles: $2x = 68^\\circ + x$, so $x = 68^\\circ$. Then $m = 180^\\circ - 2x = 180^\\circ - 136^\\circ = 44^\\circ$.",
-   "topic": "Plane geometry",
+   "topic": "Angles",
    "figure": "/practice/waec/mathematics/2017-47.png"
   },
   {
@@ -633,7 +633,7 @@
    },
    "answer": "B",
    "explanation": "The minimum value is the $y$-value of the lowest point of the curve. The lowest point is at about $x = 0.5$, and reading across to the $y$-axis gives about $-2.1$.",
-   "topic": "Coordinate geometry and graphs",
+   "topic": "Graphs of linear and quadratic functions",
    "figure": "/practice/waec/mathematics/2017-48.png"
   },
   {
@@ -647,7 +647,7 @@
    },
    "answer": "B",
    "explanation": "RP is a diameter, so $\\angle RSP = 90^\\circ$ and $\\angle SPR = 66^\\circ$. By the alternate segment theorem, $\\angle PST = \\angle PRS = 24^\\circ$. $\\angle SPT = 180^\\circ - 66^\\circ = 114^\\circ$. In triangle SPT: $\\angle STR = 180^\\circ - 114^\\circ - 24^\\circ = 42^\\circ$.",
-   "topic": "Circle geometry",
+   "topic": "Circles",
    "figure": "/practice/waec/mathematics/2017-49.png"
   }
  ]

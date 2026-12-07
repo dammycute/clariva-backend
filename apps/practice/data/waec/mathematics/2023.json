@@ -15,7 +15,7 @@
    },
    "answer": "D",
    "explanation": "The angle at the centre is twice the angle at the circumference: $\\angle SOR = 56^\\circ$. OS = OR (radii), so $\\angle ORS = \\frac{180^\\circ - 56^\\circ}{2} = 62^\\circ$.",
-   "topic": "Circle geometry",
+   "topic": "Circles",
    "figure": "/practice/waec/mathematics/2023-1.png"
   },
   {
@@ -29,7 +29,7 @@
    },
    "answer": "A",
    "explanation": "$\\sqrt[3]{x - 3} = 3$. Cube both sides: $x - 3 = 27$, so $x = 30$.",
-   "topic": "Equations and inequalities"
+   "topic": "Linear equations"
   },
   {
    "number": 3,
@@ -42,7 +42,7 @@
    },
    "answer": "A",
    "explanation": "Area $= \\frac{115}{360} \\times \\frac{22}{7} \\times 3.4^2 = \\frac{115}{360} \\times 36.33 = 11.6\\text{ cm}^2$.",
-   "topic": "Mensuration"
+   "topic": "Areas"
   },
   {
    "number": 4,
@@ -68,7 +68,7 @@
    },
    "answer": "C",
    "explanation": "Let Adu be $a$, so Mr Manu is $4a$. Seven years ago: $(a - 7) + (4a - 7) = 76$, so $5a = 90$ and $a = 18$ years.",
-   "topic": "Equations and inequalities"
+   "topic": "Linear equations"
   },
   {
    "number": 6,
@@ -81,7 +81,7 @@
    },
    "answer": "B",
    "explanation": "$\\tan 50^\\circ = \\frac{124}{d}$, so $d = \\frac{124}{1.1918} = 104.05$ m.",
-   "topic": "Trigonometry"
+   "topic": "Angles of elevation and depression"
   },
   {
    "number": 7,
@@ -94,7 +94,7 @@
    },
    "answer": "C",
    "explanation": "Sum $= 36$ and difference $= 6$. Adding: twice the larger is 42, so the numbers are 21 and 15.",
-   "topic": "Equations and inequalities"
+   "topic": "Linear equations"
   },
   {
    "number": 8,
@@ -107,7 +107,7 @@
    },
    "answer": "D",
    "explanation": "$\\angle MNR = 124^\\circ$ stands on the major arc MR, so the reflex angle MOR is $248^\\circ$ and the angle MOR inside OMNR is $360^\\circ - 248^\\circ = 112^\\circ$. The angles of quadrilateral OMNR add to $360^\\circ$: $\\angle OMN = 360^\\circ - 124^\\circ - 48^\\circ - 112^\\circ = 76^\\circ$.",
-   "topic": "Circle geometry",
+   "topic": "Circles",
    "figure": "/practice/waec/mathematics/2023-8.png"
   },
   {
@@ -134,7 +134,7 @@
    },
    "answer": "B",
    "explanation": "It is undefined when the denominator is zero: $10x^2 - 13x - 3 = (5x + 1)(2x - 3) = 0$. So $x = -\\frac{1}{5}$ or $x = \\frac{3}{2}$.",
-   "topic": "Algebraic expressions"
+   "topic": "Algebraic fractions"
   },
   {
    "number": 11,
@@ -160,7 +160,7 @@
    },
    "answer": "D",
    "explanation": "Top: $4.314 \\times 0.000056 = 0.00024158$. Divide by 0.0067: $0.03606$. To three decimal places: 0.036.",
-   "topic": "Number and numeration"
+   "topic": "Fractions, decimals and approximations"
   },
   {
    "number": 13,
@@ -173,7 +173,7 @@
    },
    "answer": "D",
    "explanation": "Interior + exterior $= 180^\\circ$, so $7 \\times \\text{exterior} = 180^\\circ$. Number of sides $= \\frac{360}{180/7} = 14$.",
-   "topic": "Plane geometry"
+   "topic": "Triangles and polygons"
   },
   {
    "number": 14,
@@ -186,7 +186,7 @@
    },
    "answer": "B",
    "explanation": "Left side: $2^{4x}$. Right side: $2^{10/5} = 2^2$. So $4x = 2$ and $x = \\frac{1}{2}$.",
-   "topic": "Indices and logarithms"
+   "topic": "Indices"
   },
   {
    "number": 15,
@@ -199,7 +199,7 @@
    },
    "answer": "B",
    "explanation": "$3m^2 - 2m - 65 = (m - 5)(3m + 13) = 0$. So $m = 5$ or $m = -\\frac{13}{3}$. Check: $3 \\times 25 - 10 - 65 = 0$.",
-   "topic": "Equations and inequalities"
+   "topic": "Quadratic equations"
   },
   {
    "number": 16,
@@ -212,7 +212,7 @@
    },
    "answer": "A",
    "explanation": "The measurement is 5% too small, so it is 95% of the actual height. Actual $= \\frac{5.98}{0.95} = 6.29$ m.",
-   "topic": "Number and numeration"
+   "topic": "Percentages"
   },
   {
    "number": 17,
@@ -225,7 +225,7 @@
    },
    "answer": "A",
    "explanation": "Total surface area $= 2\\pi r(r + h) = 2 \\times \\frac{22}{7} \\times 8 \\times 22 = \\frac{7744}{7} = 1106.29\\text{ cm}^2$.",
-   "topic": "Mensuration"
+   "topic": "Areas"
   },
   {
    "number": 18,
@@ -238,7 +238,7 @@
    },
    "answer": "C",
    "explanation": "$\\cos A = \\sin B$ when $A + B = 90^\\circ$. So $a + 14 + 4a + 6 = 90$, giving $5a = 70$ and $a = 14$.",
-   "topic": "Trigonometry"
+   "topic": "Sine, cosine and tangent"
   },
   {
    "number": 19,
@@ -251,7 +251,7 @@
    },
    "answer": "D",
    "explanation": "Volume $= \\frac{4}{3}\\pi r^3 = \\frac{4}{3}\\pi \\times 27 = 36\\pi\\text{ cm}^3$.",
-   "topic": "Mensuration"
+   "topic": "Volumes"
   },
   {
    "number": 20,
@@ -264,7 +264,7 @@
    },
    "answer": "B",
    "explanation": "$m : n = \\frac{7}{3} : \\frac{6}{5} = 35 : 18$ and $n : q = \\frac{3}{2} : \\frac{4}{3} = 9 : 8 = 18 : 16$. So $m : q = 35 : 16$, and $q : m = 16 : 35$.",
-   "topic": "Number and numeration"
+   "topic": "Ratio, proportions and rates"
   },
   {
    "number": 21,
@@ -277,7 +277,7 @@
    },
    "answer": "C",
    "explanation": "$3yz = ax^3 - b$, so $ax^3 = 3yz + b$ and $x^3 = \\frac{3yz + b}{a}$. Take the cube root: $x = \\sqrt[3]{\\frac{3yz + b}{a}}$.",
-   "topic": "Algebraic expressions"
+   "topic": "Change of subject of a formula"
   },
   {
    "number": 22,
@@ -290,7 +290,7 @@
    },
    "answer": "C",
    "explanation": "200 litres $= 200\\,000\\text{ cm}^3$. The base area is $\\frac{22}{7} \\times 70^2 = 15\\,400\\text{ cm}^2$. Height $= \\frac{200\\,000}{15\\,400} = 12.99 \\approx 13$ cm.",
-   "topic": "Mensuration"
+   "topic": "Volumes"
   },
   {
    "number": 23,
@@ -329,7 +329,7 @@
    },
    "answer": "C",
    "explanation": "S$35^\\circ$E is a bearing of $180^\\circ - 35^\\circ = 145^\\circ$. Turning $90^\\circ$ anticlockwise gives $145^\\circ - 90^\\circ = 55^\\circ$, which is N$55^\\circ$E.",
-   "topic": "Bearings and distances"
+   "topic": "Bearings"
   },
   {
    "number": 26,
@@ -342,7 +342,7 @@
    },
    "answer": "C",
    "explanation": "Gradient $= \\frac{9 - 4}{-3 - 7} = -\\frac{1}{2}$. Through $(6, -13)$: $y + 13 = -\\frac{1}{2}(x - 6)$, so $y = -\\frac{1}{2}x + 3 - 13 = -\\frac{1}{2}x - 10$.",
-   "topic": "Coordinate geometry and graphs"
+   "topic": "Coordinate geometry of straight lines"
   },
   {
    "number": 27,
@@ -368,7 +368,7 @@
    },
    "answer": "B",
    "explanation": "$x^2 - 2x - 8 = 0$, so $(x - 4)(x + 2) = 0$ and the roots are 4 and −2. $p + q = 2$.",
-   "topic": "Equations and inequalities"
+   "topic": "Quadratic equations"
   },
   {
    "number": 29,
@@ -423,7 +423,7 @@
    },
    "answer": "B",
    "explanation": "Difference of two squares: $(x + (y + z))(x - (y + z)) = (x + y + z)(x - y - z)$.",
-   "topic": "Algebraic expressions"
+   "topic": "Expansion and factorisation"
   },
   {
    "number": 33,
@@ -436,7 +436,7 @@
    },
    "answer": "D",
    "explanation": "The height cuts the base in half, making a right triangle with hypotenuse 2 cm and base 1 cm. $h = \\sqrt{2^2 - 1^2} = \\sqrt{3}$ cm.",
-   "topic": "Mensuration",
+   "topic": "Lengths and perimeters",
    "figure": "/practice/waec/mathematics/2023-33.png"
   },
   {
@@ -450,7 +450,7 @@
    },
    "answer": "A",
    "explanation": "Above her eye the building rises $58 - 2 = 56$ m. $\\tan\\theta = \\frac{56}{110} = 0.509$, so $\\theta \\approx 27^\\circ$.",
-   "topic": "Trigonometry"
+   "topic": "Angles of elevation and depression"
   },
   {
    "number": 35,
@@ -463,7 +463,7 @@
    },
    "answer": "C",
    "explanation": "\"If $p$, then $q$\" is written $p \\Rightarrow q$.",
-   "topic": "Logic"
+   "topic": "Logical reasoning"
   },
   {
    "number": 36,
@@ -476,7 +476,7 @@
    },
    "answer": "B",
    "explanation": "Squared side lengths: from $(1, -3)$ to $(6, 2)$: $25 + 25 = 50$; from $(6, 2)$ to $(0, 4)$: $36 + 4 = 40$; from $(0, 4)$ to $(1, -3)$: $1 + 49 = 50$. Two sides are equal, so it is isosceles.",
-   "topic": "Coordinate geometry and graphs"
+   "topic": "Coordinate geometry of straight lines"
   },
   {
    "number": 37,
@@ -489,7 +489,7 @@
    },
    "answer": "D",
    "explanation": "The new price is 78% of the original. Original $= \\frac{27.30}{0.78} = 35$, so USD 35.00.",
-   "topic": "Commercial arithmetic"
+   "topic": "Percentages"
   },
   {
    "number": 38,
@@ -502,7 +502,7 @@
    },
    "answer": "B",
    "explanation": "NR is a diameter, so $\\angle NMR = 90^\\circ$. $\\angle SRN$ is an exterior angle of triangle MNR, so it equals $90^\\circ + x$. So $5x + 20 = 90 + x$, giving $x = 17.5$ and $2x = 35^\\circ$.",
-   "topic": "Circle geometry",
+   "topic": "Circles",
    "figure": "/practice/waec/mathematics/2023-38.png"
   },
   {
@@ -516,7 +516,7 @@
    },
    "answer": "C",
    "explanation": "$\\log_3[x(x - 8)] = 2$, so $x(x - 8) = 9$. Then $x^2 - 8x - 9 = 0$, so $(x - 9)(x + 1) = 0$. $x = -1$ is not allowed in a logarithm, so $x = 9$.",
-   "topic": "Indices and logarithms"
+   "topic": "Logarithms"
   },
   {
    "number": 40,
@@ -529,7 +529,7 @@
    },
    "answer": "C",
    "explanation": "The factors are $(3y - 2)$ and $(4y + 3)$. Multiply: $12y^2 + 9y - 8y - 6 = 12y^2 + y - 6 = 0$.",
-   "topic": "Equations and inequalities"
+   "topic": "Quadratic equations"
   },
   {
    "number": 41,
@@ -542,7 +542,7 @@
    },
    "answer": "C",
    "explanation": "The area of a square is half the square of its diagonal: $\\frac{12^2}{2} = 72\\text{ cm}^2$.",
-   "topic": "Mensuration"
+   "topic": "Areas"
   },
   {
    "number": 42,
@@ -555,7 +555,7 @@
    },
    "answer": "C",
    "explanation": "$t$ is the angle between the tangent RS and the chord SN. By the alternate segment theorem it equals the angle in the other segment: $t = \\angle NTS = 36^\\circ$.",
-   "topic": "Circle geometry",
+   "topic": "Circles",
    "figure": "/practice/waec/mathematics/2023-42.png"
   },
   {
@@ -569,7 +569,7 @@
    },
    "answer": "C",
    "explanation": "Draw a line through the right-angle corner parallel to the two lines. The $90^\\circ$ splits into $40^\\circ$ (alternate to the lower angle) and $50^\\circ$. The $50^\\circ$ part and $m$ are co-interior angles, so $m = 180^\\circ - 50^\\circ = 130^\\circ$.",
-   "topic": "Plane geometry",
+   "topic": "Angles",
    "figure": "/practice/waec/mathematics/2023-43.png"
   },
   {
@@ -583,7 +583,7 @@
    },
    "answer": "A",
    "explanation": "Gradient $= \\frac{\\frac{2}{3} + \\frac{1}{3}}{3 - \\frac{1}{2}} = \\frac{1}{\\frac{5}{2}} = \\frac{2}{5}$.",
-   "topic": "Coordinate geometry and graphs"
+   "topic": "Coordinate geometry of straight lines"
   },
   {
    "number": 45,
@@ -596,7 +596,7 @@
    },
    "answer": "A",
    "explanation": "Error $= 16.8 - 15 = 1.8$ cm. Percentage error $= \\frac{1.8}{15} \\times 100\\% = 12.00\\%$.",
-   "topic": "Number and numeration"
+   "topic": "Percentages"
   },
   {
    "number": 46,
@@ -609,7 +609,7 @@
    },
    "answer": "A",
    "explanation": "Multiply the first by 2 and the second by 3: $4x - 6y = -22$ and $9x + 6y = 9$. Add: $13x = -13$, so $x = -1$ and $y = 3$. $(y - x)^2 = 4^2 = 16$.",
-   "topic": "Equations and inequalities"
+   "topic": "Linear equations"
   },
   {
    "number": 47,
@@ -621,7 +621,7 @@
    },
    "answer": "D",
    "explanation": "The diagonals bisect each other at right angles, so a side is $\\sqrt{8^2 + 6^2} = \\sqrt{100} = 10$ cm.",
-   "topic": "Mensuration"
+   "topic": "Lengths and perimeters"
   },
   {
    "number": 48,

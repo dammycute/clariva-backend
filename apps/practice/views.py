@@ -19,6 +19,7 @@ from apps.permissions import STAFF_WRITE_ROLES
 from apps.schools.centres import is_centre
 
 from .models import EXAMS, BankQuestion, PracticeAnswer, PracticeAttempt, QuestionReport
+from .syllabus import grouped, section_of, section_topics
 
 # A timed mock of one subject: (questions, minutes). WAEC objective papers are about 50 in 90 minutes;
 # a JAMB subject is 40 questions in the 2-hour, 4-subject exam, so about 30 minutes.
@@ -103,7 +104,9 @@ def attempt_data(attempt, with_questions=True):
 
 
 class CatalogView(APIView):
-    """What can be practised: per exam and subject, the years and topics with their question counts."""
+    """What can be practised: per exam and subject, the years and topics with their question counts.
+
+    `sections` groups the topics by syllabus section, in syllabus order."""
     permission_classes = (CentreMember,)
 
     def get(self, request):
@@ -121,7 +124,8 @@ class CatalogView(APIView):
         result = []
         for paper in sorted(papers.values(), key=lambda p: (p['exam'], p['subject'])):
             paper['years'] = [{'year': y, 'questions': n} for y, n in sorted(paper['years'].items(), reverse=True)]
-            paper['topics'] = [{'topic': t, 'questions': n} for t, n in sorted(paper['topics'].items())]
+            paper['sections'] = grouped(paper['exam'], paper['subject'], paper['topics'])
+            paper['topics'] = [t for group in paper['sections'] for t in group['topics']]
             paper['mock'] = dict(zip(('questions', 'minutes'), MOCK[paper['exam']]))
             result.append(paper)
         return Response(result)
@@ -144,10 +148,12 @@ class AttemptListView(APIView):
             ids = list(pool.filter(year=year).order_by('number').values_list('id', flat=True))
             values['year'] = year
         elif mode == PracticeAttempt.TOPIC:
-            topic = str(request.data.get('topic') or '')
+            # One topic, or a whole syllabus section (all its topics).
+            topic, section = str(request.data.get('topic') or ''), str(request.data.get('section') or '')
             count = self._count(request.data.get('count'), TOPIC_DEFAULT, TOPIC_MAX)
-            ids = self._pick(pool.filter(topic=topic), count)
-            values['topic'] = topic
+            chosen = pool.filter(topic=topic) if topic else pool.filter(topic__in=section_topics(exam, subject, section))
+            ids = self._pick(chosen, count)
+            values['topic'] = topic or section
         elif mode == PracticeAttempt.MOCK:
             if exam not in MOCK:
                 return Response({'error': 'Unknown exam.'}, status=status.HTTP_400_BAD_REQUEST)
@@ -260,6 +266,7 @@ def progress(student):
     subjects = [{'exam': r['attempt__exam'], 'subject': r['attempt__subject'], 'answered': r['answered'],
                  'right': r['right'], 'percent': r['percent']} for r in rows('attempt__exam', 'attempt__subject')]
     topics = [{'exam': r['attempt__exam'], 'subject': r['attempt__subject'], 'topic': r['question__topic'],
+               'section': section_of(r['attempt__exam'], r['attempt__subject'], r['question__topic']),
                'answered': r['answered'], 'right': r['right'], 'percent': r['percent']}
               for r in rows('attempt__exam', 'attempt__subject', 'question__topic') if r['question__topic']]
     # Weak: at least 5 answered and under 50%, weakest first.

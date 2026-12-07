@@ -15,7 +15,7 @@
    },
    "answer": "C",
    "explanation": "$75.0785 - 34.624 = 40.4545$, and $40.4545 + 9.83 = 50.2845$. To two decimal places this is 50.28 (the next figure, 4, is less than 5).",
-   "topic": "Number and numeration"
+   "topic": "Fractions, decimals and approximations"
   },
   {
    "number": 2,
@@ -41,7 +41,7 @@
    },
    "answer": "C",
    "explanation": "$\\left(\\frac{16}{9}\\right)^{-\\frac{3}{2}} = \\left(\\frac{4}{3}\\right)^{-3} = \\frac{27}{64}$ and $16^{-\\frac{3}{4}} = 2^{-3} = \\frac{1}{8}$. The product is $\\frac{27}{512}$, and its cube root is $\\frac{3}{8}$.",
-   "topic": "Indices and logarithms"
+   "topic": "Indices"
   },
   {
    "number": 4,
@@ -54,7 +54,7 @@
    },
    "answer": "A",
    "explanation": "$1 = \\log_{10} 10$ and $2\\log_{10} 3 = \\log_{10} 9$. So the sum is $\\log_{10}(10 \\times 9) = \\log_{10} 90$.",
-   "topic": "Indices and logarithms"
+   "topic": "Logarithms"
   },
   {
    "number": 5,
@@ -80,7 +80,7 @@
    },
    "answer": "D",
    "explanation": "Interest for 5 years at 2% is 10% of $x$, so the amount is $1.1x = 550\\,000$. So $x = 500\\,000$, which is ₦500,000.00.",
-   "topic": "Commercial arithmetic"
+   "topic": "Percentages"
   },
   {
    "number": 7,
@@ -119,7 +119,7 @@
    },
    "answer": "D",
    "explanation": "From the second equation $x = 7 - 3y$. Put it in the first: $21 - 9y - 2y = 10$, so $y = 1$ and $x = 4$.",
-   "topic": "Equations and inequalities"
+   "topic": "Linear equations"
   },
   {
    "number": 10,
@@ -132,7 +132,7 @@
    },
    "answer": "A",
    "explanation": "An implication is always equivalent to its contrapositive: \"if not $y$, then not $x$\", which is $\\sim y \\rightarrow \\sim x$.",
-   "topic": "Logic"
+   "topic": "Logical reasoning"
   },
   {
    "number": 11,
@@ -145,7 +145,7 @@
    },
    "answer": "A",
    "explanation": "$T_5 = ar^4$, so $3r^4 = 48$. Then $r^4 = 16$ and $r = 2$.",
-   "topic": "Sequences and series"
+   "topic": "Sequence and series"
   },
   {
    "number": 12,
@@ -158,7 +158,7 @@
    },
    "answer": "D",
    "explanation": "Multiply by 15: $5(5 - 3x) < 6(3 - 7x)$, so $25 - 15x < 18 - 42x$. Then $27x < -7$, so $x < -\\frac{7}{27}$.",
-   "topic": "Equations and inequalities"
+   "topic": "Linear inequalities"
   },
   {
    "number": 13,
@@ -171,7 +171,7 @@
    },
    "answer": "B",
    "explanation": "Square both sides: $k^2(m + 1) = m - y$. So $k^2 m + k^2 = m - y$, which gives $m - k^2 m = y + k^2$. So $m = \\frac{y + k^2}{1 - k^2}$.",
-   "topic": "Algebraic expressions"
+   "topic": "Change of subject of a formula"
   },
   {
    "number": 14,
@@ -184,7 +184,7 @@
    },
    "answer": "D",
    "explanation": "The factors are $(2x - 1)$ and $(3x + 1)$. Multiply: $6x^2 + 2x - 3x - 1 = 6x^2 - x - 1$.",
-   "topic": "Equations and inequalities"
+   "topic": "Quadratic equations"
   },
   {
    "number": 15,
@@ -210,7 +210,7 @@
    },
    "answer": "C",
    "explanation": "Going in opposite directions, the gap grows by $72 + 48 = 120$ km each hour. 240 km takes 2 hours, so the time is 11:00 am.",
-   "topic": "Number and numeration"
+   "topic": "Ratio, proportions and rates"
   },
   {
    "number": 17,
@@ -223,7 +223,7 @@
    },
    "answer": "B",
    "explanation": "Total surface area $= 2(lw + lh + wh) = 2(35 + 28 + 20) = 2 \\times 83 = 166\\text{ cm}^2$.",
-   "topic": "Mensuration"
+   "topic": "Areas"
   },
   {
    "number": 18,
@@ -236,7 +236,7 @@
    },
    "answer": "B",
    "explanation": "The reflex angle is $246^\\circ$, so the angle between the two lines at the turning point is $360^\\circ - 246^\\circ = 114^\\circ$. With parallel lines, this angle equals the sum of the angles at P and S: $x + 68^\\circ = 114^\\circ$, so $x = 46^\\circ$.",
-   "topic": "Plane geometry",
+   "topic": "Angles and intercepts on parallel lines",
    "figure": "/practice/waec/mathematics/2020-18.png"
   },
   {
@@ -250,7 +250,7 @@
    },
    "answer": "C",
    "explanation": "$2y = 3x - 6$ gives $y = \\frac{3}{2}x - 3$, so the gradient is $\\frac{3}{2}$. Through $(2, 3)$: $y - 3 = \\frac{3}{2}(x - 2)$, so $y = \\frac{3}{2}x$.",
-   "topic": "Coordinate geometry and graphs"
+   "topic": "Coordinate geometry of straight lines"
   },
   {
    "number": 20,
@@ -263,7 +263,7 @@
    },
    "answer": "B",
    "explanation": "The denominator is zero when $6x = 0$ or $x + 1 = 0$, that is $x = 0$ or $x = -1$.",
-   "topic": "Algebraic expressions"
+   "topic": "Algebraic fractions"
   },
   {
    "number": 21,
@@ -276,7 +276,7 @@
    },
    "answer": "D",
    "explanation": "In four years the son is $y + 4$ and the man is $5y + 4$. So $(y + 4)(5y + 4) = 340$, which is $5y^2 + 24y + 16 = 340$, or $5y^2 + 24y - 324 = 0$.",
-   "topic": "Equations and inequalities"
+   "topic": "Quadratic equations"
   },
   {
    "number": 22,
@@ -289,7 +289,7 @@
    },
    "answer": "D",
    "explanation": "Use the common denominator $ab$: $\\frac{a^2}{ab} - \\frac{b^2}{ab} - \\frac{ac}{ab} = \\frac{a^2 - b^2 - ac}{ab}$.",
-   "topic": "Algebraic expressions"
+   "topic": "Algebraic fractions"
   },
   {
    "number": 23,
@@ -302,7 +302,7 @@
    },
    "answer": "A",
    "explanation": "In an equilateral triangle, the line from a corner to the midpoint of the opposite side cuts the $60^\\circ$ angle in half. So $\\angle XZT = 30^\\circ$ and $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$.",
-   "topic": "Trigonometry",
+   "topic": "Sine, cosine and tangent",
    "figure": "/practice/waec/mathematics/2020-23.png"
   },
   {
@@ -316,7 +316,7 @@
    },
    "answer": "B",
    "explanation": "From the top of the fence, the tree top is $16 - 2.4 = 13.6$ m higher and 10 m away. $\\tan\\theta = \\frac{13.6}{10} = 1.36$, so $\\theta = 53.67^\\circ$.",
-   "topic": "Trigonometry"
+   "topic": "Angles of elevation and depression"
   },
   {
    "number": 25,
@@ -329,7 +329,7 @@
    },
    "answer": "D",
    "explanation": "Each tin sells for cost plus profit, ₦$(x + y)$. For 10 tins she receives ₦$10(x + y)$.",
-   "topic": "Commercial arithmetic"
+   "topic": "Percentages"
   },
   {
    "number": 26,
@@ -342,7 +342,7 @@
    },
    "answer": "C",
    "explanation": "$\\sin$ is negative in the third and fourth quadrants. $\\tan$ is positive in the first and third. Both are true only in the third quadrant.",
-   "topic": "Trigonometry"
+   "topic": "Sine, cosine and tangent"
   },
   {
    "number": 27,
@@ -355,7 +355,7 @@
    },
    "answer": "D",
    "explanation": "Volume $= \\frac{1}{3} \\times 9 \\times 5 \\times h = 15h$. So $15h = 105$ and $h = 7$ cm.",
-   "topic": "Mensuration"
+   "topic": "Volumes"
   },
   {
    "number": 28,
@@ -368,7 +368,7 @@
    },
    "answer": "A",
    "explanation": "Each exterior angle is $180^\\circ - 168^\\circ = 12^\\circ$. Number of sides $= \\frac{360}{12} = 30$.",
-   "topic": "Plane geometry"
+   "topic": "Triangles and polygons"
   },
   {
    "number": 29,
@@ -381,7 +381,7 @@
    },
    "answer": "B",
    "explanation": "$\\angle MNP$ and $\\angle NPQ$ are alternate angles between the parallel lines, so they are equal: $2x = 3x - 50$, giving $x = 50$. So $\\angle NPQ = 3 \\times 50 - 50 = 100^\\circ$.",
-   "topic": "Plane geometry",
+   "topic": "Angles and intercepts on parallel lines",
    "figure": "/practice/waec/mathematics/2020-29.png"
   },
   {
@@ -395,7 +395,7 @@
    },
    "answer": "C",
    "explanation": "The circumference is $2 \\times \\frac{22}{7} \\times 3.5 = 22$ cm. The arc is $\\frac{55}{36}$ cm. So $\\theta = \\frac{55}{36} \\div 22 \\times 360^\\circ = 25^\\circ$.",
-   "topic": "Mensuration"
+   "topic": "Lengths and perimeters"
   },
   {
    "number": 31,
@@ -408,7 +408,7 @@
    },
    "answer": "C",
    "explanation": "Triangle SUR has base SR = 8 cm, so $\\frac{1}{2} \\times 8 \\times h = 24$ gives the gap between the parallel lines, $h = 6$ cm. PTRS is a parallelogram on the same base SR between the same parallels, so its area is $8 \\times 6 = 48\\text{ cm}^2$.",
-   "topic": "Mensuration",
+   "topic": "Areas",
    "figure": "/practice/waec/mathematics/2020-31.png",
    "check": "The key says C (80 cm²), but the working gives 48 cm² (option B)."
   },
@@ -423,7 +423,7 @@
    },
    "answer": "A",
    "explanation": "OP = OQ (radii), so $\\angle OQP = 48^\\circ$ and $\\angle POQ = 180^\\circ - 96^\\circ = 84^\\circ$. ROP is a straight line (diameter), so $m = 180^\\circ - 84^\\circ = 96^\\circ$. (Also: the exterior angle of triangle OPQ equals $48^\\circ + 48^\\circ$.)",
-   "topic": "Circle geometry",
+   "topic": "Circles",
    "figure": "/practice/waec/mathematics/2020-32.png"
   },
   {
@@ -464,7 +464,7 @@
    },
    "answer": "C",
    "explanation": "Sum $= (n - 2) \\times 180^\\circ = 3 \\times 180^\\circ = 540^\\circ$.",
-   "topic": "Plane geometry"
+   "topic": "Triangles and polygons"
   },
   {
    "number": 36,
@@ -477,7 +477,7 @@
    },
    "answer": "C",
    "explanation": "$r = 6$ cm. Volume $= \\frac{4}{3} \\times \\frac{22}{7} \\times 216 = 905.1 \\approx 905\\text{ cm}^3$.",
-   "topic": "Mensuration"
+   "topic": "Volumes"
   },
   {
    "number": 37,
@@ -516,7 +516,7 @@
    },
    "answer": "B",
    "explanation": "Angles on a straight line: $x + y + m + z = 180^\\circ$. Since $x + y + z = 2m$, this is $3m = 180^\\circ$, so $m = 60^\\circ$.",
-   "topic": "Plane geometry",
+   "topic": "Angles",
    "figure": "/practice/waec/mathematics/2020-39.png"
   },
   {
@@ -530,7 +530,7 @@
    },
    "answer": "B",
    "explanation": "Gradient $= \\frac{5.20 - 3.90}{6.85 - 6.20} = \\frac{1.30}{0.65} = 2$.",
-   "topic": "Coordinate geometry and graphs"
+   "topic": "Graphs of linear and quadratic functions"
   },
   {
    "number": 41,
@@ -543,7 +543,7 @@
    },
    "answer": "B",
    "explanation": "The line joining the two points of contact passes through O, so it is a diameter. The angle in a semicircle is $90^\\circ$, so in the triangle the other two angles add to $90^\\circ$: $m + n = 90^\\circ$.",
-   "topic": "Circle geometry",
+   "topic": "Circles",
    "figure": "/practice/waec/mathematics/2020-41.png"
   },
   {
@@ -557,7 +557,7 @@
    },
    "answer": "D",
    "explanation": "SSS, SAS and AAS (and RHS) all guarantee congruence. Two sides and a non-included angle (SSA) can give two different triangles, so it is not enough.",
-   "topic": "Plane geometry"
+   "topic": "Triangles and polygons"
   },
   {
    "number": 43,
@@ -570,7 +570,7 @@
    },
    "answer": "C",
    "explanation": "She paid 80% of the original price. So the price is $\\frac{525}{0.8} = 656.25$, which is USD 656.25.",
-   "topic": "Commercial arithmetic"
+   "topic": "Percentages"
   },
   {
    "number": 44,
@@ -596,7 +596,7 @@
    },
    "answer": "A",
    "explanation": "Set $2x^2 + x - 1 = 2x + 5$: $2x^2 - x - 6 = 0$, so $(2x + 3)(x - 2) = 0$. $x = 2$ gives $y = 9$, and $x = -1.5$ gives $y = 2$. The points are $(2.0, 9.0)$ and $(-1.5, 2.0)$.",
-   "topic": "Coordinate geometry and graphs",
+   "topic": "Graphs of linear and quadratic functions",
    "figure": "/practice/waec/mathematics/2020-45.png"
   },
   {
@@ -610,7 +610,7 @@
    },
    "answer": "B",
    "explanation": "On the curve $y = 2x^2 + x - 1$: $y = 2(6.25) - 2.5 - 1 = 9.0$. Reading the graph at $x = -2.5$ gives the same.",
-   "topic": "Coordinate geometry and graphs",
+   "topic": "Graphs of linear and quadratic functions",
    "figure": "/practice/waec/mathematics/2020-46.png",
    "check": "The key says B (8.5), but y = 2(−2.5)² + (−2.5) − 1 = 9.0 (option C)."
   },
@@ -625,7 +625,7 @@
    },
    "answer": "B",
    "explanation": "By the factor theorem, $x = -2$ makes the expression zero: $4 - 2p - 10 = 0$, so $p = -3$.",
-   "topic": "Algebraic expressions"
+   "topic": "Expansion and factorisation"
   },
   {
    "number": 48,
@@ -638,7 +638,7 @@
    },
    "answer": "A",
    "explanation": "In triangle LMN, $\\angle LNM = 180^\\circ - 74^\\circ - 39^\\circ = 67^\\circ$. The angle at the centre is twice the angle at the circumference: $x = 2 \\times 67^\\circ = 134^\\circ$.",
-   "topic": "Circle geometry",
+   "topic": "Circles",
    "figure": "/practice/waec/mathematics/2020-48.png"
   },
   {
@@ -652,7 +652,7 @@
    },
    "answer": "D",
    "explanation": "Try the values: $4 \\times 1 = 4$, $4 \\times 2 = 8$, $4 \\times 3 = 12 \\equiv 3$, $4 \\times 4 = 16 \\equiv 7 \\pmod 9$. So the least value is $x = 4$.",
-   "topic": "Number and numeration"
+   "topic": "Modular arithmetic"
   }
  ]
 }

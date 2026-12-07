@@ -28,7 +28,7 @@
    },
    "answer": "C",
    "explanation": "$\\frac{3}{4} - \\frac{2}{3} = \\frac{9 - 8}{12} = \\frac{1}{12}$. Then $\\frac{1}{12} \\times \\frac{6}{5} = \\frac{6}{60} = \\frac{1}{10}$.",
-   "topic": "Number and numeration"
+   "topic": "Fractions, decimals and approximations"
   },
   {
    "number": 3,
@@ -67,7 +67,7 @@
    },
    "answer": "C",
    "explanation": "The premise says: if someone is a Nigerian footballer, then he is a good footballer. Only C goes in that direction. Playing football in Nigeria does not make you a Nigerian footballer (A), and B and D reverse the statement, which is not valid.",
-   "topic": "Logic"
+   "topic": "Logical reasoning"
   },
   {
    "number": 6,
@@ -80,7 +80,7 @@
    },
    "answer": "B",
    "explanation": "1 cm stands for 5 km, so $1\\text{ cm}^2$ stands for $5 \\times 5 = 25\\text{ km}^2$. Then $100\\text{ km}^2$ is $\\frac{100}{25} = 4\\text{ cm}^2$.",
-   "topic": "Mensuration"
+   "topic": "Areas"
   },
   {
    "number": 7,
@@ -93,7 +93,7 @@
    },
    "answer": "B",
    "explanation": "Write all as powers of 3: $\\frac{3^{n-1} \\times 3^{3n+3}}{3^{4n}} = 3^{n - 1 + 3n + 3 - 4n} = 3^2 = 9$.",
-   "topic": "Indices and logarithms"
+   "topic": "Indices"
   },
   {
    "number": 8,
@@ -106,7 +106,7 @@
    },
    "answer": "A",
    "explanation": "In 5 years at 6% the interest is 30% of the principal, so the amount is $1.3P$. $1.3P = 10\\,400$ gives $P = 8\\,000$, so D8,000.00.",
-   "topic": "Commercial arithmetic"
+   "topic": "Percentages"
   },
   {
    "number": 9,
@@ -119,7 +119,7 @@
    },
    "answer": "A",
    "explanation": "The factors are $(3x - 4)$ and $(7x + 3)$. Multiply: $21x^2 + 9x - 28x - 12 = 21x^2 - 19x - 12$.",
-   "topic": "Equations and inequalities"
+   "topic": "Quadratic equations"
   },
   {
    "number": 10,
@@ -132,7 +132,7 @@
    },
    "answer": "C",
    "explanation": "A fraction is undefined when the denominator is zero. $y^2 + 4y - 21 = (y + 7)(y - 3) = 0$, so $y = 3$ or $y = -7$.",
-   "topic": "Algebraic expressions"
+   "topic": "Algebraic fractions"
   },
   {
    "number": 11,
@@ -145,7 +145,7 @@
    },
    "answer": "C",
    "explanation": "Double the first equation: $4x + 2y = 14$. Add the second: $7x = 17$. So $7x$ is $17 - 10 = 7$ more than 10.",
-   "topic": "Equations and inequalities"
+   "topic": "Linear equations"
   },
   {
    "number": 12,
@@ -158,7 +158,7 @@
    },
    "answer": "B",
    "explanation": "Use the common denominator $x(1 - x)$: $\\frac{2x - (1 - x)}{x(1 - x)} = \\frac{3x - 1}{x(1 - x)}$.",
-   "topic": "Algebraic expressions"
+   "topic": "Algebraic fractions"
   },
   {
    "number": 13,
@@ -171,7 +171,7 @@
    },
    "answer": "D",
    "explanation": "Multiply by $nr$: $nrp = nrs + sm^2 = s(nr + m^2)$. So $s = \\frac{nrp}{nr + m^2}$.",
-   "topic": "Algebraic expressions"
+   "topic": "Change of subject of a formula"
   },
   {
    "number": 14,
@@ -184,7 +184,7 @@
    },
    "answer": "A",
    "explanation": "Use $a^2 - b^2 = (a + b)(a - b)$: $(2x + 3y + x - 4y)(2x + 3y - x + 4y) = (3x - y)(x + 7y)$.",
-   "topic": "Algebraic expressions"
+   "topic": "Expansion and factorisation"
   },
   {
    "number": 15,
@@ -197,7 +197,7 @@
    },
    "answer": "B",
    "explanation": "Curved area $= 2\\pi rh$. So $2 \\times \\frac{22}{7} \\times r \\times 5 = 110$, which is $\\frac{220r}{7} = 110$, so $r = 3.5$ cm.",
-   "topic": "Mensuration"
+   "topic": "Areas"
   },
   {
    "number": 16,
@@ -210,7 +210,7 @@
    },
    "answer": "A",
    "explanation": "Volume $= \\frac{1}{3} \\times \\text{base} \\times \\text{height} = \\frac{1}{3} \\times 6x \\times 15 = 30x$. So $30x = 90$ and $x = 3$.",
-   "topic": "Mensuration"
+   "topic": "Volumes"
   },
   {
    "number": 17,
@@ -223,7 +223,7 @@
    },
    "answer": "C",
    "explanation": "Gradient $= \\frac{8 - 2}{5 - 1} = \\frac{6}{4} = \\frac{3}{2}$.",
-   "topic": "Coordinate geometry and graphs"
+   "topic": "Coordinate geometry of straight lines"
   },
   {
    "number": 18,
@@ -236,7 +236,7 @@
    },
    "answer": "D",
    "explanation": "$PQ = \\sqrt{(5 - 1)^2 + (8 - 2)^2} = \\sqrt{16 + 36} = \\sqrt{52} = 2\\sqrt{13}$.",
-   "topic": "Coordinate geometry and graphs"
+   "topic": "Coordinate geometry of straight lines"
   },
   {
    "number": 19,
@@ -249,7 +249,7 @@
    },
    "answer": "D",
    "explanation": "$\\sin 60^\\circ = 0.8660$, so $x = 0.8660 - 0.5 = 0.3660$. Then $\\cos\\theta = 0.3660$ gives $\\theta = 68.5^\\circ \\approx 69^\\circ$.",
-   "topic": "Trigonometry"
+   "topic": "Sine, cosine and tangent"
   },
   {
    "number": 20,
@@ -288,7 +288,7 @@
    },
    "answer": "B",
    "explanation": "By the alternate segment theorem, $\\angle XUV = \\angle VXW = 50^\\circ$. Since $|UV| = |VX|$, triangle UVX is isosceles, so $\\angle UXV = \\angle XUV = 50^\\circ$. Angles on the straight line YW add to $180^\\circ$: $\\angle UXY = 180^\\circ - 50^\\circ - 50^\\circ = 80^\\circ$.",
-   "topic": "Circle geometry",
+   "topic": "Circles",
    "figure": "/practice/waec/mathematics/2016-22.png"
   },
   {
@@ -302,7 +302,7 @@
    },
    "answer": "B",
    "explanation": "PQ and SG are parallel, so co-interior angles add to $180^\\circ$: $\\angle PSG = 180^\\circ - 113^\\circ = 67^\\circ$. $\\angle QSG = \\angle RST = 22^\\circ$ (vertically opposite). So $\\angle PSQ = 67^\\circ - 22^\\circ = 45^\\circ$.",
-   "topic": "Plane geometry",
+   "topic": "Angles and intercepts on parallel lines",
    "figure": "/practice/waec/mathematics/2016-23.png"
   },
   {
@@ -316,7 +316,7 @@
    },
    "answer": "A",
    "explanation": "$\\angle XWZ$ stands on arc XYZ, so the angle at the centre on that arc is $2m^\\circ$. The reflex angle XOZ is the rest of the full turn: $360 - 2m = 10m$. So $12m = 360$ and $m = 30$.",
-   "topic": "Circle geometry",
+   "topic": "Circles",
    "figure": "/practice/waec/mathematics/2016-24.png"
   },
   {
@@ -330,7 +330,7 @@
    },
    "answer": "C",
    "explanation": "The slope is constant, so height grows in proportion to distance walked: $\\frac{3}{8}$ m up for every metre. After $8 + 12 = 20$ m he is $\\frac{3}{8} \\times 20 = 7.5$ m above the ground.",
-   "topic": "Trigonometry"
+   "topic": "Sine, cosine and tangent"
   },
   {
    "number": 26,
@@ -343,7 +343,7 @@
    },
    "answer": "A",
    "explanation": "PQRS is cyclic, so $\\angle PSR = 180^\\circ - 117^\\circ = 63^\\circ$. Triangle PRS is isosceles with $|PR| = |RS|$, so $\\angle RPS = \\angle RSP = 63^\\circ$ and $\\angle PRS = 180^\\circ - 126^\\circ = 54^\\circ$. By the alternate segment theorem, $\\angle PST = \\angle PRS = 54^\\circ$.",
-   "topic": "Circle geometry",
+   "topic": "Circles",
    "figure": "/practice/waec/mathematics/2016-26.png"
   },
   {
@@ -357,7 +357,7 @@
    },
    "answer": "C",
    "explanation": "QY is parallel to TX and PR is parallel to WY, so the angle between QY and QR equals $\\angle TXW = 60^\\circ$. Angles on the straight line PR add to $180^\\circ$: $\\angle TQU = 180^\\circ - 48^\\circ - 60^\\circ = 72^\\circ$.",
-   "topic": "Plane geometry",
+   "topic": "Angles and intercepts on parallel lines",
    "figure": "/practice/waec/mathematics/2016-27.png"
   },
   {
@@ -371,7 +371,7 @@
    },
    "answer": "C",
    "explanation": "In triangle TXW, $|TX| = |WX|$ and the angle at X is $90^\\circ$, so $\\angle XTW = 45^\\circ$. In triangle TXU, $\\tan \\angle UTX = \\frac{1}{\\sqrt{3}}$, so $\\angle UTX = 30^\\circ$. So $\\angle UTW = 30^\\circ + 45^\\circ = 75^\\circ$.",
-   "topic": "Trigonometry",
+   "topic": "Sine, cosine and tangent",
    "figure": "/practice/waec/mathematics/2016-28.png"
   },
   {
@@ -425,7 +425,7 @@
    },
    "answer": "D",
    "explanation": "$3x - 1 = 2^5 = 32$, so $3x = 33$ and $x = 11$.",
-   "topic": "Indices and logarithms"
+   "topic": "Logarithms"
   },
   {
    "number": 33,
@@ -438,7 +438,7 @@
    },
    "answer": "C",
    "explanation": "$\\frac{4}{3}\\pi r^3 = \\pi \\times 3^2 \\times 4 = 36\\pi$. So $r^3 = 27$ and $r = 3$.",
-   "topic": "Mensuration"
+   "topic": "Volumes"
   },
   {
    "number": 34,
@@ -451,7 +451,7 @@
    },
    "answer": "D",
    "explanation": "The first two figures are 1 and 9. The next figure is 7, which is 5 or more, so round up: 1975 becomes 2,000 (keeping the place value).",
-   "topic": "Number and numeration"
+   "topic": "Fractions, decimals and approximations"
   },
   {
    "number": 35,
@@ -464,7 +464,7 @@
    },
    "answer": "C",
    "explanation": "MNPQ and NOPQ are parallelograms, so $|MN| = |NO| = |QP| = 9$ cm and $|MO| = 18$ cm. The height is 6 cm. Area $= \\frac{1}{2}(18 + 9) \\times 6 = 81\\text{ cm}^2$.",
-   "topic": "Mensuration",
+   "topic": "Areas",
    "figure": "/practice/waec/mathematics/2016-35.png"
   },
   {
@@ -478,7 +478,7 @@
    },
    "answer": "B",
    "explanation": "Perimeter = 2 radii + arc, so the arc is $64 - 42 = 22$ cm. $\\frac{\\theta}{360} \\times 2 \\times \\frac{22}{7} \\times 21 = 22$ gives $\\frac{\\theta}{360} \\times 132 = 22$, so $\\theta = 60^\\circ$.",
-   "topic": "Mensuration"
+   "topic": "Lengths and perimeters"
   },
   {
    "number": 37,
@@ -505,7 +505,7 @@
    },
    "answer": "B",
    "explanation": "$20 = 2 \\times 9 + 2$, so $20 \\equiv 2 \\pmod 9$. So $y \\equiv 2 \\pmod 6$, and from the options $y = 2$.",
-   "topic": "Number and numeration"
+   "topic": "Modular arithmetic"
   },
   {
    "number": 39,
@@ -518,7 +518,7 @@
    },
    "answer": "A",
    "explanation": "Top: difference of squares, $(p - r - r)(p - r + r) = p(p - 2r)$. Bottom: $2p(p - 2r)$. So the fraction is $\\frac{p(p - 2r)}{2p(p - 2r)} = \\frac{1}{2}$.",
-   "topic": "Algebraic expressions"
+   "topic": "Algebraic fractions"
   },
   {
    "number": 40,
@@ -531,7 +531,7 @@
    },
    "answer": "A",
    "explanation": "PQRS is a cyclic quadrilateral, so $\\angle QRS = 180^\\circ - \\angle QPS = 80^\\circ$. In triangle QRS: $\\angle SQR = 180^\\circ - 80^\\circ - 80^\\circ = 20^\\circ$.",
-   "topic": "Circle geometry",
+   "topic": "Circles",
    "figure": "/practice/waec/mathematics/2016-40.png"
   },
   {
@@ -558,7 +558,7 @@
    },
    "answer": "A",
    "explanation": "Put $x = 2$, $y = 0$: $0 = 4 + 4 + k$, so $k = -8$.",
-   "topic": "Coordinate geometry and graphs"
+   "topic": "Graphs of linear and quadratic functions"
   },
   {
    "number": 43,
@@ -571,7 +571,7 @@
    },
    "answer": "D",
    "explanation": "Each term is the sum of the two before it: $5 + 8 = 13$, $8 + 13 = 21$, $13 + 21 = 34$.",
-   "topic": "Sequences and series"
+   "topic": "Sequence and series"
   },
   {
    "number": 44,
@@ -598,7 +598,7 @@
    },
    "answer": "B",
    "explanation": "Exterior + interior $= 180^\\circ$, so the exterior angle is $\\frac{1}{12} \\times 180^\\circ = 15^\\circ$. Number of sides $= \\frac{360}{15} = 24$.",
-   "topic": "Plane geometry"
+   "topic": "Triangles and polygons"
   },
   {
    "number": 46,
@@ -624,7 +624,7 @@
    },
    "answer": "A",
    "explanation": "The perpendicular from O cuts MN in half and splits the $140^\\circ$ angle into two $70^\\circ$ angles. Half the chord $= 10 \\sin 70^\\circ = 9.397$. So $MN = 18.79 \\approx 19$ cm.",
-   "topic": "Circle geometry",
+   "topic": "Circles",
    "figure": "/practice/waec/mathematics/2016-47.png"
   },
   {
@@ -638,7 +638,7 @@
    },
    "answer": "D",
    "explanation": "The angle of elevation of the top from the object is also $50^\\circ$. Height $= 6 \\tan 50^\\circ = 6 \\times 1.1918 = 7.15$ m.",
-   "topic": "Trigonometry"
+   "topic": "Angles of elevation and depression"
   },
   {
    "number": 49,
@@ -651,7 +651,7 @@
    },
    "answer": "D",
    "explanation": "$p$ is vertically opposite the top angle of the triangle, so it equals that angle. $n$ is an exterior angle of the triangle, and an exterior angle equals the sum of the two opposite interior angles. So $n = m + p$.",
-   "topic": "Plane geometry",
+   "topic": "Angles",
    "figure": "/practice/waec/mathematics/2016-49.png"
   }
  ]

@@ -1,0 +1,69 @@
+"""Exam syllabuses: the sections and topics that questions are tagged with.
+
+A question's `topic` is one of the topic names below. The topic filter shows them grouped by section, in
+syllabus order. Source for WAEC Mathematics: the WAEC Mathematics syllabus (sections A to I).
+"""
+
+SYLLABUS = {
+    ('waec', 'Mathematics'): [
+        ('Number and numeration', [
+            'Number bases', 'Modular arithmetic', 'Fractions, decimals and approximations', 'Indices',
+            'Logarithms', 'Sequence and series', 'Sets', 'Logical reasoning', 'Surds',
+            'Matrices and determinants', 'Ratio, proportions and rates', 'Percentages', 'Financial arithmetic',
+            'Variation',
+        ]),
+        ('Algebraic processes', [
+            'Algebraic expressions', 'Expansion and factorisation', 'Linear equations',
+            'Change of subject of a formula', 'Quadratic equations', 'Graphs of linear and quadratic functions',
+            'Linear inequalities', 'Algebraic fractions', 'Functions and relations',
+        ]),
+        ('Mensuration', ['Lengths and perimeters', 'Areas', 'Volumes']),
+        ('Plane geometry', [
+            'Angles', 'Angles and intercepts on parallel lines', 'Triangles and polygons', 'Circles',
+            'Construction', 'Loci',
+        ]),
+        ('Coordinate geometry', ['Coordinate geometry of straight lines']),
+        ('Trigonometry', ['Sine, cosine and tangent', 'Angles of elevation and depression', 'Bearings']),
+        ('Introductory calculus', ['Differentiation and integration']),
+        ('Statistics and probability', ['Statistics', 'Probability']),
+        ('Vectors and transformation', ['Vectors in a plane', 'Transformations']),
+    ],
+}
+
+
+def sections(exam, subject):
+    """[(section, [topics])] for an exam subject, or [] when it has no syllabus here."""
+    return SYLLABUS.get((exam, subject), [])
+
+
+def topics_of(exam, subject):
+    return [t for _, ts in sections(exam, subject) for t in ts]
+
+
+def section_topics(exam, subject, section):
+    return dict(sections(exam, subject)).get(section, [])
+
+
+OTHER = 'Other topics'
+
+
+def section_of(exam, subject, topic):
+    """The syllabus section a topic sits in; OTHER for a topic the syllabus here does not list."""
+    for section, topics in sections(exam, subject):
+        if topic in topics:
+            return section
+    return OTHER
+
+
+def grouped(exam, subject, counts):
+    """counts {topic: questions} -> [{section, questions, topics: [{topic, questions}]}] in syllabus order.
+
+    Topics with no questions are left out; topics the syllabus does not list go last under OTHER."""
+    order = topics_of(exam, subject)
+    result = {}
+    for topic in sorted(counts, key=lambda t: (t not in order, order.index(t) if t in order else 0, t)):
+        section = section_of(exam, subject, topic)
+        group = result.setdefault(section, {'section': section, 'questions': 0, 'topics': []})
+        group['questions'] += counts[topic]
+        group['topics'].append({'topic': topic, 'questions': counts[topic]})
+    return list(result.values())

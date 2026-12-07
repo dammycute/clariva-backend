@@ -28,7 +28,7 @@
    },
    "answer": "B",
    "explanation": "There are $6 + 7 + 8 = 21$ parts. The largest share is $\\frac{8}{21} \\times 10.50 = 4.00$, so ₦4.00.",
-   "topic": "Number and numeration"
+   "topic": "Ratio, proportions and rates"
   },
   {
    "number": 3,
@@ -41,7 +41,7 @@
    },
    "answer": "A",
    "explanation": "Move the decimal point 4 places to the right to get 8.34, so $0.000834 = 8.34 \\times 10^{-4}$.",
-   "topic": "Number and numeration"
+   "topic": "Indices"
   },
   {
    "number": 4,
@@ -54,7 +54,7 @@
    },
    "answer": "B",
    "explanation": "$0.027 = \\frac{27}{1000}$, whose cube root is $\\frac{3}{10}$. The negative power flips it: $\\frac{10}{3} = 3\\frac{1}{3}$.",
-   "topic": "Indices and logarithms"
+   "topic": "Indices"
   },
   {
    "number": 5,
@@ -67,7 +67,7 @@
    },
    "answer": "B",
    "explanation": "$\\log_8 4 = \\frac{2}{3}$ because $8^{\\frac{2}{3}} = 4$. So $\\log_2 a = \\frac{2}{3}$ and $a = 2^{\\frac{2}{3}}$.",
-   "topic": "Indices and logarithms"
+   "topic": "Logarithms"
   },
   {
    "number": 6,
@@ -80,7 +80,7 @@
    },
    "answer": "A",
    "explanation": "The selling price is 150% of the cost. Cost $= \\frac{600}{1.5} = 400$, so ₦400.00.",
-   "topic": "Commercial arithmetic"
+   "topic": "Percentages"
   },
   {
    "number": 7,
@@ -93,7 +93,7 @@
    },
    "answer": "C",
    "explanation": "$a = 11$ and $d = -7$. $U_n = 11 + (n - 1)(-7) = 18 - 7n$.",
-   "topic": "Sequences and series"
+   "topic": "Sequence and series"
   },
   {
    "number": 8,
@@ -119,7 +119,7 @@
    },
    "answer": "C",
    "explanation": "In a G.P. the middle term squared equals the product of its neighbours: $x^2 = \\frac{16}{9} \\times 1$, so $x = \\frac{4}{3}$. The ratio is $1 \\div \\frac{4}{3} = \\frac{3}{4}$, so $y = \\frac{3}{4}$. Then $xy = \\frac{4}{3} \\times \\frac{3}{4} = 1$.",
-   "topic": "Sequences and series"
+   "topic": "Sequence and series"
   },
   {
    "number": 10,
@@ -146,7 +146,7 @@
    },
    "answer": "B",
    "explanation": "It is undefined when $x^2 + 4x - 5 = (x + 5)(x - 1) = 0$, so $x = -5$ or $x = 1$.",
-   "topic": "Algebraic expressions"
+   "topic": "Algebraic fractions"
   },
   {
    "number": 12,
@@ -159,7 +159,7 @@
    },
    "answer": "B",
    "explanation": "Multiply by 3: $2x - 1 < 15$, so $2x < 16$ and $x < 8$.",
-   "topic": "Equations and inequalities"
+   "topic": "Linear inequalities"
   },
   {
    "number": 13,
@@ -172,7 +172,7 @@
    },
    "answer": "D",
    "explanation": "$x^2 - 3x + 2 = (x - 1)(x - 2) = 0$, so $x = 1$ or $x = 2$. The smaller value is 1.",
-   "topic": "Equations and inequalities"
+   "topic": "Quadratic equations"
   },
   {
    "number": 14,
@@ -185,7 +185,7 @@
    },
    "answer": "D",
    "explanation": "$y(c - a) = -y(a - c)$. So the expression is $x(a - c) - y(a - c) = (a - c)(x - y)$.",
-   "topic": "Algebraic expressions"
+   "topic": "Expansion and factorisation"
   },
   {
    "number": 15,
@@ -211,7 +211,7 @@
    },
    "answer": "B",
    "explanation": "$3x^2 + 25x - 18 = (3x - 2)(x + 9) = 0$. So $x = \\frac{2}{3}$ or $x = -9$.",
-   "topic": "Equations and inequalities"
+   "topic": "Quadratic equations"
   },
   {
    "number": 17,
@@ -224,7 +224,7 @@
    },
    "answer": "D",
    "explanation": "A product is zero when one factor is zero: $x + 2 = 0$ or $x - 7 = 0$, so $x = -2$ or $x = 7$.",
-   "topic": "Equations and inequalities"
+   "topic": "Quadratic equations"
   },
   {
    "number": 18,
@@ -237,7 +237,7 @@
    },
    "answer": "C",
    "explanation": "Add the equations: $2x = 4$, so $x = 2$. Then $y = \\frac{3}{2} - 2 = -\\frac{1}{2}$. So $2y + x = -1 + 2 = 1$.",
-   "topic": "Equations and inequalities"
+   "topic": "Linear equations"
   },
   {
    "number": 19,
@@ -250,7 +250,7 @@
    },
    "answer": "A",
    "explanation": "The line passes through $(0, 3)$ and $(1, 0)$, so its gradient is $-3$ and its equation is $y = -3x + 3$. The shaded part is below the line and includes the origin ($0 \\le 3$), so the inequality is $y \\le -3x + 3$.",
-   "topic": "Coordinate geometry and graphs",
+   "topic": "Linear inequalities",
    "figure": "/practice/waec/mathematics/2025-19.png"
   },
   {
@@ -264,7 +264,7 @@
    },
    "answer": "A",
    "explanation": "The lowest point of the curve is just left of the $y$-axis, at about $y = -7$. (By calculation, at $x = -\\frac{1}{6}$, $y = -7.08$.)",
-   "topic": "Coordinate geometry and graphs",
+   "topic": "Graphs of linear and quadratic functions",
    "figure": "/practice/waec/mathematics/2025-20.png"
   },
   {
@@ -278,7 +278,7 @@
    },
    "answer": "A",
    "explanation": "The roots are where the curve crosses the $x$-axis: about $x = 1.4$ and $x = -1.7$. (By formula: $x = \\frac{-1 \\pm \\sqrt{85}}{6}$, which gives 1.37 and −1.70.)",
-   "topic": "Coordinate geometry and graphs",
+   "topic": "Graphs of linear and quadratic functions",
    "figure": "/practice/waec/mathematics/2025-21.png"
   },
   {
@@ -292,7 +292,7 @@
    },
    "answer": "A",
    "explanation": "Area of a rhombus $= \\frac{1}{2} \\times d_1 \\times d_2 = \\frac{1}{2} \\times 16 \\times 12 = 96\\text{ cm}^2$.",
-   "topic": "Mensuration"
+   "topic": "Areas"
   },
   {
    "number": 23,
@@ -305,7 +305,7 @@
    },
    "answer": "B",
    "explanation": "Two ends: $2\\pi r^2 = 2 \\times \\frac{22}{7} \\times 49 = 308$. Curved side: $2\\pi rh = 2 \\times \\frac{22}{7} \\times 7 \\times 5 = 220$. Total $= 528\\text{ cm}^2$.",
-   "topic": "Mensuration"
+   "topic": "Areas"
   },
   {
    "number": 24,
@@ -318,7 +318,7 @@
    },
    "answer": "A",
    "explanation": "Total surface area $= \\pi r^2 + \\pi rl = \\pi r(r + l) = \\frac{22}{7} \\times 3 \\times 7 = 66\\text{ cm}^2$.",
-   "topic": "Mensuration"
+   "topic": "Areas"
   },
   {
    "number": 25,
@@ -331,7 +331,7 @@
    },
    "answer": "A",
    "explanation": "Tank volume $= 1.5 \\times 1.5 \\times 0.5 = 1.125\\text{ m}^3 = 1125$ litres. Left in the tanker: $1500 - 1125 = 375$ litres.",
-   "topic": "Mensuration"
+   "topic": "Volumes"
   },
   {
    "number": 26,
@@ -344,7 +344,7 @@
    },
    "answer": "D",
    "explanation": "$\\frac{4}{3}\\pi r^3 = 4\\pi r^2$. Divide both sides by $4\\pi r^2$: $\\frac{r}{3} = 1$, so $r = 3$ cm and the diameter is 6 cm.",
-   "topic": "Mensuration"
+   "topic": "Volumes"
   },
   {
    "number": 27,
@@ -357,7 +357,7 @@
    },
    "answer": "A",
    "explanation": "The small cone cut off at the top is similar to the whole cone. Its radius (6 cm) is half of 12 cm, so its height is half the whole height $H$. The frustum is the other half: $\\frac{H}{2} = 12$, so $H = 24$ cm.",
-   "topic": "Mensuration",
+   "topic": "Areas",
    "figure": "/practice/waec/mathematics/2025-27.png"
   },
   {
@@ -371,7 +371,7 @@
    },
    "answer": "A",
    "explanation": "Both are north of the equator, so subtract: $65^\\circ - 15^\\circ = 50^\\circ$.",
-   "topic": "Bearings and distances"
+   "topic": "Lengths and perimeters"
   },
   {
    "number": 29,
@@ -384,7 +384,7 @@
    },
    "answer": "D",
    "explanation": "The arc becomes the circumference of the base: $\\frac{120}{360} \\times 2\\pi \\times 21 = 14\\pi$. So $2\\pi r = 14\\pi$ and $r = 7$ cm. (In short, $r = \\frac{120}{360} \\times 21$.)",
-   "topic": "Mensuration"
+   "topic": "Lengths and perimeters"
   },
   {
    "number": 30,
@@ -397,7 +397,7 @@
    },
    "answer": "A",
    "explanation": "Volume $= \\pi r^2 h = \\frac{22}{7} \\times 49 \\times 5 = 770\\text{ cm}^3$.",
-   "topic": "Mensuration"
+   "topic": "Volumes"
   },
   {
    "number": 31,
@@ -410,7 +410,7 @@
    },
    "answer": "A",
    "explanation": "$x = 10^{-2} \\times 10^{0.3675} = 0.02331$ and $y = 10^{-2} \\times 10^{0.9738} = 0.09415$. So $x + y = 0.11746$.",
-   "topic": "Indices and logarithms",
+   "topic": "Logarithms",
    "check": "The logarithms seem to have lost their bar signs. Reading them as 2̄.3675 and 2̄.9738 gives x + y = 0.11746, which is 0.117 (option C), but the key says A (0.118). Check the original paper."
   },
   {
@@ -424,7 +424,7 @@
    },
    "answer": "D",
    "explanation": "Arc $= \\frac{108}{360} \\times 2 \\times \\frac{22}{7} \\times 3.5 = 0.3 \\times 22 = 6.6$ cm. Perimeter = arc + 2 radii $= 6.6 + 7 = 13.6 = 13\\frac{3}{5}$ cm.",
-   "topic": "Mensuration"
+   "topic": "Lengths and perimeters"
   },
   {
    "number": 33,
@@ -437,7 +437,7 @@
    },
    "answer": "D",
    "explanation": "Angles round point O add to $360^\\circ$, and $\\angle AOB = 90^\\circ$. So $4x + 3x + 2x + 90^\\circ = 360^\\circ$, giving $9x = 270^\\circ$ and $x = 30^\\circ$.",
-   "topic": "Plane geometry",
+   "topic": "Angles",
    "figure": "/practice/waec/mathematics/2025-33.png"
   },
   {
@@ -451,7 +451,7 @@
    },
    "answer": "C",
    "explanation": "Triangle BDC is isosceles, so $\\angle DBC = 35^\\circ$ and the exterior angle $\\angle ADB = 35^\\circ + 35^\\circ = 70^\\circ$. AD is a diameter, so $\\angle ABD = 90^\\circ$. In triangle ABD: $\\angle BAO = 180^\\circ - 90^\\circ - 70^\\circ = 20^\\circ$.",
-   "topic": "Circle geometry",
+   "topic": "Circles",
    "figure": "/practice/waec/mathematics/2025-34.png"
   },
   {
@@ -465,7 +465,7 @@
    },
    "answer": "C",
    "explanation": "An exterior angle of a regular polygon must divide $360^\\circ$ exactly. $\\frac{360}{72} = 5$ (a regular pentagon); the others do not divide exactly.",
-   "topic": "Plane geometry"
+   "topic": "Triangles and polygons"
   },
   {
    "number": 36,
@@ -478,7 +478,7 @@
    },
    "answer": "D",
    "explanation": "Points the same distance from two fixed points lie on the line that cuts the segment joining them in half at right angles: the perpendicular bisector.",
-   "topic": "Plane geometry"
+   "topic": "Loci"
   },
   {
    "number": 37,
@@ -491,7 +491,7 @@
    },
    "answer": "A",
    "explanation": "Since $AB \\parallel DC$, triangles ABE and CDE are similar. So $\\frac{|EC|}{|AE|} = \\frac{|DC|}{|AB|}$, giving $|EC| = 8 \\times \\frac{9}{12} = 6$ cm.",
-   "topic": "Plane geometry",
+   "topic": "Angles and intercepts on parallel lines",
    "figure": "/practice/waec/mathematics/2025-37.png"
   },
   {
@@ -505,7 +505,7 @@
    },
    "answer": "A",
    "explanation": "For a zigzag between parallel lines, the angles pointing one way add up to the angles pointing the other way. The angles at Q and S point down; those at R and T point up. So $50^\\circ + x = 86^\\circ + 64^\\circ$, and $x = 100^\\circ$.",
-   "topic": "Plane geometry",
+   "topic": "Angles and intercepts on parallel lines",
    "figure": "/practice/waec/mathematics/2025-38.png"
   },
   {
@@ -519,7 +519,7 @@
    },
    "answer": "D",
    "explanation": "$\\angle BAC + \\angle ACD = 180^\\circ$ (co-interior angles). Their halves add to $90^\\circ$. In triangle AEC: $\\angle AEC = 180^\\circ - 90^\\circ = 90^\\circ$.",
-   "topic": "Plane geometry",
+   "topic": "Angles and intercepts on parallel lines",
    "figure": "/practice/waec/mathematics/2025-39.png"
   },
   {
@@ -533,7 +533,7 @@
    },
    "answer": "A",
    "explanation": "CD is parallel to AB, so it also makes $52^\\circ$ with the top line. The slanted line makes $35^\\circ$ with the top line. These two angles and $x$ are the three angles of a triangle, so $x = 180^\\circ - 52^\\circ - 35^\\circ = 93^\\circ$.",
-   "topic": "Plane geometry",
+   "topic": "Angles and intercepts on parallel lines",
    "figure": "/practice/waec/mathematics/2025-40.png",
    "check": "The diagram is hard to read. The working follows the key (93°); a person should confirm which angles 52° and 35° are."
   },
@@ -548,7 +548,7 @@
    },
    "answer": "C",
    "explanation": "In triangle ADC the angles at A and D are both $a$, so $c = 180^\\circ - 2a$. The angle $b$ is an exterior angle of triangle ABE, whose angles at A and E are both $a$, so $b = 2a$. So $b + c = 180^\\circ$.",
-   "topic": "Plane geometry",
+   "topic": "Angles",
    "figure": "/practice/waec/mathematics/2025-41.png",
    "check": "The labels in the diagram are hard to read. The working follows the key (180°)."
   },
@@ -563,7 +563,7 @@
    },
    "answer": "A",
    "explanation": "Triangle ABC is isosceles, so $\\angle ACB = \\frac{180^\\circ - 50^\\circ}{2} = 65^\\circ$. Then $\\angle ACD = 180^\\circ - 65^\\circ = 115^\\circ$.",
-   "topic": "Plane geometry",
+   "topic": "Triangles and polygons",
    "figure": "/practice/waec/mathematics/2025-42.png"
   },
   {
@@ -577,7 +577,7 @@
    },
    "answer": "C",
    "explanation": "$y$ is opposite the $30^\\circ$ angle and PQ is the hypotenuse. $y = 10 \\sin 30^\\circ = 5$ cm.",
-   "topic": "Trigonometry",
+   "topic": "Sine, cosine and tangent",
    "figure": "/practice/waec/mathematics/2025-43.png"
   },
   {
@@ -604,7 +604,7 @@
    },
    "answer": "B",
    "explanation": "The angle QPR is $120^\\circ - 30^\\circ = 90^\\circ$. So $|QR| = \\sqrt{12^2 + 5^2} = 13$ m.",
-   "topic": "Bearings and distances"
+   "topic": "Bearings"
   },
   {
    "number": 46,
@@ -617,7 +617,7 @@
    },
    "answer": "A",
    "explanation": "$\\sin\\theta = \\cos(90^\\circ - \\theta)$. So $\\sin 20^\\circ = \\cos 70^\\circ$ and $\\cos 25^\\circ = \\sin 65^\\circ$. Each fraction is 1, so the sum is 2.",
-   "topic": "Trigonometry"
+   "topic": "Sine, cosine and tangent"
   },
   {
    "number": 47,
