@@ -7,7 +7,7 @@ import random
 from datetime import timedelta
 
 from django.db import IntegrityError, transaction
-from django.db.models import Count, Q
+from django.db.models import Count, Max, Q
 from django.shortcuts import get_object_or_404
 from django.utils import timezone
 from rest_framework import permissions, status
@@ -296,3 +296,77 @@ class ReportView(APIView):
         QuestionReport.objects.create(question=question, school_id=request.user.school_id,
                                       user=request.user, note=note[:500])
         return Response({'ok': True}, status=status.HTTP_201_CREATED)
+
+
+class TutorOnly(CentreMember):
+    message = 'Only tutors and centre admins can see batch progress.'
+
+    def has_permission(self, request, view):
+        return super().has_permission(request, view) and request.user.role in STAFF_WRITE_ROLES
+
+
+def batch_students(school_id, batch):
+    return (User.objects.filter(school_id=school_id, role='student', is_active=True,
+                                student_profile__class_group=batch)
+            .select_related('student_profile').order_by('first_name', 'last_name'))
+
+
+class BatchListView(APIView):
+    """The centre's batches, with how many students practised in the last 7 days."""
+    permission_classes = (TutorOnly,)
+
+    def get(self, request):
+        from apps.classes.models import Class
+        since = timezone.now() - timedelta(days=7)
+        batches = (Class.objects.filter(school_id=request.user.school_id).order_by('name')
+                   .annotate(students=Count('studentprofile', filter=Q(studentprofile__user__is_active=True),
+                                            distinct=True)))
+        active = dict(PracticeAnswer.objects.filter(attempt__school_id=request.user.school_id,
+                                                    answered_at__gte=since)
+                      .values('attempt__student__student_profile__class_group')
+                      .annotate(n=Count('attempt__student', distinct=True))
+                      .values_list('attempt__student__student_profile__class_group', 'n'))
+        return Response([{'id': str(b.pk), 'name': b.name, 'students': b.students,
+                          'active_this_week': active.get(b.pk, 0)} for b in batches])
+
+
+class BatchView(APIView):
+    """One batch: each student's practice so far, the batch score per subject and its weakest topics."""
+    permission_classes = (TutorOnly,)
+
+    def get(self, request, pk):
+        from apps.classes.models import Class
+        batch = get_object_or_404(Class, pk=pk, school_id=request.user.school_id)
+        students = list(batch_students(request.user.school_id, batch))
+        answers = counted(PracticeAnswer.objects.filter(attempt__student__in=students))
+        right = Count('id', filter=Q(correct=True))
+
+        def percent(row):
+            return round(100 * row['right'] / row['answered']) if row['answered'] else 0
+
+        per_student = {r['attempt__student']: r for r in answers.values('attempt__student').annotate(
+            answered=Count('id'), right=right)}
+        last = dict(PracticeAnswer.objects.filter(attempt__student__in=students)
+                    .values('attempt__student').annotate(last=Max('answered_at'))
+                    .values_list('attempt__student', 'last'))
+        done = dict(PracticeAttempt.objects.filter(student__in=students, finished_at__isnull=False)
+                    .values('student').annotate(n=Count('id')).values_list('student', 'n'))
+        rows = []
+        for s in students:
+            r = per_student.get(s.pk, {'answered': 0, 'right': 0})
+            rows.append({'id': str(s.pk), 'name': s.get_full_name() or s.username,
+                         'admission_no': s.student_profile.admission_no, 'answered': r['answered'],
+                         'right': r['right'], 'percent': percent(r), 'finished': done.get(s.pk, 0),
+                         'last_active': last.get(s.pk)})
+        subjects = [{'exam': r['attempt__exam'], 'subject': r['attempt__subject'], 'answered': r['answered'],
+                     'right': r['right'], 'percent': percent(r)}
+                    for r in answers.values('attempt__exam', 'attempt__subject').annotate(
+                        answered=Count('id'), right=right).order_by('attempt__exam', 'attempt__subject')]
+        topics = [{'exam': r['attempt__exam'], 'subject': r['attempt__subject'], 'topic': r['question__topic'],
+                   'answered': r['answered'], 'right': r['right'], 'percent': percent(r)}
+                  for r in answers.exclude(question__topic='').values(
+                      'attempt__exam', 'attempt__subject', 'question__topic').annotate(answered=Count('id'), right=right)]
+        # Weak for the batch: at least 10 answers across the batch and under 50%, weakest first.
+        weak = sorted((t for t in topics if t['answered'] >= 10 and t['percent'] < 50), key=lambda t: t['percent'])
+        return Response({'batch': {'id': str(batch.pk), 'name': batch.name}, 'students': rows,
+                         'subjects': subjects, 'weak_topics': weak[:8]})

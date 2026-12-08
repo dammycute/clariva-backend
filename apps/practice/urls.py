@@ -11,3 +11,8 @@ urlpatterns = [
     path('progress/', views.ProgressView.as_view()),
     path('reports/', views.ReportView.as_view()),
 ]
+
+urlpatterns += [
+    path('batches/', views.BatchListView.as_view()),
+    path('batches/<uuid:pk>/', views.BatchView.as_view()),
+]

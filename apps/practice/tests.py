@@ -234,3 +234,41 @@ class ReportTest(PracticeBase):
         self.answer(attempt['id'], qid, 'A')
         self.assertEqual(self.api.post('/api/practice/reports/', body, format='json').status_code, 201)
         self.assertEqual(QuestionReport.objects.get().note, 'Answer should be C')
+
+
+class BatchProgressTest(PracticeBase):
+
+    def setUp(self):
+        super().setUp()
+        from apps.classes.models import Class
+        from apps.students.models import StudentProfile
+        self.batch = Class.objects.create(school=self.centre, name='JAMB Morning')
+        self.empty = Class.objects.create(school=self.centre, name='WAEC Evening')
+        StudentProfile.objects.create(user=self.student, school=self.centre, class_group=self.batch,
+                                      admission_no='C001')
+        self.idle = self.user('idle', 'student')
+        StudentProfile.objects.create(user=self.idle, school=self.centre, class_group=self.batch)
+        attempt = self.start(mode='year', year=2010).json()
+        for q, choice in zip(attempt['questions'], 'AAB'):
+            self.answer(attempt['id'], q['id'], choice)
+        self.tutor = self.user('tutor', 'teacher')
+
+    def test_a_tutor_sees_each_student_and_the_batch_scores(self):
+        self.api.force_authenticate(self.tutor)
+        batches = self.api.get('/api/practice/batches/').json()
+        self.assertEqual([(b['name'], b['students'], b['active_this_week']) for b in batches],
+                         [('JAMB Morning', 2, 1), ('WAEC Evening', 0, 0)])
+        res = self.api.get(f'/api/practice/batches/{self.batch.pk}/').json()
+        rows = {r['name']: r for r in res['students']}
+        self.assertEqual((rows['stu Obi']['answered'], rows['stu Obi']['right'], rows['stu Obi']['percent']),
+                         (3, 2, 67))
+        self.assertEqual(rows['idle Obi']['answered'], 0)
+        self.assertIsNone(rows['idle Obi']['last_active'])
+        self.assertEqual(res['subjects'][0]['answered'], 3)
+
+    def test_students_and_other_centres_cannot_see_a_batch(self):
+        self.assertEqual(self.api.get('/api/practice/batches/').status_code, 403)
+        other = School.objects.create(name='Other', subdomain='other-bp', school_type=TUTORIAL_CENTRE)
+        self.api.force_authenticate(self.user('outsider', 'teacher', other))
+        self.assertEqual(self.api.get(f'/api/practice/batches/{self.batch.pk}/').status_code, 404)
+        self.assertEqual(self.api.get('/api/practice/batches/').json(), [])
