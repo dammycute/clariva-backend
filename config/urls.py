@@ -9,6 +9,8 @@ urlpatterns = [
     path('health/', health_check, name='health-check'),
     path('api/auth/', include('apps.accounts.urls')),
     path('api/schools/', include('apps.schools.urls')),
+    path('api/practice/', include('apps.practice.urls')),
+    path('api/liveclass/', include('apps.liveclass.urls')),
     path('api/students/', include('apps.students.urls')),
     path('api/classes/', include('apps.classes.urls')),
     path('api/imports/', include('apps.imports.urls')),

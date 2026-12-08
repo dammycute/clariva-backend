@@ -1,3 +1,4 @@
+from urllib.parse import urlparse
 import sys
 import os
 from pathlib import Path
@@ -70,6 +71,8 @@ INSTALLED_APPS = [
     'apps.guardian',
     'apps.leads',
     'apps.billing',
+    'apps.practice',
+    'apps.liveclass',
 ]
 
 MIDDLEWARE = [
@@ -225,6 +228,29 @@ TERMII_CHANNEL = config('TERMII_CHANNEL', default='dnd')                # codes 
 TERMII_WEBHOOK_SECRET = config('TERMII_WEBHOOK_SECRET', default='')
 TERMII_DAILY_CAP = config('TERMII_DAILY_CAP', default=200, cast=int)    # most text messages sent in one day
 
+# Live classes (apps.liveclass) on LiveKit. Empty = live classes are switched off.
+LIVEKIT_URL = config('LIVEKIT_URL', default='')                  # wss://<project>.livekit.cloud
+LIVEKIT_API_KEY = config('LIVEKIT_API_KEY', default='')
+LIVEKIT_API_SECRET = config('LIVEKIT_API_SECRET', default='')
+LIVECLASS_MAX_STUDENTS = config('LIVECLASS_MAX_STUDENTS', default=50, cast=int)
+LIVECLASS_DAILY_MINUTES = config('LIVECLASS_DAILY_MINUTES', default=120, cast=int)   # per centre per day
+# Everyone's minutes in a month across the platform; new classes stop at this (LiveKit's free plan is 5,000). 0 = no limit.
+LIVECLASS_MONTHLY_MINUTES = config('LIVECLASS_MONTHLY_MINUTES', default=4500, cast=int)
+LIVECLASS_RECORDING_DAYS = config('LIVECLASS_RECORDING_DAYS', default=60, cast=int)
+# Cloudflare R2: class recordings (and backups). All four empty = classes are not recorded.
+R2_ACCOUNT_ID = config('R2_ACCOUNT_ID', default='')
+R2_ACCESS_KEY_ID = config('R2_ACCESS_KEY_ID', default='')
+R2_SECRET_ACCESS_KEY = config('R2_SECRET_ACCESS_KEY', default='')
+R2_BUCKET = config('R2_BUCKET', default='')
+# Past-question pictures live in their own public R2 bucket, not in git. The URL is that bucket's public address;
+# empty = the web app serves them from /practice/ (local development).
+PRACTICE_FIGURES_URL = config('PRACTICE_FIGURES_URL', default='').rstrip('/')
+# The bucket's S3 API address (https://<account>.r2.cloudflarestorage.com/<bucket>) gives the account and bucket.
+_bucket_url = urlparse(config('CLOUDFLARE_BUCKET_URL', default=''))
+PRACTICE_FIGURES_BUCKET = config('PRACTICE_FIGURES_BUCKET', default=_bucket_url.path.strip('/').split('/')[0])
+if not R2_ACCOUNT_ID and (_bucket_url.hostname or '').endswith('.r2.cloudflarestorage.com'):
+    R2_ACCOUNT_ID = _bucket_url.hostname.split('.')[0]
+
 # CORS
 CORS_ALLOWED_ORIGINS = config('CORS_ALLOWED_ORIGINS', default='http://localhost:3000', cast=Csv())
 # The platform's own site is allowed whatever CORS_ALLOWED_ORIGINS says: the website at https://<PLATFORM_DOMAIN> (and www)
@@ -269,6 +295,8 @@ REST_FRAMEWORK = {
         # One signed-in person. High enough for fast screen work; still stops a flood.
         'user': '300/minute',
         'otp': '5/minute',
+        # LiveKit's signed calls: a busy class sends many joins at once.
+        'livekit_webhook': '600/minute',
         # One-time codes: few per number or address, and a ceiling per place.
         'code_target': '5/hour',
         'code_addr': '30/hour',

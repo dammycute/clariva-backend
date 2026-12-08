@@ -22,6 +22,7 @@ from .grading import check_scale, grading_for, section_of
 from .models import School, GradingConfig, SectionGrading, DEFAULT_GRADE_BOUNDARIES, DEFAULT_COMPONENTS
 from .serializers import SchoolSerializer, GradingConfigSerializer
 from .analytics import get_summary
+from .centres import is_centre
 
 
 class IsSuperAdmin(permissions.BasePermission):
@@ -111,6 +112,7 @@ def school_by_domain(request):
             'logo_url': school.logo_url,
             'accent_color': school.accent_color,
             'portal_url': portal_url_for(school, base),
+            'is_centre': is_centre(school),
         },
     })
 

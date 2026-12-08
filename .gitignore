@@ -180,3 +180,5 @@ gen_seed*
 #.idea/
 
 # End of https://www.toptal.com/developers/gitignore/api/django
+# Past questions and their pictures are loaded into the database, not kept in git.
+apps/practice/data/

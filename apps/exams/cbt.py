@@ -244,3 +244,23 @@ def release_results(exam: Exam) -> int:
         post_grade(session)
         posted += 1
     return posted
+
+
+# ── JAMB mock scores ─────────────────────────────────────────────
+
+def section_scores(session: ExamSession):
+    """For a JAMB mock: each subject scored out of 100, in the order the subjects first appear.
+
+    Returns (rows, total, out_of); four subjects give a total out of 400, like the real UTME."""
+    from .marking import is_correct
+
+    answers = session.answers or {}
+    per = {}
+    for q in Question.objects.filter(exam=session.exam).order_by('order', 'created_at'):
+        row = per.setdefault(q.section or 'Other', [0, 0])
+        row[1] += q.mark
+        if is_correct(q, answers.get(str(q.id))):
+            row[0] += q.mark
+    rows = [{'section': name, 'right': right, 'total': total, 'score': round(100 * right / total) if total else 0}
+            for name, (right, total) in per.items()]
+    return rows, sum(r['score'] for r in rows), 100 * len(rows)

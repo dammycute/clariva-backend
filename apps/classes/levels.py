@@ -15,6 +15,8 @@ SECONDARY = ['junior_secondary', 'senior_secondary']
 def sections_for(school_type):
     """Which sections start switched on, from the type chosen at sign-up. Secondary if unsure."""
     kind = (school_type or '').lower()
+    if 'tutorial' in kind:          # JAMB / WAEC students are in senior secondary
+        return ['senior_secondary']
     if 'mixed' in kind:
         return list(SECTIONS)
     if 'nursery' in kind:

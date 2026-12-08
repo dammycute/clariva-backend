@@ -11,6 +11,8 @@ RESERVED_SUBDOMAINS = {
     'mail', 'smtp', 'ftp', 'cdn', 'static', 'assets', 'docs', 'help', 'support',
     'status', 'billing', 'pay', 'payments', 'school', 'schools', 'clariva', 'clarriva',
     'test', 'api-test', 'staging', 'dev',
+    # Tutorial centres' front page, and names we may use for it.
+    'tms', 'centres', 'centre', 'prep',
 }
 
 # What a school's own admins may change. Billing, status, the address and the state
