@@ -30,6 +30,8 @@ from apps.guardian.models import GuardianStudent
 from apps.schools.models import GradingConfig, School, SectionGrading
 from apps.staff.models import StaffProfile, TeacherProfile
 from apps.students.models import PromotionBatch, StudentProfile
+from apps.liveclass.models import LiveClass, LiveClassAttendance
+from apps.practice.models import BankQuestion, PracticeAnswer, PracticeAttempt
 
 FORMAT = 'clarriva-backup'
 VERSION = '2.0'
@@ -142,6 +144,26 @@ BACKUP_MODELS = {
     'announcements': (Announcement, [
         'id', 'title', 'body', 'audience', 'published_at', 'created_at',
     ], 'school_id'),
+    # Tutorial centres: their own practice questions (not the shared bank) and their students' practice.
+    'practice_questions': (BankQuestion, [
+        'id', 'exam', 'subject', 'year', 'number', 'topic', 'text', 'options', 'answer', 'explanation',
+        'figure', 'source', 'status', 'created_at',
+    ], 'school_id'),
+    'practice_attempts': (PracticeAttempt, [
+        'id', 'student', 'exam', 'subject', 'mode', 'year', 'topic', 'question_ids', 'minutes',
+        'started_at', 'finished_at', 'score', 'total',
+    ], 'school_id'),
+    'practice_answers': (PracticeAnswer, [
+        'id', 'attempt', 'question', 'choice', 'correct', 'answered_at',
+    ], 'attempt__school_id'),
+    # Live classes: the schedule and who came. The room name and recording path are internal and left out.
+    'live_classes': (LiveClass, [
+        'id', 'batch', 'title', 'subject', 'tutor', 'starts_at', 'minutes', 'status', 'started_at', 'ended_at',
+        'created_at',
+    ], 'school_id'),
+    'live_class_attendance': (LiveClassAttendance, [
+        'id', 'live_class', 'user', 'first_joined_at', 'last_left_at', 'seconds',
+    ], 'live_class__school_id'),
 }
 
 # Every other model the app has, with why it is not in a school's file. A test fails when a
@@ -152,6 +174,7 @@ LEFT_OUT = {
     'billing.Payment': 'What the school paid the platform: platform billing.',
     'billing.TermCalendar': 'Term dates are managed by the platform, not the school.',
     'comms.Notification': 'Short-lived alerts made automatically from other records.',
+    'comms.PushSubscription': 'Device addresses and keys for phone alerts. They are secrets and are never exported.',
     'comms.AnnouncementRead': 'Who opened which announcement. Only drives unread marks; the announcements themselves are exported.',
     'imports.ImportRecord': 'Working copy of an uploaded file while it is checked; wiped when the import finishes. The people it made are exported as students and staff.',
     'messaging.MessageLog': 'A record of which messages went out, with masked addresses. It is the platform delivery record, not a school record.',
@@ -159,6 +182,7 @@ LEFT_OUT = {
     'messaging.OptOut': 'People who stopped one kind of email. Kept by the platform, as a fingerprint of the address only.',
     'messaging.OneTimeCode': 'Short-lived sign-in and confirmation codes. They are never exported.',
     'messaging.SetPasswordToken': 'Single-use password links. They are secrets and are never exported.',
+    'practice.QuestionReport': 'Notes to the platform team about questions that look wrong. They belong to the platform review, not the school.',
     'leads.DemoRequest': 'Sales enquiries to the platform. They belong to no school.',
     'locations.State': 'Public reference list, loaded again from seed data.',
     'locations.LGA': 'Public reference list, loaded again from seed data.',

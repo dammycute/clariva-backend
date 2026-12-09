@@ -82,6 +82,15 @@ class Exam(BaseUUIDModel):
     results_released = models.BooleanField(default=False)
     results_released_at = models.DateTimeField(null=True, blank=True)
     closed_at = models.DateTimeField(null=True, blank=True)
+    # Tutorial centres (TUTORIAL_CENTRES_PLAN.md, section 3). jamb: several subjects (Question.section), one
+    # timer, scored out of 100 per subject (400 for four). waec: one subject, objective questions.
+    format = models.CharField(max_length=10, default='standard', choices=[
+        ('standard', 'Standard'), ('jamb', 'JAMB mock'), ('waec', 'WAEC / NECO objective'),
+    ])
+    calculator = models.BooleanField(default=False)          # an on-screen calculator while sitting it
+    # Practice exam: once results are visible, students may review each question with the right answer
+    # and its explanation. Off for a test.
+    show_explanations = models.BooleanField(default=False)
     created_at = models.DateTimeField(auto_now_add=True)
 
     STATUS_CHOICES = ('draft', 'published', 'closed', 'archived')
@@ -102,6 +111,10 @@ class Question(BaseUUIDModel):
     difficulty = models.CharField(max_length=10, default='medium')
     mark = models.IntegerField(default=1)
     order = models.IntegerField(default=0)
+    # Why the answer is right; shown to students only after results are visible, if the exam allows it.
+    explanation = models.TextField(blank=True, default='')
+    # In a JAMB mock, the subject this question belongs to (for example "Use of English").
+    section = models.CharField(max_length=60, blank=True, default='')
     created_at = models.DateTimeField(auto_now_add=True)
 
 class TimeTable(BaseUUIDModel):

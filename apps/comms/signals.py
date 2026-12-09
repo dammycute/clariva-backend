@@ -5,6 +5,7 @@ from apps.attendance.models import Attendance
 from apps.exams.models import ExamSession
 from apps.fees.models import FeeInvoice
 from .models import Notification
+from .push import push_to
 
 
 @receiver(post_save, sender=Attendance)
@@ -52,3 +53,10 @@ def fee_notification(sender, instance, created, **kwargs):
         message=f'Invoice for {instance.fee_item.name if instance.fee_item else "fee"} — ₦{instance.amount_due:,.2f}',
         link='/student',                      # there is no student fees page yet, so this opens the student's home
     )
+
+
+@receiver(post_save, sender=Notification)
+def push_notification(sender, instance, created, **kwargs):
+    """Every in-app notice also goes to the person's phone, if they turned alerts on."""
+    if created and instance.recipient_id:
+        push_to([instance.recipient_id], instance.title, instance.message, instance.link or '/')

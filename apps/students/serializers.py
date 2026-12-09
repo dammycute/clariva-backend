@@ -104,8 +104,9 @@ def parent_login(student, reset=False, credential=None, known=_ASK, taken=None):
     shortcut: one parent account per child, so two children mean two sign-ins. Link siblings
     to one account when parents ask for it.
     """
+    from apps.schools.centres import is_centre
     profile = getattr(student, 'student_profile', None)
-    if not (profile and profile.admission_no):
+    if not (profile and profile.admission_no) or is_centre(student.school):   # centres have no parent logins
         return ''
     parent = generated_parent(student=student) if known is _ASK else known
     if parent and not reset:

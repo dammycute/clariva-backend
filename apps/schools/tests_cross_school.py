@@ -4,6 +4,7 @@ from decimal import Decimal
 
 from django.core.management import call_command
 from django.test import TestCase
+from django.utils import timezone
 from rest_framework.test import APIClient
 
 from apps.accounts.models import User
@@ -52,7 +53,7 @@ class TwoSchools(TestCase):
 class RelatedRecordsMustMatchTest(TwoSchools):
     def attendance(self, **extra):
         body = {'student': str(self.student.id), 'class_group': str(self.cls.id),
-                'date': '2026-11-30', 'status': 'present'}
+                'date': timezone.localdate().isoformat(), 'status': 'present'}
         body.update(extra)
         return self.api(self.teacher).post('/api/attendance/', body, format='json')
 

@@ -537,6 +537,7 @@ def _question_payload(exam, session):
             'mark': q.mark,
             'topic': q.topic,
             'image_url': q.image_url,
+            'section': q.section,
         })
     return data
 
@@ -553,10 +554,17 @@ def _result_payload(session):
         return {**base, 'held': True,
                 'message': 'Your answers are saved. Your teacher will release the results.'}
     total = session.total_marks or 0
-    return {**base, 'held': False,
-            'score': float(session.score or 0), 'total_marks': float(total),
-            'passed': bool(session.passed),
-            'percentage': round((session.score or 0) / total * 100) if total else 0}
+    result = {**base, 'held': False,
+              'score': float(session.score or 0), 'total_marks': float(total),
+              'passed': bool(session.passed),
+              'percentage': round((session.score or 0) / total * 100) if total else 0,
+              'review': exam.show_explanations}
+    if exam.format == 'jamb':
+        rows, score, out_of = cbt.section_scores(session)
+        result['sections'] = rows
+        result['jamb_score'] = score
+        result['jamb_out_of'] = out_of
+    return result
 
 
 class ExamViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
@@ -761,6 +769,9 @@ class ExamViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
             shuffle_questions=original.shuffle_questions,
             shuffle_options=original.shuffle_options,
             time_limit_enforced=original.time_limit_enforced,
+            format=original.format,
+            calculator=original.calculator,
+            show_explanations=original.show_explanations,
             status='draft',
         )
         new_exam.classes.set(chosen if chosen is not None else original.classes.all())
@@ -772,7 +783,7 @@ class ExamViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
                 school=original.school, exam=new_exam, body=q.body, image_url=q.image_url,
                 question_type=q.question_type, options=q.options, correct_answer=q.correct_answer,
                 accepted_answers=q.accepted_answers, topic=q.topic, difficulty=q.difficulty,
-                mark=q.mark, order=q.order,
+                mark=q.mark, order=q.order, explanation=q.explanation, section=q.section,
             )
         return Response(self.get_serializer(new_exam).data, status=status.HTTP_201_CREATED)
 
@@ -798,10 +809,63 @@ class ExamViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
                 school=target.school, exam=target, body=q.body, image_url=q.image_url,
                 question_type=q.question_type, options=q.options, correct_answer=q.correct_answer,
                 accepted_answers=q.accepted_answers, topic=q.topic, difficulty=q.difficulty,
-                mark=q.mark, order=start_order + i,
+                mark=q.mark, order=start_order + i, explanation=q.explanation, section=q.section,
             )
             created += 1
         return Response({'created': created})
+
+    @action(detail=True, methods=['post'])
+    def add_from_bank(self, request, pk=None):
+        """Tutorial centres: copy past questions (with their explanations) from the practice bank.
+
+        Body: exam ("waec"/"jamb"/"neco"), subject, and either year (that whole paper, in order) or topic,
+        plus count (picked at random; default 40) and section (the subject's name in a JAMB mock)."""
+        from apps.practice.models import BankQuestion, figure_url
+        from apps.schools.centres import is_centre
+
+        exam = self.get_object()
+        _check_can_manage(request.user, exam)
+        _ensure_no_attempts(exam)
+        if not is_centre(request.user.school):
+            raise PermissionDenied('Past questions are for tutorial centres.')
+        pool = BankQuestion.objects.filter(
+            Q(school__isnull=True) | Q(school_id=request.user.school_id), status=BankQuestion.PUBLISHED,
+            exam=str(request.data.get('exam') or ''), subject=str(request.data.get('subject') or ''))
+        try:
+            count = max(1, min(int(request.data.get('count') or 40), 200))
+        except (TypeError, ValueError):
+            count = 40
+        year, topic = request.data.get('year'), str(request.data.get('topic') or '')
+        if year:
+            chosen = list(pool.filter(year=year).order_by('number')[:count])
+        else:
+            if topic:
+                pool = pool.filter(topic=topic)
+            ids = list(pool.values_list('id', flat=True))
+            chosen = list(BankQuestion.objects.filter(pk__in=random.sample(ids, min(count, len(ids)))))
+        if not chosen:
+            return Response({'error': 'There are no past questions for that choice.'},
+                            status=status.HTTP_400_BAD_REQUEST)
+        section = str(request.data.get('section') or '').strip()[:60]
+        if exam.format == 'jamb' and not section:
+            section = str(request.data.get('subject'))[:60]
+        have = set(Question.objects.filter(exam=exam).values_list('body', flat=True))
+        order = Question.objects.filter(exam=exam).count()
+        added = 0
+        with transaction.atomic():
+            for b in chosen:
+                body = f'{b.passage}\n\n{b.text}' if b.passage else b.text
+                if body in have:
+                    continue                 # already in this exam
+                letters = sorted(b.options)
+                order += 1
+                Question.objects.create(
+                    school=exam.school, exam=exam, body=body, image_url=figure_url(b.figure) or None, question_type='mcq',
+                    options=[b.options[k] for k in letters], correct_answer=b.options[b.answer],
+                    topic=b.topic, mark=1, order=order, explanation=b.explanation, section=section)
+                have.add(body)
+                added += 1
+        return Response({'added': added, 'skipped': len(chosen) - added})
 
     @action(detail=True, methods=['post'])
     def close(self, request, pk=None):
@@ -965,10 +1029,18 @@ class ExamViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
 
 
 class QuestionSerializer(serializers.ModelSerializer):
+    # A web address, or a past-question figure served by the web app (/practice/...).
+    image_url = serializers.CharField(max_length=200, required=False, allow_null=True, allow_blank=True)
+
     class Meta:
         model = Question
         fields = '__all__'
         read_only_fields = ('school',)
+
+    def validate_image_url(self, value):
+        if value and not (value.startswith(('https://', 'http://')) or value.startswith('/practice/')):
+            raise serializers.ValidationError('Give a full web address for the picture.')
+        return value or None
 
     def validate(self, attrs):
         qtype = attrs.get('question_type', getattr(self.instance, 'question_type', None))
@@ -1150,6 +1222,27 @@ class ExamSessionViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
             session.pk, answers=request.data.get('answers'), reason='student',
             finished_in_time=request.data.get('finished_in_time') is True)
         return Response(_result_payload(session))
+
+    @action(detail=True, methods=['get'])
+    def review(self, request, pk=None):
+        """A student goes through their own finished attempt: their answer, the right answer and why.
+        Only for an exam set to show explanations, and only once its results are visible."""
+        from .marking import correct_option_text, is_correct
+
+        session = self._own_session(request)
+        exam = session.exam
+        if session.status != 'submitted' or not exam.show_explanations or not cbt.results_visible(exam):
+            return Response({'error': 'Answers for this exam are not shown.'}, status=status.HTTP_403_FORBIDDEN)
+        answers = session.answers or {}
+        questions = []
+        for q in Question.objects.filter(exam=exam).order_by('order', 'created_at'):
+            given = answers.get(str(q.id))
+            questions.append({
+                'id': str(q.id), 'body': q.body, 'options': q.options, 'image_url': q.image_url,
+                'section': q.section, 'your_answer': given, 'correct': is_correct(q, given),
+                'answer': correct_option_text(q), 'explanation': q.explanation,
+            })
+        return Response({'exam': exam.title, 'questions': questions})
 
     @action(detail=True, methods=['post'])
     def reset(self, request, pk=None):
