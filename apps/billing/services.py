@@ -34,8 +34,8 @@ CACHE_TTL = 60                   # seconds; the entitlement check reads this
 # covers up to so many students. `School.paid_blocks` holds the plan number (1, 2 or 3) for a centre.
 CENTRE_PLANS = (          # (plan, name, most students, naira a month)
     (1, 'Starter', 50, 5000),
-    (2, 'Growth', 150, 25000),
-    (3, 'Large', 400, 50000),
+    (2, 'Growth', 150, 15000),
+    (3, 'Large', 400, 40000),
 )
 CENTRE_PERIOD_DAYS = 30
 CENTRE_GRACE_DAYS = 5     # after the paid month ends, before changes are blocked

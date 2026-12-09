@@ -32,7 +32,7 @@ class CentrePlanTests(TestCase):
             plan_for_students(0)
 
     def test_prices_and_limits_are_the_centre_ones(self):
-        self.assertEqual([price_for_blocks(n, True) for n in (1, 2, 3)], [5000, 25000, 50000])
+        self.assertEqual([price_for_blocks(n, True) for n in (1, 2, 3)], [5000, 15000, 40000])
         self.assertEqual([limit_for_blocks(n, True) for n in (1, 2, 3)], [50, 150, 400])
         self.assertEqual(price_for_blocks(1), 30000)          # a school is unchanged
 
@@ -127,7 +127,7 @@ class CentrePaymentTests(CentreBase):
         self.centre.declared_students = 120
         self.centre.save()
         res, _ = self.initialise()
-        self.assertEqual(Payment.objects.get(reference=res.json()['reference']).amount, 25000 * 100)
+        self.assertEqual(Payment.objects.get(reference=res.json()['reference']).amount, 15000 * 100)
 
     def test_a_centre_over_the_largest_plan_is_refused_clearly(self):
         self.centre.declared_students = 900
@@ -165,7 +165,7 @@ class CentrePaymentTests(CentreBase):
         res, _ = self.initialise(kind='upgrade', students=120)
         self.assertEqual(res.status_code, 201, res.content)
         up = Payment.objects.get(reference=res.json()['reference'])
-        self.assertEqual((up.kind, up.blocks_after, up.amount), ('upgrade', 2, 20000 * 100))
+        self.assertEqual((up.kind, up.blocks_after, up.amount), ('upgrade', 2, 10000 * 100))
 
     @override_settings(BILLING_ENFORCE=True)
     def test_a_centre_that_has_not_paid_gets_the_centre_message(self):
