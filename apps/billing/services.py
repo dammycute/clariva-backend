@@ -30,6 +30,17 @@ GRACE_DAYS = 21                  # after the next term resumes
 PAYMENT_WINDOW_DAYS = 60         # how early a school may pay
 CACHE_TTL = 60                   # seconds; the entitlement check reads this
 
+# Tutorial centres (JAMB / WAEC) are not on a school calendar. They pay by the month, for a plan that
+# covers up to so many students. `School.paid_blocks` holds the plan number (1, 2 or 3) for a centre.
+CENTRE_PLANS = (          # (plan, name, most students, naira a month)
+    (1, 'Starter', 50, 5000),
+    (2, 'Growth', 150, 15000),
+    (3, 'Large', 400, 40000),
+)
+CENTRE_PERIOD_DAYS = 30
+CENTRE_GRACE_DAYS = 5     # after the paid month ends, before changes are blocked
+CENTRE_PERIOD = 'Month'   # saved in Payment.term for a centre's payments
+
 TERM_ORDER = ['1st Term', '2nd Term', '3rd Term']
 
 logger = logging.getLogger('apps')
@@ -68,6 +79,40 @@ def _open_before_payment(user, request, path) -> bool:
 
 # ---------------------------------------------------------------- the price
 
+def is_centre_type(school_type) -> bool:
+    """True for a tutorial centre (the type is free text, so anything that says 'tutorial' counts)."""
+    return 'tutorial' in (school_type or '').lower()
+
+
+def centre_plan(plan: int):
+    """One centre plan as a dict, or None."""
+    for number, name, most, price in CENTRE_PLANS:
+        if number == plan:
+            return {'plan': number, 'name': name, 'students': most, 'price': price}
+    return None
+
+
+def plan_for_students(students: int):
+    """The smallest centre plan that covers this many students, or None when it is over the largest."""
+    if students is None or students < 1:
+        raise ValueError('A centre needs at least one student.')
+    for number, _name, most, _price in CENTRE_PLANS:
+        if students <= most:
+            return number
+    return None
+
+
+def centre_period(school, today=None):
+    """What one more paid month buys for a centre: it starts when the paid time ends (or today), and the
+    access date includes the few days of grace after it."""
+    today = today or timezone.localdate()
+    ends = school.access_until - timedelta(days=CENTRE_GRACE_DAYS) if school.access_until else None
+    start = max(today, ends) if ends else today
+    end = start + timedelta(days=CENTRE_PERIOD_DAYS)
+    return {'label': start.isoformat(), 'term': CENTRE_PERIOD, 'covers_from': start, 'ends_on': end,
+            'access_until': end + timedelta(days=CENTRE_GRACE_DAYS)}
+
+
 def blocks_for(students: int) -> int:
     """How many blocks of 50 a school with this many students pays for.
 
@@ -79,13 +124,19 @@ def blocks_for(students: int) -> int:
     return max(1, math.ceil(max(students - BUFFER_STUDENTS, 1) / BLOCK_SIZE))
 
 
-def limit_for_blocks(blocks: int) -> int:
+def limit_for_blocks(blocks: int, centre: bool = False) -> int:
     """The most students a plan covers."""
+    if centre:
+        plan = centre_plan(blocks)
+        return plan['students'] if plan else 0
     return blocks * BLOCK_SIZE + BUFFER_STUDENTS
 
 
-def price_for_blocks(blocks: int) -> int:
-    """Naira."""
+def price_for_blocks(blocks: int, centre: bool = False) -> int:
+    """Naira. For a centre `blocks` is its plan number and the price is for one month."""
+    if centre:
+        plan = centre_plan(blocks)
+        return plan['price'] if plan else 0
     return blocks * PRICE_PER_BLOCK
 
 
@@ -190,12 +241,12 @@ def term_to_pay(school):
 
 # ---------------------------------------------------------------- entitlement
 
-def billing_state(access_until, today=None):
+def billing_state(access_until, today=None, grace=GRACE_DAYS):
     """pending, active, grace or lapsed — from the access date alone."""
     today = today or timezone.localdate()
     if access_until is None:
         return 'pending'
-    grace_starts = access_until - timedelta(days=GRACE_DAYS)
+    grace_starts = access_until - timedelta(days=grace)
     if today < grace_starts:
         return 'active'
     if today <= access_until:
@@ -209,11 +260,17 @@ def school_billing(school_id):
     data = cache.get(key)
     if data is None:
         row = School.objects.filter(pk=school_id).values(
-            'access_until', 'paid_blocks', 'status',
+            'access_until', 'paid_blocks', 'status', 'school_type',
         ).first()
-        data = row or {'access_until': None, 'paid_blocks': 0, 'status': 'active'}
+        data = row or {'access_until': None, 'paid_blocks': 0, 'status': 'active', 'school_type': ''}
+        data['centre'] = is_centre_type(data.pop('school_type', ''))
         cache.set(key, data, CACHE_TTL)
     return data
+
+
+def grace_days(info) -> int:
+    """How long before the access date the grace window starts (from `school_billing`)."""
+    return CENTRE_GRACE_DAYS if info.get('centre') else GRACE_DAYS
 
 
 def invalidate(school_id):
@@ -254,19 +311,21 @@ def enforce(user, request):
     info = school_billing(user.school_id)
     if info.get('status') == 'suspended':
         return                                  # the existing suspension message owns this
-    state = billing_state(info.get('access_until'))
+    state = billing_state(info.get('access_until'), grace=grace_days(info))
+    centre = bool(info.get('centre'))
     if state == 'pending':
         if _open_before_payment(user, request, path):
             return
         raise BillingBlocked(
             'billing_pending',
-            'Your school has not paid for this term yet. Pay to open the portal.',
+            'Your centre has not paid yet. Pay to open the portal.' if centre
+            else 'Your school has not paid for this term yet. Pay to open the portal.',
         )
     if state == 'lapsed' and request.method not in SAFE_METHODS and not _finishing_an_exam(user, path):
         raise BillingBlocked(
             'billing_lapsed',
-            'Your school\'s subscription has lapsed. Admins can read and pay; '
-            'changes are blocked until it is paid.',
+            ('Your centre\'s subscription has lapsed. ' if centre else 'Your school\'s subscription has lapsed. ')
+            + 'Admins can read and pay; changes are blocked until it is paid.',
         )
 
 
@@ -276,7 +335,7 @@ def capacity(school):
     """Students used, places included in the plan, and places left."""
     used = students_in_school(school)
     blocks = school.paid_blocks
-    limit = limit_for_blocks(blocks) if blocks else 0
+    limit = limit_for_blocks(blocks, is_centre_type(school.school_type)) if blocks else 0
     return {'students': used, 'limit': limit, 'remaining': max(limit - used, 0)}
 
 
@@ -435,12 +494,17 @@ def status_payload(school, today=None):
     today = today or timezone.localdate()
     info = school_billing(school.pk)
     access_until = info.get('access_until')
-    state = 'suspended' if info.get('status') == 'suspended' else billing_state(access_until, today)
+    centre = bool(info.get('centre'))
+    state = 'suspended' if info.get('status') == 'suspended' else billing_state(
+        access_until, today, grace=grace_days(info))
 
     counted = students_in_school(school)
     quoted = counted or school.declared_students or 0
     paid_blocks = school.paid_blocks
     room = capacity(school)
+
+    if centre:
+        return _centre_status(school, info, state, counted, quoted, room, today)
 
     needed_blocks = blocks_for(quoted) if quoted else 0
     payload = {
@@ -450,6 +514,7 @@ def status_payload(school, today=None):
             'current_academic_year': school.current_academic_year,
         },
         'enforce': bool(getattr(settings, 'BILLING_ENFORCE', False)),
+        'centre': False,
         'state': state,
         'access_until': access_until,
         'students': counted,
@@ -509,4 +574,65 @@ def status_payload(school, today=None):
     )
     if not payload['can_pay']:
         payload['blocked_reason'] = 'window_closed'
+    return payload
+
+
+def _centre_status(school, info, state, counted, quoted, room, today):
+    """The same payload for a tutorial centre: a monthly plan, no term dates, nothing to wait for."""
+    access_until = info.get('access_until')
+    paid_plan = school.paid_blocks
+    needed = plan_for_students(quoted) if quoted else None
+    period = centre_period(school, today)
+    payload = {
+        'school': {
+            'id': str(school.pk), 'name': school.name, 'state': school.state,
+            'status': info.get('status'), 'current_term': school.current_term,
+            'current_academic_year': school.current_academic_year,
+        },
+        'enforce': bool(getattr(settings, 'BILLING_ENFORCE', False)),
+        'centre': True,
+        'state': state,
+        'access_until': access_until,
+        'students': counted,
+        'declared_students': school.declared_students,
+        'quote_students': quoted,
+        'paid_blocks': paid_plan,
+        'blocks_needed': needed or 0,
+        'plan': paid_plan,
+        'plans': [{'plan': n, 'name': name, 'students': most, 'price': price}
+                  for n, name, most, price in CENTRE_PLANS],
+        'limit': room['limit'],
+        'remaining': room['remaining'],
+        'price_per_block': 0,
+        'price_per_term': price_for_blocks(needed, True) if needed else 0,
+        'days_left': (access_until - today).days if access_until else None,
+        'upgrade': None,
+        'next_term': None,
+        'payment_opens_on': None,
+        'can_pay': False,
+        'blocked_reason': None,
+        'dates_provisional': False,
+    }
+    if state == 'suspended':
+        payload['blocked_reason'] = 'suspended'
+        return payload
+    if not quoted:
+        payload['blocked_reason'] = 'no_students'
+        return payload
+    if needed is None:
+        payload['blocked_reason'] = 'too_large'
+        return payload
+    if paid_plan and needed > paid_plan:
+        payload['upgrade'] = {
+            'blocks': needed, 'extra_blocks': needed - paid_plan,
+            'amount': price_for_blocks(needed, True) - price_for_blocks(paid_plan, True),
+        }
+    payload['next_term'] = {
+        'academic_year': period['label'], 'term': CENTRE_PERIOD,
+        'resumes_on': period['covers_from'].isoformat(), 'provisional': False,
+        'next_academic_year': '', 'next_term': '',
+        'next_resumes_on': period['ends_on'].isoformat(),
+        'access_until': period['access_until'].isoformat(),
+    }
+    payload['can_pay'] = True
     return payload

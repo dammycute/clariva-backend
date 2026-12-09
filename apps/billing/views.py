@@ -25,7 +25,8 @@ from .exceptions import PaymentProblem
 from .models import Payment, TermCalendar
 from .serializers import ManualPaymentSerializer, PaymentSerializer, TermCalendarSerializer
 from .services import (
-    PAYMENT_WINDOW_DAYS, apply_manual_payment, billing_state, blocks_for, capacity,
+    PAYMENT_WINDOW_DAYS, apply_manual_payment, billing_state, blocks_for, capacity, centre_period, grace_days,
+    is_centre_type, plan_for_students,
     create_payment, current_term_paid, fulfil_payment, invalidate, limit_for_blocks,
     price_for_blocks, quote_students, school_billing, status_payload, term_to_pay,
     term_window,
@@ -83,6 +84,14 @@ class PaymentListView(generics.ListAPIView):
         return Payment.objects.filter(school=school).select_related('school')
 
 
+def _plan_for(students):
+    """A centre's plan number for this many students, or a clear refusal when it is too many."""
+    plan = plan_for_students(students)
+    if plan is None:
+        raise PaymentProblem('A centre of this size needs a custom plan. Please contact us.', code='too_large')
+    return plan
+
+
 class InitializePaymentView(APIView):
     """Start a payment. The amount is worked out here, never taken from the browser."""
 
@@ -99,7 +108,8 @@ class InitializePaymentView(APIView):
         info = school_billing(school.pk)
         if info.get('status') == 'suspended':
             raise PaymentProblem('This school account is suspended. Contact support.', code='suspended')
-        state = billing_state(info.get('access_until'), today)
+        centre = bool(info.get('centre'))
+        state = billing_state(info.get('access_until'), today, grace=grace_days(info))
 
         kind = (request.data.get('kind') or 'renewal').lower()
         students = request.data.get('students')
@@ -112,13 +122,16 @@ class InitializePaymentView(APIView):
                 students = int(students)
             except (TypeError, ValueError):
                 raise PaymentProblem('Say how many students you need.', code='students_required')
-            blocks = blocks_for(students)
+            blocks = _plan_for(students) if centre else blocks_for(students)
             if blocks <= school.paid_blocks:
                 raise PaymentProblem(
-                    f'Your plan already covers {limit_for_blocks(school.paid_blocks)} students.',
+                    f'Your plan already covers {limit_for_blocks(school.paid_blocks, centre)} students.',
                     code='no_upgrade_needed',
                 )
-            amount = price_for_blocks(blocks - school.paid_blocks) * 100
+            if centre:           # the difference between the two monthly plans
+                amount = (price_for_blocks(blocks, True) - price_for_blocks(school.paid_blocks, True)) * 100
+            else:
+                amount = price_for_blocks(blocks - school.paid_blocks) * 100
             academic_year, term = current_term_paid(school)      # places for this term, not the next
             # An upgrade keeps the dates it already has.
             covers_from, access_until = today, school.access_until
@@ -130,23 +143,30 @@ class InitializePaymentView(APIView):
                     'Add your students first, so we know what to bill for.',
                     code='no_students',
                 )
-            academic_year, term = term_to_pay(school)
-            window = term_window(school.state, school, academic_year, term)
-            if window is None:
-                raise PaymentProblem(
-                    "Your state's term dates are not published yet. We will contact you.",
-                    code='missing_calendar',
-                )
-            opens_on = window['resumes_on'] - timedelta(days=PAYMENT_WINDOW_DAYS)
-            if today < opens_on and state not in ('grace', 'lapsed'):
-                raise PaymentProblem(
-                    f'Payment for {term} opens on {opens_on:%d %b %Y}.',
-                    code='window_closed',
-                )
-            blocks = blocks_for(students)
-            amount = price_for_blocks(blocks) * 100
-            covers_from = max(window['resumes_on'], today)
-            access_until = window['access_until']
+            if centre:           # one more month on the plan that fits the students
+                blocks = _plan_for(students)
+                amount = price_for_blocks(blocks, True) * 100
+                period = centre_period(school, today)
+                academic_year, term = period['label'], period['term']
+                covers_from, access_until = period['covers_from'], period['access_until']
+            else:
+                academic_year, term = term_to_pay(school)
+                window = term_window(school.state, school, academic_year, term)
+                if window is None:
+                    raise PaymentProblem(
+                        "Your state's term dates are not published yet. We will contact you.",
+                        code='missing_calendar',
+                    )
+                opens_on = window['resumes_on'] - timedelta(days=PAYMENT_WINDOW_DAYS)
+                if today < opens_on and state not in ('grace', 'lapsed'):
+                    raise PaymentProblem(
+                        f'Payment for {term} opens on {opens_on:%d %b %Y}.',
+                        code='window_closed',
+                    )
+                blocks = blocks_for(students)
+                amount = price_for_blocks(blocks) * 100
+                covers_from = max(window['resumes_on'], today)
+                access_until = window['access_until']
 
         payment = create_payment(
             school=school, kind=kind, students=students, academic_year=academic_year,
@@ -394,6 +414,7 @@ class ManualPaymentView(APIView):
         data = serializer.validated_data
         school = data['school']
         today = timezone.localdate()
+        centre = is_centre_type(school.school_type)
 
         if data.get('access_until'):
             # Extend access to a date without buying a term.
@@ -405,9 +426,20 @@ class ManualPaymentView(APIView):
                 students = data.get('students') or quote_students(school)
                 if not students:
                     raise PaymentProblem('Say how many students this covers.', code='students_required')
-                blocks = blocks_for(students)
+                blocks = _plan_for(students) if centre else blocks_for(students)
             amount = 0
             academic_year, term = school.current_academic_year, school.current_term
+            kind = 'grant'
+        elif centre:
+            # A centre has no terms: one more paid month on the plan that fits its students.
+            students = data.get('students') or quote_students(school)
+            if not students:
+                raise PaymentProblem('Say how many students this covers.', code='students_required')
+            blocks = _plan_for(students)
+            amount = price_for_blocks(blocks, True) * 100
+            period = centre_period(school, today)
+            academic_year, term = period['label'], period['term']
+            covers_from, access_until = period['covers_from'], period['access_until']
             kind = 'grant'
         else:
             academic_year = data.get('academic_year') or school.current_academic_year
