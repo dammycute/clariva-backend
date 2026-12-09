@@ -232,7 +232,7 @@ TERMII_DAILY_CAP = config('TERMII_DAILY_CAP', default=200, cast=int)    # most t
 # Web push alerts. Make the pair with: python manage.py makevapidkeys. Blank switches push off.
 VAPID_PUBLIC_KEY = config('VAPID_PUBLIC_KEY', default='')
 VAPID_PRIVATE_KEY = config('VAPID_PRIVATE_KEY', default='')
-VAPID_CONTACT = config('VAPID_CONTACT', default='mailto:support@clarriva.com')
+VAPID_CONTACT = config('VAPID_CONTACT', default='mailto:info@clarriva.com')
 
 LIVEKIT_URL = config('LIVEKIT_URL', default='')                  # wss://<project>.livekit.cloud
 LIVEKIT_API_KEY = config('LIVEKIT_API_KEY', default='')
