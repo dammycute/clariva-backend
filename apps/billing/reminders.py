@@ -11,7 +11,7 @@ from django.utils import timezone
 from apps.schools.models import School
 from apps.messaging import events
 from .emails import send_reminder
-from .services import GRACE_DAYS, billing_state, school_billing
+from .services import GRACE_DAYS, billing_state, grace_days, school_billing
 from .term_dates import send_digest
 
 DEDUPE_SECONDS = 12 * 60 * 60
@@ -37,17 +37,18 @@ def run(today=None):
         access_until = info.get('access_until')
         if access_until is None:
             continue
-        state = billing_state(access_until, today)
-        resumes_on = access_until - timedelta(days=GRACE_DAYS)
+        grace = grace_days(info)
+        state = billing_state(access_until, today, grace=grace)
+        resumes_on = access_until - timedelta(days=grace)      # a centre: the day its paid month ends
         to_start = (resumes_on - today).days
-        if state == 'active' and to_start in (30, 7):
+        if state == 'active' and to_start in ((7, 1) if info.get('centre') else (30, 7)):
             sent += bool(_send_once(school, 'renewal', to_start))
         elif state == 'grace':
             grace_day = (today - resumes_on).days
             if grace_day == 0:
                 sent += bool(_send_once(school, 'started', 0))
-            elif grace_day == 14:
-                sent += bool(_send_once(school, 'grace', GRACE_DAYS - grace_day))
+            elif grace_day == (2 if info.get('centre') else 14):
+                sent += bool(_send_once(school, 'grace', grace - grace_day))
         elif state == 'lapsed':
             sent += bool(events.access_limited(school, access_until))            # once for each lapse
     return sent
