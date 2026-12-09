@@ -186,6 +186,30 @@ class FeeService:
 
     @staticmethod
     @transaction.atomic
+    def invoice_students(students):
+        """Same as ``invoice_student`` for many students at once, in a handful of queries."""
+        from apps.classes.models import Class
+        students = [s for s in students
+                    if getattr(s, 'student_profile', None) and s.student_profile.class_group_id
+                    and s.student_profile.student_status == 'active' and s.school_id]
+        if not students:
+            return 0
+        classes = Class.objects.in_bulk({s.student_profile.class_group_id for s in students})
+        items = {}
+        pairs = []
+        for student in students:
+            cls = classes.get(student.student_profile.class_group_id)
+            if cls is None:
+                continue
+            if student.school_id not in items:
+                items[student.school_id] = list(FeeItem.objects.filter(school_id=student.school_id, is_mandatory=True)
+                                                .select_related('school'))
+            pairs += [(student, item, cls) for item in items[student.school_id]
+                      if FeeService._is_current(item, item.school) and FeeService._applies(item, cls)]
+        return FeeService._bill(pairs)
+
+    @staticmethod
+    @transaction.atomic
     def merge_open_invoices(school, apply=False):
         """Join a student's separate unpaid invoices for the same term into one.
 
