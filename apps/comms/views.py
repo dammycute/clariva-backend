@@ -5,7 +5,8 @@ from rest_framework.decorators import action
 from rest_framework.response import Response
 from apps.mixins import SchoolFilterMixin
 from apps.messaging import events
-from .models import AUDIENCES, AUDIENCE_FOR_ROLE, MANAGE_ROLES, Announcement, Notification
+from .models import AUDIENCES, AUDIENCE_FOR_ROLE, MANAGE_ROLES, Announcement, Notification, audiences_for
+from .push import push_to
 
 
 class AnnouncementSerializer(serializers.ModelSerializer):
@@ -69,11 +70,23 @@ class AnnouncementViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
     def _tell_families(self, announcement):
         """Email the families it is for, once, when it is published. Off unless the school switched school
         mail on, and a mail problem never undoes the publishing."""
+        self._push(announcement)
         if announcement.audience in ('Teachers Only',):
             return
         from apps.students.models import StudentProfile
         students = [p.user for p in StudentProfile.objects.filter(school=announcement.school, student_status='active').select_related('user')]
         events.safely(events.announcement, announcement.school, announcement.title, announcement.body, students)
+
+    def _push(self, announcement):
+        """A phone alert for everyone the announcement is for."""
+        from django.contrib.auth import get_user_model
+        # Where each role reads announcements (the same pages as newsPath in web/src/lib/inbox.ts).
+        pages = {'student': '/student/news', 'teacher': '/teacher/news', 'parent': '/guardian/news', 'bursary': '/bursary/news',
+                 'principal': '/principal/comms', 'school_admin': '/dashboard/comms', 'admin_officer': '/dashboard/comms'}
+        for role, page in pages.items():
+            if announcement.audience in (None, '', 'All') or announcement.audience in audiences_for(role):
+                ids = get_user_model().objects.filter(school=announcement.school, role=role, is_active=True).values_list('id', flat=True)
+                push_to(list(ids), announcement.title, announcement.body, f'{page}?open={announcement.id}')
 
     @action(detail=True, methods=['post'])
     def publish(self, request, pk=None):

@@ -174,6 +174,7 @@ LEFT_OUT = {
     'billing.Payment': 'What the school paid the platform: platform billing.',
     'billing.TermCalendar': 'Term dates are managed by the platform, not the school.',
     'comms.Notification': 'Short-lived alerts made automatically from other records.',
+    'comms.PushSubscription': 'Device addresses and keys for phone alerts. They are secrets and are never exported.',
     'comms.AnnouncementRead': 'Who opened which announcement. Only drives unread marks; the announcements themselves are exported.',
     'imports.ImportRecord': 'Working copy of an uploaded file while it is checked; wiped when the import finishes. The people it made are exported as students and staff.',
     'messaging.MessageLog': 'A record of which messages went out, with masked addresses. It is the platform delivery record, not a school record.',
