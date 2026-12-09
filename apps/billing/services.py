@@ -33,7 +33,7 @@ CACHE_TTL = 60                   # seconds; the entitlement check reads this
 # Tutorial centres (JAMB / WAEC) are not on a school calendar. They pay by the month, for a plan that
 # covers up to so many students. `School.paid_blocks` holds the plan number (1, 2 or 3) for a centre.
 CENTRE_PLANS = (          # (plan, name, most students, naira a month)
-    (1, 'Starter', 50, 10000),
+    (1, 'Starter', 50, 5000),
     (2, 'Growth', 150, 25000),
     (3, 'Large', 400, 50000),
 )

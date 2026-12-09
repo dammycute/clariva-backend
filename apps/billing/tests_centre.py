@@ -32,7 +32,7 @@ class CentrePlanTests(TestCase):
             plan_for_students(0)
 
     def test_prices_and_limits_are_the_centre_ones(self):
-        self.assertEqual([price_for_blocks(n, True) for n in (1, 2, 3)], [10000, 25000, 50000])
+        self.assertEqual([price_for_blocks(n, True) for n in (1, 2, 3)], [5000, 25000, 50000])
         self.assertEqual([limit_for_blocks(n, True) for n in (1, 2, 3)], [50, 150, 400])
         self.assertEqual(price_for_blocks(1), 30000)          # a school is unchanged
 
@@ -92,7 +92,7 @@ class CentreStatusTests(CentreBase):
         self.assertTrue(data['can_pay'])
         self.assertIsNone(data['blocked_reason'])
         self.assertEqual(data['blocks_needed'], 1)                   # 40 students fit Starter
-        self.assertEqual(data['price_per_term'], 10000)
+        self.assertEqual(data['price_per_term'], 5000)
         self.assertEqual([p['name'] for p in data['plans']], ['Starter', 'Growth', 'Large'])
         self.assertEqual(data['next_term']['term'], 'Month')
 
@@ -118,10 +118,10 @@ class CentrePaymentTests(CentreBase):
         res, call = self.initialise(amount=1, students=9999)
         self.assertEqual(res.status_code, 201, res.content)
         payment = Payment.objects.get(reference=res.json()['reference'])
-        self.assertEqual(payment.amount, 10000 * 100)
+        self.assertEqual(payment.amount, 5000 * 100)
         self.assertEqual((payment.blocks_after, payment.term), (1, 'Month'))
         self.assertEqual(payment.access_until, timezone.localdate() + timedelta(days=CENTRE_PERIOD_DAYS + CENTRE_GRACE_DAYS))
-        self.assertEqual(call.call_args.kwargs['amount_kobo'], 10000 * 100)
+        self.assertEqual(call.call_args.kwargs['amount_kobo'], 5000 * 100)
 
     def test_a_bigger_centre_pays_for_a_bigger_plan(self):
         self.centre.declared_students = 120
@@ -165,7 +165,7 @@ class CentrePaymentTests(CentreBase):
         res, _ = self.initialise(kind='upgrade', students=120)
         self.assertEqual(res.status_code, 201, res.content)
         up = Payment.objects.get(reference=res.json()['reference'])
-        self.assertEqual((up.kind, up.blocks_after, up.amount), ('upgrade', 2, 15000 * 100))
+        self.assertEqual((up.kind, up.blocks_after, up.amount), ('upgrade', 2, 20000 * 100))
 
     @override_settings(BILLING_ENFORCE=True)
     def test_a_centre_that_has_not_paid_gets_the_centre_message(self):
