@@ -199,6 +199,9 @@ class MeView(generics.RetrieveUpdateAPIView):
 
 class StudentLoginView(generics.GenericAPIView):
     permission_classes = (permissions.AllowAny,)
+    # A browser may still hold an old token (a lab computer, a hub that was set up again). Signing in never
+    # needs it, and checking it would refuse the student with "User not found".
+    authentication_classes = ()
     throttle_classes = SIGN_IN_LIMITS
 
     def post(self, request):
@@ -211,24 +214,34 @@ class StudentLoginView(generics.GenericAPIView):
             return Response({'detail': 'Student ID is required'}, status=status.HTTP_400_BAD_REQUEST)
         if not password:
             return Response({'detail': 'Password is required'}, status=status.HTTP_400_BAD_REQUEST)
-        # A school keeps its own admission numbers, so two schools can share one. The school (its
-        # address name) is optional while the number is only used once; a shared number needs it.
-        # The generated login email or username also works.
-        students = User.objects.filter(role='student')
-        if school_id:
-            students = students.filter(school_id=school_id)
-        if school_code:
-            students = students.filter(school__subdomain__iexact=school_code)
-        by_number = list(students.filter(
-            student_profile__admission_no__in=[student_id, student_id.upper()])[:2])
-        user = (by_number[0] if len(by_number) == 1 else None
-                or students.filter(email__iexact=student_id).first()
-                or students.filter(username__iexact=student_id).first())
-        if user is None:
-            return Response({'detail': INVALID_STUDENT_LOGIN}, status=status.HTTP_400_BAD_REQUEST)
+        hub_exam = None
+        if getattr(settings, 'HUB_MODE', False):
+            # On the school's exam hub a student signs in with the admission number and the PIN on their
+            # exam slip. The PIN opens that one exam only.
+            from apps.hub.local import pin_sign_in
+            found = pin_sign_in(student_id, password)
+            if found is None:
+                return Response({'detail': 'Wrong admission number or exam PIN.'}, status=status.HTTP_400_BAD_REQUEST)
+            user, hub_exam = found
+        else:
+            # A school keeps its own admission numbers, so two schools can share one. The school (its
+            # address name) is optional while the number is only used once; a shared number needs it.
+            # The generated login email or username also works.
+            students = User.objects.filter(role='student')
+            if school_id:
+                students = students.filter(school_id=school_id)
+            if school_code:
+                students = students.filter(school__subdomain__iexact=school_code)
+            by_number = list(students.filter(
+                student_profile__admission_no__in=[student_id, student_id.upper()])[:2])
+            user = (by_number[0] if len(by_number) == 1 else None
+                    or students.filter(email__iexact=student_id).first()
+                    or students.filter(username__iexact=student_id).first())
+            if user is None:
+                return Response({'detail': INVALID_STUDENT_LOGIN}, status=status.HTTP_400_BAD_REQUEST)
 
-        if not user.is_active or not check_password(password, user.password):
-            return Response({'detail': INVALID_STUDENT_LOGIN}, status=status.HTTP_400_BAD_REQUEST)
+            if not user.is_active or not check_password(password, user.password):
+                return Response({'detail': INVALID_STUDENT_LOGIN}, status=status.HTTP_400_BAD_REQUEST)
 
         sid = start_session(user, request, request.data.get('device_id', ''))
         refresh = RefreshToken.for_user(user)
@@ -236,6 +249,8 @@ class StudentLoginView(generics.GenericAPIView):
         refresh['school_id'] = str(user.school_id) if user.school_id else None
         if sid:
             refresh['sid'] = sid
+        if hub_exam:
+            refresh['hub_exam'] = hub_exam
         access = refresh.access_token
         access['role'] = 'student'
         access['school_id'] = str(user.school_id) if user.school_id else None

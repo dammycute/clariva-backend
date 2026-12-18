@@ -1,0 +1,105 @@
+"""Hub side: the invigilator screen.
+
+The exam teacher types both codes on the hub (the same two codes that open the exam). That gives the browser a
+signed pass for that one exam, good for 12 hours. With it the screen lists who has signed in, who is writing,
+how far each student is and who has submitted (never a score), and can free a student's account from a device
+that died, so they can carry on from another one.
+"""
+from django.core import signing
+from django.db.models import Count, Q
+from django.utils import timezone
+
+PASS_SALT = 'clarriva-hub-invigilator'
+PASS_HOURS = 12
+
+
+def make_pass(exam_id) -> str:
+    return signing.dumps({'exam': str(exam_id)}, salt=PASS_SALT)
+
+
+def pass_exam(token) -> str | None:
+    """The exam id a pass is for, or None when it is missing, forged or older than 12 hours."""
+    try:
+        return signing.loads(token or '', salt=PASS_SALT, max_age=PASS_HOURS * 3600)['exam']
+    except (signing.BadSignature, KeyError, TypeError):
+        return None
+
+
+def exam_list():
+    """Every exam pack on this hub, for the screen's first page. Nothing secret: titles, times and holders."""
+    from .models import HubPack
+    return [{
+        'exam_id': str(p.exam_id), 'title': p.title, 'start_time': p.start_time, 'end_time': p.end_time,
+        'duration_mins': p.duration_mins, 'open': bool(p.unlocked_at), 'has_codes': bool(p.unlock_wrapped),
+        'principal': p.principal_name, 'teacher': p.officer_name,
+    } for p in HubPack.objects.order_by('start_time', 'title')]
+
+
+def room(exam_id, now=None):
+    """Where every student of the exam is. No scores: the hub has none."""
+    from apps.accounts.models import User
+    from apps.exams.models import ExamSession, Question
+    from apps.students.models import StudentProfile
+    from .models import HubPack, HubPin
+
+    now = now or timezone.now()
+    pack = HubPack.objects.get(exam_id=exam_id)
+    ids = list(HubPin.objects.filter(exam_id=exam_id).values_list('student_id', flat=True))
+    users = {u.pk: u for u in User.objects.filter(pk__in=ids)}
+    profiles = {p.user_id: p for p in StudentProfile.objects.filter(user_id__in=ids).select_related('class_group')}
+    sessions = {s.student_id: s for s in ExamSession.objects.filter(exam_id=exam_id, student_id__in=ids).annotate(
+        answered=Count('saved_answers', filter=~Q(saved_answers__answer='')))}
+    total = Question.objects.filter(exam_id=exam_id).count()
+
+    rows = []
+    for pk in ids:
+        user, profile, session = users.get(pk), profiles.get(pk), sessions.get(pk)
+        if user is None:
+            continue
+        if session and session.submitted_at:
+            state = 'submitted'
+        elif session and session.status == 'active':
+            state = 'writing'
+        elif user.session_device:
+            state = 'signed_in'
+        else:
+            state = 'waiting'
+        left = None
+        if state == 'writing' and session.deadline:
+            left = max(0, int((session.deadline - now).total_seconds()))
+        rows.append({
+            'student_id': str(pk), 'name': user.get_full_name() or user.username,
+            'admission_no': getattr(profile, 'admission_no', '') or '',
+            'class': profile.class_group.name if profile and profile.class_group else '',
+            'state': state, 'device': user.session_device or '',
+            'answered': session.answered if session else 0, 'total': total, 'seconds_left': left,
+            'left_window': session.tab_switches if session else 0,
+            'late': bool(session and session.late_submission), 'auto_submitted': bool(session and session.auto_submitted),
+            'last_saved_at': session.last_saved_at if session else None,
+        })
+    order = {'writing': 0, 'signed_in': 1, 'waiting': 2, 'submitted': 3}
+    rows.sort(key=lambda r: (order[r['state']], r['class'], r['name']))
+    counts = {state: sum(r['state'] == state for r in rows) for state in order}
+    return {
+        'exam_id': str(exam_id), 'title': pack.title, 'start_time': pack.start_time, 'end_time': pack.end_time,
+        'duration_mins': pack.duration_mins, 'principal': pack.principal_name, 'teacher': pack.officer_name,
+        'counts': counts, 'students': rows, 'now': now,
+    }
+
+
+def free_device(exam_id, student_id) -> bool:
+    """Sign a student of this exam out of every device, so they can sign in again on another one.
+    Their attempt and saved answers are kept; the clock keeps running. False when they are not in this exam."""
+    from apps.accounts.models import User
+    from apps.accounts.sessions import end_session
+    from .models import HubPin
+
+    if not HubPin.objects.filter(exam_id=exam_id, student_id=student_id).exists():
+        return False
+    user = User.objects.filter(pk=student_id).first()
+    if user is None:
+        return False
+    end_session(user)
+    from .chain import record
+    record('device_freed', exam_id=exam_id, student_id=user.pk)
+    return True

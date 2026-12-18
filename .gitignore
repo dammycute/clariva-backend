@@ -182,3 +182,9 @@ gen_seed*
 # End of https://www.toptal.com/developers/gitignore/api/django
 # Past questions and their pictures are loaded into the database, not kept in git.
 apps/practice/data/
+
+# Hub mode database (offline CBT)
+hub.sqlite3*
+
+# Hub mode question pictures (offline CBT)
+hub-media/

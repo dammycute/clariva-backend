@@ -173,7 +173,8 @@ class SendingRulesTest(SendBase):
         self.assertEqual(sending.OUTBOX[-1]['from_name'], 'Clarriva')
 
     def test_a_made_up_address_is_never_written_to(self):
-        for address in ('stu1@queens-msg.clarriva.com', 'parent.q1@queens.clarriva.com', 'x@parent.clariva.ng'):
+        for address in ('stu1@queens-msg.clarriva.com', 'parent.q1@queens.clarriva.com', 'x@parent.clariva.ng',
+                        'x@parent.clarriva.ng'):
             self.assertEqual(self.send('B3', to=address), 'skipped_address', address)
         self.assertEqual(sending.OUTBOX, [])
 

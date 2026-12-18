@@ -3,6 +3,7 @@ finalised, and how scores reach grades. Views stay thin and call these."""
 from datetime import timedelta
 from decimal import Decimal
 
+from django.conf import settings
 from django.db import transaction
 from django.utils import timezone
 
@@ -93,6 +94,8 @@ def is_expired(session: ExamSession, now=None) -> bool:
 # ── Results visibility and grades ────────────────────────────────
 
 def results_visible(exam: Exam) -> bool:
+    if getattr(settings, 'HUB_MODE', False):
+        return False                 # the exam hub has no answer keys: scores exist only in the cloud
     return exam.release_mode == 'immediate' or exam.results_released
 
 
@@ -182,8 +185,10 @@ def finalize_session(session_id, answers=None, reason='student', now=None, finis
     saved = {str(a.question_id): a.answer for a in session.saved_answers.all()}
     merged = {**saved, **{str(k): v for k, v in (answers or {}).items()}}
 
-    questions = list(Question.objects.filter(exam=exam))
-    score, total = mark_answers(questions, merged)
+    if getattr(settings, 'HUB_MODE', False):
+        score = total = None         # no answer keys on the hub: the cloud marks these answers at sync
+    else:
+        score, total = mark_answers(list(Question.objects.filter(exam=exam)), merged)
 
     late = False
     if reason == 'student' and session.deadline:
@@ -194,7 +199,7 @@ def finalize_session(session_id, answers=None, reason='student', now=None, finis
     session.answers = merged
     session.score = score
     session.total_marks = total
-    session.passed = (score / total * 100) >= exam.pass_mark if total else False
+    session.passed = ((score / total * 100) >= exam.pass_mark if total else False) if score is not None else None
     session.submitted_at = now
     session.status = 'submitted'
     session.late_submission = late

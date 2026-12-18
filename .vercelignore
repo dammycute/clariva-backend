@@ -6,4 +6,4 @@ db.sqlite3
 *.sqlite3
 .env
 seed_locations.sql
-Clariva_*.xlsx
+Clarriva_*.xlsx

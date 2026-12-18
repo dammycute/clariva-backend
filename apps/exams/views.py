@@ -9,6 +9,7 @@ from rest_framework.decorators import action
 from rest_framework.exceptions import PermissionDenied, ValidationError
 from rest_framework.response import Response
 from rest_framework.parsers import MultiPartParser, FormParser
+from django.conf import settings
 from django.db import transaction
 from django.db.models import Avg, Sum, Count, Q
 from django.http import FileResponse
@@ -593,6 +594,11 @@ class ExamViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         elif user.role == 'student':
             # Students see only published or closed exams made for their class.
             candidates = qs.filter(status__in=('published', 'closed'))
+            if getattr(settings, 'HUB_MODE', False):
+                # On the exam hub a PIN opens one exam: the one it was printed for.
+                token = self.request.auth
+                hub_exam = token.get('hub_exam') if token is not None and hasattr(token, 'get') else None
+                candidates = candidates.filter(id=hub_exam) if hub_exam else candidates.none()
             ids = [e.id for e in candidates if cbt.student_may_sit(e, user)]
             qs = qs.filter(id__in=ids)
         elif user.role not in ADMIN_ROLES:
@@ -686,6 +692,11 @@ class ExamViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         if exam.status != 'published':
             return Response({'error': 'Exam is not available. It must be published.'},
                             status=status.HTTP_403_FORBIDDEN)
+        if not getattr(settings, 'HUB_MODE', False):
+            from apps.hub.pins import is_offline
+            if is_offline(exam):
+                return Response({'error': "This exam is sat on the school's exam hub, not online. "
+                                          'Use your exam slip at school.'}, status=status.HTTP_403_FORBIDDEN)
 
         now = timezone.now()
         if exam.start_time and now < exam.start_time:
@@ -1106,9 +1117,19 @@ class QuestionViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         return Response(self.get_serializer(qs, many=True).data)
 
 
+HUB_RETAKE = ('This attempt was sat on the exam hub. It cannot be removed for a retake here: the hub has '
+              'already handed it in and would not send it again.')
+
+
+def is_hub_attempt(session) -> bool:
+    """Sat on a school's exam hub and received by Clarriva (apps/hub/results.py marks these)."""
+    return (session.device_info or {}).get('via') == 'hub'
+
+
 class ExamSessionSerializer(serializers.ModelSerializer):
     student_name = serializers.SerializerMethodField()
     result_visible = serializers.SerializerMethodField()
+    from_hub = serializers.SerializerMethodField()
 
     class Meta:
         model = ExamSession
@@ -1121,6 +1142,9 @@ class ExamSessionSerializer(serializers.ModelSerializer):
 
     def get_result_visible(self, obj):
         return cbt.results_visible(obj.exam)
+
+    def get_from_hub(self, obj):
+        return is_hub_attempt(obj)
 
     def to_representation(self, instance):
         data = super().to_representation(instance)
@@ -1139,6 +1163,12 @@ class ExamSessionViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
     write_roles = STAFF_WRITE_ROLES
     read_roles = STAFF_WRITE_ROLES + ('student',)
     http_method_names = ['get', 'post', 'delete', 'head', 'options']   # no editing of scores or answers
+
+    def perform_destroy(self, instance):
+        if is_hub_attempt(instance):
+            from rest_framework.exceptions import ValidationError
+            raise ValidationError({'detail': HUB_RETAKE, 'code': 'hub_attempt'})
+        super().perform_destroy(instance)
 
     def get_permissions(self):
         # Students save and submit their own attempt; every other write is staff only.
@@ -1249,5 +1279,7 @@ class ExamSessionViewSet(SchoolFilterMixin, viewsets.ModelViewSet):
         """Staff: remove one student's attempt so they can sit the exam again. It is logged."""
         session = self.get_object()
         _check_can_manage(request.user, session.exam)
+        if is_hub_attempt(session):
+            return Response({'detail': HUB_RETAKE, 'code': 'hub_attempt'}, status=status.HTTP_409_CONFLICT)
         session.delete()
         return Response({'reset': True})
