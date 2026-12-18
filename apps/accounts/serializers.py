@@ -65,6 +65,14 @@ class EmailTokenObtainPairSerializer(TokenObtainPairSerializer):
         return token
 
 
+
+def _clean_school_type(value):
+    """The school type as saved at sign-up. The centre type is saved exactly, so the price rule (an exact match)
+    sees it; any other text stays as typed and is priced as a school."""
+    from apps.schools.centres import TUTORIAL_CENTRE, is_centre_type
+    value = (value or '').strip()
+    return TUTORIAL_CENTRE if is_centre_type(value) else value
+
 class OnboardSerializer(serializers.ModelSerializer):
     """Public endpoint for new school registration. Creates user + school atomically."""
     password = serializers.CharField(write_only=True, min_length=8, validators=[validate_password])
@@ -136,7 +144,7 @@ class OnboardSerializer(serializers.ModelSerializer):
             'session_offset': offset_for(session, term),
             'name': validated_data.pop('school_name'),
             'subdomain': validated_data.pop('school_subdomain'),
-            'school_type': validated_data.pop('school_type', '') or '',
+            'school_type': _clean_school_type(validated_data.pop('school_type', '')),
             'address': validated_data.pop('school_address', '') or '',
             'state': validated_data.pop('school_state', '') or '',
             'lga': validated_data.pop('school_lga', '') or '',

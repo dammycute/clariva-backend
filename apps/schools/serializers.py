@@ -15,10 +15,10 @@ RESERVED_SUBDOMAINS = {
     'tms', 'centres', 'centre', 'prep',
 }
 
-# What a school's own admins may change. Billing, status, the address and the state
-# (which decides the billing calendar) stay with the platform admin.
+# What a school's own admins may change. Billing, status, the address, the state (which decides the billing
+# calendar) and the school type (which decides the price: school or tutorial centre) stay with the platform admin.
 SCHOOL_ADMIN_EDITABLE = {
-    'name', 'logo_url', 'accent_color', 'address', 'lga', 'school_type', 'proprietor_name',
+    'name', 'logo_url', 'accent_color', 'address', 'lga', 'proprietor_name',
     'proprietor_phone', 'current_term', 'current_academic_year', 'single_device_students', 'message_settings',
     'session_auto', 'session_offset',
 }
@@ -77,6 +77,13 @@ class SchoolSerializer(serializers.ModelSerializer):
             for name in LEADERS_ONLY_FIELDS:
                 data.pop(name, None)
         return data
+
+    def validate_school_type(self, value):
+        from apps.billing.services import type_change_error
+        problem = type_change_error(self.instance, value)
+        if problem:
+            raise serializers.ValidationError(problem)
+        return value
 
     def validate_session_offset(self, value):
         if not -12 <= value <= 12:
