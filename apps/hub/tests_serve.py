@@ -145,3 +145,65 @@ class StartClockTest(TestCase):
     def test_offline_the_laptop_time_is_shown_to_check(self):
         from .client import CloudError
         self.assertIn('Check it against a phone', self.start({'side_effect': CloudError('offline')}))
+
+
+@override_settings(HUB_MODE=True, HUB_CLOUD_URL='https://api.clarriva.test')
+class PairPageTest(TestCase):
+    """Pairing from the hub's own page. Students on the exam Wi-Fi reach the hub too, so only the laptop may pair."""
+
+    def setUp(self):
+        from django.core.cache import cache
+        cache.clear()
+
+    def post(self, data, addr='127.0.0.1'):
+        from rest_framework.test import APIClient
+        return APIClient().post('/api/hub/local/pair/', data, format='json', REMOTE_ADDR=addr)
+
+    def test_the_page_suggests_the_clarriva_address(self):
+        from rest_framework.test import APIClient
+        data = APIClient().get('/api/hub/local/pair/').data
+        self.assertEqual((data['paired'], data['cloud_url'], data['on_this_laptop']),
+                         (False, 'https://api.clarriva.test', True))
+
+    def test_pairing_on_the_laptop(self):
+        from types import SimpleNamespace
+        with mock.patch('apps.hub.client.pair', return_value=SimpleNamespace(school_name='Queens')) as pair, \
+                mock.patch('apps.hub.client.call', return_value={'hub_name': 'Lab laptop'}):
+            res = self.post({'code': ' abcde-fgh23 ', 'cloud': 'https://api.clarriva.test/api/'})
+        self.assertEqual(res.status_code, 200, res.content)
+        self.assertEqual(res.data, {'school': 'Queens', 'hub_name': 'Lab laptop'})
+        pair.assert_called_once_with('https://api.clarriva.test', 'ABCDE-FGH23')
+
+    def test_nobody_on_the_wifi_can_pair_it(self):
+        with mock.patch('apps.hub.client.pair') as pair:
+            res = self.post({'code': 'ABCDE-FGH23'}, addr='192.168.1.50')
+        self.assertEqual(res.status_code, 403)
+        pair.assert_not_called()
+        from rest_framework.test import APIClient
+        self.assertFalse(APIClient().get('/api/hub/local/pair/', REMOTE_ADDR='192.168.1.50').data['on_this_laptop'])
+
+    def test_a_forwarded_header_does_not_make_it_local(self):
+        with mock.patch('apps.hub.client.pair') as pair:
+            from rest_framework.test import APIClient
+            res = APIClient().post('/api/hub/local/pair/', {'code': 'ABCDE-FGH23'}, format='json',
+                                   REMOTE_ADDR='192.168.1.50', HTTP_X_FORWARDED_FOR='127.0.0.1')
+        self.assertEqual(res.status_code, 403)
+        pair.assert_not_called()
+
+    def test_plain_messages_for_a_missing_code_a_bad_address_or_a_refusal(self):
+        from .client import CloudError
+        self.assertIn('pairing code', self.post({'code': ''}).data['detail'])
+        self.assertIn('address', self.post({'code': 'ABCDE-FGH23', 'cloud': 'api.clarriva.test'}).data['detail'])
+        with mock.patch('apps.hub.client.pair', side_effect=CloudError('This code has expired.')):
+            res = self.post({'code': 'ABCDE-FGH23'})
+        self.assertEqual((res.status_code, res.data['detail']), (400, 'This code has expired.'))
+
+    def test_the_start_window_says_where_to_pair(self):
+        out = StringIO()
+        with mock.patch('waitress.serve'), mock.patch('apps.hub.agent.threading.Thread'), \
+                mock.patch('apps.hub.management.commands.hub_serve.addresses', return_value=[]), \
+                mock.patch('apps.hub.management.commands.hub_serve.firewall_allowed', return_value=True):
+            call_command('hub_serve', stdout=out)
+        agent._auto.update(on=False)
+        self.assertIn('http://localhost:8000/invigilator/pair/', out.getvalue())
+        self.assertIn('(not paired yet)', out.getvalue())

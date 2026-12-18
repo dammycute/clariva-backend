@@ -37,8 +37,9 @@ class Command(BaseCommand):
                     f'Laptop clock: {now}, {round(abs(skew) / 60)} minutes {way} Clarriva. The laptop clock is the '
                     'exam clock: set the right date and time in Windows before the exam.'))
                 return
+        why = 'no internet' if me else 'not paired yet'
         self.stdout.write(self.style.WARNING(
-            f'Laptop clock: {now}. Could not check it with Clarriva (no internet). Check it against a phone: '
+            f'Laptop clock: {now}. Could not check it with Clarriva ({why}). Check it against a phone: '
             'the laptop clock is the exam clock.'))
 
     def add_arguments(self, parser):
@@ -62,8 +63,9 @@ class Command(BaseCommand):
             with open(pid_file, 'w') as fh:
                 fh.write(str(os.getpid()))
         self.stdout.write(self.style.SUCCESS('Clarriva Hub is running. Keep this window open during exams.'))
-        self.stdout.write(f'School: {me.school_name}' if me else
-                          'Not paired with a school yet: pair it with the code from Clarriva first.')
+        self.stdout.write(f'School: {me.school_name}' if me else self.style.WARNING(
+            f'Not paired with a school yet. On this laptop open http://localhost:{port}/invigilator/pair/ '
+            'and type the pairing code from Clarriva (Settings, Exam hubs).'))
         found = addresses()
         if found:
             self.stdout.write('Students type one of these in their browser:')

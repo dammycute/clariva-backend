@@ -335,6 +335,13 @@ class UnlockTest(PackBase):
         res = self.local('unlock/', {'principal': self.codes.principal_code, 'teacher': self.codes.officer_code})
         self.assertEqual(res.status_code, 200, res.content)
 
+    def test_a_pass_for_an_exam_no_longer_on_the_hub_asks_for_the_codes_again(self):
+        from .invigilate import make_pass
+        token = make_pass(self.exam_id)
+        HubPack.objects.all().delete()
+        res = self.local('room/', {'pass': token})
+        self.assertEqual((res.status_code, res.data['code']), (403, 'no_pass'))
+
     def test_freeing_needs_the_pass_and_a_student_of_the_exam(self):
         token = self.get_pass()
         self.assertEqual(self.local('free/', {'student': str(self.stu.pk)}).status_code, 403)

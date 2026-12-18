@@ -34,8 +34,13 @@ class HubLocal(APIView):
 
     def exam_from_pass(self, request, exam_id):
         """The exam the request's pass is for, if it is this one."""
+        from .models import HubPack
         found = pass_exam(request.data.get('pass'))
-        return found if found and found == str(exam_id) else None
+        if not found or found != str(exam_id):
+            return None
+        # A pass outlives nothing: the exam must still be on this hub and open (a pass kept by the browser from
+        # another hub, or from before the hub was reset, is asked for again instead of failing).
+        return found if HubPack.objects.filter(exam_id=exam_id, unlocked_at__isnull=False).exists() else None
 
 
 class LocalExamsView(HubLocal):
@@ -99,6 +104,53 @@ class LocalAddressesView(HubLocal):
         port = request.get_port()
         return Response({'addresses': [f'http://{a}' + ('' if port in ('80', 80) else f':{port}') for a in addresses()],
                          'wifi': wifi_name(), 'firewall_allowed': firewall_allowed()})
+
+
+LOOPBACK = {'127.0.0.1', '::1', '::ffff:127.0.0.1'}
+
+
+def on_this_laptop(request) -> bool:
+    """True for a request made on the hub laptop itself. The hub serves the Wi-Fi directly (no proxy), so the
+    connection's own address is the truth; forwarded-for headers are never read here."""
+    return request.META.get('REMOTE_ADDR', '') in LOOPBACK
+
+
+class LocalPairView(HubLocal):
+    """Pair this hub with the school, from a page on the hub laptop (no command needed).
+    GET: whether it is paired, and the Clarriva address to suggest. POST {code, cloud}: pair.
+    Only from the laptop itself: anyone on the exam Wi-Fi can reach the hub, students included."""
+    throttle_classes = (AuthAddressThrottle,)
+
+    def get(self, request):
+        from .client import identity
+        me = identity()
+        return Response({'paired': bool(me), 'school': me.school_name if me else '',
+                         'cloud_url': me.cloud_url if me else getattr(settings, 'HUB_CLOUD_URL', ''),
+                         'on_this_laptop': on_this_laptop(request)})
+
+    def post(self, request):
+        from urllib.parse import urlsplit
+
+        from .client import call, pair
+        if not on_this_laptop(request):
+            return Response({'detail': 'Pair the hub on the hub laptop itself, at http://localhost.'},
+                            status=status.HTTP_403_FORBIDDEN)
+        code = str(request.data.get('code') or '').strip().upper()
+        cloud = str(request.data.get('cloud') or getattr(settings, 'HUB_CLOUD_URL', '') or '').strip().rstrip('/')
+        if cloud.endswith('/api'):
+            cloud = cloud[:-4]                                    # the address shown in Clarriva may end in /api
+        parts = urlsplit(cloud)
+        if not code:
+            return Response({'detail': 'Type the pairing code from Clarriva.'}, status=status.HTTP_400_BAD_REQUEST)
+        if parts.scheme not in ('http', 'https') or not parts.netloc:
+            return Response({'detail': 'Type Clarriva\'s address, such as https://api.example.com.'},
+                            status=status.HTTP_400_BAD_REQUEST)
+        try:
+            me = pair(cloud, code)
+            check = call('GET', '/api/hub/whoami/')
+        except CloudError as exc:
+            return Response({'detail': str(exc)}, status=status.HTTP_400_BAD_REQUEST)
+        return Response({'school': me.school_name, 'hub_name': check.get('hub_name', '')})
 
 
 class LocalSyncView(HubLocal):

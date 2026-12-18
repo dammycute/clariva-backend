@@ -395,6 +395,8 @@ if HUB_MODE:
     CACHES = {'default': {'BACKEND': 'django.core.cache.backends.locmem.LocMemCache'}}
     # The hub has no billing records. Payment is checked in the cloud when the school downloads an exam pack.
     BILLING_ENFORCE = False
+    # Clarriva's address, filled in on the hub's pairing page (the installer can set it in hub.env).
+    HUB_CLOUD_URL = config('HUB_CLOUD_URL', default='')
     HUB_WEB_DIR = Path(config('HUB_WEB_DIR', default=str(BASE_DIR.parent / 'web' / '.next-hub')))
     # Question pictures from opened packs. The Windows app keeps them with the database under AppData.
     HUB_MEDIA_DIR = Path(config('HUB_MEDIA_DIR', default=str(BASE_DIR / 'hub-media')))

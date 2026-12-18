@@ -34,7 +34,17 @@ foreach ($line in Get-Content $Secrets) {
 
 # Where the app's own files are. The installer (milestone 4) sets these; from a copy of the code they are found.
 $App = Split-Path -Parent (Split-Path -Parent $PSScriptRoot)          # backend\
-$Python = if ($env:HUB_PYTHON) { $env:HUB_PYTHON } else { Join-Path $App 'venv\Scripts\python.exe' }
+# Installed: the installer's own Python sits beside the code ({app}\python). From a copy of the code: the venv.
+$Bundled = Join-Path (Split-Path -Parent $App) 'python\python.exe'
+$Python = if ($env:HUB_PYTHON) { $env:HUB_PYTHON } elseif (Test-Path $Bundled) { $Bundled } else { Join-Path $App 'venv\Scripts\python.exe' }
+# Settings the installer was built with, such as Clarriva's address for the pairing page.
+$Defaults = Join-Path $PSScriptRoot 'hub-defaults.env'
+if (Test-Path $Defaults) {
+    foreach ($line in Get-Content $Defaults) {
+        $name, $value = $line -split '=', 2
+        if ($name -and -not (Test-Path "env:$name")) { Set-Item -Path "env:$name" -Value $value }
+    }
+}
 if (-not $env:HUB_WEB_DIR) { $env:HUB_WEB_DIR = Join-Path (Split-Path -Parent $App) 'web\.next-hub' }
 if (-not (Test-Path $Python)) { Write-Host "Python was not found at $Python."; Read-Host 'Press Enter to close'; exit 1 }
 if (-not (Test-Path (Join-Path $env:HUB_WEB_DIR 'index.html'))) {
@@ -56,10 +66,12 @@ $env:HUB_MEDIA_DIR = Join-Path $Data 'media'
 $env:HUB_PID_FILE = $PidFile
 
 # Open the invigilator screen once the hub answers (in the background, so this window shows the hub).
+# Ask 127.0.0.1, not localhost: Windows PowerShell tries IPv6 (::1) first for localhost, which the hub does not
+# listen on, and on some laptops that try hangs until it times out.
 if (-not $NoBrowser) { Start-Job -ArgumentList $Port -ScriptBlock {
     param($Port)
     for ($i = 0; $i -lt 60; $i++) {
-        try { Invoke-WebRequest -UseBasicParsing -TimeoutSec 2 "http://localhost:$Port/api/hub/local/sync/" | Out-Null
+        try { Invoke-WebRequest -UseBasicParsing -TimeoutSec 2 "http://127.0.0.1:$Port/api/hub/local/sync/" | Out-Null
               Start-Process "http://localhost:$Port/invigilator/"; return } catch { Start-Sleep -Seconds 1 }
     }
 } | Out-Null }
