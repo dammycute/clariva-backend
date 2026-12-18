@@ -90,6 +90,17 @@ class LocalNewPinView(HubLocal):
         return Response({'pin': pin})
 
 
+class LocalAddressesView(HubLocal):
+    """GET: what goes on the room sign: the addresses students type, the Wi-Fi name, and whether the firewall
+    lets them in. Anyone on the hub's Wi-Fi already knows these."""
+
+    def get(self, request):
+        from .network import addresses, firewall_allowed, wifi_name
+        port = request.get_port()
+        return Response({'addresses': [f'http://{a}' + ('' if port in ('80', 80) else f':{port}') for a in addresses()],
+                         'wifi': wifi_name(), 'firewall_allowed': firewall_allowed()})
+
+
 class LocalSyncView(HubLocal):
     """GET: how the hub stands with Clarriva. POST: sync now (send results, then update exams).
 

@@ -8,7 +8,7 @@ from django.core.management import CommandError, call_command
 from django.test import SimpleTestCase, TestCase, override_settings
 
 from . import agent
-from .management.commands.hub_serve import addresses
+from .network import addresses
 
 
 class AddressesTest(SimpleTestCase):
@@ -20,6 +20,13 @@ class AddressesTest(SimpleTestCase):
                 mock.patch('socket.socket', side_effect=OSError):
             self.assertEqual(addresses(), ['192.168.1.20'])
 
+    def test_the_real_network_address_comes_first(self):
+        from . import network
+        with mock.patch('socket.getaddrinfo', return_value=[(2, 1, 6, '', ('172.30.208.1', 0)),
+                                                              (2, 1, 6, '', ('192.168.1.102', 0))]), \
+                mock.patch.object(network, '_main_address', return_value='192.168.1.102'):
+            self.assertEqual(addresses(), ['192.168.1.102', '172.30.208.1'])
+
 
 class HubServeTest(TestCase):
 
@@ -30,7 +37,9 @@ class HubServeTest(TestCase):
         out = StringIO()
         with mock.patch('waitress.serve') as serve, \
                 mock.patch('apps.hub.agent.threading.Thread') as thread, \
-                mock.patch('apps.hub.management.commands.hub_serve.addresses', return_value=['192.168.1.20']):
+                mock.patch('apps.hub.management.commands.hub_serve.addresses', return_value=['192.168.1.20']), \
+                mock.patch('apps.hub.management.commands.hub_serve.wifi_name', return_value='Exam WiFi'), \
+                mock.patch('apps.hub.management.commands.hub_serve.firewall_allowed', return_value=False):
             call_command('hub_serve', stdout=out, **kwargs)
         return out.getvalue(), serve, thread
 
@@ -45,6 +54,8 @@ class HubServeTest(TestCase):
         self.assertIn('http://192.168.1.20:8000', text)
         self.assertIn('Not paired with a school yet', text)
         self.assertIn('close this window', text)
+        self.assertIn('Wi-Fi: Exam WiFi', text)
+        self.assertIn('Firewall may block', text)
         thread.return_value.start.assert_called_once()                    # the automatic sync runs too
         self.assertTrue(agent._auto['on'])
 
@@ -67,3 +78,41 @@ class HubServeTest(TestCase):
         with mock.patch.dict('os.environ', {'HUB_AUTOSYNC': '0'}):
             _, _, thread = self.run_serve()
         thread.return_value.start.assert_not_called()
+
+
+class NetworkTest(SimpleTestCase):
+
+    def test_the_wifi_name_is_read_from_windows(self):
+        from . import network
+        done = mock.Mock(returncode=0, stdout='    Name : Wi-Fi\n    State : connected\n    SSID : School Exams\n'
+                                              '    BSSID : aa:bb\n')
+        with mock.patch.object(network, '_run', return_value=done):
+            self.assertEqual(network.wifi_name(), 'School Exams')
+        with mock.patch.object(network, '_run', return_value=None):
+            self.assertEqual(network.wifi_name(), '')
+
+    def test_whether_the_firewall_rule_is_there(self):
+        from . import network
+        with mock.patch.object(network, '_run', return_value=mock.Mock(returncode=0)):
+            self.assertTrue(network.firewall_allowed())
+        with mock.patch.object(network, '_run', return_value=mock.Mock(returncode=1)):
+            self.assertFalse(network.firewall_allowed())
+        with mock.patch.object(network, '_run', return_value=None):
+            self.assertIsNone(network.firewall_allowed())
+
+
+class RoomSignTest(TestCase):
+
+    def test_only_on_a_hub(self):
+        from rest_framework.test import APIClient
+        self.assertEqual(APIClient().get('/api/hub/local/addresses/').status_code, 404)
+
+    @override_settings(HUB_MODE=True)
+    def test_the_sign_has_the_addresses_wifi_and_firewall(self):
+        from rest_framework.test import APIClient
+        with mock.patch('apps.hub.network.addresses', return_value=['192.168.1.20']), \
+                mock.patch('apps.hub.network.wifi_name', return_value='School Exams'), \
+                mock.patch('apps.hub.network.firewall_allowed', return_value=False):
+            data = APIClient().get('/api/hub/local/addresses/', SERVER_PORT='8000').data
+        self.assertEqual(data, {'addresses': ['http://192.168.1.20:8000'], 'wifi': 'School Exams',
+                                'firewall_allowed': False})

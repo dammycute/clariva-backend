@@ -5,29 +5,12 @@ automatic sync with Clarriva, prints the addresses students type, and serves unt
 Uses waitress, a server made to run on Windows; `runserver` is only for development.
 """
 import os
-import socket
 
 from django.conf import settings
 from django.core.management import call_command
 from django.core.management.base import BaseCommand, CommandError
 
-
-def addresses():
-    """The laptop's own IPv4 addresses that other devices on the Wi-Fi could reach."""
-    found = set()
-    try:
-        for info in socket.getaddrinfo(socket.gethostname(), None, socket.AF_INET):
-            found.add(info[4][0])
-    except OSError:
-        pass
-    try:                                    # the address used to reach other networks, when there is one
-        probe = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
-        probe.connect(('10.255.255.255', 1))           # no packet is sent
-        found.add(probe.getsockname()[0])
-        probe.close()
-    except OSError:
-        pass
-    return sorted(a for a in found if not a.startswith(('127.', '169.254.')))
+from apps.hub.network import addresses, firewall_allowed, wifi_name
 
 
 class Command(BaseCommand):
@@ -63,6 +46,11 @@ class Command(BaseCommand):
                 self.stdout.write(f'    http://{addr}:{port}' if port != 80 else f'    http://{addr}')
         else:
             self.stdout.write('No Wi-Fi network found. Join the exam Wi-Fi, then start the hub again.')
+        if found and wifi_name():
+            self.stdout.write(f'Wi-Fi: {wifi_name()}')
+        if firewall_allowed() is False:
+            self.stdout.write(self.style.WARNING(
+                'Windows Firewall may block students. Run "Allow Clarriva Hub through the firewall" once.'))
         self.stdout.write(f'Invigilator screen on this laptop: http://localhost:{port}/invigilator/')
         self.stdout.write('To stop the hub, close this window.')
         start_auto_sync(force=True)

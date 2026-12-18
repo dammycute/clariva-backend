@@ -1,7 +1,7 @@
 # Start Clarriva Hub on this laptop. Run by "Start Clarriva Hub.cmd" (double-click).
 # The hub's data (database, question pictures, its own secret keys) lives in %LOCALAPPDATA%\Clarriva Hub, so
 # updating or reinstalling the app never touches it.
-param([int]$Port = 8000, [switch]$NoBrowser)
+param([int]$Port = 8000, [switch]$NoBrowser, [switch]$NoFirewall)
 $ErrorActionPreference = 'Stop'
 $Host.UI.RawUI.WindowTitle = 'Clarriva Hub'
 
@@ -39,6 +39,13 @@ if (-not $env:HUB_WEB_DIR) { $env:HUB_WEB_DIR = Join-Path (Split-Path -Parent $A
 if (-not (Test-Path $Python)) { Write-Host "Python was not found at $Python."; Read-Host 'Press Enter to close'; exit 1 }
 if (-not (Test-Path (Join-Path $env:HUB_WEB_DIR 'index.html'))) {
     Write-Host "The hub's pages were not found at $($env:HUB_WEB_DIR)."; Read-Host 'Press Enter to close'; exit 1
+}
+
+# Other devices reach the hub only if Windows Firewall lets them. Offer to add the rule once (Windows asks).
+if (-not $NoFirewall -and -not (Get-NetFirewallRule -DisplayName 'Clarriva Hub (exam Wi-Fi)' -ErrorAction SilentlyContinue)) {
+    Write-Host 'Windows Firewall will block students until the hub is allowed through it.'
+    $answer = Read-Host 'Allow phones and computers on this Wi-Fi to reach the hub now? (Y/N)'
+    if ($answer -match '^[Yy]') { & (Join-Path $PSScriptRoot 'firewall-hub.ps1') -Port $Port }
 }
 
 $env:HUB_MODE = 'true'
