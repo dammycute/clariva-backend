@@ -59,6 +59,14 @@ def exam_flags(exam) -> list:
                 f'The clock on “{hub.name}” was {_minutes(skew)} {way} at its last sync, so start and submit '
                 'times from it may be off. Set the laptop’s date and time.')})
 
+    overrides = list(HubLogReceived.objects.filter(exam_id=exam.pk, kind='clock_override',
+                                                   hub_id__in=[h.pk for h in hubs]).select_related('hub'))
+    for row in overrides:
+        skew = int(row.detail.get('skew_seconds') or 0)
+        flags.append({'kind': 'clock_override', 'text': (
+            f'Opened on “{row.hub.name}” although its clock was {_minutes(skew)} '
+            f'{"ahead" if skew > 0 else "behind"} at its last check. Start and submit times may be off.')})
+
     sessions = list(ExamSession.objects.filter(exam=exam, device_info__via='hub').select_related('student'))
 
     # Submitted after the exam had ended.

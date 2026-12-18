@@ -116,3 +116,32 @@ class RoomSignTest(TestCase):
             data = APIClient().get('/api/hub/local/addresses/', SERVER_PORT='8000').data
         self.assertEqual(data, {'addresses': ['http://192.168.1.20:8000'], 'wifi': 'School Exams',
                                 'firewall_allowed': False})
+
+
+class StartClockTest(TestCase):
+
+    def setUp(self):
+        self.addCleanup(agent._auto.update, on=False)
+
+    def start(self, check):
+        from .models import HubIdentity
+        HubIdentity.objects.create(hub_id='00000000-0000-0000-0000-000000000009', cloud_url='http://cloud',
+                                   private_key='x', school_id='00000000-0000-0000-0000-000000000008',
+                                   school_name='Queens')
+        out = StringIO()
+        with override_settings(HUB_MODE=True), mock.patch('waitress.serve'), \
+                mock.patch('apps.hub.agent.threading.Thread'), mock.patch('apps.hub.agent.check_clock', **check), \
+                mock.patch('apps.hub.management.commands.hub_serve.addresses', return_value=[]), \
+                mock.patch('apps.hub.management.commands.hub_serve.firewall_allowed', return_value=True):
+            call_command('hub_serve', stdout=out)
+        return out.getvalue()
+
+    def test_the_clock_is_checked_on_start(self):
+        self.assertIn('matches Clarriva', self.start({'return_value': 20}))
+
+    def test_a_clock_far_off_is_said_on_start(self):
+        self.assertIn('10 minutes ahead of Clarriva', self.start({'return_value': 600}))
+
+    def test_offline_the_laptop_time_is_shown_to_check(self):
+        from .client import CloudError
+        self.assertIn('Check it against a phone', self.start({'side_effect': CloudError('offline')}))

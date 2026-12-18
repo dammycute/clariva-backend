@@ -1,4 +1,5 @@
 """Hub Lite Phase 2, milestone 2: Sync now and the automatic sync."""
+from datetime import timedelta
 from io import StringIO
 from unittest import mock
 
@@ -31,6 +32,8 @@ class SyncNowTest(ResultsBase):
         def fake_call(method, path, payload=None):
             if not self.online:
                 raise CloudError('Could not reach Clarriva at http://cloud. Check the internet connection.')
+            if path == '/api/hub/whoami/':                  # the clock check: Clarriva is `skew` seconds behind
+                return {'server_time': (timezone.now() - timedelta(seconds=self.skew)).isoformat()}
             if path == '/api/hub/log/':
                 return {'through': max(e['seq'] for e in payload['entries'])}
             return {'results': [{'session_id': r['session_id'], 'outcome': 'saved', 'reason': ''}
@@ -101,6 +104,14 @@ class SyncNowTest(ResultsBase):
         self.assertIn('Results sent: 1', out.getvalue())
         self.assertIn(f'Up to date: {self.exam.title}', out.getvalue())
         self.assertIsNotNone(HubSyncState.objects.get().last_ok_at)
+
+    def test_every_sync_checks_the_clock_even_with_nothing_to_send(self):
+        self.skew = 400
+        APIClient().post('/api/hub/local/sync/')
+        data = APIClient().get('/api/hub/local/sync/').data
+        self.assertAlmostEqual(data['clock_skew_seconds'], 400, delta=3)
+        self.assertTrue(data['clock_off'])
+        self.assertIsNotNone(data['clock_checked_at'])
 
     def test_the_automatic_sync_starts_only_with_the_hub_server(self):
         self.addCleanup(agent._auto.update, on=False)

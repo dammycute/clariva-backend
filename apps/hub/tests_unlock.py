@@ -309,6 +309,32 @@ class UnlockTest(PackBase):
         self.assertEqual(res.status_code, 409)
         self.assertIn('invigilator screen', res.data['detail'])
 
+    def test_a_clock_far_off_holds_the_first_opening_until_the_teacher_says_go(self):
+        from .chain import entries
+        from .models import HubSyncState
+        Exam.objects.filter(pk=self.exam_id).update(start_time=timezone.now() + timedelta(minutes=5))
+        HubPack.objects.update(start_time=timezone.now() + timedelta(minutes=5))
+        HubSyncState.objects.create(clock_skew_seconds=-900)            # laptop 15 minutes behind Clarriva
+        codes = {'principal': self.codes.principal_code, 'teacher': self.codes.officer_code}
+        res = self.local('unlock/', codes)
+        self.assertEqual((res.status_code, res.data['code']), (400, 'clock_off'))
+        self.assertIn('15 minutes behind', res.data['detail'])
+        self.assertIsNone(HubPack.objects.get().unlocked_at)
+        wrong = self.local('unlock/', {**codes, 'teacher': 'AAAA-BBBB', 'clock_ok': True})
+        self.assertEqual(wrong.status_code, 400)                        # going on still needs both codes
+        res = self.local('unlock/', {**codes, 'clock_ok': True})
+        self.assertEqual(res.status_code, 200, res.content)
+        override = [e for e in entries() if e['kind'] == 'clock_override']
+        self.assertEqual(override[0]['detail'], {'skew_seconds': -900})
+        self.assertEqual(self.local('unlock/', codes).status_code, 200)   # back in later: no clock question
+
+    def test_a_small_clock_difference_does_not_hold_the_exam(self):
+        from .models import HubSyncState
+        HubPack.objects.update(start_time=timezone.now() + timedelta(minutes=5))
+        HubSyncState.objects.create(clock_skew_seconds=200)
+        res = self.local('unlock/', {'principal': self.codes.principal_code, 'teacher': self.codes.officer_code})
+        self.assertEqual(res.status_code, 200, res.content)
+
     def test_freeing_needs_the_pass_and_a_student_of_the_exam(self):
         token = self.get_pass()
         self.assertEqual(self.local('free/', {'student': str(self.stu.pk)}).status_code, 403)

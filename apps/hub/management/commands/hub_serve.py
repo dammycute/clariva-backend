@@ -16,6 +16,31 @@ from apps.hub.network import addresses, firewall_allowed, wifi_name
 class Command(BaseCommand):
     help = 'Run the exam hub for the school Wi-Fi (pages, API and automatic sync).'
 
+    def clock(self, me):
+        """The laptop clock is the exam clock: compare it with Clarriva's, or show it plainly when offline."""
+        from django.utils import timezone
+        from apps.hub.agent import CLOCK_WARN_SECONDS, check_clock
+        from apps.hub.client import CloudError
+
+        now = timezone.localtime().strftime('%a %d %b %Y, %H:%M')
+        if me:
+            try:
+                skew = check_clock()
+            except CloudError:
+                skew = None
+            if skew is not None and abs(skew) <= CLOCK_WARN_SECONDS:
+                self.stdout.write(f'Laptop clock: {now}, matches Clarriva.')
+                return
+            if skew is not None:
+                way = 'ahead of' if skew > 0 else 'behind'
+                self.stdout.write(self.style.WARNING(
+                    f'Laptop clock: {now}, {round(abs(skew) / 60)} minutes {way} Clarriva. The laptop clock is the '
+                    'exam clock: set the right date and time in Windows before the exam.'))
+                return
+        self.stdout.write(self.style.WARNING(
+            f'Laptop clock: {now}. Could not check it with Clarriva (no internet). Check it against a phone: '
+            'the laptop clock is the exam clock.'))
+
     def add_arguments(self, parser):
         parser.add_argument('--port', type=int, default=int(os.environ.get('HUB_PORT', '8000')))
         parser.add_argument('--threads', type=int, default=16)
@@ -51,6 +76,7 @@ class Command(BaseCommand):
         if firewall_allowed() is False:
             self.stdout.write(self.style.WARNING(
                 'Windows Firewall may block students. Run "Allow Clarriva Hub through the firewall" once.'))
+        self.clock(me)
         self.stdout.write(f'Invigilator screen on this laptop: http://localhost:{port}/invigilator/')
         self.stdout.write('To stop the hub, close this window.')
         start_auto_sync(force=True)

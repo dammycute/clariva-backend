@@ -22,6 +22,7 @@ log = logging.getLogger(__name__)
 
 AUTO_EVERY_SECONDS = 180
 CLOCK_WARN_SECONDS = 120
+CLOCK_BLOCK_SECONDS = 300          # opening an exam asks to fix the clock first beyond this
 _lock = threading.Lock()
 _auto = {'on': False}
 
@@ -32,6 +33,36 @@ class SyncBusy(Exception):
 
 def state() -> HubSyncState:
     return HubSyncState.objects.first() or HubSyncState.objects.create()
+
+
+def check_clock() -> int:
+    """Compare this laptop's clock with Clarriva's and keep the difference (seconds; positive = laptop ahead).
+    Raises CloudError when Clarriva cannot be reached."""
+    from django.utils.dateparse import parse_datetime
+    from .client import call
+
+    sent = timezone.now()
+    reply = call('GET', '/api/hub/whoami/')
+    got = timezone.now()
+    server = parse_datetime(str(reply.get('server_time') or ''))
+    if server is None:
+        raise CloudError('Clarriva did not say its time.')
+    skew = round(((sent + (got - sent) / 2) - server).total_seconds())     # half the trip each way
+    row = state()
+    row.clock_skew_seconds, row.clock_checked_at = skew, got
+    row.save(update_fields=['clock_skew_seconds', 'clock_checked_at'])
+    return skew
+
+
+def clock_problem():
+    """(skew seconds, text) when the last check found the clock too far off to open an exam, else None."""
+    skew = state().clock_skew_seconds
+    if skew is None or abs(skew) <= CLOCK_BLOCK_SECONDS:
+        return None
+    minutes = round(abs(skew) / 60)
+    return skew, (f'This laptop\'s clock was {minutes} minutes {"ahead of" if skew > 0 else "behind"} Clarriva at '
+                  'the last check. The laptop clock is the exam clock, so set the right date and time in Windows, '
+                  'sync, then open the exam.')
 
 
 def sync_all() -> dict:
@@ -46,6 +77,7 @@ def sync_all() -> dict:
     try:
         row.last_try_at = timezone.now()
         try:
+            check_clock()
             results = send_results()
             log_sent = send_log()
             packs = sync_packs()
@@ -60,10 +92,8 @@ def sync_all() -> dict:
             'removed': packs.removed, 'problems': packs.problems, 'log_sent': log_sent,
         }
         row.last_ok_at, row.last_error, row.last_summary = timezone.now(), '', summary
-        if results.clock_skew_seconds is not None:
-            row.clock_skew_seconds = results.clock_skew_seconds
-        # Only these fields: send_log keeps its own place in the log on the same row.
-        row.save(update_fields=['last_try_at', 'last_ok_at', 'last_error', 'last_summary', 'clock_skew_seconds'])
+        # Only these fields: check_clock and send_log keep their own on the same row.
+        row.save(update_fields=['last_try_at', 'last_ok_at', 'last_error', 'last_summary'])
         return summary
     finally:
         _lock.release()
@@ -82,6 +112,7 @@ def status() -> dict:
         'hub_time': timezone.now(), 'last_try_at': row.last_try_at, 'last_ok_at': row.last_ok_at,
         'last_error': row.last_error, 'last_summary': row.last_summary,
         'clock_skew_seconds': skew, 'clock_off': skew is not None and abs(skew) > CLOCK_WARN_SECONDS,
+        'clock_checked_at': row.clock_checked_at,
         'results_waiting': len(outbox()) if me else 0,
         'still_writing': ExamSession.objects.filter(status='active').count(),
         'exams_on_hub': HubPack.objects.count(), 'syncing': _lock.locked(),

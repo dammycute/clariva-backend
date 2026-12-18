@@ -35,6 +35,10 @@ BLOCK_MINUTES = 15
 class UnlockError(Exception):
     """The exam was not opened. The message is fit to show the people at the laptop."""
 
+    def __init__(self, message, code=''):
+        super().__init__(message)
+        self.code = code
+
 
 def new_code() -> str:
     raw = ''.join(secrets.choice(CODE_ALPHABET) for _ in range(CODE_LENGTH))
@@ -107,11 +111,12 @@ def _check_window(pack, now):
         raise UnlockError('This exam has ended. It can no longer be opened.')
 
 
-def unlock_exam(exam_id, principal_code, officer_code, now=None):
+def unlock_exam(exam_id, principal_code, officer_code, now=None, clock_ok=False):
     """Open one exam on the hub with both codes. Returns the HubPack.
 
     Calling it again on an open exam checks the codes again (with the same wrong-try limit) and changes nothing:
     that is how the exam teacher gets back into the invigilator screen."""
+    from .agent import clock_problem
     from .chain import record
     from .local import import_pack
     from .models import HubPack, HubUnlockLog
@@ -127,6 +132,9 @@ def unlock_exam(exam_id, principal_code, officer_code, now=None):
         if not pack.unlock_wrapped:
             raise UnlockError('No teacher has been picked for this exam yet, so it has no codes. '
                               'Pick one in Clarriva, then sync the hub.')
+        clock = None if pack.unlocked_at else clock_problem()
+        if clock and not clock_ok:
+            raise UnlockError(clock[1] + ' If you have just set it, choose Open anyway.', code='clock_off')
         if not pack.unlocked_at:          # once open, the codes still let the exam teacher back in, any time
             _check_window(pack, now)
         try:
@@ -165,6 +173,8 @@ def unlock_exam(exam_id, principal_code, officer_code, now=None):
         pack.save(update_fields=['unlocked_at', 'failed_unlocks', 'unlock_blocked_until'])
         HubUnlockLog.objects.create(exam_id=pack.exam_id, version=pack.version,
                                     principal_name=pack.principal_name, officer_name=pack.officer_name)
+    if clock:
+        record('clock_override', exam_id=pack.exam_id, skew_seconds=clock[0])
     record('exam_opened', exam_id=pack.exam_id, version=pack.version, principal=pack.principal_name,
            teacher=pack.officer_name)
     return pack

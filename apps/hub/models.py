@@ -224,6 +224,7 @@ class HubSyncState(models.Model):
     last_error = models.CharField(max_length=300, blank=True)
     last_summary = models.JSONField(default=dict, blank=True)
     clock_skew_seconds = models.IntegerField(null=True, blank=True)
+    clock_checked_at = models.DateTimeField(null=True, blank=True)   # last time the clock was compared
     log_sent_seq = models.PositiveIntegerField(default=0)        # the last log entry Clarriva has
 
 

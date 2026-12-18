@@ -134,6 +134,8 @@ class SendLogTest(ResultsBase):
             if path == '/api/hub/log/':
                 sent.append([e['seq'] for e in payload['entries']])
                 return {'through': receive_log(hub, payload['entries'])}
+            if path == '/api/hub/whoami/':
+                return {'server_time': timezone.now().isoformat()}
             return {'results': [], 'results_key': 'k'}
         hub_log(2)
         with mock.patch('apps.hub.client.call', side_effect=fake_call), \
@@ -218,6 +220,13 @@ class FlagsTest(ResultsBase):
             record('new_pin', exam_id=self.exam.id, student_id=self.stu.pk)
         receive_log(self.hub, entries())
         self.assertIn(self.stu.get_full_name() or self.stu.username, self.flags()['new_pins'])
+
+    def test_opening_with_the_clock_off_is_listed(self):
+        self.sheet(self.stu, {str(self.q.id): SECRET})
+        with override_settings(HUB_MODE=True):
+            record('clock_override', exam_id=self.exam.id, skew_seconds=-900)
+        receive_log(self.hub, entries())
+        self.assertIn('15 minutes behind', self.flags()['clock_override'])
 
     def test_only_this_schools_admins_see_warnings(self):
         self.assertEqual(self.as_user(self.teacher).get(f'/api/hub/exams/{self.exam.id}/flags/').status_code, 403)

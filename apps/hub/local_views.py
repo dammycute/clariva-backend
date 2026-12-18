@@ -52,9 +52,9 @@ class LocalUnlockView(HubLocal):
     def post(self, request, exam_id):
         try:
             pack = unlock_exam(exam_id, str(request.data.get('principal') or ''),
-                               str(request.data.get('teacher') or ''))
+                               str(request.data.get('teacher') or ''), clock_ok=request.data.get('clock_ok') is True)
         except UnlockError as exc:
-            return Response({'detail': str(exc)}, status=status.HTTP_400_BAD_REQUEST)
+            return Response({'detail': str(exc), 'code': exc.code}, status=status.HTTP_400_BAD_REQUEST)
         return Response({'pass': make_pass(pack.exam_id), 'exam_id': str(pack.exam_id), 'title': pack.title})
 
 
