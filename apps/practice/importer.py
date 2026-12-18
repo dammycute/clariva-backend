@@ -22,6 +22,7 @@ SUBJECTS = {
     'Biology', 'Economics', 'Government', 'Literature in English', 'Geography', 'Commerce',
     'Financial Accounting', 'Christian Religious Studies', 'Islamic Religious Studies', 'Agricultural Science',
     'Civic Education', 'Computer Studies', 'History', 'Yoruba', 'Igbo', 'Hausa', 'French',
+    'Animal Husbandry', 'Book-keeping', 'Data Processing', 'Marketing',
 }
 
 

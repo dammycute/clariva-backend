@@ -74,6 +74,11 @@ SYLLABUS = {
 }
 
 
+from .syllabus_subjects import SYLLABUS_MORE  # noqa: E402
+
+SYLLABUS.update(SYLLABUS_MORE)
+
+
 def sections(exam, subject):
     """[(section, [topics])] for an exam subject, or [] when it has no syllabus here."""
     return SYLLABUS.get((exam, subject), [])
