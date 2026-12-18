@@ -80,8 +80,21 @@ def _open_before_payment(user, request, path) -> bool:
 # ---------------------------------------------------------------- the price
 
 def is_centre_type(school_type) -> bool:
-    """True for a tutorial centre (the type is free text, so anything that says 'tutorial' counts)."""
-    return 'tutorial' in (school_type or '').lower()
+    """True for a tutorial centre. One rule for the price and for centre features: apps.schools.centres."""
+    from apps.schools.centres import is_centre_type as exact
+    return exact(school_type)
+
+
+def type_change_error(school, new_type, today=None) -> str:
+    """Why the school type may not change now, or ''. Moving between a school and a centre changes what
+    `paid_blocks` means (student blocks or a centre plan), so it waits until the paid time is over."""
+    if school is None or school.pk is None or is_centre_type(new_type) == is_centre_type(school.school_type):
+        return ''
+    today = today or timezone.localdate()
+    if school.paid_blocks and school.access_until and today <= school.access_until:
+        return (f'This school has a paid plan until {school.access_until:%d %b %Y}. Moving between a school and '
+                'a tutorial centre changes the price, so it can only be done after the paid plan ends.')
+    return ''
 
 
 def centre_plan(plan: int):

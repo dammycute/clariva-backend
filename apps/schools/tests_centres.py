@@ -102,3 +102,111 @@ class CentreAddressTest(TestCase):
         School.objects.create(name='Queens', subdomain='queens-ad', school_type='Secondary (JSS & SSS)')
         self.assertTrue(self.lookup('bright-ad')['school']['is_centre'])
         self.assertFalse(self.lookup('queens-ad')['school']['is_centre'])
+
+
+class SchoolTypePriceTest(TestCase):
+    """Review P1-01: the type decides the price, so a school's own admin cannot change it, and only the exact
+    centre type is a centre."""
+
+    def setUp(self):
+        cache.clear()
+        self.school = School.objects.create(name='Queens', subdomain='queens-p1', school_type='Secondary (JSS & SSS)')
+        self.admin = User.objects.create_user(username='p1-admin', email='p1@x.test', password=PASSWORD,
+                                              role='school_admin', school=self.school)
+
+    def patch(self, user, **data):
+        api = APIClient()
+        api.force_authenticate(user)
+        return api.patch(f'/api/schools/{self.school.pk}/', data, format='json')
+
+    def test_a_school_admin_cannot_turn_the_school_into_a_centre(self):
+        from apps.billing.services import school_billing
+        res = self.patch(self.admin, school_type=TUTORIAL_CENTRE, name='Queens College')
+        self.assertEqual(res.status_code, 200, res.content)
+        self.school.refresh_from_db()
+        self.assertEqual((self.school.school_type, self.school.name), ('Secondary (JSS & SSS)', 'Queens College'))
+        self.assertFalse(is_centre(self.school))
+        self.assertFalse(school_billing(self.school.pk)['centre'])
+
+    def test_the_platform_admin_still_can(self):
+        boss = User.objects.create_user(username='p1-boss', email='boss@x.test', password=PASSWORD, role='super_admin')
+        self.assertEqual(self.patch(boss, school_type=TUTORIAL_CENTRE).status_code, 200)
+        self.school.refresh_from_db()
+        self.assertTrue(is_centre(self.school))
+
+    def test_only_the_exact_centre_type_counts(self):
+        from apps.billing.services import is_centre_type
+        for text in ('Tutorial centre', ' tutorial  CENTRE ', 'tutorial_centre', 'Tutorial-Centre'):
+            self.assertTrue(is_centre_type(text), text)
+        for text in ('Secondary and tutorial', 'Tutorial', 'Tutorial centre and secondary', 'tutorials', '', None):
+            self.assertFalse(is_centre_type(text), text)
+
+    def test_sign_up_saves_the_exact_centre_type_and_prices_other_text_as_a_school(self):
+        def sign_up(subdomain, school_type):
+            res = APIClient().post('/api/auth/onboard/', {
+                'email': f'owner@{subdomain}.test', 'password': 'Zq7!trailing-Pass', 'first_name': 'Ada',
+                'last_name': 'Obi', 'phone': '08000000000', 'school_name': subdomain, 'school_subdomain': subdomain,
+                'school_type': school_type, 'school_students': 40,
+            }, format='json')
+            self.assertEqual(res.status_code, 201, res.content)
+            return School.objects.get(subdomain=subdomain)
+        centre = sign_up('centre-p1', ' tutorial centre ')
+        self.assertEqual(centre.school_type, TUTORIAL_CENTRE)
+        self.assertTrue(is_centre(centre))
+        mixed = sign_up('mixed-p1', 'Secondary and tutorial')
+        self.assertEqual(mixed.school_type, 'Secondary and tutorial')
+        self.assertFalse(is_centre(mixed))
+
+
+class PaidPlanTypeChangeTest(TestCase):
+    """Review P1-01 follow-up: while a paid plan runs, even the platform admin cannot move a school between
+    a school and a centre, since `paid_blocks` would change meaning."""
+
+    def setUp(self):
+        from datetime import timedelta
+        from django.utils import timezone
+        cache.clear()
+        self.today = timezone.localdate()
+        self.school = School.objects.create(name='Queens', subdomain='queens-pp', school_type='Secondary',
+                                            paid_blocks=2, access_until=self.today + timedelta(days=30))
+        self.boss = User.objects.create_user(username='pp-boss', email='pp@x.test', password=PASSWORD,
+                                             role='super_admin')
+
+    def patch(self, **data):
+        api = APIClient()
+        api.force_authenticate(self.boss)
+        return api.patch(f'/api/schools/{self.school.pk}/', data, format='json')
+
+    def test_blocked_with_a_clear_message_while_paid(self):
+        res = self.patch(school_type=TUTORIAL_CENTRE)
+        self.assertEqual(res.status_code, 400, res.content)
+        self.assertIn('paid plan until', str(res.data['school_type'][0]))
+        self.school.refresh_from_db()
+        self.assertEqual(self.school.school_type, 'Secondary')
+
+    def test_a_change_that_keeps_the_price_is_allowed(self):
+        self.assertEqual(self.patch(school_type='Secondary (JSS & SSS)').status_code, 200)
+
+    def test_allowed_once_the_paid_plan_has_ended(self):
+        from datetime import timedelta
+        School.objects.filter(pk=self.school.pk).update(access_until=self.today - timedelta(days=1))
+        self.assertEqual(self.patch(school_type=TUTORIAL_CENTRE).status_code, 200)
+        self.school.refresh_from_db()
+        self.assertTrue(is_centre(self.school))
+
+    def test_allowed_when_nothing_was_paid(self):
+        School.objects.filter(pk=self.school.pk).update(paid_blocks=0, access_until=None)
+        self.assertEqual(self.patch(school_type=TUTORIAL_CENTRE).status_code, 200)
+
+    def test_a_centre_cannot_become_a_school_while_paid_either(self):
+        School.objects.filter(pk=self.school.pk).update(school_type=TUTORIAL_CENTRE, paid_blocks=1)
+        self.assertEqual(self.patch(school_type='Secondary').status_code, 400)
+
+    def test_the_django_admin_form_blocks_it_too(self):
+        from django.forms.models import model_to_dict
+        from apps.schools.admin import SchoolAdminForm
+        data = {k: v for k, v in model_to_dict(self.school).items() if v is not None}
+        data['school_type'] = TUTORIAL_CENTRE
+        form = SchoolAdminForm(data=data, instance=self.school)
+        self.assertFalse(form.is_valid())
+        self.assertIn('school_type', form.errors)
