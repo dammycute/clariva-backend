@@ -73,6 +73,7 @@ INSTALLED_APPS = [
     'apps.billing',
     'apps.practice',
     'apps.liveclass',
+    'apps.hub',
 ]
 
 MIDDLEWARE = [
@@ -318,6 +319,9 @@ REST_FRAMEWORK = {
         'signup_addr': '5/hour',
         # School lookup and token refresh: a lab loads these together.
         'public': '300/minute',
+        # Hub Lite: pairing codes tried from one address, and calls from one paired hub.
+        'hub_pair': '10/hour',
+        'hub': '600/minute',
     },
     # Number of trusted reverse proxies, so throttles see the real client IP.
     'NUM_PROXIES': config('NUM_PROXIES', default=0, cast=int),
@@ -372,3 +376,27 @@ LOGGING = {
         },
     },
 }
+
+# Hub mode: offline CBT on a school's own laptop.
+# HUB_MODE=true runs the exam engine on a laptop on a closed Wi-Fi with no internet. It uses its own
+# SQLite file (never the cloud database), plain HTTP, and serves the exported exam pages itself
+# (web: HUB_EXPORT=1 next build, into web/.next-hub). Every other setting is unchanged.
+HUB_MODE = config('HUB_MODE', default=False, cast=bool)
+if HUB_MODE:
+    DATABASES = {'default': {'ENGINE': 'django.db.backends.sqlite3',
+                             'NAME': config('HUB_DB', default=str(BASE_DIR / 'hub.sqlite3'))}}
+    # Phones reach the hub by the laptop's numeric address, which changes from router to router.
+    ALLOWED_HOSTS = ['*']
+    # A closed network has no certificates: no HTTPS redirect and no secure-only cookies.
+    SECURE_SSL_REDIRECT = False
+    SESSION_COOKIE_SECURE = False
+    CSRF_COOKIE_SECURE = False
+    SECURE_HSTS_SECONDS = 0
+    CACHES = {'default': {'BACKEND': 'django.core.cache.backends.locmem.LocMemCache'}}
+    # The hub has no billing records. Payment is checked in the cloud when the school downloads an exam pack.
+    BILLING_ENFORCE = False
+    # Clarriva's address, filled in on the hub's pairing page (the installer can set it in hub.env).
+    HUB_CLOUD_URL = config('HUB_CLOUD_URL', default='')
+    HUB_WEB_DIR = Path(config('HUB_WEB_DIR', default=str(BASE_DIR.parent / 'web' / '.next-hub')))
+    # Question pictures from opened packs. The Windows app keeps them with the database under AppData.
+    HUB_MEDIA_DIR = Path(config('HUB_MEDIA_DIR', default=str(BASE_DIR / 'hub-media')))

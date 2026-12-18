@@ -186,6 +186,20 @@ LEFT_OUT = {
     'leads.DemoRequest': 'Sales enquiries to the platform. They belong to no school.',
     'locations.State': 'Public reference list, loaded again from seed data.',
     'locations.LGA': 'Public reference list, loaded again from seed data.',
+    'hub.Hub': 'Exam hub laptops paired with the school: device keys and pairing codes. They are never exported.',
+    'hub.HubIdentity': "Kept only on a hub laptop: its own private key. It is never exported.",
+    'hub.ExamPack': 'Versions of exams sent to hubs, with their lock keys. Rebuilt from the exams; never exported.',
+    'hub.HubPack': 'Locked exam packs kept on a hub laptop. Copies of exams, rebuilt by syncing.',
+    'hub.OfflineBatch': 'Which exam batches are sat on the hub. A setting for the hub, chosen again in Settings.',
+    'hub.ExamPin': 'Exam PINs for the hub. Secrets; they are never exported.',
+    'hub.HubPin': 'Exam PINs kept on a hub laptop. Secrets; they are never exported.',
+    'hub.ExamUnlockCodes': 'The two codes that open an exam on the hub. Secrets; they are never exported.',
+    'hub.HubResult': 'Which hub attempts Clarriva received. The attempts themselves are exported as exam sessions.',
+    'hub.HubResultSent': 'Kept on a hub laptop: which attempts it has sent to Clarriva.',
+    'hub.HubLogEntry': 'Kept on a hub laptop: its own tamper record.',
+    'hub.HubLogReceived': 'A hub\u2019s tamper record, used for warnings about its exams.',
+    'hub.HubSyncState': 'Kept on a hub laptop: when it last synced with Clarriva.',
+    'hub.HubUnlockLog': 'Kept on a hub laptop: when each exam was opened there, and whose codes opened it.',
 }
 
 

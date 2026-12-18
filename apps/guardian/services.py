@@ -1,10 +1,24 @@
+from django.db.models import Q
+
 from .models import GuardianStudent
+
+# Made-up addresses of the old phone-number parent accounts. Nothing makes these any more. The domain used to be
+# spelled with one r; accounts made then keep that address (live data is not rewritten), so both are matched.
+PARENT_EMAIL_DOMAIN = 'parent.clarriva.ng'
+OLD_PARENT_EMAIL_DOMAINS = (PARENT_EMAIL_DOMAIN, 'parent.clariva.ng')
+
+
+def _old_phone_parent():
+    q = Q()
+    for domain in OLD_PARENT_EMAIL_DOMAINS:
+        q |= Q(guardian__email__iendswith='@' + domain)
+    return q
 
 
 def generated_parent(**child):
     """The parent account made along with a child's login, found by any filter on the link."""
     link = (GuardianStudent.objects.filter(guardian__role='parent', **child)
-            .exclude(guardian__email__endswith='@parent.clariva.ng')   # old phone-number accounts
+            .exclude(_old_phone_parent())   # old phone-number accounts
             .select_related('guardian').order_by('created_at').first())
     return link.guardian if link else None
 
@@ -12,7 +26,7 @@ def generated_parent(**child):
 def generated_parents(students):
     """{student id: their parent login or None} for many students, in one query. Same rule as generated_parent."""
     links = (GuardianStudent.objects.filter(guardian__role='parent', student__in=students)
-             .exclude(guardian__email__endswith='@parent.clariva.ng')
+             .exclude(_old_phone_parent())
              .select_related('guardian').order_by('created_at'))
     found = {}
     for link in links:

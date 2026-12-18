@@ -1,0 +1,3 @@
+# The exam hub (a school laptop, HUB_MODE=true): everything the cloud needs, plus its Windows-ready server.
+-r requirements.txt
+waitress==3.0.2

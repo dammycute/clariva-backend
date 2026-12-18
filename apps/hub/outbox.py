@@ -1,0 +1,110 @@
+"""Hub side: send the attempts sat on this laptop to Clarriva.
+
+Every submitted attempt is in the outbox until Clarriva says it has it. Attempts whose time ran out are closed
+first, so nobody is left out; attempts still running wait for the next sync. Sending is safe to repeat: the
+attempt's own id is the key, so a retry after a dropped connection never counts twice.
+"""
+import hashlib
+import json
+from dataclasses import dataclass, field
+
+from django.utils import timezone
+
+from .client import CloudError, call
+from .models import HubPack, HubResultSent
+
+BATCH = 50
+
+
+@dataclass
+class ResultsReport:
+    sent: int = 0
+    already_there: int = 0
+    refused: list = field(default_factory=list)       # (student name, exam title, reason)
+    waiting: int = 0                                  # still writing: sent at a later sync
+    clock_skew_seconds: int | None = None
+
+
+def attempt_record(session) -> dict:
+    """What Clarriva needs to mark and keep one attempt. No score: the hub has none."""
+    saved = {str(a.question_id): a.answer for a in session.saved_answers.all()}
+    answers = {**saved, **{str(k): v for k, v in (session.answers or {}).items()}}
+    pack = HubPack.objects.filter(exam_id=session.exam_id).first()
+    record = {
+        'session_id': str(session.pk), 'exam_id': str(session.exam_id), 'student_id': str(session.student_id),
+        'pack_version': pack.version if pack else None,
+        'started_at': session.started_at.isoformat() if session.started_at else None,
+        'submitted_at': session.submitted_at.isoformat() if session.submitted_at else None,
+        'deadline': session.deadline.isoformat() if session.deadline else None,
+        'answers': answers, 'question_order': session.question_order,
+        'tab_switches': session.tab_switches, 'late_submission': session.late_submission,
+        'auto_submitted': session.auto_submitted,
+    }
+    record['content_hash'] = content_hash(record)
+    return record
+
+
+def content_hash(record: dict) -> str:
+    body = {k: v for k, v in record.items() if k != 'content_hash'}
+    return hashlib.sha256(json.dumps(body, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
+
+
+def outbox():
+    """Records of the submitted attempts Clarriva does not have yet (or that changed since they were sent)."""
+    from apps.exams.models import ExamSession
+    sent = dict(HubResultSent.objects.values_list('session_id', 'content_hash'))
+    records = []
+    for session in (ExamSession.objects.filter(status='submitted', exam_id__in=HubPack.objects.values('exam_id'))
+                    .prefetch_related('saved_answers').order_by('submitted_at')):
+        record = attempt_record(session)
+        if sent.get(session.pk) != record['content_hash']:
+            records.append(record)
+    return records
+
+
+def _keep_results_key(key):
+    from .models import HubIdentity
+    if key:
+        HubIdentity.objects.exclude(results_public_key=key).update(results_public_key=key)
+
+
+def send_results() -> ResultsReport:
+    """Close attempts whose time is up, then send everything in the outbox."""
+    from apps.exams.cbt import close_overdue_sessions
+    from apps.exams.models import ExamSession
+
+    report = ResultsReport()
+    close_overdue_sessions()
+    records = outbox()
+    for i in range(0, len(records), BATCH):
+        batch = records[i:i + BATCH]
+        names = {}
+        reply = call('POST', '/api/hub/results/', {'hub_time': timezone.now().isoformat(), 'results': batch})
+        report.clock_skew_seconds = reply.get('clock_skew_seconds')
+        _keep_results_key(reply.get('results_key'))
+        hashes = {r['session_id']: r['content_hash'] for r in batch}
+        for row in reply.get('results', []):
+            sid, outcome = row['session_id'], row['outcome']
+            if sid not in hashes:
+                continue
+            HubResultSent.objects.update_or_create(session_id=sid, defaults={
+                'content_hash': hashes[sid], 'refused': row.get('reason', '') if outcome == 'refused' else ''})
+            if outcome == 'saved':
+                report.sent += 1
+            elif outcome == 'already_there':
+                report.already_there += 1
+            else:
+                if not names:
+                    names = {str(s.pk): (s.student.get_full_name() or s.student.username, s.exam.title)
+                             for s in ExamSession.objects.filter(pk__in=list(hashes)).select_related('student', 'exam')}
+                who, title = names.get(sid, ('A student', 'an exam'))
+                report.refused.append((who, title, row.get('reason', '')))
+    if not records:
+        from .models import HubIdentity
+        if HubIdentity.objects.filter(results_public_key='').exists():
+            _keep_results_key(call('GET', '/api/hub/whoami/').get('results_key'))
+    report.waiting = ExamSession.objects.filter(status='active').count()
+    return report
+
+
+__all__ = ['CloudError', 'ResultsReport', 'attempt_record', 'outbox', 'send_results']

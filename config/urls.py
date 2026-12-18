@@ -29,7 +29,15 @@ urlpatterns = [
     path('api/home/', home_view),
     path('api/leads/', include('apps.leads.urls')),
     path('api/billing/', include('apps.billing.urls')),
+    path('api/hub/', include('apps.hub.urls')),
 ]
 
 if settings.ENABLE_ADMIN:
     urlpatterns.insert(0, path('admin/', admin.site.urls))
+
+if getattr(settings, 'HUB_MODE', False):
+    from django.urls import re_path
+    from .hub import page as hub_page
+
+    # Last, so the API and admin win: everything else is one of the exported exam pages.
+    urlpatterns += [re_path(r'^(?P<rel>(?!api/).*)$', hub_page)]

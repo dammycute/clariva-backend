@@ -46,7 +46,8 @@ def platform_domain():
 def made_up_address(address):
     """Addresses the system itself makes: <something>@<school>.<platform domain>, and the old parent ones."""
     domain = str(address or '').rsplit('@', 1)[-1].lower()
-    return domain.endswith('.' + platform_domain()) or domain == 'parent.clariva.ng'
+    from apps.guardian.services import OLD_PARENT_EMAIL_DOMAINS
+    return domain.endswith('.' + platform_domain()) or domain in OLD_PARENT_EMAIL_DOMAINS
 
 
 def can_receive_email(address):
