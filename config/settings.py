@@ -396,3 +396,5 @@ if HUB_MODE:
     # The hub has no billing records. Payment is checked in the cloud when the school downloads an exam pack.
     BILLING_ENFORCE = False
     HUB_WEB_DIR = Path(config('HUB_WEB_DIR', default=str(BASE_DIR.parent / 'web' / '.next-hub')))
+    # Question pictures from opened packs. The Windows app keeps them with the database under AppData.
+    HUB_MEDIA_DIR = Path(config('HUB_MEDIA_DIR', default=str(BASE_DIR / 'hub-media')))

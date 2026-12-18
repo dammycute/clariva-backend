@@ -98,4 +98,12 @@ def exam_flags(exam) -> list:
         flags.append({'kind': 'many_frees', 'text': (
             'Freed from a device more than once: ' + ', '.join(
                 sorted(f'{names.get(sid, "a student")} ({n} times)' for sid, n in many.items())) + '.')})
+    pins = Counter(HubLogReceived.objects.filter(exam_id=exam.pk, kind='new_pin', hub_id__in=[h.pk for h in hubs])
+                   .values_list('student_id', flat=True))
+    if pins:
+        names = {u.pk: _name(u) for u in User.objects.filter(pk__in=[p for p in pins if p], school_id=exam.school_id)}
+        flags.append({'kind': 'new_pins', 'text': (
+            'Given a new PIN on the hub (lost slip): ' + ', '.join(
+                sorted(names.get(sid, 'a student') + (f' ({n} times)' if n > 1 else '') for sid, n in pins.items()))
+            + '. Check each was the right student.')})
     return flags

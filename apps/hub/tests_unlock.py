@@ -280,6 +280,35 @@ class UnlockTest(PackBase):
         self.assertEqual(resumed.status_code, 200, resumed.content)
         self.assertEqual(resumed.data['session_id'], session_id)
 
+    def test_a_new_pin_for_a_lost_slip_works_on_the_hub_at_once(self):
+        from .models import HubLogEntry
+        token = self.get_pass()
+        login = lambda pin: APIClient().post(  # noqa: E731
+            '/api/auth/student-login/', {'student_id': 'Q001', 'password': pin}, format='json')
+        self.assertEqual(self.local('new-pin/', {'student': str(self.stu.pk)}).status_code, 403)
+        self.assertEqual(self.local('new-pin/', {'pass': token, 'student': str(self.teacher.pk)}).status_code, 404)
+        res = self.local('new-pin/', {'pass': token, 'student': str(self.stu.pk)})
+        self.assertEqual(res.status_code, 200, res.content)
+        pin = res.data['pin']
+        self.assertEqual((len(pin), pin.isdigit()), (6, True))
+        self.assertEqual(login(self.pin).status_code, 400)               # the lost slip stops working
+        self.assertEqual(login(pin).status_code, 200)
+        sync_packs()                                                     # the opened exam is kept, new PIN too
+        self.assertEqual(login(pin).status_code, 200)
+        self.assertTrue(HubLogEntry.objects.filter(kind='new_pin', student_id=self.stu.pk).exists())
+
+    def test_clarriva_stops_new_slips_once_the_hub_has_opened_the_exam(self):
+        from .chain import entries, receive_log
+        from .models import Hub
+        self.get_pass()                                                  # opens it: 'exam_opened' in the record
+        url = f'/api/hub/exams/{self.exam.id}/slips/'
+        self.assertFalse(self.as_user(self.admin).get(url).data['open_on_hub'])
+        receive_log(Hub.objects.get(pk=self.hub_id), entries())
+        self.assertTrue(self.as_user(self.admin).get(url).data['open_on_hub'])
+        res = self.as_user(self.admin).post(url, {'replace': True}, format='json')
+        self.assertEqual(res.status_code, 409)
+        self.assertIn('invigilator screen', res.data['detail'])
+
     def test_freeing_needs_the_pass_and_a_student_of_the_exam(self):
         token = self.get_pass()
         self.assertEqual(self.local('free/', {'student': str(self.stu.pk)}).status_code, 403)

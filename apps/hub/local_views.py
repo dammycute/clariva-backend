@@ -15,7 +15,7 @@ from apps.accounts.throttling import AuthAddressThrottle
 
 from .agent import SyncBusy, status as sync_status, sync_all
 from .client import CloudError
-from .invigilate import exam_list, free_device, make_pass, pass_exam, room
+from .invigilate import exam_list, free_device, give_new_pin, make_pass, pass_exam, room
 from .unlock import UnlockError, unlock_exam
 from .usbfile import FileError, make_file
 
@@ -76,6 +76,18 @@ class LocalFreeDeviceView(HubLocal):
         if not free_device(exam_id, request.data.get('student')):
             return Response({'detail': 'That student is not in this exam.'}, status=status.HTTP_404_NOT_FOUND)
         return Response({'freed': True})
+
+
+class LocalNewPinView(HubLocal):
+    """POST {pass, student}: a new exam PIN for a student who lost their slip. Shown once; the old PIN stops."""
+
+    def post(self, request, exam_id):
+        if not self.exam_from_pass(request, exam_id):
+            return Response({'detail': NO_PASS, 'code': 'no_pass'}, status=status.HTTP_403_FORBIDDEN)
+        pin = give_new_pin(exam_id, request.data.get('student'))
+        if pin is None:
+            return Response({'detail': 'That student is not in this exam.'}, status=status.HTTP_404_NOT_FOUND)
+        return Response({'pin': pin})
 
 
 class LocalSyncView(HubLocal):

@@ -103,3 +103,22 @@ def free_device(exam_id, student_id) -> bool:
     from .chain import record
     record('device_freed', exam_id=exam_id, student_id=user.pk)
     return True
+
+
+def give_new_pin(exam_id, student_id):
+    """A new PIN for a student of this exam who lost their slip, made on the hub so it works with no internet.
+    The old PIN stops working; the student's attempt and answers are kept. Returns the PIN (shown once), or None
+    when the student is not in this exam. Clarriva sees it in the hub's record."""
+    from apps.accounts.hashing import hash_generated
+    from .chain import record
+    from .models import HubPin
+    from .pins import new_pin
+
+    row = HubPin.objects.filter(exam_id=exam_id, student_id=student_id).first()
+    if row is None:
+        return None
+    pin = new_pin()
+    row.pin_hash = hash_generated(pin)
+    row.save(update_fields=['pin_hash'])
+    record('new_pin', exam_id=exam_id, student_id=student_id)
+    return pin

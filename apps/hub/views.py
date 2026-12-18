@@ -146,11 +146,23 @@ class OfflineBatchViewSet(SchoolFilterMixin, mixins.ListModelMixin, mixins.Creat
         return instance
 
 
+OPEN_ON_HUB = ('This exam is already open on the hub, so new slips printed here would not reach it. For a lost '
+               'slip, the exam teacher gives a new PIN on the hub\'s invigilator screen.')
+
+
+def open_on_hub(exam) -> bool:
+    """A hub has reported this exam opened (its record reached Clarriva)."""
+    from .models import HubLogReceived
+    return HubLogReceived.objects.filter(exam_id=exam.pk, kind='exam_opened', hub__school_id=exam.school_id).exists()
+
+
 class ExamSlipsView(APIView):
     """Exam slips for one offline exam: how many students have a PIN (GET), and new PINs to print (POST).
 
     PINs are shown once. POST makes PINs for students who have none; with `replace` every student gets a new one
     and the old ones stop working (a hub that already holds this exam keeps the old ones until it syncs again).
+    Once a hub has opened the exam it keeps its PINs, so new ones are refused here: a student who lost their slip
+    gets a new PIN on the hub's invigilator screen.
     """
     permission_classes = (IsAuthenticated, RoleWritePermission)
     read_roles = ADMIN_ROLES
@@ -167,13 +179,15 @@ class ExamSlipsView(APIView):
         students = eligible_students(exam)
         have = set(ExamPin.objects.filter(exam=exam).values_list('student_id', flat=True))
         return Response({'offline': is_offline(exam), 'students': len(students),
-                         'with_pin': sum(1 for s in students if s.pk in have)})
+                         'with_pin': sum(1 for s in students if s.pk in have), 'open_on_hub': open_on_hub(exam)})
 
     def post(self, request, exam_id):
         exam = self._exam(request, exam_id)
         if not is_offline(exam):
             return Response({'detail': "This exam is not in an offline batch. Take its batch offline first."},
                             status=status.HTTP_400_BAD_REQUEST)
+        if request.data.get('replace') and open_on_hub(exam):
+            return Response({'detail': OPEN_ON_HUB}, status=status.HTTP_409_CONFLICT)
         made = make_pins(exam, eligible_students(exam), replace=bool(request.data.get('replace')))
         when = exam.start_time.isoformat() if exam.start_time else None
         return Response({'exam': exam.title, 'starts': when, 'school_code': request.user.school.subdomain, 'slips': [

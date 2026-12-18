@@ -104,14 +104,16 @@ def _loop():
             close_old_connections()
 
 
-def start_auto_sync() -> bool:
-    """Start the background sync when the hub's server runs. Not in tests, migrations or other commands."""
-    if not getattr(settings, 'HUB_MODE', False) or os.environ.get('HUB_AUTOSYNC', '1') == '0':
+def start_auto_sync(force=False) -> bool:
+    """Start the background sync when the hub's server runs. Not in tests, migrations or other commands.
+    `hub_serve` starts it itself (force); with `runserver` it starts from the app's ready()."""
+    if not getattr(settings, 'HUB_MODE', False) or os.environ.get('HUB_AUTOSYNC', '1') == '0' or _auto['on']:
         return False
-    if 'runserver' not in sys.argv:
-        return False
-    if '--noreload' not in sys.argv and os.environ.get('RUN_MAIN') != 'true':
-        return False                               # the autoreloader's watcher process: only its child serves
+    if not force:
+        if 'runserver' not in sys.argv:
+            return False
+        if '--noreload' not in sys.argv and os.environ.get('RUN_MAIN') != 'true':
+            return False                           # the autoreloader's watcher process: only its child serves
     threading.Thread(target=_loop, name='hub-auto-sync', daemon=True).start()
     _auto['on'] = True
     return True

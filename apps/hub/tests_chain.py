@@ -212,6 +212,13 @@ class FlagsTest(ResultsBase):
         self.assertIn('1 entry changed', flags['record_broken'])
         self.assertIn('(2 times)', flags['many_frees'])
 
+    def test_new_pins_given_on_the_hub_are_listed(self):
+        self.sheet(self.stu, {str(self.q.id): SECRET})
+        with override_settings(HUB_MODE=True):
+            record('new_pin', exam_id=self.exam.id, student_id=self.stu.pk)
+        receive_log(self.hub, entries())
+        self.assertIn(self.stu.get_full_name() or self.stu.username, self.flags()['new_pins'])
+
     def test_only_this_schools_admins_see_warnings(self):
         self.assertEqual(self.as_user(self.teacher).get(f'/api/hub/exams/{self.exam.id}/flags/').status_code, 403)
         from apps.schools.models import School

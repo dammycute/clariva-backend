@@ -21,7 +21,8 @@ from django.utils.dateparse import parse_datetime
 START = '0' * 64          # what the first entry's "one before" is
 BATCH = 500               # entries per sync request
 MAX_PER_CALL = 1000
-KINDS = {'exam_opened', 'invigilator_in', 'wrong_codes', 'signed_in', 'started', 'submitted', 'device_freed'}
+KINDS = {'exam_opened', 'invigilator_in', 'wrong_codes', 'signed_in', 'started', 'submitted', 'device_freed',
+         'new_pin'}
 
 _lock = threading.Lock()
 

@@ -1,0 +1,63 @@
+# Start Clarriva Hub on this laptop. Run by "Start Clarriva Hub.cmd" (double-click).
+# The hub's data (database, question pictures, its own secret keys) lives in %LOCALAPPDATA%\Clarriva Hub, so
+# updating or reinstalling the app never touches it.
+param([int]$Port = 8000, [switch]$NoBrowser)
+$ErrorActionPreference = 'Stop'
+$Host.UI.RawUI.WindowTitle = 'Clarriva Hub'
+
+$Data = Join-Path $env:LOCALAPPDATA 'Clarriva Hub'
+New-Item -ItemType Directory -Force -Path $Data, (Join-Path $Data 'media') | Out-Null
+$PidFile = Join-Path $Data 'hub.pid'
+
+# Already running? Then just open the invigilator screen.
+if (Test-Path $PidFile) {
+    $old = Get-Process -Id ([int](Get-Content $PidFile)) -ErrorAction SilentlyContinue
+    if ($old) {
+        Write-Host 'Clarriva Hub is already running. Opening the invigilator screen.'
+        if (-not $NoBrowser) { Start-Process "http://localhost:$Port/invigilator/" }
+        Start-Sleep -Seconds 3
+        exit 0
+    }
+    Remove-Item $PidFile -Force
+}
+
+# This laptop's own secret keys, made once and kept with the data.
+$Secrets = Join-Path $Data 'hub.env'
+if (-not (Test-Path $Secrets)) {
+    function New-Secret { -join ((48..57) + (65..90) + (97..122) | Get-Random -Count 50 | ForEach-Object { [char]$_ }) }
+    @("SECRET_KEY=$(New-Secret)", "LOOKUP_HASH_KEY=$(New-Secret)") | Set-Content -Encoding ascii $Secrets
+}
+foreach ($line in Get-Content $Secrets) {
+    $name, $value = $line -split '=', 2
+    if ($name) { Set-Item -Path "env:$name" -Value $value }
+}
+
+# Where the app's own files are. The installer (milestone 4) sets these; from a copy of the code they are found.
+$App = Split-Path -Parent (Split-Path -Parent $PSScriptRoot)          # backend\
+$Python = if ($env:HUB_PYTHON) { $env:HUB_PYTHON } else { Join-Path $App 'venv\Scripts\python.exe' }
+if (-not $env:HUB_WEB_DIR) { $env:HUB_WEB_DIR = Join-Path (Split-Path -Parent $App) 'web\.next-hub' }
+if (-not (Test-Path $Python)) { Write-Host "Python was not found at $Python."; Read-Host 'Press Enter to close'; exit 1 }
+if (-not (Test-Path (Join-Path $env:HUB_WEB_DIR 'index.html'))) {
+    Write-Host "The hub's pages were not found at $($env:HUB_WEB_DIR)."; Read-Host 'Press Enter to close'; exit 1
+}
+
+$env:HUB_MODE = 'true'
+$env:DEBUG = 'false'
+$env:PYTHONUTF8 = '1'
+$env:HUB_DB = Join-Path $Data 'hub.sqlite3'
+$env:HUB_MEDIA_DIR = Join-Path $Data 'media'
+$env:HUB_PID_FILE = $PidFile
+
+# Open the invigilator screen once the hub answers (in the background, so this window shows the hub).
+if (-not $NoBrowser) { Start-Job -ArgumentList $Port -ScriptBlock {
+    param($Port)
+    for ($i = 0; $i -lt 60; $i++) {
+        try { Invoke-WebRequest -UseBasicParsing -TimeoutSec 2 "http://localhost:$Port/api/hub/local/sync/" | Out-Null
+              Start-Process "http://localhost:$Port/invigilator/"; return } catch { Start-Sleep -Seconds 1 }
+    }
+} | Out-Null }
+
+& $Python (Join-Path $App 'manage.py') hub_serve --port $Port
+Write-Host ''
+Write-Host 'Clarriva Hub has stopped.'
+Read-Host 'Press Enter to close'
