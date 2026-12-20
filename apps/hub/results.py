@@ -18,6 +18,13 @@ from .models import ExamPin, HubResult
 
 MAX_ANSWER = 5000
 
+# Refusals that nothing can ever change: Clarriva already holds an attempt and keeps the first one. The hub settles
+# these. Every other refusal is something the school can put right (a missing slip, a damaged copy), so the hub keeps
+# the result waiting and sends it again at the next sync.
+DIFFERENT_COPY = 'Clarriva already has a different copy of this attempt. The first one is kept.'
+ALREADY_ATTEMPTED = 'The student already has an attempt for this exam in Clarriva. That one is kept.'
+FINAL_REFUSALS = (DIFFERENT_COPY, ALREADY_ATTEMPTED)
+
 
 def _when(value):
     return parse_datetime(value) if isinstance(value, str) and value else None
@@ -50,7 +57,7 @@ def receive_one(hub_school_id, hub, record, via='sync'):
         if not earlier.problem:
             earlier.problem = 'A different copy of this attempt arrived later and was not used.'
             earlier.save(update_fields=['problem'])
-        return _refuse('Clarriva already has a different copy of this attempt. The first one is kept.')
+        return _refuse(DIFFERENT_COPY)
 
     exam = Exam.objects.filter(pk=exam_id, school_id=hub_school_id).select_related('school', 'subject').first()
     if exam is None:
@@ -62,7 +69,7 @@ def receive_one(hub_school_id, hub, record, via='sync'):
                                  student_id=student_id, content_hash=record['content_hash'], via=via,
                                  pack_version=record.get('pack_version'),
                                  problem='The student already had an attempt in Clarriva; that one is kept.')
-        return _refuse('The student already has an attempt for this exam in Clarriva. That one is kept.')
+        return _refuse(ALREADY_ATTEMPTED)
 
     questions = list(Question.objects.filter(exam=exam))
     known = {str(q.id) for q in questions}

@@ -322,6 +322,7 @@ REST_FRAMEWORK = {
         # Hub Lite: pairing codes tried from one address, and calls from one paired hub.
         'hub_pair': '10/hour',
         'hub': '600/minute',
+        'hub_time': '60/minute',
     },
     # Number of trusted reverse proxies, so throttles see the real client IP.
     'NUM_PROXIES': config('NUM_PROXIES', default=0, cast=int),

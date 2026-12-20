@@ -3,10 +3,12 @@
 Runs only on a laptop in hub mode (settings.HUB_MODE). The private key never leaves this machine.
 """
 import json
+from email.utils import parsedate_to_datetime
 
 import requests
 from django.conf import settings
 from django.db import transaction
+from django.utils.dateparse import parse_datetime
 
 from .models import HubIdentity
 from .signing import new_key_pair, sign_headers
@@ -73,3 +75,33 @@ def call(method: str, path: str, payload=None):
     if response.status_code >= 400:
         raise CloudError(_detail(response))
     return response.json()
+
+
+def cloud_time():
+    """What time Clarriva says it is, asked without signing.
+
+    A signed call is refused when this laptop's clock is more than five minutes off, which is exactly when the
+    clock needs checking, so this one is open. An older Clarriva without the endpoint still answers with a Date
+    header, which is used instead."""
+    _require_hub_mode()
+    me = identity()
+    if me is None:
+        raise CloudError('This laptop is not paired yet. Enter the pairing code from the school dashboard.')
+    try:
+        response = requests.get(me.cloud_url + '/api/hub/time/', timeout=TIMEOUT)
+    except requests.RequestException as exc:
+        raise CloudError(f'Could not reach Clarriva. Check the internet connection. ({exc.__class__.__name__})')
+    when = None
+    if response.status_code == 200:
+        try:
+            when = parse_datetime(str(response.json().get('server_time') or ''))
+        except ValueError:
+            when = None
+    if when is None:                                  # an older Clarriva, or a reply that is not ours
+        try:
+            when = parsedate_to_datetime(response.headers.get('Date', ''))
+        except (TypeError, ValueError):
+            when = None
+    if when is None:
+        raise CloudError('Clarriva did not say its time.')
+    return when

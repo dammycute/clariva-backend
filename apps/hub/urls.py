@@ -5,7 +5,7 @@ from .local_views import (LocalAddressesView, LocalPairView, LocalExamsView, Loc
                           LocalSyncView, LocalUnlockView)
 from .views import (ExamFlagsView, ExamOfficerView, ExamSlipsView, HubViewSet, MyUnlockCodesView, OfflineBatchViewSet,
                     LogUploadView, PackDownloadView, PackListView, PairView, ResultsFileView, ResultsUploadView,
-                    WhoAmIView)
+                    TimeView, WhoAmIView)
 
 router = DefaultRouter()
 router.register('hubs', HubViewSet, basename='hub')
@@ -13,6 +13,7 @@ router.register('batches', OfflineBatchViewSet, basename='offline-batch')
 
 urlpatterns = [
     path('pair/', PairView.as_view(), name='hub-pair'),
+    path('time/', TimeView.as_view(), name='hub-time'),
     path('whoami/', WhoAmIView.as_view(), name='hub-whoami'),
     path('packs/', PackListView.as_view(), name='hub-packs'),
     path('packs/<uuid:exam_id>/', PackDownloadView.as_view(), name='hub-pack'),

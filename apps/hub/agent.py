@@ -37,16 +37,13 @@ def state() -> HubSyncState:
 
 def check_clock() -> int:
     """Compare this laptop's clock with Clarriva's and keep the difference (seconds; positive = laptop ahead).
-    Raises CloudError when Clarriva cannot be reached."""
-    from django.utils.dateparse import parse_datetime
-    from .client import call
+    Asks the open time endpoint, not a signed call: Clarriva refuses signed calls from a clock more than five minutes
+    off, which is exactly the clock this has to measure. Raises CloudError when Clarriva cannot be reached."""
+    from .client import cloud_time
 
     sent = timezone.now()
-    reply = call('GET', '/api/hub/whoami/')
+    server = cloud_time()
     got = timezone.now()
-    server = parse_datetime(str(reply.get('server_time') or ''))
-    if server is None:
-        raise CloudError('Clarriva did not say its time.')
     skew = round(((sent + (got - sent) / 2) - server).total_seconds())     # half the trip each way
     row = state()
     row.clock_skew_seconds, row.clock_checked_at = skew, got

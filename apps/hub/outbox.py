@@ -1,6 +1,6 @@
 """Hub side: send the attempts sat on this laptop to Clarriva.
 
-Every submitted attempt is in the outbox until Clarriva says it has it. Attempts whose time ran out are closed
+Every submitted attempt is in the outbox until Clarriva says it has it (or keeps another copy for good). Attempts whose time ran out are closed
 first, so nobody is left out; attempts still running wait for the next sync. Sending is safe to repeat: the
 attempt's own id is the key, so a retry after a dropped connection never counts twice.
 """
@@ -12,6 +12,7 @@ from django.utils import timezone
 
 from .client import CloudError, call
 from .models import HubPack, HubResultSent
+from .results import FINAL_REFUSALS
 
 BATCH = 50
 
@@ -52,7 +53,10 @@ def content_hash(record: dict) -> str:
 def outbox():
     """Records of the submitted attempts Clarriva does not have yet (or that changed since they were sent)."""
     from apps.exams.models import ExamSession
-    sent = dict(HubResultSent.objects.values_list('session_id', 'content_hash'))
+    # Settled: sent, or refused for a reason nothing can change. Any other refusal (a missing slip, a damaged copy)
+    # stays waiting and goes again at the next sync. Rows made before this was fixed count too.
+    sent = {sid: digest for sid, digest, refused in HubResultSent.objects.values_list('session_id', 'content_hash', 'refused')
+            if not refused or refused in FINAL_REFUSALS}
     records = []
     for session in (ExamSession.objects.filter(status='submitted', exam_id__in=HubPack.objects.values('exam_id'))
                     .prefetch_related('saved_answers').order_by('submitted_at')):
@@ -87,8 +91,12 @@ def send_results() -> ResultsReport:
             sid, outcome = row['session_id'], row['outcome']
             if sid not in hashes:
                 continue
-            HubResultSent.objects.update_or_create(session_id=sid, defaults={
-                'content_hash': hashes[sid], 'refused': row.get('reason', '') if outcome == 'refused' else ''})
+            reason = row.get('reason', '') if outcome == 'refused' else ''
+            if reason and reason not in FINAL_REFUSALS:
+                HubResultSent.objects.filter(session_id=sid).delete()      # not settled: it stays waiting
+            else:
+                HubResultSent.objects.update_or_create(session_id=sid, defaults={
+                    'content_hash': hashes[sid], 'refused': reason})
             if outcome == 'saved':
                 report.sent += 1
             elif outcome == 'already_there':

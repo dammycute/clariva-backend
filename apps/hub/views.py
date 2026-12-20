@@ -44,6 +44,14 @@ class HubPairThrottle(SimpleRateThrottle):
         return self.cache_format % {'scope': self.scope, 'ident': self.get_ident(request)}
 
 
+class HubTimeThrottle(SimpleRateThrottle):
+    """The open time check, from one address (a room of laptops shares one)."""
+    scope = 'hub_time'
+
+    def get_cache_key(self, request, view):
+        return self.cache_format % {'scope': self.scope, 'ident': self.get_ident(request)}
+
+
 class HubCallThrottle(SimpleRateThrottle):
     """Requests from one paired hub."""
     scope = 'hub'
@@ -358,6 +366,20 @@ class PackDownloadView(HubOnly):
             return Response(locked_pack(pack, manifest))
         except PackError as exc:
             return Response({'detail': str(exc)}, status=status.HTTP_502_BAD_GATEWAY)
+
+
+class TimeView(APIView):
+    """What time Clarriva thinks it is. Open on purpose.
+
+    A hub whose own clock is more than five minutes off has every signed call refused, so it could never ask a signed
+    call how wrong it is. The time is not a secret (every reply carries it in its Date header), and the endpoint
+    returns nothing else. Throttled by address."""
+    authentication_classes = ()
+    permission_classes = (AllowAny,)
+    throttle_classes = (HubTimeThrottle,)
+
+    def get(self, request):
+        return Response({'server_time': timezone.now().isoformat()})
 
 
 class WhoAmIView(APIView):
