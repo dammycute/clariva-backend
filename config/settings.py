@@ -260,7 +260,10 @@ if not R2_ACCOUNT_ID and (_bucket_url.hostname or '').endswith('.r2.cloudflarest
 # The hub installer a school admin downloads from Clarriva (hub/installer.py). The file sits in a private R2 bucket;
 # the admin is given a link that works for a few minutes. Empty key = no installer to offer.
 HUB_INSTALLER_KEY = config('HUB_INSTALLER_KEY', default='')
+# A bucket name, or its address (https://<account>.r2.cloudflarestorage.com/<bucket>). Its own key pair is used when set.
 HUB_INSTALLER_BUCKET = config('HUB_INSTALLER_BUCKET', default=PRACTICE_FIGURES_BUCKET)
+HUB_INSTALLER_KEY_ID = config('HUB_INSTALLER_KEY_ID', default='')
+HUB_R2_SECRET_ACCESS_KEY = config('HUB_R2_SECRET_ACCESS_KEY', default='')
 HUB_INSTALLER_VERSION = config('HUB_INSTALLER_VERSION', default='')
 HUB_INSTALLER_SHA256 = config('HUB_INSTALLER_SHA256', default='')
 

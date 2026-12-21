@@ -121,3 +121,36 @@ class InstallerNotSetUpTest(HubTestBase):
             res = self.as_user(self.admin).get(URL)
         self.assertEqual(res.status_code, 404)
         client.assert_not_called()
+
+
+HUB_PAIR = dict(HUB_INSTALLER_KEY=KEY, HUB_INSTALLER_VERSION='0.4', HUB_INSTALLER_SHA256=SHA,
+                HUB_INSTALLER_BUCKET='https://acct123.r2.cloudflarestorage.com/hub-bucket',
+                HUB_INSTALLER_KEY_ID='hub-key-id', HUB_R2_SECRET_ACCESS_KEY='hub-secret',
+                R2_ACCESS_KEY_ID='old-key-id', R2_SECRET_ACCESS_KEY='old-secret', R2_ACCOUNT_ID='old-account')
+
+
+@override_settings(**HUB_PAIR)
+class InstallerBucketTest(HubTestBase):
+
+    def test_the_bucket_may_be_given_as_its_address(self):
+        fake = FakeR2()
+        with mock.patch('apps.hub.installer.r2_client', return_value=fake):
+            res = self.as_user(self.admin).get(URL)
+        self.assertEqual(res.status_code, 200, res.content)
+        self.assertEqual(fake.signed[0][1]['Bucket'], 'hub-bucket')
+
+    def test_it_uses_its_own_key_pair_and_that_buckets_account(self):
+        from apps.hub.installer import r2_client
+        with mock.patch('boto3.client') as boto:
+            r2_client()
+        kwargs = boto.call_args.kwargs
+        self.assertEqual(kwargs['endpoint_url'], 'https://acct123.r2.cloudflarestorage.com')
+        self.assertEqual(kwargs['aws_access_key_id'], 'hub-key-id')
+        self.assertEqual(kwargs['aws_secret_access_key'], 'hub-secret')
+
+    @override_settings(HUB_INSTALLER_KEY_ID='', HUB_R2_SECRET_ACCESS_KEY='')
+    def test_without_its_own_pair_it_falls_back_to_the_shared_client(self):
+        from apps.hub.installer import r2_client
+        with mock.patch('apps.liveclass.livekit._r2', return_value='shared') as shared:
+            self.assertEqual(r2_client(), 'shared')
+        shared.assert_called_once()
