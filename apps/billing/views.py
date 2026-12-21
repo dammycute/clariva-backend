@@ -69,8 +69,14 @@ class BillingStatusView(APIView):
 
     permission_classes = (permissions.IsAuthenticated,)
 
+    # What a student or a parent may see: whether the school is in good standing, not what it pays.
+    PUBLIC_FIELDS = ('school', 'enforce', 'centre', 'state', 'access_until', 'days_left', 'blocked_reason')
+
     def get(self, request):
-        return Response(status_payload(school_for(request)))
+        payload = status_payload(school_for(request))
+        if getattr(request.user, 'role', None) in ('student', 'parent'):
+            payload = {k: v for k, v in payload.items() if k in self.PUBLIC_FIELDS}
+        return Response(payload)
 
 
 class PaymentListView(generics.ListAPIView):
