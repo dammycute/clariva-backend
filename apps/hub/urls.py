@@ -2,7 +2,7 @@ from django.urls import include, path
 from rest_framework.routers import DefaultRouter
 
 from .local_views import (LocalAddressesView, LocalPairView, LocalExamsView, LocalFreeDeviceView, LocalNewPinView, LocalResultsFileView, LocalRoomView,
-                          LocalSyncView, LocalUnlockView)
+                          LocalResultHandledView, LocalSyncView, LocalUnlockView, LocalUnpairView)
 from .views import (ExamFlagsView, ExamOfficerView, ExamSlipsView, HubViewSet, MyUnlockCodesView, OfflineBatchViewSet,
                     LogUploadView, PackDownloadView, PackListView, PairView, ResultsFileView, ResultsUploadView,
                     TimeView, WhoAmIView)
@@ -30,6 +30,8 @@ urlpatterns = [
     path('local/exams/', LocalExamsView.as_view(), name='hub-local-exams'),
     path('local/pair/', LocalPairView.as_view(), name='hub-local-pair'),
     path('local/addresses/', LocalAddressesView.as_view(), name='hub-local-addresses'),
+    path('local/unpair/', LocalUnpairView.as_view(), name='hub-local-unpair'),
+    path('local/results/handled/', LocalResultHandledView.as_view(), name='hub-local-result-handled'),
     path('local/exams/<uuid:exam_id>/unlock/', LocalUnlockView.as_view(), name='hub-local-unlock'),
     path('local/exams/<uuid:exam_id>/room/', LocalRoomView.as_view(), name='hub-local-room'),
     path('local/exams/<uuid:exam_id>/free/', LocalFreeDeviceView.as_view(), name='hub-local-free'),

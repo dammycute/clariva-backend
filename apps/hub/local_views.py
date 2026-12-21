@@ -56,8 +56,11 @@ class LocalUnlockView(HubLocal):
 
     def post(self, request, exam_id):
         try:
+            # The device is the connection's own address (never a forwarded-for header): wrong codes from a student's
+            # phone block that phone only, not the exam teacher at the laptop.
             pack = unlock_exam(exam_id, str(request.data.get('principal') or ''),
-                               str(request.data.get('teacher') or ''), clock_ok=request.data.get('clock_ok') is True)
+                               str(request.data.get('teacher') or ''), clock_ok=request.data.get('clock_ok') is True,
+                               device=request.META.get('REMOTE_ADDR', ''))
         except UnlockError as exc:
             return Response({'detail': str(exc), 'code': exc.code}, status=status.HTTP_400_BAD_REQUEST)
         return Response({'pass': make_pass(pack.exam_id), 'exam_id': str(pack.exam_id), 'title': pack.title})
@@ -153,6 +156,72 @@ class LocalPairView(HubLocal):
         return Response({'school': me.school_name, 'hub_name': check.get('hub_name', '')})
 
 
+def for_device(data, request):
+    """What this device may see of the sync status. Student and exam names only go to the laptop: a phone on the
+    exam Wi-Fi gets the counts."""
+    if on_this_laptop(request):
+        return data
+    data = dict(data)
+    data['needs_attention'] = []
+    for key in ('last_summary', 'summary'):
+        if isinstance(data.get(key), dict):
+            summary = dict(data[key])
+            if 'refused' in summary:
+                summary['refused_count'], summary['refused'] = len(summary['refused']), []
+            data[key] = summary
+    return data
+
+
+class LocalUnpairView(HubLocal):
+    """POST {anyway?}: forget the school, so this laptop can be paired again (a wrong school, or a new start).
+    Only from the laptop itself. Results still waiting need a second yes; nothing is deleted from the laptop."""
+    throttle_classes = (AuthAddressThrottle,)
+
+    def post(self, request):
+        from .chain import record
+        from .client import identity
+        from .models import HubIdentity, HubSyncState
+        from .outbox import outbox
+        if not on_this_laptop(request):
+            return Response({'detail': 'Unpair the hub on the hub laptop itself, at http://localhost.'},
+                            status=status.HTTP_403_FORBIDDEN)
+        me = identity()
+        if me is None:
+            return Response({'detail': 'This laptop is not paired.'}, status=status.HTTP_400_BAD_REQUEST)
+        waiting = len(outbox())
+        if waiting and request.data.get('anyway') is not True:
+            return Response({'detail': f'{waiting} finished result(s) have not reached Clarriva yet. Sync first, or '
+                                       'save the results file. They stay on this laptop, but they can only be sent '
+                                       'to the school this hub was paired with.',
+                             'code': 'results_waiting', 'waiting': waiting}, status=status.HTTP_409_CONFLICT)
+        record('unpaired', school=me.school_name, results_waiting=waiting)
+        HubIdentity.objects.all().delete()
+        HubSyncState.objects.update(last_error='', last_summary={}, last_ok_at=None, clock_skew_seconds=None,
+                                    clock_checked_at=None)   # log_sent_seq stays: the next school must not get this school's log
+        return Response({'unpaired': True})
+
+
+class LocalResultHandledView(HubLocal):
+    """POST {session_id}: the exam teacher says a refused result has been dealt with outside Clarriva. It stops
+    being sent again; the attempt stays in the USB results file. Only from the laptop itself."""
+    throttle_classes = (AuthAddressThrottle,)
+
+    def post(self, request):
+        from django.utils import timezone
+
+        from .chain import record
+        from .models import HubResultSent
+        from .outbox import needing_attention
+        if not on_this_laptop(request):
+            return Response({'detail': 'Do this on the hub laptop itself.'}, status=status.HTTP_403_FORBIDDEN)
+        wanted = str(request.data.get('session_id') or '')
+        if wanted not in {row['session_id'] for row in needing_attention()}:
+            return Response({'detail': 'That result is not waiting for attention.'}, status=status.HTTP_404_NOT_FOUND)
+        HubResultSent.objects.filter(session_id=wanted).update(handled_at=timezone.now())
+        record('result_handled', session_id=wanted)
+        return Response({'handled': True})
+
+
 class LocalSyncView(HubLocal):
     """GET: how the hub stands with Clarriva. POST: sync now (send results, then update exams).
 
@@ -160,7 +229,7 @@ class LocalSyncView(HubLocal):
     happen by themselves every few minutes anyway. One sync runs at a time."""
 
     def get(self, request):
-        return Response(sync_status())
+        return Response(for_device(sync_status(), request))
 
     def post(self, request):
         try:
@@ -170,14 +239,18 @@ class LocalSyncView(HubLocal):
         except CloudError as exc:
             # Only the message: the screen reloads the status itself.
             return Response({'detail': str(exc)}, status=status.HTTP_502_BAD_GATEWAY)
-        return Response({'summary': summary, **sync_status()})
+        return Response(for_device({'summary': summary, **sync_status()}, request))
 
 
 class LocalResultsFileView(HubLocal):
     """POST: every finished attempt on this hub in one locked file, to carry to Clarriva on a flash drive.
-    Only Clarriva can open it, so anyone on the hub's Wi-Fi may make one."""
+    Only Clarriva can open it, but it holds every student's answers, so only the laptop itself may make one: a
+    phone on the exam Wi-Fi gets nothing."""
 
     def post(self, request):
+        if not on_this_laptop(request):
+            return Response({'detail': 'Save the results file on the hub laptop itself.'},
+                            status=status.HTTP_403_FORBIDDEN)
         try:
             name, text, attempts = make_file()
         except FileError as exc:

@@ -111,6 +111,17 @@ class HubViewSet(SchoolFilterMixin, mixins.ListModelMixin, mixins.RetrieveModelM
         return Response({**HubSerializer(hub).data, 'pairing_code': code})
 
     @action(detail=True, methods=['post'])
+    def unpair(self, request, pk=None):
+        """Take a paired laptop off this hub. Its key is forgotten, so every call it signs is refused from now on, and
+        the hub gets a new pairing code so the same laptop (or another) can be paired again."""
+        hub = self.get_object()
+        if hub.status != Hub.PAIRED:
+            return Response({'detail': 'Only a paired hub can be unpaired.'}, status=status.HTTP_400_BAD_REQUEST)
+        hub.public_key, hub.paired_at = '', None
+        hub.save(update_fields=['public_key', 'paired_at'])
+        return Response({**HubSerializer(hub).data, 'pairing_code': _issue_code(hub)})
+
+    @action(detail=True, methods=['post'])
     def revoke(self, request, pk=None):
         """Switch a hub off for good: it can no longer download packs or send results."""
         hub = self.get_object()

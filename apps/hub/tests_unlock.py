@@ -154,6 +154,46 @@ class UnlockTest(PackBase):
         self.unlock(now=timezone.now() + timedelta(minutes=16))
         self.assertIsNotNone(HubPack.objects.get().unlocked_at)
 
+    def test_wrong_codes_from_one_device_do_not_lock_out_the_exam_teacher_on_the_laptop(self):
+        """Review 20 Dec P4: the block was per exam, so anyone on the Wi-Fi could lock the teacher out for 15 minutes."""
+        phone = {'REMOTE_ADDR': '192.168.0.77'}
+        for _ in range(5):
+            res = APIClient().post(f'/api/hub/local/exams/{self.exam_id}/unlock/',
+                                   {'principal': 'AAAA-BBBB', 'teacher': 'CCCC-DDDD'}, format='json', **phone)
+            self.assertEqual(res.status_code, 400)
+        blocked = APIClient().post(f'/api/hub/local/exams/{self.exam_id}/unlock/',
+                                   {'principal': self.codes.principal_code, 'teacher': self.codes.officer_code},
+                                   format='json', **phone)
+        self.assertIn('Too many wrong codes', blocked.data['detail'])        # that phone is blocked, even with right codes
+        teacher = self.local('unlock/', {'principal': self.codes.principal_code, 'teacher': self.codes.officer_code})
+        self.assertEqual(teacher.status_code, 200, teacher.content)           # the laptop is not
+        self.assertIn('pass', teacher.data)
+
+    def test_a_second_phone_is_counted_on_its_own(self):
+        for address, tries in (('192.168.0.77', 5), ('192.168.0.78', 4)):
+            for _ in range(tries):
+                APIClient().post(f'/api/hub/local/exams/{self.exam_id}/unlock/',
+                                 {'principal': 'AAAA-BBBB', 'teacher': 'CCCC-DDDD'}, format='json', REMOTE_ADDR=address)
+        from .models import HubUnlockTry
+        tries = {t.device: (t.failed, t.blocked_until is not None) for t in HubUnlockTry.objects.all()}
+        self.assertEqual(tries, {'192.168.0.77': (0, True), '192.168.0.78': (4, False)})
+
+    def test_the_laptop_itself_is_still_limited_to_five_wrong_tries(self):
+        for _ in range(5):
+            self.assertEqual(self.local('unlock/', {'principal': 'AAAA-BBBB', 'teacher': 'CCCC-DDDD'}).status_code, 400)
+        res = self.local('unlock/', {'principal': self.codes.principal_code, 'teacher': self.codes.officer_code})
+        self.assertIn('Too many wrong codes', res.data['detail'])
+
+    def test_forwarded_for_headers_cannot_pick_the_device(self):
+        """Someone on the Wi-Fi cannot claim to be the laptop, or another phone, to dodge or cause a block."""
+        for _ in range(5):
+            APIClient().post(f'/api/hub/local/exams/{self.exam_id}/unlock/', {'principal': 'AAAA-BBBB', 'teacher': 'CCCC-DDDD'},
+                             format='json', REMOTE_ADDR='192.168.0.77', HTTP_X_FORWARDED_FOR='127.0.0.1')
+        from .models import HubUnlockTry
+        self.assertEqual(list(HubUnlockTry.objects.values_list('device', flat=True)), ['192.168.0.77'])
+        self.assertEqual(self.local('unlock/', {'principal': self.codes.principal_code,
+                                                'teacher': self.codes.officer_code}).status_code, 200)
+
     def test_only_inside_the_time_window(self):
         with self.assertRaisesMessage(UnlockError, '30 minutes before'):
             self.unlock(now=self.exam.start_time - timedelta(minutes=31))
@@ -230,7 +270,8 @@ class UnlockTest(PackBase):
         res = self.local('unlock/', {'principal': self.codes.principal_code, 'teacher': 'AAAA-BBBB'})
         self.assertEqual(res.status_code, 400)
         self.assertNotIn('pass', res.data)
-        self.assertEqual(HubPack.objects.get().failed_unlocks, 1)
+        from .models import HubUnlockTry
+        self.assertEqual(HubUnlockTry.objects.get().failed, 1)
 
     def test_room_needs_a_pass_for_this_exam(self):
         self.assertEqual(self.local('room/').status_code, 403)

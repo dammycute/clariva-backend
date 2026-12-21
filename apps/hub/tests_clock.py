@@ -145,7 +145,8 @@ class RefusedResultsTest(RealWireBase):
         report = send_results()
         self.assertEqual(len(report.refused), 1)
         self.assertEqual([r['session_id'] for r in outbox()], [str(session.pk)])      # still waiting
-        self.assertFalse(HubResultSent.objects.filter(session_id=session.pk).exists())
+        self.assertEqual(HubResultSent.objects.get(session_id=session.pk).refused, 'This student was not given a slip for this exam.')
+        self.assertIsNone(HubResultSent.objects.get(session_id=session.pk).handled_at)      # kept to show it, not settled
         for row in saved:                               # the school fixes it on Clarriva (a slip is made)
             ExamPin.objects.create(**{k: v for k, v in row.items() if k != 'id'})
         again = send_results()                          # (the test hub and cloud share one database, so Clarriva

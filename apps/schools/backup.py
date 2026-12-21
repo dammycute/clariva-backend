@@ -199,6 +199,7 @@ LEFT_OUT = {
     'hub.HubLogEntry': 'Kept on a hub laptop: its own tamper record.',
     'hub.HubLogReceived': 'A hub\u2019s tamper record, used for warnings about its exams.',
     'hub.HubSyncState': 'Kept on a hub laptop: when it last synced with Clarriva.',
+    'hub.HubUnlockTry': 'Kept on a hub laptop: wrong unlock codes tried from each device.',
     'hub.HubUnlockLog': 'Kept on a hub laptop: when each exam was opened there, and whose codes opened it.',
 }
 

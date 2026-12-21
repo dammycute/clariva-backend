@@ -100,9 +100,11 @@ def status() -> dict:
     """What the invigilator screen shows about syncing."""
     from apps.exams.models import ExamSession
     from .models import HubPack
-    from .outbox import outbox
+    from .outbox import needing_attention, outbox
 
     me, row = identity(), state()
+    waiting = outbox() if me else []
+    attention = needing_attention(waiting) if me else []
     skew = row.clock_skew_seconds
     return {
         'paired': bool(me), 'school': me.school_name if me else '',
@@ -110,7 +112,8 @@ def status() -> dict:
         'last_error': row.last_error, 'last_summary': row.last_summary,
         'clock_skew_seconds': skew, 'clock_off': skew is not None and abs(skew) > CLOCK_WARN_SECONDS,
         'clock_checked_at': row.clock_checked_at,
-        'results_waiting': len(outbox()) if me else 0,
+        'results_waiting': len(waiting),
+        'needs_attention': attention, 'needs_attention_count': len(attention),
         'still_writing': ExamSession.objects.filter(status='active').count(),
         'exams_on_hub': HubPack.objects.count(), 'syncing': _lock.locked(),
         'auto_every_seconds': AUTO_EVERY_SECONDS, 'auto_on': _auto['on'],

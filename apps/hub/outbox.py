@@ -53,10 +53,10 @@ def content_hash(record: dict) -> str:
 def outbox():
     """Records of the submitted attempts Clarriva does not have yet (or that changed since they were sent)."""
     from apps.exams.models import ExamSession
-    # Settled: sent, or refused for a reason nothing can change. Any other refusal (a missing slip, a damaged copy)
-    # stays waiting and goes again at the next sync. Rows made before this was fixed count too.
-    sent = {sid: digest for sid, digest, refused in HubResultSent.objects.values_list('session_id', 'content_hash', 'refused')
-            if not refused or refused in FINAL_REFUSALS}
+    # Settled: sent, refused for a reason nothing can change, or refused and marked handled by the exam teacher.
+    # Any other refusal (a missing slip, a damaged copy) stays waiting and goes again at the next sync.
+    sent = {sid: digest for sid, digest, refused, handled in HubResultSent.objects.values_list(
+        'session_id', 'content_hash', 'refused', 'handled_at') if not refused or refused in FINAL_REFUSALS or handled}
     records = []
     for session in (ExamSession.objects.filter(status='submitted', exam_id__in=HubPack.objects.values('exam_id'))
                     .prefetch_related('saved_answers').order_by('submitted_at')):
@@ -92,11 +92,10 @@ def send_results() -> ResultsReport:
             if sid not in hashes:
                 continue
             reason = row.get('reason', '') if outcome == 'refused' else ''
-            if reason and reason not in FINAL_REFUSALS:
-                HubResultSent.objects.filter(session_id=sid).delete()      # not settled: it stays waiting
-            else:
-                HubResultSent.objects.update_or_create(session_id=sid, defaults={
-                    'content_hash': hashes[sid], 'refused': reason})
+            # A refusal that can still change is kept so the screen can list it, but it is not settled: it stays in
+            # the outbox and goes again next sync. A new refusal always clears an old "handled".
+            HubResultSent.objects.update_or_create(session_id=sid, defaults={
+                'content_hash': hashes[sid], 'refused': reason, 'handled_at': None})
             if outcome == 'saved':
                 report.sent += 1
             elif outcome == 'already_there':
@@ -115,4 +114,19 @@ def send_results() -> ResultsReport:
     return report
 
 
-__all__ = ['CloudError', 'ResultsReport', 'attempt_record', 'outbox', 'send_results']
+def needing_attention(waiting_records=None) -> list:
+    """Refused results still waiting that the exam teacher may want to look at: who, which exam, why."""
+    from apps.exams.models import ExamSession
+    waiting = {r['session_id']: r['content_hash'] for r in (outbox() if waiting_records is None else waiting_records)}
+    # Only a refusal of the copy that is waiting now: an attempt that changed since is tried again at the next sync.
+    rows = {str(r.session_id): r for r in HubResultSent.objects.filter(handled_at__isnull=True).exclude(refused='')
+            if waiting.get(str(r.session_id)) == r.content_hash and r.refused not in FINAL_REFUSALS}
+    if not rows:
+        return []
+    return [{'session_id': str(s.pk), 'student': s.student.get_full_name() or s.student.username,
+             'exam': s.exam.title, 'reason': rows[str(s.pk)].refused}
+            for s in ExamSession.objects.filter(pk__in=list(rows)).select_related('student', 'exam')
+            .order_by('submitted_at')]
+
+
+__all__ = ['CloudError', 'ResultsReport', 'attempt_record', 'needing_attention', 'outbox', 'send_results']

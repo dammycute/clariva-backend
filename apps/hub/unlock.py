@@ -6,7 +6,8 @@ locked key travels with the pack. Neither code alone, nor the laptop's files, ca
 
 Hub side: when both codes are typed, inside the exam's time window, the pack key is rebuilt, the pack is
 opened and loaded (students, PINs, questions without answer keys, pictures), and the unlock is logged with both
-names. Five wrong tries block that exam's unlock for 15 minutes.
+names. Five wrong tries from one device block that device's unlock for 15 minutes (the device is its network
+address, so one student guessing never locks out the exam teacher).
 
 Two codes of 8 characters from a 31-character alphabet are about 79 bits together, so guessing them from a
 copied laptop is out of reach even with a fast computer.
@@ -111,15 +112,16 @@ def _check_window(pack, now):
         raise UnlockError('This exam has ended. It can no longer be opened.')
 
 
-def unlock_exam(exam_id, principal_code, officer_code, now=None, clock_ok=False):
+def unlock_exam(exam_id, principal_code, officer_code, now=None, clock_ok=False, device=''):
     """Open one exam on the hub with both codes. Returns the HubPack.
 
     Calling it again on an open exam checks the codes again (with the same wrong-try limit) and changes nothing:
-    that is how the exam teacher gets back into the invigilator screen."""
+    that is how the exam teacher gets back into the invigilator screen. `device` is who is asking (their network
+    address); wrong tries are counted for each device apart."""
     from .agent import clock_problem
     from .chain import record
     from .local import import_pack
-    from .models import HubPack, HubUnlockLog
+    from .models import HubPack, HubUnlockLog, HubUnlockTry
     from .packs import PackError, open_pack
 
     now = now or timezone.now()
@@ -127,7 +129,9 @@ def unlock_exam(exam_id, principal_code, officer_code, now=None, clock_ok=False)
         pack = HubPack.objects.select_for_update().filter(exam_id=exam_id).first()
         if pack is None:
             raise UnlockError('This exam is not on the hub. Sync the hub first.')
-        if pack.unlock_blocked_until and now < pack.unlock_blocked_until:
+        device = device[:64]
+        tries, _ = HubUnlockTry.objects.select_for_update().get_or_create(exam_id=pack.exam_id, device=device)
+        if tries.blocked_until and now < tries.blocked_until:
             raise UnlockError('Too many wrong codes. Wait 15 minutes, then try again.')
         if not pack.unlock_wrapped:
             raise UnlockError('No teacher has been picked for this exam yet, so it has no codes. '
@@ -142,20 +146,19 @@ def unlock_exam(exam_id, principal_code, officer_code, now=None, clock_ok=False)
                 base64.b64decode(pack.unlock_nonce), base64.b64decode(pack.unlock_wrapped),
                 _aad(pack.exam_id, pack.version))
         except (InvalidTag, ValueError):
-            pack.failed_unlocks += 1
-            if pack.failed_unlocks >= MAX_TRIES:
-                pack.failed_unlocks = 0
-                pack.unlock_blocked_until = now + timedelta(minutes=BLOCK_MINUTES)
-            pack.save(update_fields=['failed_unlocks', 'unlock_blocked_until'])   # kept: the error is raised outside
+            tries.failed += 1
+            if tries.failed >= MAX_TRIES:
+                tries.failed = 0
+                tries.blocked_until = now + timedelta(minutes=BLOCK_MINUTES)
+            tries.save(update_fields=['failed', 'blocked_until'])         # kept: the error is raised outside
             wrong = UnlockError('The codes are wrong. Check both codes and try again.')
         else:
             wrong = None
     if wrong:
         record('wrong_codes', exam_id=pack.exam_id)
         raise wrong
+    HubUnlockTry.objects.filter(exam_id=pack.exam_id, device=device).update(failed=0, blocked_until=None)
     if pack.unlocked_at:
-        if pack.failed_unlocks:
-            HubPack.objects.filter(pk=pack.pk).update(failed_unlocks=0)
         record('invigilator_in', exam_id=pack.exam_id)
         return pack
 
@@ -169,8 +172,8 @@ def unlock_exam(exam_id, principal_code, officer_code, now=None, clock_ok=False)
         except PackError as exc:
             raise UnlockError(str(exc))
         import_pack(body)
-        pack.unlocked_at, pack.failed_unlocks, pack.unlock_blocked_until = now, 0, None
-        pack.save(update_fields=['unlocked_at', 'failed_unlocks', 'unlock_blocked_until'])
+        pack.unlocked_at = now
+        pack.save(update_fields=['unlocked_at'])
         HubUnlockLog.objects.create(exam_id=pack.exam_id, version=pack.version,
                                     principal_name=pack.principal_name, officer_name=pack.officer_name)
     if clock:

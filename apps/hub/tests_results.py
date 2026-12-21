@@ -210,7 +210,7 @@ class OutboxTest(ResultsBase):
         self.reply = lambda rec: {'session_id': rec['session_id'], 'outcome': 'refused', 'reason': 'No slip.'}
         report = send_results()
         self.assertEqual([r[2] for r in report.refused], ['No slip.'])
-        self.assertFalse(HubResultSent.objects.exists())            # not settled
+        self.assertEqual(HubResultSent.objects.get().refused, 'No slip.')       # kept to show it, but not settled
         self.assertEqual(len(outbox()), 1)                          # still waiting; the next sync tries again
 
     def test_a_refusal_that_can_never_change_is_settled(self):
