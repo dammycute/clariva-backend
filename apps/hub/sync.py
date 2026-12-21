@@ -32,7 +32,7 @@ def apply_reopen(pack: HubPack, asked) -> None:
     from apps.exams.models import Exam
 
     from .chain import record
-    if not isinstance(asked, int) or asked <= pack.reopened:
+    if isinstance(asked, bool) or not isinstance(asked, int) or asked <= pack.reopened:
         return
     reopened = Exam.objects.filter(pk=pack.exam_id, status='closed').update(status='published', closed_at=None)
     HubPack.objects.filter(pk=pack.pk).update(reopened=asked)

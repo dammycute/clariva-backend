@@ -60,6 +60,14 @@ class AdminWarningsTest(ResultsBase):
         self.hub_writes(('time_extended', {'minutes': 5, 'reason': 'x' * 1500, 'whole_room': True, 'students': 1}, None))
         self.assertLess(len(self.flags()['time_extended']['text']), 400)
 
+    def test_entries_from_another_schools_hub_are_ignored(self):
+        spy = Hub.objects.create(school=self.other, name='Spy hub')
+        with override_settings(HUB_MODE=True):
+            record('exam_closed', exam_id=self.exam.id, submitted=9)
+            record('time_extended', exam_id=self.exam.id, minutes=15, reason='Forged', whole_room=True, students=1)
+        receive_log(spy, entries())
+        self.assertEqual(self.flags(), {})
+
     def test_an_exam_with_no_such_entries_has_neither_warning(self):
         self.assertEqual(set(self.flags()), set())
 
@@ -85,6 +93,13 @@ class ReopenTest(ResultsBase):
         self.assertEqual(HubExamReopen.objects.count(), 0)
 
     def test_an_exam_the_hub_never_closed_cannot_be_reopened(self):
+        self.assertEqual(self.reopen().status_code, 409)
+
+    def test_another_schools_hub_cannot_make_an_exam_reopenable(self):
+        spy = Hub.objects.create(school=self.other, name='Spy hub')
+        with override_settings(HUB_MODE=True):
+            record('exam_closed', exam_id=self.exam.id, submitted=1)
+        receive_log(spy, entries())
         self.assertEqual(self.reopen().status_code, 409)
 
     def test_a_reopen_is_kept_with_who_asked_and_shown_to_the_hub_as_a_count(self):

@@ -29,7 +29,8 @@ REASON_SHOWN = 120               # letters of a reason shown (the hub's text is 
 def closes_and_reopens(exam):
     """(closes the hubs reported, reopens an admin asked for) for this exam."""
     from .models import HubExamReopen, HubLogReceived
-    return (HubLogReceived.objects.filter(exam_id=exam.pk, kind='exam_closed').count(),
+    # Only hubs of the exam's own school: a log entry names an exam by number, and any hub can write any number.
+    return (HubLogReceived.objects.filter(exam_id=exam.pk, kind='exam_closed', hub__school_id=exam.school_id).count(),
             HubExamReopen.objects.filter(exam_id=exam.pk).count())
 
 
@@ -39,7 +40,8 @@ def _hub_changes(exam, flags):
     from apps.accounts.models import User
     from .models import HubLogReceived
 
-    log = HubLogReceived.objects.filter(exam_id=exam.pk, kind__in=('time_extended', 'exam_closed')).order_by('at')
+    log = HubLogReceived.objects.filter(exam_id=exam.pk, kind__in=('time_extended', 'exam_closed'),
+                                        hub__school_id=exam.school_id).order_by('at')
     extended = [e for e in log if e.kind == 'time_extended']
     if extended:
         ids = {e.student_id for e in extended if e.student_id}
