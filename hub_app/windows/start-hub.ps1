@@ -12,7 +12,7 @@ $PidFile = Join-Path $Data 'hub.pid'
 # Already running? Then just open the invigilator screen.
 if (Test-Path $PidFile) {
     $old = Get-Process -Id ([int](Get-Content $PidFile)) -ErrorAction SilentlyContinue
-    if ($old) {
+    if ($old -and $old.ProcessName -like 'python*') {
         Write-Host 'Clarriva Hub is already running. Opening the invigilator screen.'
         if (-not $NoBrowser) { Start-Process "http://localhost:$Port/invigilator/" }
         Start-Sleep -Seconds 3
@@ -24,7 +24,12 @@ if (Test-Path $PidFile) {
 # This laptop's own secret keys, made once and kept with the data.
 $Secrets = Join-Path $Data 'hub.env'
 if (-not (Test-Path $Secrets)) {
-    function New-Secret { -join ((48..57) + (65..90) + (97..122) | Get-Random -Count 50 | ForEach-Object { [char]$_ }) }
+    # Random bytes from the operating system's secure generator (Get-Random is not safe for keys).
+    function New-Secret {
+        $bytes = New-Object byte[] 48
+        $rng = [Security.Cryptography.RandomNumberGenerator]::Create(); $rng.GetBytes($bytes); $rng.Dispose()
+        ([Convert]::ToBase64String($bytes)) -replace '[+/=]', 'x'
+    }
     @("SECRET_KEY=$(New-Secret)", "LOOKUP_HASH_KEY=$(New-Secret)") | Set-Content -Encoding ascii $Secrets
 }
 foreach ($line in Get-Content $Secrets) {
