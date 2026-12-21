@@ -118,6 +118,13 @@ def on_this_laptop(request) -> bool:
     return request.META.get('REMOTE_ADDR', '') in LOOPBACK
 
 
+def laptop_only(request, message):
+    """None when the request is from the hub laptop itself, else the 403 answer that says where to do it."""
+    if on_this_laptop(request):
+        return None
+    return Response({'detail': message}, status=status.HTTP_403_FORBIDDEN)
+
+
 class LocalPairView(HubLocal):
     """Pair this hub with the school, from a page on the hub laptop (no command needed).
     GET: whether it is paired, and the Clarriva address to suggest. POST {code, cloud}: pair.
@@ -135,9 +142,9 @@ class LocalPairView(HubLocal):
         from urllib.parse import urlsplit
 
         from .client import call, pair
-        if not on_this_laptop(request):
-            return Response({'detail': 'Pair the hub on the hub laptop itself, at http://localhost.'},
-                            status=status.HTTP_403_FORBIDDEN)
+        denied = laptop_only(request, 'Pair the hub on the hub laptop itself, at http://localhost.')
+        if denied:
+            return denied
         code = str(request.data.get('code') or '').strip().upper()
         cloud = str(request.data.get('cloud') or getattr(settings, 'HUB_CLOUD_URL', '') or '').strip().rstrip('/')
         if cloud.endswith('/api'):
@@ -182,9 +189,9 @@ class LocalUnpairView(HubLocal):
         from .client import identity
         from .models import HubIdentity, HubSyncState
         from .outbox import outbox
-        if not on_this_laptop(request):
-            return Response({'detail': 'Unpair the hub on the hub laptop itself, at http://localhost.'},
-                            status=status.HTTP_403_FORBIDDEN)
+        denied = laptop_only(request, 'Unpair the hub on the hub laptop itself, at http://localhost.')
+        if denied:
+            return denied
         me = identity()
         if me is None:
             return Response({'detail': 'This laptop is not paired.'}, status=status.HTTP_400_BAD_REQUEST)
@@ -212,8 +219,9 @@ class LocalResultHandledView(HubLocal):
         from .chain import record
         from .models import HubResultSent
         from .outbox import needing_attention
-        if not on_this_laptop(request):
-            return Response({'detail': 'Do this on the hub laptop itself.'}, status=status.HTTP_403_FORBIDDEN)
+        denied = laptop_only(request, 'Do this on the hub laptop itself.')
+        if denied:
+            return denied
         wanted = str(request.data.get('session_id') or '')
         if wanted not in {row['session_id'] for row in needing_attention()}:
             return Response({'detail': 'That result is not waiting for attention.'}, status=status.HTTP_404_NOT_FOUND)
@@ -248,9 +256,9 @@ class LocalResultsFileView(HubLocal):
     phone on the exam Wi-Fi gets nothing."""
 
     def post(self, request):
-        if not on_this_laptop(request):
-            return Response({'detail': 'Save the results file on the hub laptop itself.'},
-                            status=status.HTTP_403_FORBIDDEN)
+        denied = laptop_only(request, 'Save the results file on the hub laptop itself.')
+        if denied:
+            return denied
         try:
             name, text, attempts = make_file()
         except FileError as exc:

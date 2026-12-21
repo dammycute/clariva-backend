@@ -67,7 +67,6 @@ def sync_packs() -> SyncReport:
             'unlock_wrapped': (data.get('unlock') or {}).get('wrapped', ''),
             'principal_name': (data.get('unlock') or {}).get('principal_name', ''),
             'officer_name': (data.get('unlock') or {}).get('officer_name', ''),
-            'failed_unlocks': 0, 'unlock_blocked_until': None,
         })
         report.downloaded.append(data['title'])
     return report

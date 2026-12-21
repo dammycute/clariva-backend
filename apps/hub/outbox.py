@@ -50,13 +50,18 @@ def content_hash(record: dict) -> str:
     return hashlib.sha256(json.dumps(body, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
 
 
+def _settled(refused, handled_at) -> bool:
+    """Clarriva needs nothing more for this attempt: it was accepted, refused for a reason nothing can change,
+    or refused and marked as handled by the exam teacher."""
+    return not refused or refused in FINAL_REFUSALS or bool(handled_at)
+
+
 def outbox():
     """Records of the submitted attempts Clarriva does not have yet (or that changed since they were sent)."""
     from apps.exams.models import ExamSession
-    # Settled: sent, refused for a reason nothing can change, or refused and marked handled by the exam teacher.
-    # Any other refusal (a missing slip, a damaged copy) stays waiting and goes again at the next sync.
+    # Any refusal that is not settled (a missing slip, a damaged copy) stays waiting and goes again at the next sync.
     sent = {sid: digest for sid, digest, refused, handled in HubResultSent.objects.values_list(
-        'session_id', 'content_hash', 'refused', 'handled_at') if not refused or refused in FINAL_REFUSALS or handled}
+        'session_id', 'content_hash', 'refused', 'handled_at') if _settled(refused, handled)}
     records = []
     for session in (ExamSession.objects.filter(status='submitted', exam_id__in=HubPack.objects.values('exam_id'))
                     .prefetch_related('saved_answers').order_by('submitted_at')):
@@ -119,8 +124,8 @@ def needing_attention(waiting_records=None) -> list:
     from apps.exams.models import ExamSession
     waiting = {r['session_id']: r['content_hash'] for r in (outbox() if waiting_records is None else waiting_records)}
     # Only a refusal of the copy that is waiting now: an attempt that changed since is tried again at the next sync.
-    rows = {str(r.session_id): r for r in HubResultSent.objects.filter(handled_at__isnull=True).exclude(refused='')
-            if waiting.get(str(r.session_id)) == r.content_hash and r.refused not in FINAL_REFUSALS}
+    rows = {str(r.session_id): r for r in HubResultSent.objects.exclude(refused='')
+            if not _settled(r.refused, r.handled_at) and waiting.get(str(r.session_id)) == r.content_hash}
     if not rows:
         return []
     return [{'session_id': str(s.pk), 'student': s.student.get_full_name() or s.student.username,
