@@ -229,6 +229,28 @@ class ExamFlagsView(APIView):
         return Response({'flags': exam_flags(exam)})
 
 
+class ExamReopenView(APIView):
+    """POST: ask for an exam that was closed on a hub to be opened again. The hub does it at its next sync.
+    Students the close already handed in stay handed in. One request for each close the hub has reported."""
+    permission_classes = (IsAuthenticated, RoleWritePermission)
+    read_roles = ADMIN_ROLES
+    write_roles = ADMIN_ROLES
+
+    def post(self, request, exam_id):
+        from .flags import closes_and_reopens
+        from .models import HubExamReopen
+        exam = Exam.objects.filter(pk=exam_id, school_id=request.user.school_id).first()
+        if exam is None:
+            raise NotFound('Exam not found.')
+        closes, reopens = closes_and_reopens(exam)
+        if closes <= reopens:
+            return Response({'detail': 'Clarriva has not been told that this exam was closed on a hub, or a reopen '
+                                       'was already asked for. Sync the hub, then try again.'},
+                            status=status.HTTP_409_CONFLICT)
+        HubExamReopen.objects.create(exam_id=exam.pk, requested_by=request.user)
+        return Response({'reopen_requested': True})
+
+
 class ExamOfficerView(APIView):
     """The teacher who holds an offline exam's second code (the principal holds the first).
 
@@ -353,11 +375,16 @@ class PackListView(HubOnly):
         if refused:
             return refused
         packs = []
+        from collections import Counter
+        from .models import HubExamReopen
+        reopened = Counter(str(e) for e in HubExamReopen.objects.filter(exam_id__in=exams_for_hub(school).values('id'))
+                           .values_list('exam_id', flat=True))
         for exam in exams_for_hub(school):
             pack, manifest = current_pack(exam)
             packs.append({'exam_id': str(exam.id), 'title': exam.title, 'version': pack.version,
                           'content_hash': pack.content_hash, 'min_engine': manifest['min_engine'],
-                          'start_time': manifest['exam']['start_time'], 'end_time': manifest['exam']['end_time']})
+                          'start_time': manifest['exam']['start_time'], 'end_time': manifest['exam']['end_time'],
+                          'reopened': reopened.get(str(exam.id), 0)})
         return Response({'packs': packs, 'server_time': timezone.now().isoformat()})
 
 

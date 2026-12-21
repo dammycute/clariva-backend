@@ -22,6 +22,48 @@ def _minutes(seconds):
     return f'{m} minute{"s" if m != 1 else ""}' if m else f'{abs(seconds)} seconds'
 
 
+MAX_LISTED = 10                  # entries named in one warning
+REASON_SHOWN = 120               # letters of a reason shown (the hub's text is not trusted to be short)
+
+
+def closes_and_reopens(exam):
+    """(closes the hubs reported, reopens an admin asked for) for this exam."""
+    from .models import HubExamReopen, HubLogReceived
+    return (HubLogReceived.objects.filter(exam_id=exam.pk, kind='exam_closed').count(),
+            HubExamReopen.objects.filter(exam_id=exam.pk).count())
+
+
+def _hub_changes(exam, flags):
+    """Warnings for what the exam teacher did on the hub that changes what students were allowed: more time, and a
+    close with students still writing."""
+    from apps.accounts.models import User
+    from .models import HubLogReceived
+
+    log = HubLogReceived.objects.filter(exam_id=exam.pk, kind__in=('time_extended', 'exam_closed')).order_by('at')
+    extended = [e for e in log if e.kind == 'time_extended']
+    if extended:
+        ids = {e.student_id for e in extended if e.student_id}
+        names = {u.pk: _name(u) for u in User.objects.filter(pk__in=ids, school_id=exam.school_id)}
+        lines = []
+        for e in extended[:MAX_LISTED]:
+            minutes = e.detail.get('minutes')
+            who = 'everyone' if e.detail.get('whole_room') else names.get(e.student_id, 'a student')
+            reason = str(e.detail.get('reason') or '')[:REASON_SHOWN]
+            lines.append(f'{minutes} minutes for {who} ({reason})')
+        more = f' and {len(extended) - MAX_LISTED} more' if len(extended) > MAX_LISTED else ''
+        flags.append({'kind': 'time_extended', 'text': (
+            'More time was given on the hub: ' + '; '.join(lines) + more + '. Check each reason is fair.')})
+    closes, reopens = closes_and_reopens(exam)
+    handed_in = sum(int(e.detail.get('submitted') or 0) for e in log if e.kind == 'exam_closed')
+    if handed_in:
+        text = (f'The exam was closed on the hub while {handed_in} {"student was" if handed_in == 1 else "students were"} '
+                'still writing. Their attempts were handed in as they stood.')
+        can = closes > reopens
+        text += (' You can reopen it for students who have not been handed in.' if can
+                 else ' A reopen was asked for; the hub opens it again at its next sync.' if reopens else '')
+        flags.append({'kind': 'closed_early', 'text': text, 'can_reopen': can})
+
+
 def exam_flags(exam) -> list:
     """[{kind, text}] for this exam, most serious first."""
     from apps.accounts.models import User
@@ -114,4 +156,5 @@ def exam_flags(exam) -> list:
             'Given a new PIN on the hub (lost slip): ' + ', '.join(
                 sorted(names.get(sid, 'a student') + (f' ({n} times)' if n > 1 else '') for sid, n in pins.items()))
             + '. Check each was the right student.')})
+    _hub_changes(exam, flags)
     return flags

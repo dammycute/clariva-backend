@@ -79,17 +79,17 @@ def _clock_item(s):
 
 
 def health(now=None) -> dict:
-    from apps.accounts.models import User
+    from apps.exams.models import ExamSession
 
     from .agent import status
-    from .models import HubPack, HubPin
+    from .models import HubPack
 
     now = now or timezone.now()
     s = status()
     paired = s['paired']
     packs, opened = HubPack.objects.count(), HubPack.objects.filter(unlocked_at__isnull=False).count()
     name = settings.DATABASES['default'].get('NAME')
-    signed_in = User.objects.filter(pk__in=HubPin.objects.values('student_id')).exclude(session_device='').count()
+    writing = ExamSession.objects.filter(status='active').values('student_id').distinct().count()
     items = [
         _item('paired', 'Paired with Clarriva', 'green' if paired else 'red',
               'paired with ' + (s['school'] or 'your school') if paired else 'not paired',
@@ -101,6 +101,6 @@ def health(now=None) -> dict:
               'No exams here yet. Press Sync now while online.'),
         _disk(Path(str(name)).parent if name else Path.cwd()),
         _item('version', 'Hub version', 'green', APP_VERSION),
-        _item('devices', 'Devices', 'green', f'{signed_in} signed in'),
+        _item('devices', 'Students writing', 'green', f'{writing} writing now'),
     ]
     return {'level': max(items, key=lambda i: LEVELS.index(i['level']))['level'], 'items': items, 'checked_at': now}

@@ -169,6 +169,8 @@ class HubPack(models.Model):
     officer_name = models.CharField(max_length=200, blank=True)
     failed_unlocks = models.PositiveSmallIntegerField(default=0)
     unlock_blocked_until = models.DateTimeField(null=True, blank=True)
+    # How many reopens by a Clarriva admin this hub has applied (see HubExamReopen).
+    reopened = models.PositiveIntegerField(default=0)
 
     def __str__(self):
         return f'{self.title} v{self.version}'
@@ -288,3 +290,13 @@ class HubLogReceived(models.Model):
 
     class Meta:
         indexes = [models.Index(fields=['hub', 'seq'])]
+
+
+class HubExamReopen(models.Model):
+    """A Clarriva admin asked for an exam closed on a hub to be opened again. Cloud side.
+
+    The hub learns of it as a count with each sync (PackListView) and opens the exam when the count goes up.
+    Attempts the close already handed in stay handed in."""
+    exam_id = models.UUIDField(db_index=True)
+    requested_by = models.ForeignKey('accounts.User', null=True, on_delete=models.SET_NULL, related_name='+')
+    requested_at = models.DateTimeField(auto_now_add=True)

@@ -330,13 +330,6 @@ class HealthPageTest(OpenExamBase):
         installer = re.search(r'^AppVersion=(\S+)', iss, re.M).group(1)
         self.assertEqual(self.items()['version']['value'], installer)
 
-    def test_it_counts_the_devices_students_are_signed_in_on_now(self):
-        self.get_pass()                                                # opening the exam gives its students PINs
-        self.assertEqual(self.items()['devices']['value'], '0 signed in')
-        self.stu.session_device = 'phone-1'
-        self.stu.save(update_fields=['session_device'])
-        self.assertEqual(self.items()['devices']['value'], '1 signed in')
-
     def test_it_shows_no_names_codes_or_keys(self):
         self.sync_ok()
         text = json.dumps(self.health().data, default=str)
