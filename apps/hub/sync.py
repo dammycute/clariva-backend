@@ -26,6 +26,21 @@ def is_frozen(pack: HubPack) -> bool:
     return bool(pack.unlocked_at) or ExamSession.objects.filter(exam_id=pack.exam_id).exists()
 
 
+def apply_reopen(pack: HubPack, asked) -> None:
+    """A Clarriva admin asked for this exam to be opened again (the count went up): open it, and log it.
+    Attempts the close handed in stay handed in. An older Clarriva sends no count, which changes nothing."""
+    from apps.exams.models import Exam
+
+    from .chain import record
+    if isinstance(asked, bool) or not isinstance(asked, int) or asked <= pack.reopened:
+        return
+    reopened = Exam.objects.filter(pk=pack.exam_id, status='closed').update(status='published', closed_at=None)
+    HubPack.objects.filter(pk=pack.pk).update(reopened=asked)
+    pack.reopened = asked
+    if reopened:
+        record('exam_reopened', exam_id=pack.exam_id)
+
+
 def sync_packs() -> SyncReport:
     report = SyncReport()
     listing = call('GET', '/api/hub/packs/')['packs']
@@ -42,6 +57,8 @@ def sync_packs() -> SyncReport:
 
     for exam_id, info in wanted.items():
         local = HubPack.objects.filter(exam_id=exam_id).first()
+        if local:
+            apply_reopen(local, info.get('reopened'))
         if local and local.content_hash == info['content_hash']:
             report.unchanged.append(local.title)
             continue
@@ -67,7 +84,7 @@ def sync_packs() -> SyncReport:
             'unlock_wrapped': (data.get('unlock') or {}).get('wrapped', ''),
             'principal_name': (data.get('unlock') or {}).get('principal_name', ''),
             'officer_name': (data.get('unlock') or {}).get('officer_name', ''),
-            'failed_unlocks': 0, 'unlock_blocked_until': None,
+            'reopened': info.get('reopened') if isinstance(info.get('reopened'), int) else 0,
         })
         report.downloaded.append(data['title'])
     return report

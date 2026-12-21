@@ -169,6 +169,8 @@ class HubPack(models.Model):
     officer_name = models.CharField(max_length=200, blank=True)
     failed_unlocks = models.PositiveSmallIntegerField(default=0)
     unlock_blocked_until = models.DateTimeField(null=True, blank=True)
+    # How many reopens by a Clarriva admin this hub has applied (see HubExamReopen).
+    reopened = models.PositiveIntegerField(default=0)
 
     def __str__(self):
         return f'{self.title} v{self.version}'
@@ -213,8 +215,26 @@ class HubResultSent(models.Model):
     session_id = models.UUIDField(primary_key=True)
     content_hash = models.CharField(max_length=64)
     sent_at = models.DateTimeField(auto_now=True)
-    # Clarriva would not take it (the reason is shown on the hub); it is not sent again unless it changes.
+    # Clarriva would not take it (the reason is shown on the hub). A refusal nothing can change is settled; any
+    # other keeps being sent at every sync until it is accepted, or until someone marks it handled (below).
     refused = models.CharField(max_length=200, blank=True)
+    # The exam teacher says this refusal has been dealt with outside Clarriva. It stops the retries for this exact
+    # copy of the attempt; the attempt itself stays in the USB results file.
+    handled_at = models.DateTimeField(null=True, blank=True)
+
+
+class HubUnlockTry(models.Model):
+    """Wrong unlock codes tried from one device (its network address) on one exam. Hub side.
+
+    The block is per device, so a student on the exam Wi-Fi who guesses codes blocks only their own phone, never
+    the exam teacher at the laptop."""
+    exam_id = models.UUIDField()
+    device = models.CharField(max_length=64)
+    failed = models.PositiveSmallIntegerField(default=0)
+    blocked_until = models.DateTimeField(null=True, blank=True)
+
+    class Meta:
+        constraints = [models.UniqueConstraint(fields=['exam_id', 'device'], name='hub_one_unlock_try_per_device')]
 
 
 class HubSyncState(models.Model):
@@ -270,3 +290,13 @@ class HubLogReceived(models.Model):
 
     class Meta:
         indexes = [models.Index(fields=['hub', 'seq'])]
+
+
+class HubExamReopen(models.Model):
+    """A Clarriva admin asked for an exam closed on a hub to be opened again. Cloud side.
+
+    The hub learns of it as a count with each sync (PackListView) and opens the exam when the count goes up.
+    Attempts the close already handed in stay handed in."""
+    exam_id = models.UUIDField(db_index=True)
+    requested_by = models.ForeignKey('accounts.User', null=True, on_delete=models.SET_NULL, related_name='+')
+    requested_at = models.DateTimeField(auto_now_add=True)

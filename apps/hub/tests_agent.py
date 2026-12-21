@@ -32,14 +32,16 @@ class SyncNowTest(ResultsBase):
         def fake_call(method, path, payload=None):
             if not self.online:
                 raise CloudError('Could not reach Clarriva at http://cloud. Check the internet connection.')
-            if path == '/api/hub/whoami/':                  # the clock check: Clarriva is `skew` seconds behind
-                return {'server_time': (timezone.now() - timedelta(seconds=self.skew)).isoformat()}
             if path == '/api/hub/log/':
                 return {'through': max(e['seq'] for e in payload['entries'])}
             return {'results': [{'session_id': r['session_id'], 'outcome': 'saved', 'reason': ''}
                                 for r in payload['results']], 'clock_skew_seconds': self.skew}
+        def fake_time():                                    # the clock check: Clarriva is `skew` seconds behind
+            if not self.online:
+                raise CloudError('Could not reach Clarriva at http://cloud. Check the internet connection.')
+            return timezone.now() - timedelta(seconds=self.skew)
         for target, fake in (('apps.hub.outbox.call', fake_call), ('apps.hub.client.call', fake_call),
-                             ('apps.hub.sync.sync_packs', self.fake_packs)):
+                             ('apps.hub.client.cloud_time', fake_time), ('apps.hub.sync.sync_packs', self.fake_packs)):
             patcher = mock.patch(target, side_effect=fake)
             patcher.start()
             self.addCleanup(patcher.stop)

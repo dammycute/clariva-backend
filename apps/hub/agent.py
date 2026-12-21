@@ -37,16 +37,13 @@ def state() -> HubSyncState:
 
 def check_clock() -> int:
     """Compare this laptop's clock with Clarriva's and keep the difference (seconds; positive = laptop ahead).
-    Raises CloudError when Clarriva cannot be reached."""
-    from django.utils.dateparse import parse_datetime
-    from .client import call
+    Asks the open time endpoint, not a signed call: Clarriva refuses signed calls from a clock more than five minutes
+    off, which is exactly the clock this has to measure. Raises CloudError when Clarriva cannot be reached."""
+    from .client import cloud_time
 
     sent = timezone.now()
-    reply = call('GET', '/api/hub/whoami/')
+    server = cloud_time()
     got = timezone.now()
-    server = parse_datetime(str(reply.get('server_time') or ''))
-    if server is None:
-        raise CloudError('Clarriva did not say its time.')
     skew = round(((sent + (got - sent) / 2) - server).total_seconds())     # half the trip each way
     row = state()
     row.clock_skew_seconds, row.clock_checked_at = skew, got
@@ -103,9 +100,11 @@ def status() -> dict:
     """What the invigilator screen shows about syncing."""
     from apps.exams.models import ExamSession
     from .models import HubPack
-    from .outbox import outbox
+    from .outbox import needing_attention, outbox
 
     me, row = identity(), state()
+    waiting = outbox() if me else []
+    attention = needing_attention(waiting) if me else []
     skew = row.clock_skew_seconds
     return {
         'paired': bool(me), 'school': me.school_name if me else '',
@@ -113,7 +112,8 @@ def status() -> dict:
         'last_error': row.last_error, 'last_summary': row.last_summary,
         'clock_skew_seconds': skew, 'clock_off': skew is not None and abs(skew) > CLOCK_WARN_SECONDS,
         'clock_checked_at': row.clock_checked_at,
-        'results_waiting': len(outbox()) if me else 0,
+        'results_waiting': len(waiting),
+        'needs_attention': attention, 'needs_attention_count': len(attention),
         'still_writing': ExamSession.objects.filter(status='active').count(),
         'exams_on_hub': HubPack.objects.count(), 'syncing': _lock.locked(),
         'auto_every_seconds': AUTO_EVERY_SECONDS, 'auto_on': _auto['on'],

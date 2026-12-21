@@ -205,12 +205,20 @@ class OutboxTest(ResultsBase):
         session.refresh_from_db()
         self.assertEqual((session.status, session.auto_submitted, session.score), ('submitted', True, None))
 
-    def test_a_refused_attempt_is_reported_and_not_resent_until_it_changes(self):
+    def test_a_refused_attempt_is_reported_and_stays_waiting_to_be_sent_again(self):
         self.attempt(self.stu)
         self.reply = lambda rec: {'session_id': rec['session_id'], 'outcome': 'refused', 'reason': 'No slip.'}
         report = send_results()
         self.assertEqual([r[2] for r in report.refused], ['No slip.'])
-        self.assertEqual(HubResultSent.objects.get().refused, 'No slip.')
+        self.assertEqual(HubResultSent.objects.get().refused, 'No slip.')       # kept to show it, but not settled
+        self.assertEqual(len(outbox()), 1)                          # still waiting; the next sync tries again
+
+    def test_a_refusal_that_can_never_change_is_settled(self):
+        from .results import DIFFERENT_COPY
+        self.attempt(self.stu)
+        self.reply = lambda rec: {'session_id': rec['session_id'], 'outcome': 'refused', 'reason': DIFFERENT_COPY}
+        send_results()
+        self.assertEqual(HubResultSent.objects.get().refused, DIFFERENT_COPY)
         self.assertEqual(outbox(), [])
 
     def test_nothing_is_lost_when_the_connection_drops(self):

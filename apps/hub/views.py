@@ -44,6 +44,14 @@ class HubPairThrottle(SimpleRateThrottle):
         return self.cache_format % {'scope': self.scope, 'ident': self.get_ident(request)}
 
 
+class HubTimeThrottle(SimpleRateThrottle):
+    """The open time check, from one address (a room of laptops shares one)."""
+    scope = 'hub_time'
+
+    def get_cache_key(self, request, view):
+        return self.cache_format % {'scope': self.scope, 'ident': self.get_ident(request)}
+
+
 class HubCallThrottle(SimpleRateThrottle):
     """Requests from one paired hub."""
     scope = 'hub'
@@ -101,6 +109,17 @@ class HubViewSet(SchoolFilterMixin, mixins.ListModelMixin, mixins.RetrieveModelM
                             status=status.HTTP_400_BAD_REQUEST)
         code = _issue_code(hub)
         return Response({**HubSerializer(hub).data, 'pairing_code': code})
+
+    @action(detail=True, methods=['post'])
+    def unpair(self, request, pk=None):
+        """Take a paired laptop off this hub. Its key is forgotten, so every call it signs is refused from now on, and
+        the hub gets a new pairing code so the same laptop (or another) can be paired again."""
+        hub = self.get_object()
+        if hub.status != Hub.PAIRED:
+            return Response({'detail': 'Only a paired hub can be unpaired.'}, status=status.HTTP_400_BAD_REQUEST)
+        hub.public_key, hub.paired_at = '', None
+        hub.save(update_fields=['public_key', 'paired_at'])
+        return Response({**HubSerializer(hub).data, 'pairing_code': _issue_code(hub)})
 
     @action(detail=True, methods=['post'])
     def revoke(self, request, pk=None):
@@ -208,6 +227,42 @@ class ExamFlagsView(APIView):
         if exam is None:
             raise NotFound('Exam not found.')
         return Response({'flags': exam_flags(exam)})
+
+
+class InstallerView(APIView):
+    """GET: the hub installer's version, size and SHA-256, and a link that works for a few minutes. Admins only."""
+    permission_classes = (IsAuthenticated, RoleWritePermission)
+    read_roles = ADMIN_ROLES
+    write_roles = ADMIN_ROLES
+
+    def get(self, request):
+        from .installer import installer_offer
+        offer = installer_offer()
+        if offer is None:
+            raise NotFound('The hub installer is not available.')
+        return Response(offer)
+
+
+class ExamReopenView(APIView):
+    """POST: ask for an exam that was closed on a hub to be opened again. The hub does it at its next sync.
+    Students the close already handed in stay handed in. One request for each close the hub has reported."""
+    permission_classes = (IsAuthenticated, RoleWritePermission)
+    read_roles = ADMIN_ROLES
+    write_roles = ADMIN_ROLES
+
+    def post(self, request, exam_id):
+        from .flags import closes_and_reopens
+        from .models import HubExamReopen
+        exam = Exam.objects.filter(pk=exam_id, school_id=request.user.school_id).first()
+        if exam is None:
+            raise NotFound('Exam not found.')
+        closes, reopens = closes_and_reopens(exam)
+        if closes <= reopens:
+            return Response({'detail': 'Clarriva has not been told that this exam was closed on a hub, or a reopen '
+                                       'was already asked for. Sync the hub, then try again.'},
+                            status=status.HTTP_409_CONFLICT)
+        HubExamReopen.objects.create(exam_id=exam.pk, requested_by=request.user)
+        return Response({'reopen_requested': True})
 
 
 class ExamOfficerView(APIView):
@@ -334,11 +389,16 @@ class PackListView(HubOnly):
         if refused:
             return refused
         packs = []
+        from collections import Counter
+        from .models import HubExamReopen
+        reopened = Counter(str(e) for e in HubExamReopen.objects.filter(exam_id__in=exams_for_hub(school).values('id'))
+                           .values_list('exam_id', flat=True))
         for exam in exams_for_hub(school):
             pack, manifest = current_pack(exam)
             packs.append({'exam_id': str(exam.id), 'title': exam.title, 'version': pack.version,
                           'content_hash': pack.content_hash, 'min_engine': manifest['min_engine'],
-                          'start_time': manifest['exam']['start_time'], 'end_time': manifest['exam']['end_time']})
+                          'start_time': manifest['exam']['start_time'], 'end_time': manifest['exam']['end_time'],
+                          'reopened': reopened.get(str(exam.id), 0)})
         return Response({'packs': packs, 'server_time': timezone.now().isoformat()})
 
 
@@ -358,6 +418,20 @@ class PackDownloadView(HubOnly):
             return Response(locked_pack(pack, manifest))
         except PackError as exc:
             return Response({'detail': str(exc)}, status=status.HTTP_502_BAD_GATEWAY)
+
+
+class TimeView(APIView):
+    """What time Clarriva thinks it is. Open on purpose.
+
+    A hub whose own clock is more than five minutes off has every signed call refused, so it could never ask a signed
+    call how wrong it is. The time is not a secret (every reply carries it in its Date header), and the endpoint
+    returns nothing else. Throttled by address."""
+    authentication_classes = ()
+    permission_classes = (AllowAny,)
+    throttle_classes = (HubTimeThrottle,)
+
+    def get(self, request):
+        return Response({'server_time': timezone.now().isoformat()})
 
 
 class WhoAmIView(APIView):

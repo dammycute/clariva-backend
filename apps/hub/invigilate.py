@@ -38,12 +38,13 @@ def exam_list():
 def room(exam_id, now=None):
     """Where every student of the exam is. No scores: the hub has none."""
     from apps.accounts.models import User
-    from apps.exams.models import ExamSession, Question
+    from apps.exams.models import Exam, ExamSession, Question
     from apps.students.models import StudentProfile
     from .models import HubPack, HubPin
 
     now = now or timezone.now()
     pack = HubPack.objects.get(exam_id=exam_id)
+    closed = Exam.objects.filter(pk=exam_id, status='closed').exists()
     ids = list(HubPin.objects.filter(exam_id=exam_id).values_list('student_id', flat=True))
     users = {u.pk: u for u in User.objects.filter(pk__in=ids)}
     profiles = {p.user_id: p for p in StudentProfile.objects.filter(user_id__in=ids).select_related('class_group')}
@@ -83,7 +84,7 @@ def room(exam_id, now=None):
     return {
         'exam_id': str(exam_id), 'title': pack.title, 'start_time': pack.start_time, 'end_time': pack.end_time,
         'duration_mins': pack.duration_mins, 'principal': pack.principal_name, 'teacher': pack.officer_name,
-        'counts': counts, 'students': rows, 'now': now,
+        'counts': counts, 'students': rows, 'now': now, 'closed': closed,
     }
 
 

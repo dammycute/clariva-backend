@@ -134,11 +134,10 @@ class SendLogTest(ResultsBase):
             if path == '/api/hub/log/':
                 sent.append([e['seq'] for e in payload['entries']])
                 return {'through': receive_log(hub, payload['entries'])}
-            if path == '/api/hub/whoami/':
-                return {'server_time': timezone.now().isoformat()}
             return {'results': [], 'results_key': 'k'}
         hub_log(2)
         with mock.patch('apps.hub.client.call', side_effect=fake_call), \
+                mock.patch('apps.hub.client.cloud_time', side_effect=lambda: timezone.now()), \
                 mock.patch('apps.hub.outbox.call', side_effect=fake_call), \
                 mock.patch('apps.hub.sync.sync_packs', return_value=mock.Mock(
                     downloaded=[], unchanged=[], kept_frozen=[], removed=[], problems=[])):
