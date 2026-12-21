@@ -3,7 +3,7 @@ from rest_framework.routers import DefaultRouter
 
 from .local_views import (LocalAddressesView, LocalCloseExamView, LocalExtendTimeView, LocalHealthView, LocalPairView, LocalExamsView, LocalFreeDeviceView, LocalNewPinView, LocalResultsFileView, LocalRoomView,
                           LocalResultHandledView, LocalSyncView, LocalUnlockView, LocalUnpairView)
-from .views import (ExamFlagsView, ExamReopenView, ExamOfficerView, ExamSlipsView, HubViewSet, MyUnlockCodesView, OfflineBatchViewSet,
+from .views import (ExamFlagsView, InstallerView, ExamReopenView, ExamOfficerView, ExamSlipsView, HubViewSet, MyUnlockCodesView, OfflineBatchViewSet,
                     LogUploadView, PackDownloadView, PackListView, PairView, ResultsFileView, ResultsUploadView,
                     TimeView, WhoAmIView)
 
@@ -22,6 +22,7 @@ urlpatterns = [
     path('log/', LogUploadView.as_view(), name='hub-log'),
     path('exams/<uuid:exam_id>/slips/', ExamSlipsView.as_view(), name='hub-exam-slips'),
     path('exams/<uuid:exam_id>/officer/', ExamOfficerView.as_view(), name='hub-exam-officer'),
+    path('installer/', InstallerView.as_view(), name='hub-installer'),
     path('exams/<uuid:exam_id>/reopen/', ExamReopenView.as_view(), name='hub-exam-reopen'),
     path('exams/<uuid:exam_id>/flags/', ExamFlagsView.as_view(), name='hub-exam-flags'),
     path('my-codes/', MyUnlockCodesView.as_view(), name='hub-my-codes'),

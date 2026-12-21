@@ -229,6 +229,20 @@ class ExamFlagsView(APIView):
         return Response({'flags': exam_flags(exam)})
 
 
+class InstallerView(APIView):
+    """GET: the hub installer's version, size and SHA-256, and a link that works for a few minutes. Admins only."""
+    permission_classes = (IsAuthenticated, RoleWritePermission)
+    read_roles = ADMIN_ROLES
+    write_roles = ADMIN_ROLES
+
+    def get(self, request):
+        from .installer import installer_offer
+        offer = installer_offer()
+        if offer is None:
+            raise NotFound('The hub installer is not available.')
+        return Response(offer)
+
+
 class ExamReopenView(APIView):
     """POST: ask for an exam that was closed on a hub to be opened again. The hub does it at its next sync.
     Students the close already handed in stay handed in. One request for each close the hub has reported."""
