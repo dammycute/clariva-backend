@@ -32,7 +32,7 @@ def safely(function, *args, **kwargs):
 
 def _h(*parts):
     """A short stable fingerprint, so a key is the same in every process (Python's hash() is not)."""
-    return hashlib.sha1('|'.join(map(str, parts)).encode()).hexdigest()[:16]
+    return hashlib.sha1('|'.join(map(str, parts)).encode(), usedforsecurity=False).hexdigest()[:16]
 
 
 def _today():
