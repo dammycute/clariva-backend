@@ -236,10 +236,10 @@ class InstallerView(APIView):
     write_roles = ADMIN_ROLES
 
     def get(self, request):
-        from .installer import installer_offer
-        offer = installer_offer()
+        from .installer import MESSAGES, installer_status
+        offer, reason = installer_status()
         if offer is None:
-            raise NotFound('The hub installer is not available.')
+            return Response({'detail': MESSAGES.get(reason, MESSAGES['hub_laptop']), 'reason': reason}, status=404)
         return Response(offer)
 
 
