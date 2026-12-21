@@ -15,7 +15,9 @@ from apps.accounts.throttling import AuthAddressThrottle
 
 from .agent import SyncBusy, status as sync_status, sync_all
 from .client import CloudError
+from .health import health
 from .invigilate import exam_list, free_device, give_new_pin, make_pass, pass_exam, room
+from .roomtools import RoomToolError, close_exam, extend_time
 from .unlock import UnlockError, unlock_exam
 from .usbfile import FileError, make_file
 
@@ -96,6 +98,28 @@ class LocalNewPinView(HubLocal):
         if pin is None:
             return Response({'detail': 'That student is not in this exam.'}, status=status.HTTP_404_NOT_FOUND)
         return Response({'pin': pin})
+
+
+class LocalExtendTimeView(HubLocal):
+    """POST {pass, minutes, reason, student?}: more time for the whole room, or for one student who is writing now."""
+
+    def post(self, request, exam_id):
+        if not self.exam_from_pass(request, exam_id):
+            return Response({'detail': NO_PASS, 'code': 'no_pass'}, status=status.HTTP_403_FORBIDDEN)
+        try:
+            return Response(extend_time(exam_id, request.data.get('minutes'), request.data.get('reason'),
+                                        request.data.get('student')))
+        except RoomToolError as exc:
+            return Response({'detail': str(exc), 'code': exc.code}, status=exc.status)
+
+
+class LocalCloseExamView(HubLocal):
+    """POST {pass}: close the exam. Every attempt still open is submitted; nobody can start or reopen it."""
+
+    def post(self, request, exam_id):
+        if not self.exam_from_pass(request, exam_id):
+            return Response({'detail': NO_PASS, 'code': 'no_pass'}, status=status.HTTP_403_FORBIDDEN)
+        return Response(close_exam(exam_id))
 
 
 class LocalAddressesView(HubLocal):
@@ -264,3 +288,11 @@ class LocalResultsFileView(HubLocal):
         except FileError as exc:
             return Response({'detail': str(exc)}, status=status.HTTP_400_BAD_REQUEST)
         return Response({'filename': name, 'content': text, 'attempts': attempts})
+
+
+class LocalHealthView(HubLocal):
+    """GET: the health page. Only on the laptop itself: it shows disk space and the hub's inner state."""
+
+    def get(self, request):
+        denied = laptop_only(request, 'Open the health page on the hub laptop itself.')
+        return denied or Response(health())

@@ -80,8 +80,9 @@ class CodesTest(PackBase):
 
 
 @override_settings(HUB_MODE=True)
-class UnlockTest(PackBase):
-    """Cloud and hub share the test database here, as in the other hub tests."""
+class OpenExamBase(PackBase):
+    """A hub with one locked exam pack and one student, set up for the unlock tests. Cloud and hub share the test
+    database here, as in the other hub tests."""
 
     def setUp(self):
         super().setUp()
@@ -119,6 +120,19 @@ class UnlockTest(PackBase):
         return unlock_exam(self.exam_id, principal or self.codes.principal_code, teacher or self.codes.officer_code,
                            now=now)
 
+    def local(self, path, body=None):
+        client = APIClient()
+        url = f'/api/hub/local/exams/{self.exam_id}/{path}'
+        return client.post(url, body or {}, format='json')
+
+    def get_pass(self):
+        res = self.local('unlock/', {'principal': self.codes.principal_code, 'teacher': self.codes.officer_code})
+        self.assertEqual(res.status_code, 200, res.content)
+        return res.data['pass']
+
+
+@override_settings(HUB_MODE=True)
+class UnlockTest(OpenExamBase):
     def test_both_codes_open_it_and_load_everything_without_keys(self):
         Question.objects.filter(exam=self.exam).delete()          # as on a real hub: nothing until opened
         HubPin.objects.all().delete()
@@ -247,16 +261,6 @@ class UnlockTest(PackBase):
 
 
     # ── Milestone 5: the exam teacher's screens ──
-
-    def local(self, path, body=None):
-        client = APIClient()
-        url = f'/api/hub/local/exams/{self.exam_id}/{path}'
-        return client.post(url, body or {}, format='json')
-
-    def get_pass(self):
-        res = self.local('unlock/', {'principal': self.codes.principal_code, 'teacher': self.codes.officer_code})
-        self.assertEqual(res.status_code, 200, res.content)
-        return res.data['pass']
 
     def test_the_screen_opens_the_exam_and_lists_it(self):
         listed = APIClient().get('/api/hub/local/exams/').data['exams']

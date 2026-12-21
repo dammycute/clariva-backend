@@ -1,7 +1,7 @@
 from django.urls import include, path
 from rest_framework.routers import DefaultRouter
 
-from .local_views import (LocalAddressesView, LocalPairView, LocalExamsView, LocalFreeDeviceView, LocalNewPinView, LocalResultsFileView, LocalRoomView,
+from .local_views import (LocalAddressesView, LocalCloseExamView, LocalExtendTimeView, LocalHealthView, LocalPairView, LocalExamsView, LocalFreeDeviceView, LocalNewPinView, LocalResultsFileView, LocalRoomView,
                           LocalResultHandledView, LocalSyncView, LocalUnlockView, LocalUnpairView)
 from .views import (ExamFlagsView, ExamOfficerView, ExamSlipsView, HubViewSet, MyUnlockCodesView, OfflineBatchViewSet,
                     LogUploadView, PackDownloadView, PackListView, PairView, ResultsFileView, ResultsUploadView,
@@ -35,6 +35,9 @@ urlpatterns = [
     path('local/exams/<uuid:exam_id>/unlock/', LocalUnlockView.as_view(), name='hub-local-unlock'),
     path('local/exams/<uuid:exam_id>/room/', LocalRoomView.as_view(), name='hub-local-room'),
     path('local/exams/<uuid:exam_id>/free/', LocalFreeDeviceView.as_view(), name='hub-local-free'),
+    path('local/health/', LocalHealthView.as_view(), name='hub-local-health'),
+    path('local/exams/<uuid:exam_id>/extend/', LocalExtendTimeView.as_view(), name='hub-local-extend'),
+    path('local/exams/<uuid:exam_id>/close/', LocalCloseExamView.as_view(), name='hub-local-close'),
     path('local/exams/<uuid:exam_id>/new-pin/', LocalNewPinView.as_view(), name='hub-local-new-pin'),
     path('', include(router.urls)),
 ]
