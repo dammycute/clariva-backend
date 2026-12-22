@@ -1,7 +1,7 @@
 """Exam PINs and offline batches (cloud side).
 
-Each student gets a new 6-digit PIN for each exam sat on the hub. It is printed on an exam slip once; only a hash
-is kept, and that hash travels inside the locked pack so the hub can check the PIN with no internet.
+Each student gets one 6-digit PIN for all the hub exams of a term. It is printed on an exam slip once; only a hash
+is kept, and that hash travels inside each locked pack so the hub can check the PIN with no internet.
 """
 import secrets
 
@@ -11,7 +11,7 @@ from django.db.models.functions import Coalesce
 
 from apps.accounts.hashing import hash_many
 
-from .models import ExamPin, OfflineBatch
+from .models import OfflineBatch, TermPin
 
 PIN_DIGITS = 6
 
@@ -40,14 +40,26 @@ def offline_filter(queryset):
     return queryset.filter(Exists(batch))
 
 
+def term_of(exam):
+    """What one PIN covers: (term, academic year)."""
+    return batch_of(exam)[:2]
+
+
+def term_pins(exam):
+    """The PINs that work for this exam: its school's, for its term."""
+    term, year = term_of(exam)
+    return TermPin.objects.filter(school_id=exam.school_id, term=term, academic_year=year)
+
+
 @transaction.atomic
 def make_pins(exam, students, replace=False):
-    """PINs for these students on this exam. Returns [(student, pin)] for the PINs made now; a student who already
+    """This term's PINs for these students. Returns [(student, pin)] for the PINs made now; a student who already
     has one keeps it unless `replace`. Old PINs stop working once replaced."""
-    have = set(ExamPin.objects.filter(exam=exam).values_list('student_id', flat=True))
+    term, year = term_of(exam)
+    have = set(term_pins(exam).values_list('student_id', flat=True))
     todo = [s for s in students if replace or s.pk not in have]
     pins = [new_pin() for _ in todo]
     for student, hashed in zip(todo, hash_many(pins)):
-        ExamPin.objects.update_or_create(exam=exam, student=student,
-                                         defaults={'school_id': exam.school_id, 'pin_hash': hashed})
+        TermPin.objects.update_or_create(school_id=exam.school_id, student=student, term=term, academic_year=year,
+                                         defaults={'pin_hash': hashed})
     return list(zip(todo, pins))

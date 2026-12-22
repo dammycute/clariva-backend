@@ -76,8 +76,22 @@ class OfflineBatch(BaseUUIDModel):
         return f'{self.term} {self.academic_year} {self.component or "other"}'
 
 
+class TermPin(BaseUUIDModel):
+    """A student's hub login for one term: the same PIN opens every hub exam of that term. Cloud side.
+    Only a hash is kept; the PIN is printed once."""
+    school = models.ForeignKey('schools.School', on_delete=models.CASCADE)
+    student = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name='+')
+    term = models.CharField(max_length=50, blank=True, default='')
+    academic_year = models.CharField(max_length=20, blank=True, default='')
+    pin_hash = models.CharField(max_length=128)
+    created_at = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        unique_together = (('school', 'student', 'term', 'academic_year'),)
+
+
 class ExamPin(BaseUUIDModel):
-    """A student's PIN for one exam on the hub. Cloud side. Only a hash is kept; the PIN is printed once."""
+    """The old slips, one PIN per exam. No longer made; kept so results of exams sat with them are still taken."""
     school = models.ForeignKey('schools.School', on_delete=models.CASCADE)
     exam = models.ForeignKey('exams.Exam', on_delete=models.CASCADE, related_name='hub_pins')
     student = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name='+')
@@ -89,16 +103,15 @@ class ExamPin(BaseUUIDModel):
 
 
 class ExamUnlockCodes(BaseUUIDModel):
-    """The two codes that open one exam on the hub. Cloud side.
+    """The code that opens one exam on the hub. Cloud side.
 
-    The principal holds one code, the teacher the school picked for this exam holds the other. Both are needed:
-    the pack key is locked with a key made from the two together. They are kept encrypted so a new pack version
-    can be locked to the same codes; `salt` changes whenever either code does.
+    The teacher the school picked for this exam holds it, and the pack key is locked with a key made from it. It is
+    kept encrypted so a new pack version can be locked to the same code; `salt` changes whenever the code does.
     """
     exam = models.OneToOneField('exams.Exam', on_delete=models.CASCADE, related_name='hub_codes')
     officer = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL, null=True, blank=True,
                                 related_name='+')
-    principal_code = EncryptedCharField(max_length=20)
+    principal_code = EncryptedCharField(max_length=20, blank=True, default='')      # no longer used
     officer_code = EncryptedCharField(max_length=20)
     salt = models.CharField(max_length=32)
     updated_at = models.DateTimeField(auto_now=True)
@@ -114,11 +127,13 @@ class HubUnlockLog(models.Model):
 
 
 class HubPin(models.Model):
-    """Hub side: who may sign in for an exam on this laptop, by admission number and PIN. Filled when the pack is
-    opened at unlock time, so before that no PIN check is possible at all."""
+    """Hub side: who may sign in for an exam on this laptop, by admission number with their password or a hub PIN.
+    Filled when the pack is opened at unlock time, so before that no check is possible at all."""
     exam_id = models.UUIDField()
     student_id = models.UUIDField()
-    pin_hash = models.CharField(max_length=128)
+    pin_hash = models.CharField(max_length=128, blank=True, default='')          # '' = no PIN was made
+    # A copy of Clarriva's one-way hash of the student's password, never the password. Wiped after the exam.
+    password_hash = models.CharField(max_length=128, blank=True, default='')
 
     class Meta:
         unique_together = (('exam_id', 'student_id'),)
@@ -221,6 +236,17 @@ class HubResultSent(models.Model):
     # The exam teacher says this refusal has been dealt with outside Clarriva. It stops the retries for this exact
     # copy of the attempt; the attempt itself stays in the USB results file.
     handled_at = models.DateTimeField(null=True, blank=True)
+
+
+class HubPinReplaced(models.Model):
+    """A new PIN given on this laptop for a lost slip. Hub side. A pack that still carries the lost PIN gets the
+    new one instead; once the school prints fresh slips in Clarriva those win."""
+    student_id = models.UUIDField()
+    old_hash = models.CharField(max_length=128)
+    new_hash = models.CharField(max_length=128)
+
+    class Meta:
+        constraints = [models.UniqueConstraint(fields=['student_id', 'old_hash'], name='hub_one_replacement_per_pin')]
 
 
 class HubUnlockTry(models.Model):

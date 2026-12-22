@@ -1,3 +1,12 @@
 # The exam hub (a school laptop, HUB_MODE=true): everything the cloud needs, plus its Windows-ready server.
 -r requirements.txt
 waitress==3.0.2
+# The app window (pywebview shows the hub in Microsoft WebView2). All plain Python except pythonnet, which is the
+# .NET bridge; the exact versions that passed the 22 Dec spike on the bundled Python 3.12.
+pywebview==6.2.1
+pythonnet==3.2.1
+clr_loader==0.3.1
+cffi==2.1.1
+pycparser==3.12
+bottle==0.13.5
+proxy_tools==0.1.0

@@ -65,7 +65,7 @@ class ManifestTest(PackBase):
     def test_only_students_who_may_sit_it(self):
         students = build_manifest(self.exam)['students']
         self.assertEqual([s['admission_no'] for s in students], ['Q001'])
-        self.assertEqual(set(students[0]), {'id', 'first_name', 'last_name', 'admission_no', 'class', 'pin_hash'})
+        self.assertEqual(set(students[0]), {'id', 'first_name', 'last_name', 'admission_no', 'class', 'password_hash', 'pin_hash'})
 
     def test_same_content_same_version_and_a_change_makes_a_new_one(self):
         first, _ = current_pack(self.exam)

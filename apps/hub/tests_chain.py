@@ -11,7 +11,7 @@ from apps.exams.models import ExamAnswer, ExamSession, Question
 
 from .agent import state, sync_all
 from .chain import START, entries, entry_hash, receive_log, record
-from .local import pin_sign_in
+from .local import hub_sign_in
 from .models import Hub, HubIdentity, HubLogEntry, HubLogReceived, HubPack
 from .signing import sign_headers
 from .tests import meta
@@ -56,7 +56,7 @@ class RecordOnTheHubTest(ResultsBase):
         self.assertEqual(kinds[1][1], s.pk)
         self.assertEqual(kinds[1][2], {'auto': True, 'late': False})
 
-    def test_a_pin_sign_in_is_recorded(self):
+    def test_a_hub_sign_in_is_recorded(self):
         pin = self.as_user(self.admin).post(f'/api/hub/exams/{self.exam.id}/slips/', {'replace': True},
                                             format='json').data['slips'][0]['pin']
         from .local import import_roster
@@ -67,7 +67,7 @@ class RecordOnTheHubTest(ResultsBase):
                                duration_mins=30, end_time=self.exam.end_time, nonce='n', ciphertext='c')
         with override_settings(HUB_MODE=True):
             import_roster(build_manifest(self.exam))
-            self.assertIsNotNone(pin_sign_in('Q001', pin))
+            self.assertIsNotNone(hub_sign_in('Q001', pin))
         entry = HubLogEntry.objects.get()
         self.assertEqual((entry.kind, entry.exam_id, entry.student_id), ('signed_in', self.exam.id, self.stu.pk))
 

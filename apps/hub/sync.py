@@ -7,6 +7,7 @@ from dataclasses import dataclass, field
 
 from django.utils.dateparse import parse_datetime
 
+from .local import purge_old_logins
 from .client import CloudError, call
 from .models import HubPack
 from .packs import ENGINE_VERSION
@@ -82,9 +83,10 @@ def sync_packs() -> SyncReport:
             'unlock_salt': (data.get('unlock') or {}).get('salt', ''),
             'unlock_nonce': (data.get('unlock') or {}).get('nonce', ''),
             'unlock_wrapped': (data.get('unlock') or {}).get('wrapped', ''),
-            'principal_name': (data.get('unlock') or {}).get('principal_name', ''),
+            'principal_name': '',
             'officer_name': (data.get('unlock') or {}).get('officer_name', ''),
             'reopened': info.get('reopened') if isinstance(info.get('reopened'), int) else 0,
         })
         report.downloaded.append(data['title'])
+    purge_old_logins()
     return report

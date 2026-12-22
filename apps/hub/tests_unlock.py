@@ -1,4 +1,4 @@
-"""Hub Lite milestone 4: exam teacher and codes (cloud), the two-code unlock, loading the pack, and no scores on
+"""Hub Lite milestone 4: exam teacher and codes (cloud), opening with the exam teacher's code, loading the pack, and no scores on
 the hub."""
 import json
 from datetime import timedelta
@@ -26,23 +26,15 @@ class CodesTest(PackBase):
         return self.as_user(user).put(f'/api/hub/exams/{self.exam.id}/officer/',
                                       {'officer': str(teacher_id or self.teacher.pk)}, format='json')
 
-    def test_admin_picks_a_teacher_and_each_holder_sees_only_their_code(self):
+    def test_admin_picks_a_teacher_and_only_that_teacher_sees_the_code(self):
         res = self.pick(self.admin)
         self.assertEqual(res.status_code, 200, res.content)
         self.assertEqual(res.data['officer']['id'], str(self.teacher.pk))
         codes = ExamUnlockCodes.objects.get(exam=self.exam)
         mine = self.as_user(self.teacher).get('/api/hub/my-codes/').data['codes']
         self.assertEqual([(c['as'], c['code']) for c in mine], [('exam teacher', codes.officer_code)])
-        theirs = self.as_user(self.principal).get('/api/hub/my-codes/').data['codes']
-        self.assertEqual([(c['as'], c['code']) for c in theirs], [('principal', codes.principal_code)])
-        self.assertEqual(self.as_user(self.admin).get('/api/hub/my-codes/').data['codes'], [])  # a principal exists
-        self.assertEqual(self.as_user(self.stu).get('/api/hub/my-codes/').data['codes'], [])
-
-    def test_without_a_principal_the_admin_holds_the_first_code(self):
-        self.principal.delete()
-        self.pick(self.admin)
-        rows = self.as_user(self.admin).get('/api/hub/my-codes/').data['codes']
-        self.assertEqual([r['as'] for r in rows], ['principal'])
+        for someone in (self.principal, self.admin, self.stu):
+            self.assertEqual(self.as_user(someone).get('/api/hub/my-codes/').data['codes'], [])
 
     def test_only_admins_pick_and_only_a_teacher_of_the_school(self):
         self.assertEqual(self.pick(self.teacher).status_code, 403)
@@ -60,7 +52,6 @@ class CodesTest(PackBase):
         self.pick(self.admin, other.pk)
         second = ExamUnlockCodes.objects.get(exam=self.exam)
         self.assertNotEqual(first.officer_code, second.officer_code)
-        self.assertEqual(first.principal_code, second.principal_code)
         self.assertEqual(current_pack(Exam.objects.get(pk=self.exam.pk))[0].version, v1.version + 1)
         self.assertEqual(self.as_user(self.teacher).get('/api/hub/my-codes/').data['codes'], [])
 
@@ -69,12 +60,11 @@ class CodesTest(PackBase):
         codes = ExamUnlockCodes.objects.get(exam=self.exam)
         from django.db import connection
         with connection.cursor() as cur:
-            cur.execute('SELECT principal_code, officer_code FROM hub_examunlockcodes')
+            cur.execute('SELECT officer_code FROM hub_examunlockcodes')
             stored = ' '.join(str(v) for v in cur.fetchone())
-        self.assertNotIn(codes.principal_code, stored)
+        self.assertNotIn(codes.officer_code, stored)
         res = self.hub_get(f'/api/hub/packs/{self.exam.id}/')
         text = json.dumps(res.data)
-        self.assertNotIn(codes.principal_code, text)
         self.assertNotIn(codes.officer_code, text)
         self.assertTrue(res.data['unlock']['wrapped'])
 
@@ -116,9 +106,8 @@ class OpenExamBase(PackBase):
         # On a real hub the questions only exist once opened; here the cloud's rows share the database.
         self.exam_id = self.exam.id
 
-    def unlock(self, principal=None, teacher=None, now=None):
-        return unlock_exam(self.exam_id, principal or self.codes.principal_code, teacher or self.codes.officer_code,
-                           now=now)
+    def unlock(self, code=None, now=None):
+        return unlock_exam(self.exam_id, code or self.codes.officer_code, now=now)
 
     def local(self, path, body=None):
         client = APIClient()
@@ -126,14 +115,14 @@ class OpenExamBase(PackBase):
         return client.post(url, body or {}, format='json')
 
     def get_pass(self):
-        res = self.local('unlock/', {'principal': self.codes.principal_code, 'teacher': self.codes.officer_code})
+        res = self.local('unlock/', {'teacher': self.codes.officer_code})
         self.assertEqual(res.status_code, 200, res.content)
         return res.data['pass']
 
 
 @override_settings(HUB_MODE=True)
 class UnlockTest(OpenExamBase):
-    def test_both_codes_open_it_and_load_everything_without_keys(self):
+    def test_the_code_opens_it_and_load_everything_without_keys(self):
         Question.objects.filter(exam=self.exam).delete()          # as on a real hub: nothing until opened
         HubPin.objects.all().delete()
         pack = self.unlock()
@@ -148,22 +137,20 @@ class UnlockTest(OpenExamBase):
         self.assertEqual(log.officer_name, self.teacher.get_full_name() or self.teacher.username)
         self.assertEqual(Exam.objects.get(pk=self.exam_id).release_mode, 'manual')
 
-    def test_one_code_alone_or_swapped_codes_do_not_open_it(self):
-        for p, t in ((self.codes.principal_code, 'AAAA-BBBB'), ('AAAA-BBBB', self.codes.officer_code),
-                     (self.codes.officer_code, self.codes.principal_code)):
-            with self.assertRaisesMessage(UnlockError, 'codes are wrong'):
-                self.unlock(p, t)
+    def test_a_wrong_code_does_not_open_it(self):
+        with self.assertRaisesMessage(UnlockError, 'code is wrong'):
+            self.unlock('AAAA-BBBB')
         self.assertIsNone(HubPack.objects.get().unlocked_at)
 
-    def test_codes_typed_loosely_still_work(self):
-        self.unlock(self.codes.principal_code.lower().replace('-', ' '), self.codes.officer_code.replace('-', ''))
+    def test_a_code_typed_loosely_still_works(self):
+        self.unlock(self.codes.officer_code.lower().replace('-', ' '))
         self.assertIsNotNone(HubPack.objects.get().unlocked_at)
 
     def test_five_wrong_tries_block_for_fifteen_minutes(self):
         for _ in range(5):
             with self.assertRaises(UnlockError):
-                self.unlock(teacher='AAAA-BBBB')
-        with self.assertRaisesMessage(UnlockError, 'Too many wrong codes'):
+                self.unlock('AAAA-BBBB')
+        with self.assertRaisesMessage(UnlockError, 'Too many wrong tries'):
             self.unlock()
         self.unlock(now=timezone.now() + timedelta(minutes=16))
         self.assertIsNotNone(HubPack.objects.get().unlocked_at)
@@ -173,13 +160,13 @@ class UnlockTest(OpenExamBase):
         phone = {'REMOTE_ADDR': '192.168.0.77'}
         for _ in range(5):
             res = APIClient().post(f'/api/hub/local/exams/{self.exam_id}/unlock/',
-                                   {'principal': 'AAAA-BBBB', 'teacher': 'CCCC-DDDD'}, format='json', **phone)
+                                   {'teacher': 'CCCC-DDDD'}, format='json', **phone)
             self.assertEqual(res.status_code, 400)
         blocked = APIClient().post(f'/api/hub/local/exams/{self.exam_id}/unlock/',
-                                   {'principal': self.codes.principal_code, 'teacher': self.codes.officer_code},
+                                   {'teacher': self.codes.officer_code},
                                    format='json', **phone)
-        self.assertIn('Too many wrong codes', blocked.data['detail'])        # that phone is blocked, even with right codes
-        teacher = self.local('unlock/', {'principal': self.codes.principal_code, 'teacher': self.codes.officer_code})
+        self.assertIn('Too many wrong tries', blocked.data['detail'])        # that phone is blocked, even with right codes
+        teacher = self.local('unlock/', {'teacher': self.codes.officer_code})
         self.assertEqual(teacher.status_code, 200, teacher.content)           # the laptop is not
         self.assertIn('pass', teacher.data)
 
@@ -187,26 +174,25 @@ class UnlockTest(OpenExamBase):
         for address, tries in (('192.168.0.77', 5), ('192.168.0.78', 4)):
             for _ in range(tries):
                 APIClient().post(f'/api/hub/local/exams/{self.exam_id}/unlock/',
-                                 {'principal': 'AAAA-BBBB', 'teacher': 'CCCC-DDDD'}, format='json', REMOTE_ADDR=address)
+                                 {'teacher': 'CCCC-DDDD'}, format='json', REMOTE_ADDR=address)
         from .models import HubUnlockTry
         tries = {t.device: (t.failed, t.blocked_until is not None) for t in HubUnlockTry.objects.all()}
         self.assertEqual(tries, {'192.168.0.77': (0, True), '192.168.0.78': (4, False)})
 
     def test_the_laptop_itself_is_still_limited_to_five_wrong_tries(self):
         for _ in range(5):
-            self.assertEqual(self.local('unlock/', {'principal': 'AAAA-BBBB', 'teacher': 'CCCC-DDDD'}).status_code, 400)
-        res = self.local('unlock/', {'principal': self.codes.principal_code, 'teacher': self.codes.officer_code})
-        self.assertIn('Too many wrong codes', res.data['detail'])
+            self.assertEqual(self.local('unlock/', {'teacher': 'CCCC-DDDD'}).status_code, 400)
+        res = self.local('unlock/', {'teacher': self.codes.officer_code})
+        self.assertIn('Too many wrong tries', res.data['detail'])
 
     def test_forwarded_for_headers_cannot_pick_the_device(self):
         """Someone on the Wi-Fi cannot claim to be the laptop, or another phone, to dodge or cause a block."""
         for _ in range(5):
-            APIClient().post(f'/api/hub/local/exams/{self.exam_id}/unlock/', {'principal': 'AAAA-BBBB', 'teacher': 'CCCC-DDDD'},
+            APIClient().post(f'/api/hub/local/exams/{self.exam_id}/unlock/', {'teacher': 'CCCC-DDDD'},
                              format='json', REMOTE_ADDR='192.168.0.77', HTTP_X_FORWARDED_FOR='127.0.0.1')
         from .models import HubUnlockTry
         self.assertEqual(list(HubUnlockTry.objects.values_list('device', flat=True)), ['192.168.0.77'])
-        self.assertEqual(self.local('unlock/', {'principal': self.codes.principal_code,
-                                                'teacher': self.codes.officer_code}).status_code, 200)
+        self.assertEqual(self.local('unlock/', {'teacher': self.codes.officer_code}).status_code, 200)
 
     def test_only_inside_the_time_window(self):
         with self.assertRaisesMessage(UnlockError, '30 minutes before'):
@@ -271,7 +257,7 @@ class UnlockTest(OpenExamBase):
 
     def test_wrong_codes_give_no_pass_even_once_open(self):
         self.get_pass()
-        res = self.local('unlock/', {'principal': self.codes.principal_code, 'teacher': 'AAAA-BBBB'})
+        res = self.local('unlock/', {'teacher': 'AAAA-BBBB'})
         self.assertEqual(res.status_code, 400)
         self.assertNotIn('pass', res.data)
         from .models import HubUnlockTry
@@ -360,13 +346,13 @@ class UnlockTest(OpenExamBase):
         Exam.objects.filter(pk=self.exam_id).update(start_time=timezone.now() + timedelta(minutes=5))
         HubPack.objects.update(start_time=timezone.now() + timedelta(minutes=5))
         HubSyncState.objects.create(clock_skew_seconds=-900)            # laptop 15 minutes behind Clarriva
-        codes = {'principal': self.codes.principal_code, 'teacher': self.codes.officer_code}
+        codes = {'teacher': self.codes.officer_code}
         res = self.local('unlock/', codes)
         self.assertEqual((res.status_code, res.data['code']), (400, 'clock_off'))
         self.assertIn('15 minutes behind', res.data['detail'])
         self.assertIsNone(HubPack.objects.get().unlocked_at)
         wrong = self.local('unlock/', {**codes, 'teacher': 'AAAA-BBBB', 'clock_ok': True})
-        self.assertEqual(wrong.status_code, 400)                        # going on still needs both codes
+        self.assertEqual(wrong.status_code, 400)                        # going on still needs the right code
         res = self.local('unlock/', {**codes, 'clock_ok': True})
         self.assertEqual(res.status_code, 200, res.content)
         override = [e for e in entries() if e['kind'] == 'clock_override']
@@ -377,7 +363,7 @@ class UnlockTest(OpenExamBase):
         from .models import HubSyncState
         HubPack.objects.update(start_time=timezone.now() + timedelta(minutes=5))
         HubSyncState.objects.create(clock_skew_seconds=200)
-        res = self.local('unlock/', {'principal': self.codes.principal_code, 'teacher': self.codes.officer_code})
+        res = self.local('unlock/', {'teacher': self.codes.officer_code})
         self.assertEqual(res.status_code, 200, res.content)
 
     def test_a_pass_for_an_exam_no_longer_on_the_hub_asks_for_the_codes_again(self):

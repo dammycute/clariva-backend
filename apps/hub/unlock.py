@@ -1,16 +1,16 @@
-"""The two-code unlock.
+"""Opening an exam with the exam teacher's code.
 
-Cloud side: each offline exam has two codes, one for the principal and one for the teacher the school picked
-for that exam. The pack key is locked (AES-GCM) with a key derived (scrypt) from both codes together, and that
-locked key travels with the pack. Neither code alone, nor the laptop's files, can open the exam.
+Cloud side: each offline exam has one code, for the teacher the school picked for that exam. The pack key is locked
+(AES-GCM) with a key derived (scrypt) from the code, and that locked key travels with the pack. The laptop's files
+alone cannot open the exam.
 
-Hub side: when both codes are typed, inside the exam's time window, the pack key is rebuilt, the pack is
-opened and loaded (students, PINs, questions without answer keys, pictures), and the unlock is logged with both
-names. Five wrong tries from one device block that device's unlock for 15 minutes (the device is its network
-address, so one student guessing never locks out the exam teacher).
+Hub side: when the code is typed, inside the exam's time window, the pack key is rebuilt, the pack is opened and
+loaded (students, PINs, questions without answer keys, pictures), and the unlock is logged with the teacher's name.
+Five wrong tries from one device block that device's unlock for 15 minutes (the device is its network address, so
+one student guessing never locks out the exam teacher).
 
-Two codes of 8 characters from a 31-character alphabet are about 79 bits together, so guessing them from a
-copied laptop is out of reach even with a fast computer.
+One code of 8 characters from a 31-character alphabet is about 40 bits. Scrypt makes each guess slow, but someone
+who copies the laptop and spends a lot of computing time could find it: keep the laptop safe before an exam.
 """
 import base64
 import hashlib
@@ -46,8 +46,8 @@ def new_code() -> str:
     return f'{raw[:4]}-{raw[4:]}'
 
 
-def _kek(principal_code: str, officer_code: str, salt_b64: str) -> bytes:
-    text = f'{clean_code(principal_code)}|{clean_code(officer_code)}'.encode()
+def _kek(code: str, salt_b64: str) -> bytes:
+    text = clean_code(code).encode()
     return Scrypt(salt=base64.b64decode(salt_b64), length=32, n=2 ** 15, r=8, p=1).derive(text)
 
 
@@ -57,47 +57,37 @@ def _aad(exam_id, version) -> bytes:
 
 # ── Cloud side ───────────────────────────────────────────────────
 
-def principal_holders(school):
-    """Who holds the principal's code: the school's principals, or its admins when it has no principal."""
-    from apps.accounts.models import User
-    staff = User.objects.filter(school=school, is_active=True)
-    return list(staff.filter(role='principal')) or list(staff.filter(role='school_admin'))
-
-
 @transaction.atomic
 def set_officer(exam, officer):
-    """Pick the exam's teacher. A new teacher gets a new code; the principal's code is made the first time."""
+    """Pick the exam's teacher. A new teacher gets a new code."""
     from .models import ExamUnlockCodes
     codes = ExamUnlockCodes.objects.select_for_update().filter(exam=exam).first()
     if codes and codes.officer_id == officer.pk:
         return codes
     salt = base64.b64encode(os.urandom(16)).decode()
     if codes is None:
-        return ExamUnlockCodes.objects.create(exam=exam, officer=officer, principal_code=new_code(),
-                                              officer_code=new_code(), salt=salt)
+        return ExamUnlockCodes.objects.create(exam=exam, officer=officer, officer_code=new_code(), salt=salt)
     codes.officer, codes.officer_code, codes.salt = officer, new_code(), salt
     codes.save()
     return codes
 
 
 def unlock_listing(exam):
-    """What the pack says about its unlock (part of the version): who holds the codes. Nothing secret."""
+    """What the pack says about its unlock (part of the version): who holds the code. Nothing secret."""
     codes = getattr(exam, 'hub_codes', None)
     if codes is None or codes.officer is None:
         return None
-    principals = ', '.join(u.get_full_name() or u.username for u in principal_holders(exam.school)) or 'Principal'
-    return {'salt': codes.salt, 'principal_name': principals,
-            'officer_name': codes.officer.get_full_name() or codes.officer.username}
+    return {'salt': codes.salt, 'officer_name': codes.officer.get_full_name() or codes.officer.username}
 
 
 def wrap_key(pack, exam):
-    """The pack key locked with the two codes, to travel with the pack. None until a teacher is picked."""
+    """The pack key locked with the teacher's code, to travel with the pack. None until a teacher is picked."""
     listing = unlock_listing(exam)
     if listing is None:
         return None
     codes = exam.hub_codes
     nonce = os.urandom(12)
-    wrapped = AESGCM(_kek(codes.principal_code, codes.officer_code, codes.salt)).encrypt(
+    wrapped = AESGCM(_kek(codes.officer_code, codes.salt)).encrypt(
         nonce, base64.b64decode(pack.key), _aad(pack.exam_id, pack.version))
     return {**listing, 'nonce': base64.b64encode(nonce).decode(), 'wrapped': base64.b64encode(wrapped).decode()}
 
@@ -112,10 +102,10 @@ def _check_window(pack, now):
         raise UnlockError('This exam has ended. It can no longer be opened.')
 
 
-def unlock_exam(exam_id, principal_code, officer_code, now=None, clock_ok=False, device=''):
-    """Open one exam on the hub with both codes. Returns the HubPack.
+def unlock_exam(exam_id, code, now=None, clock_ok=False, device=''):
+    """Open one exam on the hub with the exam teacher's code. Returns the HubPack.
 
-    Calling it again on an open exam checks the codes again (with the same wrong-try limit) and changes nothing:
+    Calling it again on an open exam checks the code again (with the same wrong-try limit) and changes nothing:
     that is how the exam teacher gets back into the invigilator screen. `device` is who is asking (their network
     address); wrong tries are counted for each device apart."""
     from .agent import clock_problem
@@ -132,17 +122,17 @@ def unlock_exam(exam_id, principal_code, officer_code, now=None, clock_ok=False,
         device = device[:64]
         tries, _ = HubUnlockTry.objects.select_for_update().get_or_create(exam_id=pack.exam_id, device=device)
         if tries.blocked_until and now < tries.blocked_until:
-            raise UnlockError('Too many wrong codes. Wait 15 minutes, then try again.')
+            raise UnlockError('Too many wrong tries. Wait 15 minutes, then try again.')
         if not pack.unlock_wrapped:
-            raise UnlockError('No teacher has been picked for this exam yet, so it has no codes. '
+            raise UnlockError('No teacher has been picked for this exam yet, so it has no code. '
                               'Pick one in Clarriva, then sync the hub.')
         clock = None if pack.unlocked_at else clock_problem()
         if clock and not clock_ok:
             raise UnlockError(clock[1] + ' If you have just set it, choose Open anyway.', code='clock_off')
-        if not pack.unlocked_at:          # once open, the codes still let the exam teacher back in, any time
+        if not pack.unlocked_at:          # once open, the code still lets the exam teacher back in, any time
             _check_window(pack, now)
         try:
-            key = AESGCM(_kek(principal_code, officer_code, pack.unlock_salt)).decrypt(
+            key = AESGCM(_kek(code, pack.unlock_salt)).decrypt(
                 base64.b64decode(pack.unlock_nonce), base64.b64decode(pack.unlock_wrapped),
                 _aad(pack.exam_id, pack.version))
         except (InvalidTag, ValueError):
@@ -151,7 +141,7 @@ def unlock_exam(exam_id, principal_code, officer_code, now=None, clock_ok=False,
                 tries.failed = 0
                 tries.blocked_until = now + timedelta(minutes=BLOCK_MINUTES)
             tries.save(update_fields=['failed', 'blocked_until'])         # kept: the error is raised outside
-            wrong = UnlockError('The codes are wrong. Check both codes and try again.')
+            wrong = UnlockError('The code is wrong. Check it and try again.')
         else:
             wrong = None
     if wrong:
@@ -174,12 +164,11 @@ def unlock_exam(exam_id, principal_code, officer_code, now=None, clock_ok=False,
         import_pack(body)
         pack.unlocked_at = now
         pack.save(update_fields=['unlocked_at'])
-        HubUnlockLog.objects.create(exam_id=pack.exam_id, version=pack.version,
-                                    principal_name=pack.principal_name, officer_name=pack.officer_name)
+        HubUnlockLog.objects.create(exam_id=pack.exam_id, version=pack.version, principal_name='',
+                                    officer_name=pack.officer_name)
     if clock:
         record('clock_override', exam_id=pack.exam_id, skew_seconds=clock[0])
-    record('exam_opened', exam_id=pack.exam_id, version=pack.version, principal=pack.principal_name,
-           teacher=pack.officer_name)
+    record('exam_opened', exam_id=pack.exam_id, version=pack.version, teacher=pack.officer_name)
     return pack
 
 
