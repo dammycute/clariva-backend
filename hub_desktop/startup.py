@@ -179,6 +179,7 @@ class ServerThread(threading.Thread):
 
 def run_hub_server(port):
     """Start the real hub (same code as `manage.py hub_serve`). Blocks until the server stops."""
+    os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'config.settings')     # manage.py does this; we are not manage.py
     import django
     from django.core.management import call_command
     django.setup()
