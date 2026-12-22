@@ -137,7 +137,9 @@ class SyncNowTest(ResultsBase):
             sleeps.append(seconds)
             if len(sleeps) > 2:
                 raise KeyboardInterrupt          # stop the endless loop after two tries
-        with mock.patch('apps.hub.agent.time.sleep', side_effect=fake_sleep):
+        # The loop closes old database connections, which on Postgres would close the test's own.
+        with mock.patch('apps.hub.agent.time.sleep', side_effect=fake_sleep), \
+                mock.patch('apps.hub.agent.close_old_connections'):
             with self.assertRaises(KeyboardInterrupt):
                 agent._loop()
         self.assertEqual(sleeps, [agent.AUTO_EVERY_SECONDS] * 3)
