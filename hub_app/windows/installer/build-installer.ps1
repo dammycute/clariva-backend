@@ -12,7 +12,10 @@ param(
     [string]$PythonVersion = '3.12.10',
     [string]$PythonMd5 = 'fe8ef205f2e9c3ba44d0cf9954e1abd3',     # python.org, Python 3.12.10, embed-amd64.zip
     [string]$CloudUrl = '',
-    [string]$Iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+    [string]$Iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe",
+    # Microsoft's small WebView2 installer (the app window's engine). Needed only on a laptop that lacks it.
+    # Put MicrosoftEdgeWebview2Setup.exe in the build folder, or let this script fetch it from Microsoft.
+    [switch]$SkipWebView2
 )
 $ErrorActionPreference = 'Stop'
 $Here = $PSScriptRoot
@@ -20,6 +23,10 @@ $Backend = (Resolve-Path (Join-Path $Here '..\..\..')).Path
 $Web = Join-Path (Split-Path -Parent $Backend) 'web'
 $Build = Join-Path $Here 'build'
 $Stage = Join-Path $Build 'stage'                     # becomes {app} on the school laptop
+if (-not (Test-Path $Iscc)) {
+    $perUser = Join-Path $env:LOCALAPPDATA 'Programs\Inno Setup 6\ISCC.exe'           # Inno's per-user install
+    if (Test-Path $perUser) { $Iscc = $perUser }
+}
 if (-not (Test-Path $Iscc)) { throw "Inno Setup was not found at $Iscc." }
 
 Remove-Item -Recurse -Force $Stage -ErrorAction SilentlyContinue
@@ -57,6 +64,31 @@ robocopy $Backend $App /E /NFL /NDL /NJH /NJS /NP `
         count_subjects.py seed_locations.sql Dockerfile vercel.json | Out-Null
 if ($LASTEXITCODE -ge 8) { throw 'Copying the code failed.' }
 if ($CloudUrl) { "HUB_CLOUD_URL=$CloudUrl" | Set-Content -Encoding ascii (Join-Path $App 'hub_app\windows\hub-defaults.env') }
+
+# 3b. "Clarriva Hub.exe": the small launcher with the Clarriva icon, built with the .NET compiler that ships with
+#     Windows (no SDK needed). It starts the app with the window-less pythonw.exe.
+$Csc = Join-Path $env:WINDIR 'Microsoft.NET\Framework64\v4.0.30319\csc.exe'
+if (-not (Test-Path $Csc)) { throw 'The Windows .NET compiler (csc.exe) was not found.' }
+& $Csc /nologo /target:winexe /optimize "/out:$(Join-Path $Stage 'Clarriva Hub.exe')" `
+    "/win32icon:$(Join-Path $Backend 'hub_desktop\assets\clarriva.ico')" /reference:System.Windows.Forms.dll `
+    (Join-Path $Backend 'hub_desktop\launcher\Launcher.cs')
+if ($LASTEXITCODE) { throw 'Building Clarriva Hub.exe failed.' }
+
+# 3c. WebView2 (the window's engine; already on every Windows 11 and almost every Windows 10). The installer runs
+#     Microsoft's small installer only on a laptop that lacks it, inside its one administrator step.
+$Redist = Join-Path $Stage 'redist'
+New-Item -ItemType Directory -Force -Path $Redist | Out-Null
+$wv2 = Join-Path $Build 'MicrosoftEdgeWebview2Setup.exe'
+if (-not $SkipWebView2) {
+    if (-not (Test-Path $wv2)) {
+        Invoke-WebRequest -UseBasicParsing 'https://go.microsoft.com/fwlink/p/?LinkId=2124703' -OutFile $wv2
+    }
+    $sig = Get-AuthenticodeSignature $wv2
+    if ($sig.Status -ne 'Valid' -or $sig.SignerCertificate.Subject -notmatch 'Microsoft Corporation') {
+        Remove-Item $wv2 -Force; throw 'The WebView2 installer is not signed by Microsoft. Not used.'
+    }
+    Copy-Item $wv2 $Redist
+} else { Write-Warning 'Building WITHOUT the WebView2 installer: a laptop that lacks WebView2 will not get it.' }
 
 # 4. The hub's pages.
 Push-Location $Web
