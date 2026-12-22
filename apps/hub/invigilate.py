@@ -108,11 +108,13 @@ def free_device(exam_id, student_id) -> bool:
 
 
 def give_new_pin(exam_id, student_id):
-    """A new PIN for a student of this exam who lost their slip, made on the hub so it works with no internet.
+    """A new PIN for a student of this exam who forgot their password or lost their slip, made on the hub so it works with no internet.
     It replaces the lost one on every exam that used it (the whole term). The old PIN stops working; the student's attempt and answers are kept. Returns the PIN (shown once), or None
     when the student is not in this exam. Clarriva sees it in the hub's record."""
     from apps.accounts.hashing import hash_generated
+    from apps.exams.models import Exam
     from .chain import record
+    from .local import no_pin_key
     from .models import HubPin, HubPinReplaced
     from .pins import new_pin
 
@@ -122,7 +124,13 @@ def give_new_pin(exam_id, student_id):
     pin = new_pin()
     lost, hashed = row.pin_hash, hash_generated(pin)
     with transaction.atomic():
-        HubPin.objects.filter(student_id=row.student_id, pin_hash=lost).update(pin_hash=hashed)
+        rows = HubPin.objects.filter(student_id=row.student_id, pin_hash=lost)
+        if not lost:                      # they never had a PIN: it covers this term's exams only
+            exam = Exam.objects.get(pk=exam_id)
+            same_term = Exam.objects.filter(term=exam.term, academic_year=exam.academic_year)
+            rows = rows.filter(exam_id__in=list(same_term.values_list('pk', flat=True)))
+            lost = no_pin_key({'term': exam.term, 'academic_year': exam.academic_year})
+        rows.update(pin_hash=hashed)
         HubPinReplaced.objects.filter(student_id=row.student_id, new_hash=lost).update(new_hash=hashed)
         HubPinReplaced.objects.update_or_create(student_id=row.student_id, old_hash=lost,
                                                 defaults={'new_hash': hashed})

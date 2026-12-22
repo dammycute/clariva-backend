@@ -9,7 +9,7 @@ from rest_framework.test import APIClient
 from apps.exams.models import Exam
 from apps.students.models import StudentProfile
 
-from .local import import_roster, pin_sign_in
+from .local import import_roster, hub_sign_in
 from .models import HubIdentity, HubPack, HubPin, OfflineBatch, TermPin
 from .packs import build_manifest, exams_for_hub
 from .pins import is_offline
@@ -149,14 +149,9 @@ class HubSignInTest(PackBase):
         self.assertEqual(wrong_pin.status_code, 400)
         self.assertEqual(wrong_pin.data, wrong_number.data)
 
-    def test_the_normal_password_does_not_work_on_the_hub(self):
-        self.stu.set_password('pass1234')
-        self.stu.save()
-        self.assertEqual(self.login('Q001', 'pass1234').status_code, 400)
-
     def test_no_sign_in_after_the_exam_is_over(self):
         HubPack.objects.update(end_time=timezone.now() - timedelta(minutes=1))
-        self.assertIsNone(pin_sign_in('Q001', self.pin))
+        self.assertIsNone(hub_sign_in('Q001', self.pin))
 
     def test_no_sign_in_before_the_pack_is_opened(self):
         HubPin.objects.all().delete()
@@ -165,6 +160,8 @@ class HubSignInTest(PackBase):
     def test_import_keeps_cloud_ids_and_drops_removed_pins(self):
         self.assertTrue(StudentProfile.objects.filter(user_id=self.stu.pk, admission_no='Q001').exists())
         TermPin.objects.all().delete()
+        self.stu.set_unusable_password()
+        self.stu.save()
         import_roster(build_manifest(self.exam))
         self.assertFalse(HubPin.objects.exists())
 

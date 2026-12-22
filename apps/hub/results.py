@@ -1,7 +1,7 @@
 """Cloud side: take the attempts a hub sends, mark them and keep them like online attempts.
 
-Each attempt is checked on its own: this hub's school, an exam sat on the hub, a student who was given a slip
-for it, the exam's own questions. Clarriva marks it with its current answer keys (the hub has none), keeps the
+Each attempt is checked on its own: this hub's school, an exam sat on the hub, a student who was expected
+to sit it, the exam's own questions. Clarriva marks it with its current answer keys (the hub has none), keeps the
 hub's times and flags, and writes the report-card part when the exam's results are released, exactly as for an
 online attempt.
 
@@ -35,10 +35,17 @@ def _refuse(reason):
     return 'refused', reason
 
 
-def has_slip(exam, student_id) -> bool:
-    """The student was given a login for this exam: this term's, or an old one-exam slip."""
-    return (term_pins(exam).filter(student_id=student_id).exists()
-            or ExamPin.objects.filter(exam=exam, student_id=student_id).exists())
+def was_expected(exam, student_id) -> bool:
+    """This student could have sat this exam on a hub: they were given a login slip, or they are one of its
+    students (who sign in with their own password)."""
+    from apps.accounts.models import User
+    from apps.exams.cbt import student_may_sit
+    if (term_pins(exam).filter(student_id=student_id).exists()
+            or ExamPin.objects.filter(exam=exam, student_id=student_id).exists()):
+        return True
+    student = (User.objects.filter(pk=student_id, school_id=exam.school_id, role='student')
+               .select_related('student_profile').first())
+    return bool(student and getattr(student, 'student_profile', None) and student_may_sit(exam, student))
 
 
 def receive_one(hub_school_id, hub, record, via='sync'):
@@ -69,8 +76,8 @@ def receive_one(hub_school_id, hub, record, via='sync'):
     exam = Exam.objects.filter(pk=exam_id, school_id=hub_school_id).select_related('school', 'subject').first()
     if exam is None:
         return _refuse('This exam is not one of this school’s exams.')
-    if not has_slip(exam, student_id):
-        return _refuse('This student was not given a slip for this exam.')
+    if not was_expected(exam, student_id):
+        return _refuse('This student is not on the list for this exam.')
     if ExamSession.objects.filter(exam=exam, student_id=student_id).exclude(pk=session_id).exists():
         HubResult.objects.create(session_id=session_id, hub=hub, school_id=hub_school_id, exam=exam,
                                  student_id=student_id, content_hash=record['content_hash'], via=via,

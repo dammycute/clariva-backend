@@ -216,12 +216,12 @@ class StudentLoginView(generics.GenericAPIView):
             return Response({'detail': 'Password is required'}, status=status.HTTP_400_BAD_REQUEST)
         hub_exam = None
         if getattr(settings, 'HUB_MODE', False):
-            # On the school's exam hub a student signs in with the admission number and the PIN on their
-            # exam slip. The PIN opens that one exam only.
-            from apps.hub.local import pin_sign_in
-            found = pin_sign_in(student_id, password)
+            # On the school's exam hub a student signs in with the admission number and their password, or the
+            # backup PIN from a slip. The sign-in opens one exam only.
+            from apps.hub.local import hub_sign_in
+            found = hub_sign_in(student_id, password)
             if found is None:
-                return Response({'detail': 'Wrong admission number or exam PIN.'}, status=status.HTTP_400_BAD_REQUEST)
+                return Response({'detail': 'Wrong admission number or password.'}, status=status.HTTP_400_BAD_REQUEST)
             user, hub_exam = found
         else:
             # A school keeps its own admission numbers, so two schools can share one. The school (its

@@ -127,11 +127,13 @@ class HubUnlockLog(models.Model):
 
 
 class HubPin(models.Model):
-    """Hub side: who may sign in for an exam on this laptop, by admission number and PIN. Filled when the pack is
-    opened at unlock time, so before that no PIN check is possible at all."""
+    """Hub side: who may sign in for an exam on this laptop, by admission number with their password or a hub PIN.
+    Filled when the pack is opened at unlock time, so before that no check is possible at all."""
     exam_id = models.UUIDField()
     student_id = models.UUIDField()
-    pin_hash = models.CharField(max_length=128)
+    pin_hash = models.CharField(max_length=128, blank=True, default='')          # '' = no PIN was made
+    # A copy of Clarriva's one-way hash of the student's password, never the password. Wiped after the exam.
+    password_hash = models.CharField(max_length=128, blank=True, default='')
 
     class Meta:
         unique_together = (('exam_id', 'student_id'),)

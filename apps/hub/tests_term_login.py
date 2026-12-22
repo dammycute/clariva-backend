@@ -8,7 +8,7 @@ from django.utils import timezone
 from apps.exams.models import Exam, ExamSession, Question
 
 from .invigilate import give_new_pin
-from .local import import_pack, pin_sign_in
+from .local import import_pack, hub_sign_in
 from .models import ExamPin, HubPin, HubUnlockLog, TermPin
 from .packs import build_manifest
 from .tests_packs import PackBase
@@ -96,7 +96,7 @@ class TermSignInTest(TwoExamsMixin, OpenExamBase):
         import_pack({**build_manifest(self.maths), 'pictures': {}})
 
     def signed_into(self, pin=None):
-        found = pin_sign_in('Q001', pin or self.pin)
+        found = hub_sign_in('Q001', pin or self.pin)
         return found and found[1]
 
     def submit(self, exam_id):
@@ -132,16 +132,12 @@ class TermSignInTest(TwoExamsMixin, OpenExamBase):
         newer = give_new_pin(self.exam_id, self.stu.pk)
         import_pack({**build_manifest(self.maths), 'pictures': {}})
         self.assertTrue(check_password(newer, HubPin.objects.get(exam_id=self.maths.id).pin_hash))
-        self.assertIsNone(pin_sign_in('Q001', self.pin) if self.pin not in (new, newer) else None)
+        self.assertIsNone(hub_sign_in('Q001', self.pin) if self.pin not in (new, newer) else None)
 
 
 class OldSlipsTest(PackBase):
 
     def test_results_of_an_exam_sat_with_an_old_per_exam_slip_are_still_taken(self):
-        from .results import has_slip
-        self.assertFalse(has_slip(self.exam, self.stu.pk))
-        ExamPin.objects.create(school=self.school, exam=self.exam, student=self.stu, pin_hash='x')
-        self.assertTrue(has_slip(self.exam, self.stu.pk))
-        ExamPin.objects.all().delete()
-        TermPin.objects.create(school=self.school, term='', academic_year='', student=self.stu, pin_hash='x')
-        self.assertTrue(has_slip(self.exam, self.stu.pk))
+        from .results import was_expected
+        ExamPin.objects.create(school=self.school, exam=self.exam, student=self.not_in_class, pin_hash='x')
+        self.assertTrue(was_expected(self.exam, self.not_in_class.pk))

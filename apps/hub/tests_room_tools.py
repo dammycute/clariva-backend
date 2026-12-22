@@ -294,7 +294,7 @@ class HealthPageTest(OpenExamBase):
                                              started_at=timezone.now(), submitted_at=timezone.now())
         self.assertEqual(self.items()['results']['level'], 'amber')
         HubResultSent.objects.create(session_id=session.pk, content_hash=attempt_record(session)['content_hash'],
-                                     refused='This student was not given a slip for this exam.')
+                                     refused='This student is not on the list for this exam.')
         item = self.items()['results']
         self.assertEqual(item['level'], 'red')
         self.assertIn('attention', item['value'].lower())

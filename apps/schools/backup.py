@@ -192,7 +192,7 @@ LEFT_OUT = {
     'hub.HubPack': 'Locked exam packs kept on a hub laptop. Copies of exams, rebuilt by syncing.',
     'hub.OfflineBatch': 'Which exam batches are sat on the hub. A setting for the hub, chosen again in Settings.',
     'hub.ExamPin': 'Exam PINs for the hub. Secrets; they are never exported.',
-    'hub.HubPin': 'Exam PINs kept on a hub laptop. Secrets; they are never exported.',
+    'hub.HubPin': 'PIN and password hashes kept on a hub laptop. Secrets; they are never exported.',
     'hub.TermPin': 'Students\u2019 hub PINs for a term. Secrets; they are never exported.',
     'hub.HubPinReplaced': 'New PINs given on a hub laptop for lost slips. Secrets; they are never exported.',
     'hub.ExamUnlockCodes': 'The code that opens an exam on the hub. A secret; never exported.',

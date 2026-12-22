@@ -75,7 +75,9 @@ def _students(exam):
         rows.append({'id': str(user.pk), 'first_name': user.first_name, 'last_name': user.last_name,
                      'admission_no': profile.admission_no or '',
                      'class': profile.class_group.name if profile.class_group else '',
-                     # The hub checks PINs with this; a student with no PIN yet cannot sign in on the hub.
+                     # The hub checks sign-ins with these: the student's password hash (never the password), and the
+                     # backup PIN if one was made. A changed password makes a new pack version.
+                     'password_hash': user.password if user.has_usable_password() else '',
                      'pin_hash': pins.get(user.pk, '')})
     return rows
 

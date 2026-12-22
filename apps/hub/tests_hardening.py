@@ -24,7 +24,7 @@ from .tests_usbfile import UsbFileBase
 
 LAPTOP = {'REMOTE_ADDR': '127.0.0.1'}
 PHONE = {'REMOTE_ADDR': '192.168.0.77'}
-NO_SLIP = 'This student was not given a slip for this exam.'
+NO_SLIP = 'This student is not on the list for this exam.'
 
 
 @override_settings(HUB_MODE=True)
