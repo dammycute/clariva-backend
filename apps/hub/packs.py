@@ -30,7 +30,7 @@ from .unlock import unlock_listing, wrap_key
 
 FORMAT = 1
 # The hub engine version a pack needs. Raise it when a pack uses something older hubs cannot run.
-ENGINE_VERSION = 1
+ENGINE_VERSION = 2          # 2: opened with the exam teacher's code alone; one PIN per term
 PICTURE_MAX_BYTES = 5 * 1024 * 1024
 PICTURE_TIMEOUT = 20
 
@@ -67,8 +67,8 @@ def eligible_students(exam):
 
 
 def _students(exam):
-    from .models import ExamPin
-    pins = dict(ExamPin.objects.filter(exam=exam).values_list('student_id', 'pin_hash'))
+    from .pins import term_pins
+    pins = dict(term_pins(exam).values_list('student_id', 'pin_hash'))
     rows = []
     for user in eligible_students(exam):
         profile = user.student_profile
@@ -103,7 +103,7 @@ def build_manifest(exam):
         },
         'questions': questions,
         'students': _students(exam),
-        # Who holds the two codes, and the salt that changes with them; so new codes make a new version.
+        # Who holds the code, and the salt that changes with it; so a new code makes a new version.
         'unlock': unlock_listing(exam),
     }
 
@@ -184,7 +184,7 @@ def locked_pack(pack, manifest):
         'min_engine': manifest['min_engine'], 'title': exam['title'], 'duration_mins': exam['duration_mins'],
         'start_time': exam['start_time'], 'end_time': exam['end_time'],
         'nonce': base64.b64encode(nonce).decode(), 'ciphertext': base64.b64encode(sealed).decode(),
-        # The pack key, locked with the principal's and the exam teacher's codes. None until a teacher is picked.
+        # The pack key, locked with the exam teacher's code. None until a teacher is picked.
         'unlock': wrap_key(pack, pack.exam),
     }
 
@@ -195,7 +195,7 @@ def open_pack(key_b64, exam_id, version, nonce_b64, ciphertext_b64):
         plain = AESGCM(base64.b64decode(key_b64)).decrypt(
             base64.b64decode(nonce_b64), base64.b64decode(ciphertext_b64), _aad(exam_id, version))
     except (InvalidTag, ValueError):
-        raise PackError('This exam pack cannot be opened: the codes are wrong or the file was changed.')
+        raise PackError('This exam pack cannot be opened: the code is wrong or the file was changed.')
     return json.loads(gzip.decompress(plain))
 
 

@@ -137,9 +137,9 @@ class RefusedResultsTest(RealWireBase):
                                duration_mins=30, nonce='n', ciphertext='c', unlocked_at=timezone.now())
 
     def test_a_result_the_cloud_refused_for_now_is_still_waiting_and_is_sent_again(self):
-        from apps.hub.models import ExamPin
+        from apps.hub.models import TermPin
         session = self.finished()
-        pins = ExamPin.objects.filter(exam=self.exam, student=self.stu)
+        pins = TermPin.objects.filter(student=self.stu)
         saved = list(pins.values())
         pins.delete()                                   # Clarriva has no slip for this student yet
         report = send_results()
@@ -148,7 +148,7 @@ class RefusedResultsTest(RealWireBase):
         self.assertEqual(HubResultSent.objects.get(session_id=session.pk).refused, 'This student was not given a slip for this exam.')
         self.assertIsNone(HubResultSent.objects.get(session_id=session.pk).handled_at)      # kept to show it, not settled
         for row in saved:                               # the school fixes it on Clarriva (a slip is made)
-            ExamPin.objects.create(**{k: v for k, v in row.items() if k != 'id'})
+            TermPin.objects.create(**{k: v for k, v in row.items() if k != 'id'})
         again = send_results()                          # (the test hub and cloud share one database, so Clarriva
         self.assertEqual(again.refused, [])             # may answer "already there" instead of "saved")
         self.assertEqual(again.sent + again.already_there, 1)

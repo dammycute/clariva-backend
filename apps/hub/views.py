@@ -25,12 +25,12 @@ from apps.permissions import RoleWritePermission
 from rest_framework.exceptions import NotFound
 from rest_framework.permissions import IsAuthenticated
 
-from .models import ExamPin, ExamUnlockCodes, OfflineBatch
-from .unlock import principal_holders, set_officer
+from .models import ExamUnlockCodes, OfflineBatch
+from .unlock import set_officer
 from .usbfile import FileError, open_file, results_key
 from .packs import (PackError, current_pack, eligible_students, exams_for_hub, locked_pack,
                     school_may_download)
-from .pins import is_offline, make_pins
+from .pins import is_offline, make_pins, term_of, term_pins
 from .signing import PAIRING_HOURS, code_hash, new_pairing_code, valid_public_key
 
 BAD_CODE = 'That pairing code is not valid or has expired. Make a new one on the school dashboard.'
@@ -165,14 +165,16 @@ class OfflineBatchViewSet(SchoolFilterMixin, mixins.ListModelMixin, mixins.Creat
         return instance
 
 
-OPEN_ON_HUB = ('This exam is already open on the hub, so new slips printed here would not reach it. For a lost '
-               'slip, the exam teacher gives a new PIN on the hub\'s invigilator screen.')
+OPEN_ON_HUB = ('An exam of this term is already open on the hub, so new slips printed here would not reach it. For a '
+               'lost slip, the exam teacher gives a new PIN on the hub\'s invigilator screen.')
 
 
-def open_on_hub(exam) -> bool:
-    """A hub has reported this exam opened (its record reached Clarriva)."""
+def term_open_on_hub(exam) -> bool:
+    """A hub has reported opening an exam of this term (its record reached Clarriva), so a PIN may be in use there."""
     from .models import HubLogReceived
-    return HubLogReceived.objects.filter(exam_id=exam.pk, kind='exam_opened', hub__school_id=exam.school_id).exists()
+    term, year = term_of(exam)
+    ids = [e.pk for e in Exam.objects.filter(school_id=exam.school_id) if term_of(e) == (term, year)]
+    return HubLogReceived.objects.filter(exam_id__in=ids, kind='exam_opened', hub__school_id=exam.school_id).exists()
 
 
 class ExamSlipsView(APIView):
@@ -196,20 +198,22 @@ class ExamSlipsView(APIView):
     def get(self, request, exam_id):
         exam = self._exam(request, exam_id)
         students = eligible_students(exam)
-        have = set(ExamPin.objects.filter(exam=exam).values_list('student_id', flat=True))
+        have = set(term_pins(exam).values_list('student_id', flat=True))
         return Response({'offline': is_offline(exam), 'students': len(students),
-                         'with_pin': sum(1 for s in students if s.pk in have), 'open_on_hub': open_on_hub(exam)})
+                         'with_pin': sum(1 for s in students if s.pk in have), 'open_on_hub': term_open_on_hub(exam)})
 
     def post(self, request, exam_id):
         exam = self._exam(request, exam_id)
         if not is_offline(exam):
             return Response({'detail': "This exam is not in an offline batch. Take its batch offline first."},
                             status=status.HTTP_400_BAD_REQUEST)
-        if request.data.get('replace') and open_on_hub(exam):
+        if request.data.get('replace') and term_open_on_hub(exam):
             return Response({'detail': OPEN_ON_HUB}, status=status.HTTP_409_CONFLICT)
         made = make_pins(exam, eligible_students(exam), replace=bool(request.data.get('replace')))
         when = exam.start_time.isoformat() if exam.start_time else None
-        return Response({'exam': exam.title, 'starts': when, 'school_code': request.user.school.subdomain, 'slips': [
+        term, year = term_of(exam)
+        return Response({'exam': exam.title, 'starts': when, 'term': term, 'academic_year': year,
+                         'school_code': request.user.school.subdomain, 'slips': [
             {'name': s.get_full_name() or s.username, 'admission_no': s.student_profile.admission_no or '',
              'class': s.student_profile.class_group.name if s.student_profile.class_group else '', 'pin': pin}
             for s, pin in made]})
@@ -266,7 +270,7 @@ class ExamReopenView(APIView):
 
 
 class ExamOfficerView(APIView):
-    """The teacher who holds an offline exam's second code (the principal holds the first).
+    """The teacher who holds an offline exam's unlock code.
 
     GET: who it is. PUT {officer: user id}: pick a teacher of the school. Picking someone new gives them a new code
     and the old one stops working at the hub's next sync.
@@ -286,8 +290,7 @@ class ExamOfficerView(APIView):
         officer = codes.officer if codes else None
         return Response({'offline': is_offline(exam),
                          'officer': {'id': str(officer.pk), 'name': officer.get_full_name() or officer.username}
-                         if officer else None,
-                         'principals': [u.get_full_name() or u.username for u in principal_holders(exam.school)]})
+                         if officer else None})
 
     def get(self, request, exam_id):
         return self._reply(self._exam(request, exam_id))
@@ -315,27 +318,18 @@ def _uuid(value) -> bool:
 
 
 class MyUnlockCodesView(APIView):
-    """The unlock codes this person holds: as the principal (or the admin of a school with no principal), or as
-    the teacher picked for an exam. Only for exams that a hub still holds (published, not over)."""
+    """The unlock codes this person holds as the teacher picked for an exam. Only for exams that a hub still holds
+    (published, not over)."""
     permission_classes = (IsAuthenticated,)
 
     def get(self, request):
         user = request.user
-        if not user.school_id or user.role not in ('principal', 'school_admin', 'teacher'):
+        if not user.school_id or user.role != 'teacher':
             return Response({'codes': []})
-        school = user.school
-        holds_principal = user.role != 'teacher' and any(u.pk == user.pk for u in principal_holders(school))
-        rows = []
-        for exam in exams_for_hub(school).select_related('hub_codes', 'hub_codes__officer'):
-            codes = getattr(exam, 'hub_codes', None)
-            if codes is None or codes.officer is None:
-                continue
-            base = {'exam_id': str(exam.id), 'title': exam.title,
-                    'start_time': exam.start_time.isoformat() if exam.start_time else None}
-            if holds_principal:
-                rows.append({**base, 'as': 'principal', 'code': codes.principal_code})
-            if codes.officer_id == user.pk:
-                rows.append({**base, 'as': 'exam teacher', 'code': codes.officer_code})
+        rows = [{'exam_id': str(exam.id), 'title': exam.title,
+                 'start_time': exam.start_time.isoformat() if exam.start_time else None,
+                 'as': 'exam teacher', 'code': exam.hub_codes.officer_code}
+                for exam in exams_for_hub(user.school).filter(hub_codes__officer=user).select_related('hub_codes')]
         return Response({'codes': rows})
 
 

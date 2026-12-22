@@ -82,7 +82,7 @@ def sync_packs() -> SyncReport:
             'unlock_salt': (data.get('unlock') or {}).get('salt', ''),
             'unlock_nonce': (data.get('unlock') or {}).get('nonce', ''),
             'unlock_wrapped': (data.get('unlock') or {}).get('wrapped', ''),
-            'principal_name': (data.get('unlock') or {}).get('principal_name', ''),
+            'principal_name': '',
             'officer_name': (data.get('unlock') or {}).get('officer_name', ''),
             'reopened': info.get('reopened') if isinstance(info.get('reopened'), int) else 0,
         })

@@ -5,11 +5,14 @@ opened at unlock time (milestone 4). Until then nobody can sign in on the hub fo
 
 Local accounts keep the cloud's ids, so answers sent back at sync belong to the right students.
 """
+from datetime import timedelta
+
 from django.contrib.auth.hashers import check_password
 from django.db import transaction
 from django.utils import timezone
 
-from .models import HubIdentity, HubPack, HubPin
+from .models import HubIdentity, HubPack, HubPin, HubPinReplaced
+from .unlock import EARLY_MINUTES
 
 
 @transaction.atomic
@@ -41,8 +44,9 @@ def import_roster(body):
             'school': school, 'admission_no': row['admission_no'] or None, 'class_group': cls,
             'student_status': 'active'})
         if row.get('pin_hash'):
-            HubPin.objects.update_or_create(exam_id=exam_id, student_id=user.pk,
-                                            defaults={'pin_hash': row['pin_hash']})
+            replaced = HubPinReplaced.objects.filter(student_id=user.pk, old_hash=row['pin_hash']).first()
+            HubPin.objects.update_or_create(exam_id=exam_id, student_id=user.pk, defaults={
+                'pin_hash': replaced.new_hash if replaced else row['pin_hash']})
             keep.append(user.pk)
     HubPin.objects.filter(exam_id=exam_id).exclude(student_id__in=keep).delete()
     return len(keep)
@@ -103,25 +107,51 @@ def _dummy_hash():
     return _DUMMY[0]
 
 
-def pin_sign_in(admission_no: str, pin: str):
-    """(student, exam_id) for a right admission number and PIN of an exam that is not over, else None.
+def _which_exam(student, exam_ids):
+    """The exam a term PIN opens right now: one being written; else, of those not handed in or closed, the one that
+    started last; else the next to start; else (everything done) the last one handed in."""
+    from apps.exams.models import Exam, ExamSession
+    now = timezone.now()
+    sessions = {str(s.exam_id): s for s in ExamSession.objects.filter(student_id=student.pk, exam_id__in=exam_ids)}
+    for exam_id, session in sessions.items():
+        if session.status == 'active' and not session.submitted_at:
+            return exam_id
+    exams = {str(e.pk): e for e in Exam.objects.filter(pk__in=exam_ids)}
+    todo = [i for i in exam_ids
+            if not (sessions.get(i) and sessions[i].submitted_at) and not (i in exams and exams[i].status == 'closed')]
+    if not todo:
+        done = sorted((s.submitted_at, i) for i, s in sessions.items() if s.submitted_at)
+        return done[-1][1] if done else exam_ids[0]
 
-    Every check costs the same whether the number exists or not, so the answer never shows which was wrong.
+    def start(exam_id):
+        return exams[exam_id].start_time if exam_id in exams else None
+    begun = [i for i in todo if not start(i) or start(i) <= now + timedelta(minutes=EARLY_MINUTES)]
+    if begun:
+        return max(begun, key=lambda i: start(i).timestamp() if start(i) else 0)
+    return min(todo, key=start)
+
+
+def pin_sign_in(admission_no: str, pin: str):
+    """(student, exam_id) for a right admission number and PIN with an exam that is not over, else None.
+
+    One PIN covers a term's exams, so which exam it opens is picked here. A wrong number costs one hash check, like a
+    wrong PIN, so the answer never shows which was wrong.
     """
     from apps.accounts.models import User
     admission_no, pin = (admission_no or '').strip(), (pin or '').strip()
     students = list(User.objects.filter(role='student', is_active=True,
                                         student_profile__admission_no__in=[admission_no, admission_no.upper()])[:2])
     student = students[0] if len(students) == 1 else None
-    now = timezone.now()
-    over = set(HubPack.objects.filter(end_time__lt=now).values_list('exam_id', flat=True))
-    rows = [r for r in HubPin.objects.filter(student_id=student.pk)] if student else []
-    found = None
-    for row in rows or [HubPin(pin_hash=_dummy_hash())]:        # a full hash check even when nobody matches
-        if check_password(pin, row.pin_hash) and row.exam_id not in over and student:
-            found = row.exam_id
-    if not found:
+    over = set(HubPack.objects.filter(end_time__lt=timezone.now()).values_list('exam_id', flat=True))
+    rows = list(HubPin.objects.filter(student_id=student.pk)) if student else []
+    checked = {}                                            # the same term PIN is on many rows: hash it once
+    for row in rows or [HubPin(pin_hash=_dummy_hash())]:    # a full hash check even when nobody matches
+        if row.pin_hash not in checked:
+            checked[row.pin_hash] = check_password(pin, row.pin_hash)
+    matching = [str(r.exam_id) for r in rows if checked[r.pin_hash] and r.exam_id not in over]
+    if not matching:
         return None
+    found = _which_exam(student, matching)
     from .chain import record
     record('signed_in', exam_id=found, student_id=student.pk)
-    return student, str(found)
+    return student, found

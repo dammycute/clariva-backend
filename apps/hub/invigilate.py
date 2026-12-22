@@ -1,11 +1,12 @@
 """Hub side: the invigilator screen.
 
-The exam teacher types both codes on the hub (the same two codes that open the exam). That gives the browser a
+The exam teacher types their code on the hub (the same code that opens the exam). That gives the browser a
 signed pass for that one exam, good for 12 hours. With it the screen lists who has signed in, who is writing,
 how far each student is and who has submitted (never a score), and can free a student's account from a device
 that died, so they can carry on from another one.
 """
 from django.core import signing
+from django.db import transaction
 from django.db.models import Count, Q
 from django.utils import timezone
 
@@ -31,7 +32,7 @@ def exam_list():
     return [{
         'exam_id': str(p.exam_id), 'title': p.title, 'start_time': p.start_time, 'end_time': p.end_time,
         'duration_mins': p.duration_mins, 'open': bool(p.unlocked_at), 'has_codes': bool(p.unlock_wrapped),
-        'principal': p.principal_name, 'teacher': p.officer_name,
+        'teacher': p.officer_name,
     } for p in HubPack.objects.order_by('start_time', 'title')]
 
 
@@ -83,7 +84,7 @@ def room(exam_id, now=None):
     counts = {state: sum(r['state'] == state for r in rows) for state in order}
     return {
         'exam_id': str(exam_id), 'title': pack.title, 'start_time': pack.start_time, 'end_time': pack.end_time,
-        'duration_mins': pack.duration_mins, 'principal': pack.principal_name, 'teacher': pack.officer_name,
+        'duration_mins': pack.duration_mins, 'teacher': pack.officer_name,
         'counts': counts, 'students': rows, 'now': now, 'closed': closed,
     }
 
@@ -108,18 +109,22 @@ def free_device(exam_id, student_id) -> bool:
 
 def give_new_pin(exam_id, student_id):
     """A new PIN for a student of this exam who lost their slip, made on the hub so it works with no internet.
-    The old PIN stops working; the student's attempt and answers are kept. Returns the PIN (shown once), or None
+    It replaces the lost one on every exam that used it (the whole term). The old PIN stops working; the student's attempt and answers are kept. Returns the PIN (shown once), or None
     when the student is not in this exam. Clarriva sees it in the hub's record."""
     from apps.accounts.hashing import hash_generated
     from .chain import record
-    from .models import HubPin
+    from .models import HubPin, HubPinReplaced
     from .pins import new_pin
 
     row = HubPin.objects.filter(exam_id=exam_id, student_id=student_id).first()
     if row is None:
         return None
     pin = new_pin()
-    row.pin_hash = hash_generated(pin)
-    row.save(update_fields=['pin_hash'])
+    lost, hashed = row.pin_hash, hash_generated(pin)
+    with transaction.atomic():
+        HubPin.objects.filter(student_id=row.student_id, pin_hash=lost).update(pin_hash=hashed)
+        HubPinReplaced.objects.filter(student_id=row.student_id, new_hash=lost).update(new_hash=hashed)
+        HubPinReplaced.objects.update_or_create(student_id=row.student_id, old_hash=lost,
+                                                defaults={'new_hash': hashed})
     record('new_pin', exam_id=exam_id, student_id=student_id)
     return pin

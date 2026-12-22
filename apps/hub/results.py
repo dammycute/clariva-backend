@@ -15,6 +15,7 @@ from django.utils.dateparse import parse_datetime
 from apps.exams.models import Exam, ExamAnswer, ExamSession, Question
 
 from .models import ExamPin, HubResult
+from .pins import term_pins
 
 MAX_ANSWER = 5000
 
@@ -32,6 +33,12 @@ def _when(value):
 
 def _refuse(reason):
     return 'refused', reason
+
+
+def has_slip(exam, student_id) -> bool:
+    """The student was given a login for this exam: this term's, or an old one-exam slip."""
+    return (term_pins(exam).filter(student_id=student_id).exists()
+            or ExamPin.objects.filter(exam=exam, student_id=student_id).exists())
 
 
 def receive_one(hub_school_id, hub, record, via='sync'):
@@ -62,7 +69,7 @@ def receive_one(hub_school_id, hub, record, via='sync'):
     exam = Exam.objects.filter(pk=exam_id, school_id=hub_school_id).select_related('school', 'subject').first()
     if exam is None:
         return _refuse('This exam is not one of this school’s exams.')
-    if not ExamPin.objects.filter(exam=exam, student_id=student_id).exists():
+    if not has_slip(exam, student_id):
         return _refuse('This student was not given a slip for this exam.')
     if ExamSession.objects.filter(exam=exam, student_id=student_id).exclude(pk=session_id).exists():
         HubResult.objects.create(session_id=session_id, hub=hub, school_id=hub_school_id, exam=exam,

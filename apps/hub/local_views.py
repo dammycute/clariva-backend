@@ -1,6 +1,6 @@
-"""Hub side API for the exam teacher's screens: open an exam with the two codes, then watch the room.
+"""Hub side API for the exam teacher's screens: open an exam with the exam teacher's code, then watch the room.
 
-Only served in hub mode. Nobody signs in with an account here: typing both codes is the proof, and it returns a
+Only served in hub mode. Nobody signs in with an account here: typing that code is the proof, and it returns a
 pass for that one exam (invigilate.py). The pass is sent in the request body, never in the address.
 """
 from django.conf import settings
@@ -21,7 +21,7 @@ from .roomtools import RoomToolError, close_exam, extend_time
 from .unlock import UnlockError, unlock_exam
 from .usbfile import FileError, make_file
 
-NO_PASS = 'Type both codes again to open the invigilator screen.'
+NO_PASS = 'Type your code again to open the invigilator screen.'
 
 
 class HubLocal(APIView):
@@ -53,15 +53,15 @@ class LocalExamsView(HubLocal):
 
 
 class LocalUnlockView(HubLocal):
-    """POST {principal, teacher}: open the exam (or, when open, just check the codes). Returns the pass."""
+    """POST {teacher}: open the exam (or, when open, just check the code). Returns the pass."""
     throttle_classes = (AuthAddressThrottle,)
 
     def post(self, request, exam_id):
         try:
             # The device is the connection's own address (never a forwarded-for header): wrong codes from a student's
             # phone block that phone only, not the exam teacher at the laptop.
-            pack = unlock_exam(exam_id, str(request.data.get('principal') or ''),
-                               str(request.data.get('teacher') or ''), clock_ok=request.data.get('clock_ok') is True,
+            pack = unlock_exam(exam_id, str(request.data.get('teacher') or ''),
+                               clock_ok=request.data.get('clock_ok') is True,
                                device=request.META.get('REMOTE_ADDR', ''))
         except UnlockError as exc:
             return Response({'detail': str(exc), 'code': exc.code}, status=status.HTTP_400_BAD_REQUEST)
