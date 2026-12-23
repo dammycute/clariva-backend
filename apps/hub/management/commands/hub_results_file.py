@@ -7,7 +7,7 @@ from apps.hub.usbfile import FileError, make_file
 
 class Command(BaseCommand):
     help = ('Hub laptop: save every finished attempt to one locked file for a flash drive. A school admin uploads '
-            'it in Clarriva (Settings, Exam hubs). Only Clarriva can open it.')
+            'it in Clarriva under Exam hubs. Only Clarriva can open it.')
 
     def add_arguments(self, parser):
         parser.add_argument('--folder', default='.', help='Where to save the file, such as E:\\ for a flash drive.')

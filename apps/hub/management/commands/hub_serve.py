@@ -65,7 +65,7 @@ class Command(BaseCommand):
         self.stdout.write(self.style.SUCCESS('Clarriva Hub is running. Keep this window open during exams.'))
         self.stdout.write(f'School: {me.school_name}' if me else self.style.WARNING(
             f'Not paired with a school yet. On this laptop open http://localhost:{port}/invigilator/pair/ '
-            'and type the pairing code from Clarriva (Settings, Exam hubs).'))
+            'and type the pairing code from Clarriva (under Exam hubs).'))
         found = addresses()
         if found:
             self.stdout.write('Students type one of these in their browser:')
