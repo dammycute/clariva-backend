@@ -119,7 +119,8 @@ def make_file():
     """(file name, file text, attempts) holding every finished attempt on this hub. Raises FileError."""
     from apps.exams.cbt import close_overdue_sessions
     from apps.exams.models import ExamSession
-    from .models import HubIdentity, HubPack
+    from .local import current_packs
+    from .models import HubIdentity
     from .outbox import attempt_record
 
     me = HubIdentity.objects.first()
@@ -128,7 +129,7 @@ def make_file():
     if not me.results_public_key:
         raise FileError('This hub has not received its results key yet. Sync once while online, then try again.')
     close_overdue_sessions()
-    sessions = (ExamSession.objects.filter(status='submitted', exam_id__in=HubPack.objects.values('exam_id'))
+    sessions = (ExamSession.objects.filter(status='submitted', exam_id__in=current_packs().values('exam_id'))
                 .prefetch_related('saved_answers').order_by('submitted_at'))
     records = [attempt_record(s) for s in sessions]
     now = timezone.now()

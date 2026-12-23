@@ -99,7 +99,7 @@ def sync_all() -> dict:
 def status() -> dict:
     """What the invigilator screen shows about syncing."""
     from apps.exams.models import ExamSession
-    from .models import HubPack
+    from .local import current_packs
     from .outbox import needing_attention, outbox
 
     me, row = identity(), state()
@@ -115,7 +115,7 @@ def status() -> dict:
         'results_waiting': len(waiting),
         'needs_attention': attention, 'needs_attention_count': len(attention),
         'still_writing': ExamSession.objects.filter(status='active').count(),
-        'exams_on_hub': HubPack.objects.count(), 'syncing': _lock.locked(),
+        'exams_on_hub': current_packs().count(), 'syncing': _lock.locked(),
         'auto_every_seconds': AUTO_EVERY_SECONDS, 'auto_on': _auto['on'],
     }
 

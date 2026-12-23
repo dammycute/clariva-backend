@@ -82,12 +82,12 @@ def health(now=None) -> dict:
     from apps.exams.models import ExamSession
 
     from .agent import status
-    from .models import HubPack
+    from .local import current_packs
 
     now = now or timezone.now()
     s = status()
     paired = s['paired']
-    packs, opened = HubPack.objects.count(), HubPack.objects.filter(unlocked_at__isnull=False).count()
+    packs, opened = current_packs().count(), current_packs().filter(unlocked_at__isnull=False).count()
     name = settings.DATABASES['default'].get('NAME')
     writing = ExamSession.objects.filter(status='active').values('student_id').distinct().count()
     items = [

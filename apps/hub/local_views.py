@@ -36,13 +36,13 @@ class HubLocal(APIView):
 
     def exam_from_pass(self, request, exam_id):
         """The exam the request's pass is for, if it is this one."""
-        from .models import HubPack
+        from .local import current_packs
         found = pass_exam(request.data.get('pass'))
         if not found or found != str(exam_id):
             return None
         # A pass outlives nothing: the exam must still be on this hub and open (a pass kept by the browser from
         # another hub, or from before the hub was reset, is asked for again instead of failing).
-        return found if HubPack.objects.filter(exam_id=exam_id, unlocked_at__isnull=False).exists() else None
+        return found if current_packs().filter(exam_id=exam_id, unlocked_at__isnull=False).exists() else None
 
 
 class LocalExamsView(HubLocal):

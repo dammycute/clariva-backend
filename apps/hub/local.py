@@ -24,6 +24,18 @@ def no_pin_key(exam) -> str:
     return f'none:{exam.get("term") or ""}:{exam.get("academic_year") or ""}'
 
 
+def current_packs():
+    """The packs of the school this laptop is paired with. A laptop unpaired from one school and paired with another
+    keeps the first school's opened exams and results on disk, but must not show them or send them to the new one."""
+    from apps.exams.models import Exam
+
+    me = HubIdentity.objects.first()
+    if me is None:
+        return HubPack.objects.all()
+    # An unopened pack has no Exam row yet; the next sync removes it if the new school does not list it.
+    return HubPack.objects.exclude(exam_id__in=Exam.objects.exclude(school_id=me.school_id).values('pk'))
+
+
 def purge_old_logins():
     """Wipe the password copies of exams that are over or no longer on this hub, and the locked packs of exams
     that are over (they hold the same hashes)."""
@@ -169,8 +181,12 @@ def hub_sign_in(admission_no: str, secret: str):
     if is_pin:
         secret = secret.strip()
     purge_old_logins()
-    students = list(User.objects.filter(role='student', is_active=True,
-                                        student_profile__admission_no__in=[admission_no, admission_no.upper()])[:2])
+    found = User.objects.filter(role='student', is_active=True,
+                                student_profile__admission_no__in=[admission_no, admission_no.upper()])
+    me = HubIdentity.objects.first()
+    if me:                          # two schools on one laptop may use the same admission number
+        found = found.filter(school_id=me.school_id)
+    students = list(found[:2])
     student = students[0] if len(students) == 1 else None
     over = set(HubPack.objects.filter(end_time__lt=timezone.now()).values_list('exam_id', flat=True))
     rows = list(HubPin.objects.filter(student_id=student.pk)) if student else []
