@@ -6,7 +6,7 @@ from pathlib import Path
 from django.conf import settings
 from django.utils import timezone
 
-APP_VERSION = '0.5'          # keep the same as AppVersion in hub_app/windows/installer/clarriva-hub.iss (a test checks)
+APP_VERSION = '0.6'          # keep the same as AppVersion in hub_app/windows/installer/clarriva-hub.iss (a test checks)
 SYNC_FRESH_MINUTES = 120
 DISK_AMBER_GB = 5
 DISK_RED_GB = 1
