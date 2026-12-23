@@ -174,6 +174,13 @@ class PairPageTest(TestCase):
         self.assertEqual(res.data, {'school': 'Queens', 'hub_name': 'Lab laptop'})
         pair.assert_called_once_with('https://api.clarriva.test', 'ABCDE-FGH23')
 
+    def test_the_built_in_address_cannot_be_changed_from_the_page(self):
+        from types import SimpleNamespace
+        with mock.patch('apps.hub.client.pair', return_value=SimpleNamespace(school_name='Queens')) as pair, \
+                mock.patch('apps.hub.client.call', return_value={'hub_name': 'Lab laptop'}):
+            self.post({'code': 'ABCDE-FGH23', 'cloud': 'https://elsewhere.example.com'})
+        pair.assert_called_once_with('https://api.clarriva.test', 'ABCDE-FGH23')
+
     def test_nobody_on_the_wifi_can_pair_it(self):
         with mock.patch('apps.hub.client.pair') as pair:
             res = self.post({'code': 'ABCDE-FGH23'}, addr='192.168.1.50')
@@ -193,7 +200,8 @@ class PairPageTest(TestCase):
     def test_plain_messages_for_a_missing_code_a_bad_address_or_a_refusal(self):
         from .client import CloudError
         self.assertIn('pairing code', self.post({'code': ''}).data['detail'])
-        self.assertIn('address', self.post({'code': 'ABCDE-FGH23', 'cloud': 'api.clarriva.test'}).data['detail'])
+        with self.settings(HUB_CLOUD_URL=''):
+            self.assertIn('address', self.post({'code': 'ABCDE-FGH23', 'cloud': 'api.clarriva.test'}).data['detail'])
         with mock.patch('apps.hub.client.pair', side_effect=CloudError('This code has expired.')):
             res = self.post({'code': 'ABCDE-FGH23'})
         self.assertEqual((res.status_code, res.data['detail']), (400, 'This code has expired.'))

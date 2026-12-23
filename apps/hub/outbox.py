@@ -11,6 +11,7 @@ from dataclasses import dataclass, field
 from django.utils import timezone
 
 from .client import CloudError, call
+from .local import current_packs
 from .models import HubPack, HubResultSent
 from .results import FINAL_REFUSALS
 
@@ -63,7 +64,7 @@ def outbox():
     sent = {sid: digest for sid, digest, refused, handled in HubResultSent.objects.values_list(
         'session_id', 'content_hash', 'refused', 'handled_at') if _settled(refused, handled)}
     records = []
-    for session in (ExamSession.objects.filter(status='submitted', exam_id__in=HubPack.objects.values('exam_id'))
+    for session in (ExamSession.objects.filter(status='submitted', exam_id__in=current_packs().values('exam_id'))
                     .prefetch_related('saved_answers').order_by('submitted_at')):
         record = attempt_record(session)
         if sent.get(session.pk) != record['content_hash']:

@@ -28,12 +28,12 @@ def pass_exam(token) -> str | None:
 
 def exam_list():
     """Every exam pack on this hub, for the screen's first page. Nothing secret: titles, times and holders."""
-    from .models import HubPack
+    from .local import current_packs
     return [{
         'exam_id': str(p.exam_id), 'title': p.title, 'start_time': p.start_time, 'end_time': p.end_time,
         'duration_mins': p.duration_mins, 'open': bool(p.unlocked_at), 'has_codes': bool(p.unlock_wrapped),
         'teacher': p.officer_name,
-    } for p in HubPack.objects.order_by('start_time', 'title')]
+    } for p in current_packs().order_by('start_time', 'title')]
 
 
 def room(exam_id, now=None):
@@ -41,10 +41,11 @@ def room(exam_id, now=None):
     from apps.accounts.models import User
     from apps.exams.models import Exam, ExamSession, Question
     from apps.students.models import StudentProfile
-    from .models import HubPack, HubPin
+    from .local import current_packs
+    from .models import HubPin
 
     now = now or timezone.now()
-    pack = HubPack.objects.get(exam_id=exam_id)
+    pack = current_packs().get(exam_id=exam_id)
     closed = Exam.objects.filter(pk=exam_id, status='closed').exists()
     ids = list(HubPin.objects.filter(exam_id=exam_id).values_list('student_id', flat=True))
     users = {u.pk: u for u in User.objects.filter(pk__in=ids)}

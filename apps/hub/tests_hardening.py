@@ -6,6 +6,7 @@
 (The unlock lockout, fix 2, is tested in tests_unlock.py.)
 """
 import json
+import uuid
 from datetime import timedelta
 
 from django.test import override_settings
@@ -201,6 +202,44 @@ class UnpairOnTheLaptopTest(ResultsBase):
         from .models import HubLogEntry
         self.unpair()
         self.assertTrue(HubLogEntry.objects.filter(kind='unpaired').exists())
+
+
+@override_settings(HUB_MODE=True)
+class FormerSchoolExamsTest(ResultsBase):
+    """A laptop unpaired from one school and paired with another keeps the first school's opened exams (and their
+    results) on disk, but shows and sends none of them."""
+
+    def setUp(self):
+        super().setUp()
+        HubIdentity.objects.create(hub_id=self.hub_id, cloud_url='http://cloud', private_key=self.private,
+                                   school_id=self.school.pk, school_name='Queens')
+        HubPack.objects.create(exam_id=self.exam.id, version=1, content_hash='x', title=self.exam.title,
+                               duration_mins=30, nonce='n', ciphertext='c', unlocked_at=timezone.now())
+        ExamSession.objects.create(school=self.school, exam=self.exam, student=self.stu, status='submitted',
+                                   started_at=timezone.now(), submitted_at=timezone.now())
+
+    def switch_school(self):
+        HubIdentity.objects.update(school_id=uuid.uuid4(), school_name='Kings')
+
+    def titles(self):
+        return [e['title'] for e in APIClient().get('/api/hub/local/exams/', **LAPTOP).data['exams']]
+
+    def test_the_former_schools_exams_are_not_listed_or_counted(self):
+        self.assertEqual(self.titles(), [self.exam.title])
+        self.switch_school()
+        self.assertEqual(self.titles(), [])
+        self.assertEqual(agent.status()['exams_on_hub'], 0)
+
+    def test_the_former_schools_results_are_not_sent_to_the_new_school(self):
+        self.assertEqual(len(outbox()), 1)
+        self.switch_school()
+        self.assertEqual(outbox(), [])
+
+    def test_they_come_back_when_the_laptop_is_paired_with_that_school_again(self):
+        self.switch_school()
+        HubIdentity.objects.update(school_id=self.school.pk)
+        self.assertEqual(self.titles(), [self.exam.title])
+        self.assertEqual(ExamSession.objects.count(), 1)
 
 
 class UnpairInClarrivaTest(ResultsBase):

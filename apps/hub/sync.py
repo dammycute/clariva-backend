@@ -7,7 +7,7 @@ from dataclasses import dataclass, field
 
 from django.utils.dateparse import parse_datetime
 
-from .local import purge_old_logins
+from .local import current_packs, purge_old_logins
 from .client import CloudError, call
 from .models import HubPack
 from .packs import ENGINE_VERSION
@@ -47,7 +47,7 @@ def sync_packs() -> SyncReport:
     listing = call('GET', '/api/hub/packs/')['packs']
     wanted = {p['exam_id']: p for p in listing}
 
-    for pack in HubPack.objects.all():
+    for pack in current_packs():          # a former school's opened exams are left alone, and not reported
         if str(pack.exam_id) in wanted:
             continue
         if is_frozen(pack):

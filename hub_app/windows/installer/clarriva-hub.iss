@@ -15,7 +15,7 @@
 [Setup]
 AppId={{6E0F3C2B-4C1A-4E7B-9C61-2B7A0C5D9E11}
 AppName=Clarriva Hub
-AppVersion=0.5
+AppVersion=0.6
 AppPublisher=Clarriva
 DefaultDirName={localappdata}\Programs\Clarriva Hub
 DisableDirPage=yes
