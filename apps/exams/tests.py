@@ -554,3 +554,65 @@ class CBTStartSubmitTest(TestCase):
         url = reverse('examsession-list')
         resp = self.client.post(url, {'exam': self.exam.pk}, format='json')
         self.assertEqual(resp.status_code, 403)
+
+
+class PrintedPaperTest(TestCase):
+    """A teacher's printed paper: Word's own numbering, options on one line, theory, and a marking scheme."""
+
+    def _docx(self, paragraphs):
+        """`paragraphs` is [(text, list id or None)]; each list is a "1." list that starts again."""
+        data = _make_docx([text for text, _ in paragraphs])
+        with zipfile.ZipFile(io.BytesIO(data)) as source:
+            parts = {name: source.read(name) for name in source.namelist()}
+        root = ElementTree.fromstring(parts['word/document.xml'])
+        for p, (_, num) in zip(root.iter(f'{{{W_NS}}}p'), paragraphs):
+            if num is None:
+                continue
+            props = ElementTree.Element(f'{{{W_NS}}}pPr')
+            numbered = ElementTree.SubElement(props, f'{{{W_NS}}}numPr')
+            ElementTree.SubElement(numbered, f'{{{W_NS}}}ilvl', {f'{{{W_NS}}}val': '0'})
+            ElementTree.SubElement(numbered, f'{{{W_NS}}}numId', {f'{{{W_NS}}}val': str(num)})
+            p.insert(0, props)
+        parts['word/document.xml'] = ElementTree.tostring(root)
+        lists = ''.join(
+            f'<w:abstractNum w:abstractNumId="{n}"><w:lvl w:ilvl="0"><w:start w:val="1"/><w:numFmt w:val="decimal"/>'
+            f'</w:lvl></w:abstractNum><w:num w:numId="{n}"><w:abstractNumId w:val="{n}"/></w:num>' for n in (1, 2, 3))
+        # abstractNum must all come before num for Word; the reader here does not mind.
+        parts['word/numbering.xml'] = f'<w:numbering xmlns:w="{W_NS}">{lists}</w:numbering>'.encode()
+        out = io.BytesIO()
+        with zipfile.ZipFile(out, 'w') as target:
+            for name, body in parts.items():
+                target.writestr(name, body)
+        return parse_question_docx(io.BytesIO(out.getvalue()))
+
+    def paper(self):
+        return self._docx([
+            ('SS1 CHEMISTRY', None),
+            ('Name: ________   Class: ______   Time: 1 hr 30 min', None),
+            ('Section A: Objective Questions (20 marks)', None),
+            ('Which of these is a chemical change?', 1),
+            ('A. Melting of ice        B. Rusting of iron        C. Boiling water', None),
+            ('An atom has 11 protons and 12 neutrons. Its mass number is', 1),
+            ('A. 11        B. 12        C. 23        D. 1', None),
+            ('Section B: Theory Questions (7 marks)', None),
+            ('Define matter. (4 marks)', 2),
+            ('Define isotopes. (3 marks)', 2),
+            ('Marking Scheme', None),
+            ('Section A', None),
+            ('1-B, 2-C', None),
+            ('Section B (key points)', None),
+            ('Matter: anything that has mass.', 3),
+            ('A change of no new substance.', 3),
+        ])
+
+    def test_objective_questions_get_their_answers_from_the_scheme_at_the_end(self):
+        result = self.paper()
+        self.assertEqual([(q['body'], q['correct_answer']) for q in result['questions']], [
+            ('Which of these is a chemical change?', 'Rusting of iron'),
+            ('An atom has 11 protons and 12 neutrons. Its mass number is', '23'),
+        ])
+        self.assertEqual(result['metadata']['duration_mins'], 90)
+
+    def test_theory_questions_are_left_out_and_said_so(self):
+        warning = self.paper()['warnings'][0]
+        self.assertIn('2 theory question(s) (7 marks) were not added', warning)

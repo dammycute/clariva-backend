@@ -27,16 +27,79 @@ def _extract_text_from_docx(file) -> str:
         return '\n'.join(p.text for p in file.paragraphs)
 
     with zipfile.ZipFile(file) as z:
-        xml_bytes = z.read('word/document.xml')
-    root = ElementTree.fromstring(xml_bytes)
+        root = ElementTree.fromstring(z.read('word/document.xml'))
+        numbering = _Numbering(z)
     paragraphs = []
-    for p_elem in root.iter(f'{{{NS["w"]}}}p'):
+    for p_elem in root.iter(_w('p')):
         texts = []
-        for t_elem in p_elem.iter(f'{{{NS["w"]}}}t'):
-            if t_elem.text:
-                texts.append(t_elem.text)
-        paragraphs.append(''.join(texts))
+        for el in p_elem.iter():
+            if el.tag == _w('t') and el.text:
+                texts.append(el.text)
+            elif el.tag == _w('tab') and el.get(_w('val')) is None:      # not a tab stop setting
+                texts.append(' ')
+            elif el.tag in (_w('br'), _w('cr')):
+                texts.append('\n')
+        text = ''.join(texts)
+        label = numbering.label(p_elem)
+        paragraphs.append(f'{label} {text}' if label and text.strip() else text)
     return '\n'.join(paragraphs)
+
+
+def _w(tag):
+    return f'{{{NS["w"]}}}{tag}'
+
+
+def _val(parent, path, default=None):
+    el = parent.find('/'.join(_w(part) for part in path.split('/'))) if parent is not None else None
+    return default if el is None else el.get(_w('val'), default)
+
+
+class _Numbering:
+    """The "1." and "A." that Word draws for its automatic lists. They are not in the text, so count them here."""
+
+    def __init__(self, z):
+        names = set(z.namelist())
+        self.levels, self.styles, self.counts = {}, {}, {}
+        if 'word/numbering.xml' not in names:
+            return
+        root = ElementTree.fromstring(z.read('word/numbering.xml'))
+        abstract = {a.get(_w('abstractNumId')): a for a in root.findall(_w('abstractNum'))}
+        for num in root.findall(_w('num')):
+            num_id = num.get(_w('numId'))
+            source = abstract.get(_val(num, 'abstractNumId'))
+            if source is None:
+                continue
+            for lvl in source.findall(_w('lvl')):
+                self.levels[num_id, int(lvl.get(_w('ilvl'), 0))] = (
+                    _val(lvl, 'numFmt', 'decimal'), int(_val(lvl, 'start', 1)))
+            for override in num.findall(_w('lvlOverride')):
+                key = (num_id, int(override.get(_w('ilvl'), 0)))
+                start = _val(override, 'startOverride')
+                if start is not None and key in self.levels:
+                    self.levels[key] = (self.levels[key][0], int(start))
+        if 'word/styles.xml' in names:                  # "List Number" and friends keep the list on the style
+            for style in ElementTree.fromstring(z.read('word/styles.xml')).findall(_w('style')):
+                num_id = _val(style, 'pPr/numPr/numId')
+                if num_id is not None:
+                    self.styles[style.get(_w('styleId'))] = (num_id, int(_val(style, 'pPr/numPr/ilvl', 0)))
+
+    def label(self, paragraph):
+        props = paragraph.find(_w('pPr'))
+        from_style = self.styles.get(_val(props, 'pStyle'), (None, 0))
+        num_id = _val(props, 'numPr/numId', from_style[0])
+        level = int(_val(props, 'numPr/ilvl', from_style[1]))
+        if (num_id, level) not in self.levels:
+            return ''
+        fmt, start = self.levels[num_id, level]
+        number = self.counts.get((num_id, level), start - 1) + 1
+        self.counts[num_id, level] = number
+        for key in [k for k in self.counts if k[0] == num_id and k[1] > level]:
+            del self.counts[key]                        # a new question restarts its own sub-list
+        if fmt == 'decimal':
+            return f'{number}.'
+        if fmt in ('upperLetter', 'lowerLetter') and number <= len(LETTERS):
+            return f'{LETTERS[number - 1]}.'
+        return ''                                       # bullets and roman numerals mean nothing here
 
 
 def _is_docx_document(obj):
@@ -73,6 +136,12 @@ _HEADER_KEYS = (
     (re.compile(r'^pass[_\s]*mark\s*[:\-]', re.I), 'pass_mark'),
     (re.compile(r'^(?:instructions?|directions?)\s*[:\-]', re.I), 'instructions'),
 )
+
+# A printed paper's "Name: ____  Class: ____  Time: 1 hr 30 min" line.
+_TIME_LATER_IN_LINE = re.compile(r'_{3,}.*\btime(?:\s*allowed)?\s*[:\-]\s*(\d[^_]*)$', re.I)
+_KEY_SECTION = re.compile(r'^(?:section|part)\s+([a-z0-9]+)\b', re.I)
+_THEORY = re.compile(r'\b(?:theory|essay|written)\b', re.I)
+_STATED_MARKS = re.compile(r'[(\[]\s*(\d{1,3})\s*marks?\s*[)\]]', re.I)
 
 _MARK_IN_INSTRUCTIONS = re.compile(
     r'each\s+question\s+carries?\s+(\d+)|(\d+)\s*marks?\s+each|each\s+question\s+is\s+(\d+)',
@@ -129,6 +198,10 @@ def _read_header(lines):
             body_start = i
             break
         if _is_separator(line) or _is_noise(line):
+            continue
+        later = _TIME_LATER_IN_LINE.search(line)
+        if later:
+            meta['duration_mins'] = _duration_minutes(later.group(1))
             continue
         key = value = None
         for pattern, name in _HEADER_KEYS:
@@ -199,20 +272,37 @@ def _split_answer_key(lines):
 
 def _read_key(lines):
     """A key of the form '1. B', '1 B', '1-B', '1 | B' or '1. Abuja', several per line."""
-    key = {}
+    key, section = {}, None
     for line in lines:
         if _is_noise(line) or _is_separator(line) or _is_header_noise(line):
+            continue
+        heading = _KEY_SECTION.match(line)
+        if heading:                             # Section A and Section B both have a question 1
+            section = heading.group(1).upper()
             continue
         pairs = re.findall(
             r'(\d{1,3})\s*[.):\-|]?\s*([A-Ha-h])(?=\s|$|[,;.])', line)
         if pairs:
             for number, letter in pairs:
-                key[int(number)] = letter.upper()
+                key[section, int(number)] = letter.upper()
             continue
         single = re.match(r'^(\d{1,3})\s*[.):\-|]\s*(.+)$', line)
         if single:
-            key[int(single.group(1))] = single.group(2).strip()
+            key[section, int(single.group(1))] = single.group(2).strip()
     return key
+
+
+def _key_answer(key, section, number):
+    """The key's answer for question `number` of section `section` (None where the paper has no sections)."""
+    if number is None:
+        return None
+    for label in (section, None):
+        if (label, number) in key:
+            return key[label, number]
+    if section is None:                         # a key split into sections for a paper that is not
+        found = [v for (_, n), v in key.items() if n == number]
+        return found[0] if len(found) == 1 else None
+    return None
 
 
 def _is_header_noise(line: str) -> bool:
@@ -289,7 +379,7 @@ def _read_questions(lines, metadata, key):
     """Group the lines into questions, then read each one."""
     blocks = []
     current = None
-    topic = None
+    topic = label = None
 
     for line in lines:
         if _is_separator(line) or _is_noise(line):
@@ -300,15 +390,15 @@ def _read_questions(lines, metadata, key):
         section = _section_topic(line)
         if section:
             if current:
-                blocks.append((current, topic))
+                blocks.append((current, topic, label))
                 current = None
-            topic = section
+            topic, label = section, _SECTION.match(line).group(1).upper()
             continue
 
         start = _Q_START.match(line)
         if start:
             if current:
-                blocks.append((current, topic))
+                blocks.append((current, topic, label))
             current = [line]
             continue
 
@@ -318,17 +408,29 @@ def _read_questions(lines, metadata, key):
         current.append(line)
 
     if current:
-        blocks.append((current, topic))
+        blocks.append((current, topic, label))
 
-    questions, warnings = [], []
-    for block, section in blocks:
-        question = _parse_block(block, metadata, key, section, warnings)
+    questions, warnings, theory = [], [], []
+    for block, section, section_label in blocks:
+        # The computer marks by exact match, so a written answer would always score nothing: leave it out.
+        if section and _THEORY.search(section) and not _has_options(block):
+            theory.append(' '.join(block))
+            continue
+        question = _parse_block(block, metadata, key, section, section_label, warnings)
         if question is not None:
             questions.append(question)
+    if theory:
+        marks = sum(int(m) for text in theory for m in _STATED_MARKS.findall(text))
+        warnings.insert(0, f'{len(theory)} theory question(s){f" ({marks} marks)" if marks else ""} were not added: '
+                           'the computer cannot mark written answers. Set them on paper.')
     return questions, warnings
 
 
-def _parse_block(lines, metadata, key, section, warnings):
+def _has_options(block):
+    return any(_inline_options(line) or _OPT.match(line) for line in block[1:])
+
+
+def _parse_block(lines, metadata, key, section, section_label, warnings):
     body_parts, options, accepted = [], [], []
     answer = difficulty = mark = topic = None
     number = None
@@ -394,11 +496,11 @@ def _parse_block(lines, metadata, key, section, warnings):
     if not body:
         return None
 
-    if answer is None and number is not None and number in key:
-        answer = key[number]
-    if not accepted and number is not None and isinstance(key.get(number), str) \
-            and '|' in str(key.get(number)):
-        accepted = [a.strip() for a in str(key[number]).split('|') if a.strip()]
+    from_key = _key_answer(key, section_label, number)
+    if answer is None:
+        answer = from_key
+    if not accepted and from_key and '|' in from_key:
+        accepted = [a.strip() for a in from_key.split('|') if a.strip()]
 
     if options:
         question_type = 'mcq'
