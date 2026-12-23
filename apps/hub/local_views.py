@@ -151,7 +151,8 @@ def laptop_only(request, message):
 
 class LocalPairView(HubLocal):
     """Pair this hub with the school, from a page on the hub laptop (no command needed).
-    GET: whether it is paired, and the Clarriva address to suggest. POST {code, cloud}: pair.
+    GET: whether it is paired, and the Clarriva address. POST {code, cloud}: pair. A hub app built for one Clarriva
+    server (HUB_CLOUD_URL) pairs only with that server; `cloud` is read only where none is set.
     Only from the laptop itself: anyone on the exam Wi-Fi can reach the hub, students included."""
     throttle_classes = (AuthAddressThrottle,)
 
@@ -170,7 +171,7 @@ class LocalPairView(HubLocal):
         if denied:
             return denied
         code = str(request.data.get('code') or '').strip().upper()
-        cloud = str(request.data.get('cloud') or getattr(settings, 'HUB_CLOUD_URL', '') or '').strip().rstrip('/')
+        cloud = str(getattr(settings, 'HUB_CLOUD_URL', '') or request.data.get('cloud') or '').strip().rstrip('/')
         if cloud.endswith('/api'):
             cloud = cloud[:-4]                                    # the address shown in Clarriva may end in /api
         parts = urlsplit(cloud)
